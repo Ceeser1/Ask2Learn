@@ -44,6 +44,7 @@
     "tick_seconds": 15,
     "gui_quiet_minutes": 15,
     "pump_ms": 150,
+    "session_end_wait_seconds": 4,
     "random_gap_hours": [
       1.0,
       20.0

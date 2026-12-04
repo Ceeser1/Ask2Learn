@@ -16,8 +16,9 @@ daily.json
 *.tmp
 vokabelquiz.log
 
-# Test builds (PyInstaller)
+# Portable builds (PyInstaller, see build.ps1)
 dist/
+build/
 
 # Settings and log (normally in %APPDATA%, portable copies keep them here)
 settings.json

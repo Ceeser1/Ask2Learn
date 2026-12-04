@@ -50,6 +50,8 @@ Or double-click `setup.bat`. It asks whether you really want this, creates a vir
 
 Run `setup.bat` again after pulling updates. Uninstall with `setup.bat -Remove` (your progress stays in `%APPDATA%\Ask 2 Learn`).
 
+**Portable build**: `build.bat` makes `dist\Ask 2 Learn\` (a folder with `Ask 2 Learn.exe`, built with PyInstaller `--onedir`; PyInstaller is installed into the venv the first time). Copy the whole folder. It keeps its own data in `Ask 2 Learn data` inside that folder, which survives rebuilds, and never touches an installed copy. It's a folder on purpose: a one-file .exe unpacks itself to `%TEMP%\_MEI*` on every start and leaves that copy behind whenever it's killed or Windows shuts down.
+
 ## What's inside
 
 - **Course**: eight parts that build on each other, vocabulary and grammar taking turns up to the end of A1: core words → first grammar → simple requests & questions → simple grammar → everyday vocabulary → core grammar → extended vocabulary → extended grammar.
@@ -146,7 +148,8 @@ The tray and window icon is a placeholder ("A2L"). Put a square `assets/logo.png
 | `i18n.py` | Loads the language files, looks up texts, detects the system language |
 | `appconfig.py` | Loads `app.json` and `themes.json` |
 | `notifications.py` | Windows toast notifications |
-| `presence.py` | Fullscreen / idle detection, single instance |
+| `presence.py` | Fullscreen / idle detection, single instance, quitting cleanly when Windows shuts down or logs off |
+| `setup.ps1`, `build.ps1` | Install from source (shortcuts, autostart); build the portable folder |
 | `courses/` | Course content |
 | `course_src/`, `tools/build_courses.py` | Sources and generator of the courses with parts 1–4 |
 | `lang/` | Interface texts, one file per language |

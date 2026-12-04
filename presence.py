@@ -176,3 +176,78 @@ def signal_show() -> bool:
 
 def wait_for_event(handle, timeout_ms: int) -> bool:
     return kernel32.WaitForSingleObject(handle, timeout_ms) == 0
+
+
+# ---------- Windows shutting down / logging off ----------
+# Own handles, so these signatures can't clash with the ones pystray sets on ctypes.windll.user32.
+_user32 = ctypes.WinDLL("user32", use_last_error=True)
+_kernel32 = ctypes.WinDLL("kernel32", use_last_error=True)
+_LRESULT = ctypes.c_ssize_t
+_WNDPROC = ctypes.WINFUNCTYPE(_LRESULT, wintypes.HWND, wintypes.UINT, wintypes.WPARAM, wintypes.LPARAM)
+
+
+class _WNDCLASSW(ctypes.Structure):
+    _fields_ = [
+        ("style", wintypes.UINT),
+        ("lpfnWndProc", _WNDPROC),
+        ("cbClsExtra", ctypes.c_int),
+        ("cbWndExtra", ctypes.c_int),
+        ("hInstance", wintypes.HINSTANCE),
+        ("hIcon", wintypes.HICON),
+        ("hCursor", wintypes.HANDLE),
+        ("hbrBackground", wintypes.HBRUSH),
+        ("lpszMenuName", wintypes.LPCWSTR),
+        ("lpszClassName", wintypes.LPCWSTR),
+    ]
+
+
+_user32.DefWindowProcW.restype = _LRESULT
+_user32.DefWindowProcW.argtypes = [wintypes.HWND, wintypes.UINT, wintypes.WPARAM, wintypes.LPARAM]
+_user32.RegisterClassW.restype = wintypes.ATOM
+_user32.RegisterClassW.argtypes = [ctypes.POINTER(_WNDCLASSW)]
+_user32.CreateWindowExW.restype = wintypes.HWND
+_user32.CreateWindowExW.argtypes = [wintypes.DWORD, wintypes.LPCWSTR, wintypes.LPCWSTR, wintypes.DWORD,
+                                    ctypes.c_int, ctypes.c_int, ctypes.c_int, ctypes.c_int,
+                                    wintypes.HWND, wintypes.HMENU, wintypes.HINSTANCE, wintypes.LPVOID]
+_user32.GetMessageW.restype = wintypes.BOOL
+_user32.GetMessageW.argtypes = [ctypes.POINTER(wintypes.MSG), wintypes.HWND, wintypes.UINT, wintypes.UINT]
+_user32.TranslateMessage.argtypes = [ctypes.POINTER(wintypes.MSG)]
+_user32.DispatchMessageW.restype = _LRESULT
+_user32.DispatchMessageW.argtypes = [ctypes.POINTER(wintypes.MSG)]
+_kernel32.GetModuleHandleW.restype = wintypes.HMODULE
+_kernel32.GetModuleHandleW.argtypes = [wintypes.LPCWSTR]
+
+WM_QUERYENDSESSION = 0x0011
+WM_ENDSESSION = 0x0016
+
+
+def watch_session_end(on_end) -> None:
+    """Runs (blocking, on its own thread) a hidden window that hears Windows shut down, restart or
+    log off, and then calls on_end(). on_end should return once the app has wound down: as soon as
+    this window answers, Windows may end the process.
+
+    Tk doesn't pass these messages on to Python, and while the app starts hidden (autostart) its
+    window may not even exist yet; pystray's window is a private one. Hence a window of our own."""
+    def proc(hwnd, msg, wparam, lparam):
+        if msg == WM_QUERYENDSESSION:
+            return 1                    # never block the shutdown; quit only once it really happens
+        if msg == WM_ENDSESSION:
+            if wparam:                  # FALSE: another app cancelled the shutdown, keep running
+                on_end()
+            return 0
+        return _user32.DefWindowProcW(hwnd, msg, wparam, lparam)
+
+    wndproc = _WNDPROC(proc)            # must stay referenced while the window lives
+    hinstance = _kernel32.GetModuleHandleW(None)
+    name = f"{IDENTITY['tray_id']}.session"
+    wc = _WNDCLASSW(lpfnWndProc=wndproc, hInstance=hinstance, lpszClassName=name)
+    if not _user32.RegisterClassW(ctypes.byref(wc)):
+        return
+    # A hidden top-level window: message-only windows (HWND_MESSAGE) don't get the shutdown broadcast.
+    hwnd = _user32.CreateWindowExW(0, name, name, 0, 0, 0, 0, 0, None, None, hinstance, None)
+    if not hwnd:
+        return
+    msg = wintypes.MSG()
+    while _user32.GetMessageW(ctypes.byref(msg), None, 0, 0) > 0:
+        _user32.TranslateMessage(ctypes.byref(msg))
+        _user32.DispatchMessageW(ctypes.byref(msg))

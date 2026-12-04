@@ -37,6 +37,7 @@ LOG_PATH = DATA_DIR / FILES["log"]
 TICK_SECONDS = TIMING["tick_seconds"]
 GUI_QUIET_MINUTES = TIMING["gui_quiet_minutes"]  # no notification quiz this soon after practising in the window
 PUMP_MS = TIMING["pump_ms"]
+SESSION_END_WAIT = TIMING["session_end_wait_seconds"]  # Windows shutting down: how long it waits for us
 
 # The annoyance slider (app.json "annoyance_levels"), from quiet to unbearable. "schedule" decides
 # when the next quiz comes:
@@ -71,7 +72,10 @@ def save_settings(changes: dict) -> None:
     DATA_DIR.mkdir(parents=True, exist_ok=True)
     settings = _read_json(SETTINGS_PATH)
     settings.update(changes)
-    SETTINGS_PATH.write_text(json.dumps(settings, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    # Write a copy, then swap it in: a crash or shutdown mid-write can't leave a broken settings.json.
+    tmp = SETTINGS_PATH.with_suffix(".tmp")
+    tmp.write_text(json.dumps(settings, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    os.replace(tmp, SETTINGS_PATH)
 
 
 def app_language(cfg: dict) -> str:
@@ -156,6 +160,7 @@ class App:
         self.trainer = None
         self.lock = threading.Lock()
         self.stop = threading.Event()
+        self.stopped = threading.Event()  # set once the window and tray are gone
         self.events: queue.Queue = queue.Queue()  # "show" / "refresh" / "quit" for the window
         self.next_due = time.time() + cfg.get("first_quiz_after_minutes", 1) * 60
         self.once_done = False     # "only once after startup": the one quiz has been answered right
@@ -428,12 +433,25 @@ class App:
         threading.Thread(target=self.tray.run, daemon=True).start()
         threading.Thread(target=self.loop, daemon=True).start()
         threading.Thread(target=self.listen_for_show, args=(show_event,), daemon=True).start()
+        threading.Thread(target=presence.watch_session_end, args=(self.on_session_end,), daemon=True).start()
         self.update_tray()
 
         self.root.after(PUMP_MS, self.pump)
-        self.root.mainloop()
-        self.stop.set()
-        self.tray.stop()
+        try:
+            self.root.mainloop()
+        finally:
+            self.stop.set()
+            self.tray.stop()
+            log.info("Stopped")
+            self.stopped.set()
+
+    def on_session_end(self) -> None:
+        """Windows is shutting down, restarting or logging off: quit like the tray's Quit does, and
+        hold Windows off until that's done (it may end the process the moment this returns)."""
+        log.info("Windows session ending, quitting")
+        self.events.put("quit")
+        if not self.stopped.wait(SESSION_END_WAIT):
+            log.warning("Didn't finish quitting within %s s", SESSION_END_WAIT)
 
     def pump(self) -> None:
         """Runs window work on the Tk thread for the tray / notification threads."""
