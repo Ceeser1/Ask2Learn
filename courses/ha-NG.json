@@ -1,0 +1,2192 @@
+{
+ "id": "ha-NG",
+ "language": "ha",
+ "tag": "HA",
+ "name": {
+  "de": "Hausa",
+  "en": "Hausa"
+ },
+ "short": {
+  "de": "Hausa",
+  "en": "Hausa"
+ },
+ "variant": {
+  "de": "Hausa (Nigeria und Niger), in lateinischer Schrift",
+  "en": "Hausa (Nigeria and Niger), in Latin script"
+ },
+ "level": "A1",
+ "coverage": {
+  "de": "A1 Teile 1–4 – wird erweitert",
+  "en": "A1 parts 1–4 – more coming"
+ },
+ "natives": [
+  "de",
+  "en"
+ ],
+ "accents": "ɓɗƙƴ",
+ "articles": [],
+ "equivalents": {
+  "ɓ": "b",
+  "ɗ": "d",
+  "ƙ": "k",
+  "ƴ": "y"
+ },
+ "units": [
+  {
+   "id": "u1",
+   "title": {
+    "de": "Grundwortschatz",
+    "en": "Core words"
+   },
+   "subtitle": {
+    "de": "Die Wörter, die du überall brauchst",
+    "en": "The words you need everywhere"
+   },
+   "lessons": [
+    {
+     "id": "v01",
+     "type": "vocab",
+     "title": {
+      "de": "Begrüßen & Höflichkeit",
+      "en": "Greetings & politeness"
+     },
+     "notes": [
+      {
+       "de": "Grüße sind lang und wichtig: Man fragt nach dem Schlaf, dem Tag, der Familie, der Arbeit. Die Antwort ist fast immer lafiya (gut) oder lafiya lau (sehr gut).",
+       "en": "Greetings are long and important: you ask about sleep, the day, family, work. The answer is almost always lafiya (fine) or lafiya lau (very well)."
+      }
+     ],
+     "words": [
+      [
+       "sannu",
+       "hallo",
+       "hello"
+      ],
+      [
+       "na gode",
+       "danke",
+       "thank you"
+      ],
+      [
+       "don Allah",
+       "bitte (wörtlich: um Gottes willen)",
+       "please (literally: for God's sake)"
+      ],
+      [
+       "yi haƙuri",
+       "Entschuldigung",
+       "sorry / excuse me"
+      ],
+      [
+       "babu komai",
+       "keine Ursache",
+       "it's nothing"
+      ],
+      [
+       "ina kwana?",
+       "guten Morgen (wörtlich: wie hast du geschlafen?)",
+       "good morning (literally: how did you sleep?)"
+      ],
+      [
+       "ina wuni?",
+       "guten Tag (wie war dein Tag?)",
+       "good afternoon (how's your day?)"
+      ],
+      [
+       "barka da yamma",
+       "guten Abend",
+       "good evening"
+      ],
+      [
+       "yaya dai?",
+       "wie geht's?",
+       "how are you?"
+      ],
+      [
+       "lafiya lau",
+       "gut, danke",
+       "fine, thanks"
+      ],
+      [
+       "sai wata rana",
+       "bis ein andermal",
+       "until another day"
+      ],
+      [
+       "sai an jima",
+       "bis später",
+       "see you later"
+      ],
+      [
+       "lafiya",
+       "Gesundheit / alles gut (Antwort auf Grüße)",
+       "health / all good (answer to greetings)"
+      ]
+     ]
+    },
+    {
+     "id": "v02",
+     "type": "vocab",
+     "title": {
+      "de": "Kleine Wörter",
+      "en": "Small words"
+     },
+     "words": [
+      [
+       "i",
+       "ja",
+       "yes"
+      ],
+      [
+       "a'a",
+       "nein",
+       "no"
+      ],
+      [
+       "ba … ba",
+       "nicht (umrahmt das Verb)",
+       "not (wraps around the verb)"
+      ],
+      [
+       "da",
+       "und / mit",
+       "and / with"
+      ],
+      [
+       "amma",
+       "aber",
+       "but"
+      ],
+      [
+       "ko",
+       "oder",
+       "or"
+      ],
+      [
+       "sosai",
+       "sehr",
+       "very"
+      ],
+      [
+       "nan",
+       "hier",
+       "here"
+      ],
+      [
+       "can",
+       "dort",
+       "there"
+      ],
+      [
+       "ma",
+       "auch",
+       "also / too"
+      ],
+      [
+       "watakila",
+       "vielleicht",
+       "maybe"
+      ]
+     ]
+    },
+    {
+     "id": "v03",
+     "type": "vocab",
+     "title": {
+      "de": "Personen",
+      "en": "People"
+     },
+     "notes": [
+      {
+       "de": "Hausa unterscheidet beim „du“ das Geschlecht: kai (zu einem Mann), ke (zu einer Frau).",
+       "en": "Hausa “you” depends on gender: kai (to a man), ke (to a woman)."
+      }
+     ],
+     "words": [
+      [
+       "ni",
+       "ich",
+       "I"
+      ],
+      [
+       "kai / ke",
+       "du (zu einem Mann / einer Frau)",
+       "you (to a man / a woman)"
+      ],
+      [
+       "shi",
+       "er",
+       "he"
+      ],
+      [
+       "ita",
+       "sie (eine Person)",
+       "she"
+      ],
+      [
+       "mu",
+       "wir",
+       "we"
+      ],
+      [
+       "ku",
+       "ihr",
+       "you (plural)"
+      ],
+      [
+       "su",
+       "sie (mehrere)",
+       "they"
+      ],
+      [
+       "mutum",
+       "die Person",
+       "the person"
+      ],
+      [
+       "namiji",
+       "der Mann",
+       "the man"
+      ],
+      [
+       "mace",
+       "die Frau",
+       "the woman"
+      ],
+      [
+       "aboki",
+       "der Freund / die Freundin",
+       "the friend"
+      ]
+     ]
+    },
+    {
+     "id": "v04",
+     "type": "vocab",
+     "title": {
+      "de": "Fragewörter",
+      "en": "Question words"
+     },
+     "words": [
+      [
+       "ina",
+       "wo",
+       "where"
+      ],
+      [
+       "me",
+       "was",
+       "what"
+      ],
+      [
+       "wa",
+       "wer",
+       "who"
+      ],
+      [
+       "yaushe",
+       "wann",
+       "when"
+      ],
+      [
+       "yaya",
+       "wie",
+       "how"
+      ],
+      [
+       "nawa",
+       "wie viel",
+       "how much"
+      ],
+      [
+       "wanne",
+       "welche(r, s)",
+       "which"
+      ],
+      [
+       "don me",
+       "warum",
+       "why"
+      ],
+      [
+       "saboda",
+       "weil",
+       "because"
+      ],
+      [
+       "daga ina",
+       "woher",
+       "where from"
+      ],
+      [
+       "ƙarfe nawa",
+       "um wie viel Uhr",
+       "at what time"
+      ]
+     ]
+    },
+    {
+     "id": "v05",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Verben 1",
+      "en": "Key verbs 1"
+     },
+     "words": [
+      [
+       "ina da",
+       "ich habe (wörtlich: ich bin mit)",
+       "I have (literally: I am with)"
+      ],
+      [
+       "so",
+       "wollen / mögen / lieben",
+       "to want / like / love"
+      ],
+      [
+       "iya",
+       "können",
+       "can / to be able to"
+      ],
+      [
+       "je",
+       "gehen",
+       "to go"
+      ],
+      [
+       "zo",
+       "kommen",
+       "to come"
+      ],
+      [
+       "yi magana",
+       "sprechen",
+       "to speak"
+      ],
+      [
+       "ci",
+       "essen",
+       "to eat"
+      ],
+      [
+       "sha",
+       "trinken",
+       "to drink"
+      ],
+      [
+       "yi",
+       "machen / tun",
+       "to do / to make"
+      ],
+      [
+       "zauna",
+       "wohnen",
+       "to live (reside)"
+      ],
+      [
+       "ba",
+       "geben",
+       "to give"
+      ]
+     ]
+    },
+    {
+     "id": "v06",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Verben 2",
+      "en": "Key verbs 2"
+     },
+     "words": [
+      [
+       "gane",
+       "verstehen",
+       "to understand"
+      ],
+      [
+       "sani",
+       "wissen",
+       "to know"
+      ],
+      [
+       "bukata",
+       "brauchen",
+       "to need"
+      ],
+      [
+       "biya",
+       "bezahlen",
+       "to pay"
+      ],
+      [
+       "saya",
+       "kaufen",
+       "to buy"
+      ],
+      [
+       "gani",
+       "sehen",
+       "to see"
+      ],
+      [
+       "aiki",
+       "arbeiten / die Arbeit",
+       "to work / work"
+      ],
+      [
+       "karanta",
+       "lesen",
+       "to read"
+      ],
+      [
+       "rubuta",
+       "schreiben",
+       "to write"
+      ],
+      [
+       "ji",
+       "hören / verstehen (eine Sprache)",
+       "to hear / understand (a language)"
+      ],
+      [
+       "barci",
+       "schlafen",
+       "to sleep"
+      ]
+     ]
+    },
+    {
+     "id": "v07",
+     "type": "vocab",
+     "title": {
+      "de": "Zahlen 0–10",
+      "en": "Numbers 0–10"
+     },
+     "notes": [
+      {
+       "de": "Die Buchstaben ɓ, ɗ und ƙ sind „gepresste“ Laute. Beim Tippen darfst du b, d, k schreiben – das zählt als „fast richtig“. Hausa hat auch Töne, die man aber nicht schreibt.",
+       "en": "The letters ɓ, ɗ and ƙ are “glottalised” sounds. When typing you may write b, d, k – that counts as “almost correct”. Hausa also has tones, but they aren't written."
+      }
+     ],
+     "words": [
+      [
+       "sifiri",
+       "null",
+       "zero"
+      ],
+      [
+       "ɗaya",
+       "eins",
+       "one"
+      ],
+      [
+       "biyu",
+       "zwei",
+       "two"
+      ],
+      [
+       "uku",
+       "drei",
+       "three"
+      ],
+      [
+       "huɗu",
+       "vier",
+       "four"
+      ],
+      [
+       "biyar",
+       "fünf",
+       "five"
+      ],
+      [
+       "shida",
+       "sechs",
+       "six"
+      ],
+      [
+       "bakwai",
+       "sieben",
+       "seven"
+      ],
+      [
+       "takwas",
+       "acht",
+       "eight"
+      ],
+      [
+       "tara",
+       "neun",
+       "nine"
+      ],
+      [
+       "goma",
+       "zehn",
+       "ten"
+      ],
+      [
+       "lamba",
+       "die Zahl / die Nummer",
+       "the number"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u2",
+   "title": {
+    "de": "Erste Grammatik",
+    "en": "First grammar"
+   },
+   "lessons": [
+    {
+     "id": "g01",
+     "type": "grammar",
+     "title": {
+      "de": "Ich bin …: ne & ce",
+      "en": "I am …: ne & ce"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "„Sein“ zwischen zwei Nomen heißt ne (männlich, Mehrzahl) oder ce (weiblich). Es steht am Ende."
+       },
+       {
+        "ex": [
+         [
+          "Ni ɗalibi ne.",
+          "Ich bin Student. (Mann)"
+         ],
+         [
+          "Ni ɗaliba ce.",
+          "Ich bin Studentin. (Frau)"
+         ],
+         [
+          "Shi malami ne.",
+          "Er ist Lehrer."
+         ],
+         [
+          "Ita likita ce.",
+          "Sie ist Ärztin."
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "“To be” between two nouns is ne (masculine, plural) or ce (feminine). It comes at the end."
+       },
+       {
+        "ex": [
+         [
+          "Ni ɗalibi ne.",
+          "I'm a student. (man)"
+         ],
+         [
+          "Ni ɗaliba ce.",
+          "I'm a student. (woman)"
+         ],
+         [
+          "Shi malami ne.",
+          "He is a teacher."
+         ],
+         [
+          "Ita likita ce.",
+          "She is a doctor."
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "Shi malami ___.",
+       "ne",
+       {
+        "de": "Er ist Lehrer.",
+        "en": "He's a teacher."
+       },
+       [
+        "ne",
+        "ce"
+       ]
+      ],
+      [
+       "Ita likita ___.",
+       "ce",
+       {
+        "de": "Sie ist Ärztin.",
+        "en": "She's a doctor."
+       },
+       [
+        "ne",
+        "ce"
+       ]
+      ],
+      [
+       "Ni Bajamushe ___.",
+       "ne",
+       {
+        "de": "Ich bin Deutscher.",
+        "en": "I'm German. (man)"
+       },
+       [
+        "ne",
+        "ce"
+       ]
+      ],
+      [
+       "Su abokai ___.",
+       "ne",
+       {
+        "de": "Sie sind Freunde.",
+        "en": "They're friends."
+       },
+       [
+        "ne",
+        "ce"
+       ]
+      ],
+      [
+       "Nawa ___?",
+       "ne",
+       {
+        "de": "Wie viel kostet es?",
+        "en": "How much is it?"
+       },
+       [
+        "ne",
+        "ce"
+       ]
+      ],
+      [
+       "Wannan otal ___.",
+       "ne",
+       {
+        "de": "Das ist ein Hotel.",
+        "en": "This is a hotel."
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g02",
+     "type": "grammar",
+     "title": {
+      "de": "Wer tut es? ina, kana, yana …",
+      "en": "Who's doing it? ina, kana, yana …"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Im Hausa steht vor dem Verb ein kleines Wort, das Person und Zeit zugleich zeigt. Für die Gegenwart („gerade, gewöhnlich“):"
+       },
+       {
+        "table": [
+         [
+          "Person",
+          "Gegenwart",
+          "Beispiel"
+         ],
+         [
+          "ni",
+          "ina",
+          "ina zuwa – ich komme"
+         ],
+         [
+          "kai / ke",
+          "kana / kina",
+          "kana zuwa – du kommst"
+         ],
+         [
+          "shi / ita",
+          "yana / tana",
+          "yana zuwa – er kommt"
+         ],
+         [
+          "mu",
+          "muna",
+          "muna zuwa – wir kommen"
+         ],
+         [
+          "su",
+          "suna",
+          "suna zuwa – sie kommen"
+         ]
+        ]
+       },
+       {
+        "tip": "Für „ich habe“ nimmt man dieselben Wörter + da (mit): ina da kuɗi = ich habe Geld."
+       }
+      ],
+      "en": [
+       {
+        "p": "In Hausa a little word before the verb shows both person and tense. For the present (“now, usually”):"
+       },
+       {
+        "table": [
+         [
+          "Person",
+          "Present",
+          "Example"
+         ],
+         [
+          "ni",
+          "ina",
+          "ina zuwa – I'm coming"
+         ],
+         [
+          "kai / ke",
+          "kana / kina",
+          "kana zuwa – you're coming"
+         ],
+         [
+          "shi / ita",
+          "yana / tana",
+          "yana zuwa – he's coming"
+         ],
+         [
+          "mu",
+          "muna",
+          "muna zuwa – we're coming"
+         ],
+         [
+          "su",
+          "suna",
+          "suna zuwa – they're coming"
+         ]
+        ]
+       },
+       {
+        "tip": "For “I have” use the same words + da (with): ina da kuɗi = I have money."
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "___ son shayi.",
+       "Ina",
+       {
+        "de": "Ich möchte Tee.",
+        "en": "I'd like tea."
+       },
+       [
+        "Ina",
+        "Yana",
+        "Suna"
+       ]
+      ],
+      [
+       "Shi ___ aiki a banki.",
+       "yana",
+       {
+        "de": "Er arbeitet in einer Bank.",
+        "en": "He works in a bank."
+       },
+       [
+        "yana",
+        "tana",
+        "ina"
+       ]
+      ],
+      [
+       "Ita ___ zuwa gobe.",
+       "tana",
+       {
+        "de": "Sie kommt morgen.",
+        "en": "She's coming tomorrow."
+       },
+       [
+        "yana",
+        "tana",
+        "muna"
+       ]
+      ],
+      [
+       "Mu ___ zaune a Kano.",
+       "muna",
+       {
+        "de": "Wir wohnen in Kano.",
+        "en": "We live in Kano."
+       },
+       [
+        "muna",
+        "suna",
+        "ina"
+       ]
+      ],
+      [
+       "Ina ___ kuɗi.",
+       "da",
+       {
+        "de": "Ich habe Geld.",
+        "en": "I have money."
+       },
+       [
+        "da",
+        "ne",
+        "ba"
+       ]
+      ],
+      [
+       "___ jin Hausa kaɗan.",
+       "Ina",
+       {
+        "de": "Ich spreche ein bisschen Hausa.",
+        "en": "I speak a little Hausa."
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g03",
+     "type": "grammar",
+     "title": {
+      "de": "Verneinung & Fragen",
+      "en": "Negation & questions"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Verneinung umrahmt den Satz mit ba … ba. Bei Sätzen mit ne / ce: ba … ba ne."
+       },
+       {
+        "ex": [
+         [
+          "Ban gane ba.",
+          "Ich verstehe nicht."
+         ],
+         [
+          "Ban sani ba.",
+          "Ich weiß nicht."
+         ],
+         [
+          "Ba shi da kuɗi.",
+          "Er hat kein Geld."
+         ]
+        ]
+       },
+       {
+        "h": "Fragen"
+       },
+       {
+        "p": "Ja/Nein-Fragen macht die Stimme (am Ende höher). Fragewörter stehen am Anfang."
+       },
+       {
+        "ex": [
+         [
+          "Ina banɗaki?",
+          "Wo ist die Toilette?"
+         ],
+         [
+          "Kana jin Turanci?",
+          "Sprichst du Englisch?"
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "Negation wraps the sentence in ba … ba. With ne / ce sentences: ba … ba ne."
+       },
+       {
+        "ex": [
+         [
+          "Ban gane ba.",
+          "I don't understand."
+         ],
+         [
+          "Ban sani ba.",
+          "I don't know."
+         ],
+         [
+          "Ba shi da kuɗi.",
+          "He has no money."
+         ]
+        ]
+       },
+       {
+        "h": "Questions"
+       },
+       {
+        "p": "Yes/no questions use intonation (higher at the end). Question words go at the start."
+       },
+       {
+        "ex": [
+         [
+          "Ina banɗaki?",
+          "Where is the toilet?"
+         ],
+         [
+          "Kana jin Turanci?",
+          "Do you speak English?"
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "Ban gane ___.",
+       "ba",
+       {
+        "de": "Ich verstehe nicht.",
+        "en": "I don't understand."
+       },
+       [
+        "ba",
+        "ne",
+        "da"
+       ]
+      ],
+      [
+       "___ sani ba.",
+       "Ban",
+       {
+        "de": "Ich weiß nicht.",
+        "en": "I don't know."
+       },
+       [
+        "Ban",
+        "Ina",
+        "Na"
+       ]
+      ],
+      [
+       "___ banɗaki?",
+       "Ina",
+       {
+        "de": "Wo ist die Toilette?",
+        "en": "Where is the toilet?"
+       },
+       [
+        "Ina",
+        "Me",
+        "Wa"
+       ]
+      ],
+      [
+       "___ ne wannan?",
+       "Me",
+       {
+        "de": "Was ist das?",
+        "en": "What's this?"
+       },
+       [
+        "Me",
+        "Ina",
+        "Yaushe"
+       ]
+      ],
+      [
+       "___ ne shi?",
+       "Wa",
+       {
+        "de": "Wer ist er?",
+        "en": "Who is he?"
+       },
+       [
+        "Wa",
+        "Me",
+        "Ina"
+       ]
+      ],
+      [
+       "Ba matsala ___.",
+       "ba",
+       {
+        "de": "Kein Problem.",
+        "en": "No problem."
+       },
+       null
+      ]
+     ]
+    }
+   ],
+   "subtitle": {
+    "de": "ne / ce (sein), Personen beim Verb, ba … ba",
+    "en": "ne / ce (to be), person markers, ba … ba"
+   }
+  },
+  {
+   "id": "u3",
+   "title": {
+    "de": "Einfache Bitten & Fragen",
+    "en": "Simple requests & questions"
+   },
+   "subtitle": {
+    "de": "Wo bin ich? Wo ist …? Können Sie bitte …? Uhrzeit, Datum, bestellen, bezahlen, Fahrkarten",
+    "en": "Where am I? Where is …? Can you please …? Time, date, ordering, paying, tickets"
+   },
+   "lessons": [
+    {
+     "id": "v08",
+     "type": "vocab",
+     "title": {
+      "de": "Wo bin ich? Wo ist …?",
+      "en": "Where am I? Where is …?"
+     },
+     "words": [
+      [
+       "ina nake?",
+       "wo bin ich?",
+       "where am I?"
+      ],
+      [
+       "na ɓata",
+       "ich habe mich verlaufen",
+       "I'm lost"
+      ],
+      [
+       "ina banɗaki?",
+       "wo ist die Toilette?",
+       "where is the toilet?"
+      ],
+      [
+       "banɗaki",
+       "die Toilette",
+       "the toilet"
+      ],
+      [
+       "ina …?",
+       "wo ist …?",
+       "where is …?"
+      ],
+      [
+       "yana da nisa?",
+       "ist es weit?",
+       "is it far?"
+      ],
+      [
+       "hagu",
+       "links",
+       "(on the) left"
+      ],
+      [
+       "dama",
+       "rechts",
+       "(on the) right"
+      ],
+      [
+       "kai tsaye",
+       "geradeaus",
+       "straight ahead"
+      ],
+      [
+       "kusa",
+       "nah / in der Nähe",
+       "near / close by"
+      ],
+      [
+       "nesa",
+       "weit weg",
+       "far away"
+      ],
+      [
+       "taswira",
+       "die Landkarte / der Stadtplan",
+       "the map"
+      ]
+     ]
+    },
+    {
+     "id": "v09",
+     "type": "vocab",
+     "title": {
+      "de": "Können Sie bitte …? Einfache Bitten",
+      "en": "Can you please …? Simple requests"
+     },
+     "words": [
+      [
+       "za ka taimake ni?",
+       "können Sie mir helfen?",
+       "can you help me?"
+      ],
+      [
+       "taimako!",
+       "Hilfe!",
+       "help!"
+      ],
+      [
+       "gaya mini …",
+       "sag mir …",
+       "tell me …"
+      ],
+      [
+       "nuna mini",
+       "zeig es mir",
+       "show me"
+      ],
+      [
+       "rubuta mini",
+       "schreib es mir auf",
+       "write it down for me"
+      ],
+      [
+       "zan iya …?",
+       "darf ich …?",
+       "may I …?"
+      ],
+      [
+       "kana da …?",
+       "haben Sie …?",
+       "do you have …?"
+      ],
+      [
+       "ina son …",
+       "ich hätte gern …",
+       "I'd like …"
+      ],
+      [
+       "ina bukatar …",
+       "ich brauche …",
+       "I need …"
+      ],
+      [
+       "jira kaɗan",
+       "einen Moment, bitte",
+       "one moment, please"
+      ],
+      [
+       "gafara dai",
+       "Entschuldigung, darf ich mal?",
+       "excuse me (may I get past?)"
+      ]
+     ]
+    },
+    {
+     "id": "v10",
+     "type": "vocab",
+     "title": {
+      "de": "Wenn du nicht verstehst",
+      "en": "When you don't understand"
+     },
+     "words": [
+      [
+       "ban gane ba",
+       "ich verstehe nicht",
+       "I don't understand"
+      ],
+      [
+       "sake faɗa",
+       "sag es noch einmal",
+       "say it again"
+      ],
+      [
+       "a hankali",
+       "langsam, bitte",
+       "slowly, please"
+      ],
+      [
+       "kana jin Turanci?",
+       "sprechen Sie Englisch?",
+       "do you speak English?"
+      ],
+      [
+       "ban sani ba",
+       "ich weiß nicht",
+       "I don't know"
+      ],
+      [
+       "yaya ake cewa … a Hausa?",
+       "wie sagt man … auf Hausa?",
+       "how do you say … in Hausa?"
+      ],
+      [
+       "mene ne ma'anar …?",
+       "was bedeutet …?",
+       "what does … mean?"
+      ],
+      [
+       "kalma",
+       "das Wort",
+       "the word"
+      ],
+      [
+       "to",
+       "in Ordnung / okay",
+       "OK / all right"
+      ],
+      [
+       "tabbas",
+       "klar / natürlich",
+       "sure / of course"
+      ],
+      [
+       "ba matsala",
+       "kein Problem",
+       "no problem"
+      ]
+     ]
+    },
+    {
+     "id": "v11",
+     "type": "vocab",
+     "title": {
+      "de": "Zahlen 11–30",
+      "en": "Numbers 11–30"
+     },
+     "words": [
+      [
+       "goma sha ɗaya",
+       "elf",
+       "eleven"
+      ],
+      [
+       "goma sha biyu",
+       "zwölf",
+       "twelve"
+      ],
+      [
+       "goma sha uku",
+       "dreizehn",
+       "thirteen"
+      ],
+      [
+       "goma sha huɗu",
+       "vierzehn",
+       "fourteen"
+      ],
+      [
+       "goma sha biyar",
+       "fünfzehn",
+       "fifteen"
+      ],
+      [
+       "goma sha shida",
+       "sechzehn",
+       "sixteen"
+      ],
+      [
+       "goma sha bakwai",
+       "siebzehn",
+       "seventeen"
+      ],
+      [
+       "goma sha takwas",
+       "achtzehn",
+       "eighteen"
+      ],
+      [
+       "goma sha tara",
+       "neunzehn",
+       "nineteen"
+      ],
+      [
+       "ashirin",
+       "zwanzig",
+       "twenty"
+      ],
+      [
+       "ashirin da ɗaya",
+       "einundzwanzig",
+       "twenty-one"
+      ],
+      [
+       "talatin",
+       "dreißig",
+       "thirty"
+      ]
+     ]
+    },
+    {
+     "id": "v12",
+     "type": "vocab",
+     "title": {
+      "de": "Wie spät ist es?",
+      "en": "What time is it?"
+     },
+     "words": [
+      [
+       "ƙarfe nawa ne?",
+       "wie spät ist es?",
+       "what time is it?"
+      ],
+      [
+       "awa",
+       "die Stunde / die Uhr",
+       "the hour / o'clock"
+      ],
+      [
+       "minti",
+       "die Minute",
+       "the minute"
+      ],
+      [
+       "rabi",
+       "halb",
+       "half"
+      ],
+      [
+       "yanzu",
+       "jetzt",
+       "now"
+      ],
+      [
+       "anjima",
+       "später",
+       "later"
+      ],
+      [
+       "kafin",
+       "vorher",
+       "before"
+      ],
+      [
+       "da wuri",
+       "früh",
+       "early"
+      ],
+      [
+       "a makare",
+       "spät",
+       "late"
+      ],
+      [
+       "safe",
+       "der Morgen",
+       "the morning"
+      ],
+      [
+       "rana",
+       "der Tag / der Mittag (auch: die Sonne)",
+       "daytime / midday (also: the sun)"
+      ],
+      [
+       "yamma",
+       "der Abend",
+       "the evening"
+      ],
+      [
+       "dare",
+       "die Nacht",
+       "the night"
+      ]
+     ]
+    },
+    {
+     "id": "v13",
+     "type": "vocab",
+     "title": {
+      "de": "Welcher Tag ist heute?",
+      "en": "What day is it today?"
+     },
+     "words": [
+      [
+       "yau wace rana ce?",
+       "welcher Tag ist heute?",
+       "what day is it today?"
+      ],
+      [
+       "yau",
+       "heute",
+       "today"
+      ],
+      [
+       "gobe",
+       "morgen",
+       "tomorrow"
+      ],
+      [
+       "jiya",
+       "gestern",
+       "yesterday"
+      ],
+      [
+       "Litinin",
+       "Montag",
+       "Monday"
+      ],
+      [
+       "Talata",
+       "Dienstag",
+       "Tuesday"
+      ],
+      [
+       "Laraba",
+       "Mittwoch",
+       "Wednesday"
+      ],
+      [
+       "Alhamis",
+       "Donnerstag",
+       "Thursday"
+      ],
+      [
+       "Jumma'a",
+       "Freitag",
+       "Friday"
+      ],
+      [
+       "Asabar",
+       "Samstag",
+       "Saturday"
+      ],
+      [
+       "Lahadi",
+       "Sonntag",
+       "Sunday"
+      ],
+      [
+       "kwana",
+       "der Tag (24 Stunden)",
+       "a day (24 hours)"
+      ],
+      [
+       "mako",
+       "die Woche",
+       "the week"
+      ]
+     ]
+    },
+    {
+     "id": "v14",
+     "type": "vocab",
+     "title": {
+      "de": "Sich vorstellen",
+      "en": "Introducing yourself"
+     },
+     "words": [
+      [
+       "sunana …",
+       "ich heiße …",
+       "my name is …"
+      ],
+      [
+       "yaya sunanka?",
+       "wie heißen Sie?",
+       "what's your name?"
+      ],
+      [
+       "na yi farin cikin saduwa da kai",
+       "freut mich",
+       "nice to meet you"
+      ],
+      [
+       "suna",
+       "der Name",
+       "the name"
+      ],
+      [
+       "daga … nake",
+       "ich komme aus …",
+       "I'm from …"
+      ],
+      [
+       "daga ina kake?",
+       "woher kommen Sie?",
+       "where are you from?"
+      ],
+      [
+       "ina zaune a …",
+       "ich wohne in …",
+       "I live in …"
+      ],
+      [
+       "ina jin Hausa kaɗan",
+       "ich spreche ein bisschen Hausa",
+       "I speak a little Hausa"
+      ],
+      [
+       "Jamus",
+       "Deutschland",
+       "Germany"
+      ],
+      [
+       "Jamusanci",
+       "Deutsch (die Sprache)",
+       "German (the language)"
+      ],
+      [
+       "Turanci",
+       "Englisch (die Sprache)",
+       "English (the language)"
+      ],
+      [
+       "Hausa",
+       "Hausa (die Sprache)",
+       "Hausa (the language)"
+      ]
+     ]
+    },
+    {
+     "id": "v15",
+     "type": "vocab",
+     "title": {
+      "de": "Im Café: bestellen",
+      "en": "At the café: ordering"
+     },
+     "words": [
+      [
+       "kofi",
+       "der Kaffee",
+       "the coffee"
+      ],
+      [
+       "shayi",
+       "der Tee",
+       "the tea"
+      ],
+      [
+       "ruwa",
+       "das Wasser",
+       "the water"
+      ],
+      [
+       "giya",
+       "das Bier / der Alkohol",
+       "beer / alcohol"
+      ],
+      [
+       "lemo",
+       "der Saft",
+       "the juice"
+      ],
+      [
+       "madara",
+       "die Milch",
+       "the milk"
+      ],
+      [
+       "sukari",
+       "der Zucker",
+       "the sugar"
+      ],
+      [
+       "burodi",
+       "das Brot",
+       "the bread"
+      ],
+      [
+       "ƙari ɗaya",
+       "noch eins, bitte",
+       "one more, please"
+      ],
+      [
+       "kawo lissafi",
+       "die Rechnung, bitte",
+       "the bill, please"
+      ]
+     ]
+    },
+    {
+     "id": "v16",
+     "type": "vocab",
+     "title": {
+      "de": "Bezahlen: Was kostet das?",
+      "en": "Paying: how much is it?"
+     },
+     "words": [
+      [
+       "nawa ne?",
+       "wie viel kostet das?",
+       "how much is it?"
+      ],
+      [
+       "kuɗi",
+       "das Geld",
+       "the money"
+      ],
+      [
+       "naira",
+       "die Naira",
+       "the naira"
+      ],
+      [
+       "kati",
+       "die Karte (Bankkarte)",
+       "the (bank) card"
+      ],
+      [
+       "zan iya biya da kati?",
+       "kann ich mit Karte zahlen?",
+       "can I pay by card?"
+      ],
+      [
+       "tsabar kuɗi",
+       "bar / das Bargeld",
+       "cash"
+      ],
+      [
+       "farashi",
+       "der Preis",
+       "the price"
+      ],
+      [
+       "tsada",
+       "teuer",
+       "expensive"
+      ],
+      [
+       "araha",
+       "billig",
+       "cheap"
+      ],
+      [
+       "ya yi tsada sosai",
+       "das ist zu teuer",
+       "that's too expensive"
+      ],
+      [
+       "jaka",
+       "die Tüte",
+       "the bag"
+      ],
+      [
+       "rasit",
+       "die Quittung",
+       "the receipt"
+      ]
+     ]
+    },
+    {
+     "id": "v17",
+     "type": "vocab",
+     "title": {
+      "de": "Unterwegs: Fahrkarten & Verkehrsmittel",
+      "en": "Getting around: tickets & transport"
+     },
+     "words": [
+      [
+       "tikiti",
+       "die Fahrkarte / das Ticket",
+       "the ticket"
+      ],
+      [
+       "tikiti zuwa …",
+       "eine Fahrkarte nach …",
+       "a ticket to …"
+      ],
+      [
+       "yaushe … zai tashi?",
+       "wann fährt … ab?",
+       "what time does … leave?"
+      ],
+      [
+       "bas",
+       "der Bus",
+       "the bus"
+      ],
+      [
+       "jirgin ƙasa",
+       "der Zug",
+       "the train"
+      ],
+      [
+       "tasha",
+       "die Haltestelle",
+       "the stop"
+      ],
+      [
+       "tashar jirgin ƙasa",
+       "der Bahnhof",
+       "the station"
+      ],
+      [
+       "tasi",
+       "das Taxi",
+       "the taxi"
+      ],
+      [
+       "filin jirgin sama",
+       "der Flughafen",
+       "the airport"
+      ],
+      [
+       "mota",
+       "das Auto",
+       "the car"
+      ],
+      [
+       "jirgin sama",
+       "das Flugzeug",
+       "the plane"
+      ]
+     ]
+    },
+    {
+     "id": "v18",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Orte in der Stadt",
+      "en": "Important places in town"
+     },
+     "words": [
+      [
+       "kantin magani",
+       "die Apotheke",
+       "the pharmacy"
+      ],
+      [
+       "babban kanti",
+       "der Supermarkt",
+       "the supermarket"
+      ],
+      [
+       "ATM",
+       "der Geldautomat",
+       "the cash machine / ATM"
+      ],
+      [
+       "gidan abinci",
+       "das Restaurant",
+       "the restaurant"
+      ],
+      [
+       "banki",
+       "die Bank",
+       "the bank"
+      ],
+      [
+       "shago",
+       "der Laden",
+       "the shop"
+      ],
+      [
+       "kasuwa",
+       "der Markt",
+       "the market"
+      ],
+      [
+       "asibiti",
+       "das Krankenhaus",
+       "the hospital"
+      ],
+      [
+       "otal",
+       "das Hotel",
+       "the hotel"
+      ],
+      [
+       "a buɗe",
+       "geöffnet / offen",
+       "open"
+      ],
+      [
+       "a rufe",
+       "geschlossen",
+       "closed"
+      ],
+      [
+       "titi",
+       "die Straße",
+       "the street"
+      ],
+      [
+       "birni",
+       "die Stadt",
+       "the city / town"
+      ]
+     ]
+    },
+    {
+     "id": "v19",
+     "type": "vocab",
+     "title": {
+      "de": "Im Restaurant",
+      "en": "At the restaurant"
+     },
+     "words": [
+      [
+       "tebur na mutum biyu",
+       "einen Tisch für zwei, bitte",
+       "a table for two, please"
+      ],
+      [
+       "jerin abinci",
+       "die Speisekarte",
+       "the menu"
+      ],
+      [
+       "mai hidima",
+       "der Kellner",
+       "the waiter"
+      ],
+      [
+       "abinci",
+       "das Essen",
+       "the food"
+      ],
+      [
+       "nama",
+       "das Fleisch",
+       "the meat"
+      ],
+      [
+       "kifi",
+       "der Fisch",
+       "the fish"
+      ],
+      [
+       "ba na cin nama",
+       "ich esse kein Fleisch",
+       "I don't eat meat"
+      ],
+      [
+       "da daɗi",
+       "lecker",
+       "delicious"
+      ],
+      [
+       "lissafi",
+       "die Rechnung",
+       "the bill"
+      ],
+      [
+       "a ci lafiya",
+       "guten Appetit",
+       "enjoy your meal"
+      ],
+      [
+       "abincin dare",
+       "das Abendessen",
+       "the dinner"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u4",
+   "title": {
+    "de": "Einfache Grammatik",
+    "en": "Simple grammar"
+   },
+   "lessons": [
+    {
+     "id": "g04",
+     "type": "grammar",
+     "title": {
+      "de": "Vergangenheit: na, ka, ya …",
+      "en": "Past: na, ka, ya …"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Für Abgeschlossenes nimmt man andere Personenwörter vor dem Verb:"
+       },
+       {
+        "table": [
+         [
+          "Person",
+          "Vergangenheit",
+          "Beispiel"
+         ],
+         [
+          "ni",
+          "na",
+          "na zo – ich kam"
+         ],
+         [
+          "kai / ke",
+          "ka / kin",
+          "ka zo – du kamst"
+         ],
+         [
+          "shi / ita",
+          "ya / ta",
+          "ya zo – er kam"
+         ],
+         [
+          "mu",
+          "mun",
+          "mun zo – wir kamen"
+         ],
+         [
+          "su",
+          "sun",
+          "sun zo – sie kamen"
+         ]
+        ]
+       },
+       {
+        "ex": [
+         [
+          "Na gode.",
+          "Danke. (wörtlich: ich habe gedankt)"
+         ],
+         [
+          "Na ɓata.",
+          "Ich habe mich verlaufen."
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "For completed actions, different person words go before the verb:"
+       },
+       {
+        "table": [
+         [
+          "Person",
+          "Past",
+          "Example"
+         ],
+         [
+          "ni",
+          "na",
+          "na zo – I came"
+         ],
+         [
+          "kai / ke",
+          "ka / kin",
+          "ka zo – you came"
+         ],
+         [
+          "shi / ita",
+          "ya / ta",
+          "ya zo – he came"
+         ],
+         [
+          "mu",
+          "mun",
+          "mun zo – we came"
+         ],
+         [
+          "su",
+          "sun",
+          "sun zo – they came"
+         ]
+        ]
+       },
+       {
+        "ex": [
+         [
+          "Na gode.",
+          "Thank you. (literally: I have thanked)"
+         ],
+         [
+          "Na ɓata.",
+          "I'm lost."
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "___ zo jiya.",
+       "Na",
+       {
+        "de": "Ich kam gestern.",
+        "en": "I came yesterday."
+       },
+       [
+        "Na",
+        "Ina",
+        "Ya"
+       ]
+      ],
+      [
+       "Shi ___ tafi.",
+       "ya",
+       {
+        "de": "Er ist gegangen.",
+        "en": "He's gone."
+       },
+       [
+        "ya",
+        "ta",
+        "na"
+       ]
+      ],
+      [
+       "Ita ___ ci abinci.",
+       "ta",
+       {
+        "de": "Sie hat gegessen.",
+        "en": "She has eaten."
+       },
+       [
+        "ya",
+        "ta",
+        "mun"
+       ]
+      ],
+      [
+       "Mu ___ isa.",
+       "mun",
+       {
+        "de": "Wir sind angekommen.",
+        "en": "We've arrived."
+       },
+       [
+        "mun",
+        "sun",
+        "na"
+       ]
+      ],
+      [
+       "Na ___.",
+       "gode",
+       {
+        "de": "Danke.",
+        "en": "Thank you."
+       },
+       [
+        "gode",
+        "sani"
+       ]
+      ],
+      [
+       "___ ɓata.",
+       "Na",
+       {
+        "de": "Ich habe mich verlaufen.",
+        "en": "I'm lost."
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g05",
+     "type": "grammar",
+     "title": {
+      "de": "Männlich & weiblich",
+      "en": "Masculine & feminine"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Nomen und Adjektive haben ein Geschlecht. Weibliche enden meist auf -a. Das Geschlecht bestimmt ne / ce, yana / tana und „dieser / diese“."
+       },
+       {
+        "table": [
+         [
+          "männlich",
+          "weiblich",
+          "Bedeutung"
+         ],
+         [
+          "aboki",
+          "abokiya",
+          "Freund / Freundin"
+         ],
+         [
+          "malami",
+          "malama",
+          "Lehrer / Lehrerin"
+         ],
+         [
+          "Bajamushe",
+          "Bajamushiya",
+          "Deutscher / Deutsche"
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "Nouns and adjectives have gender. Feminine ones mostly end in -a. Gender decides ne / ce, yana / tana and “this”."
+       },
+       {
+        "table": [
+         [
+          "masculine",
+          "feminine",
+          "meaning"
+         ],
+         [
+          "aboki",
+          "abokiya",
+          "friend (m / f)"
+         ],
+         [
+          "malami",
+          "malama",
+          "teacher (m / f)"
+         ],
+         [
+          "Bajamushe",
+          "Bajamushiya",
+          "German (m / f)"
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "Ita ___ ce.",
+       "malama",
+       {
+        "de": "Sie ist Lehrerin.",
+        "en": "She's a teacher."
+       },
+       [
+        "malami",
+        "malama"
+       ]
+      ],
+      [
+       "Shi ___ ne.",
+       "aboki",
+       {
+        "de": "Er ist ein Freund.",
+        "en": "He's a friend."
+       },
+       [
+        "aboki",
+        "abokiya"
+       ]
+      ],
+      [
+       "Ni Bajamushiya ___.",
+       "ce",
+       {
+        "de": "Ich bin Deutsche.",
+        "en": "I'm German. (woman)"
+       },
+       [
+        "ne",
+        "ce"
+       ]
+      ],
+      [
+       "Abokiyata ___ zuwa.",
+       "tana",
+       {
+        "de": "Meine Freundin kommt.",
+        "en": "My (female) friend is coming."
+       },
+       [
+        "yana",
+        "tana"
+       ]
+      ],
+      [
+       "Malamin ___ zuwa.",
+       "yana",
+       {
+        "de": "Der Lehrer kommt.",
+        "en": "The teacher is coming."
+       },
+       [
+        "yana",
+        "tana"
+       ]
+      ],
+      [
+       "Ita abokiya ___.",
+       "ce",
+       {
+        "de": "Sie ist eine Freundin.",
+        "en": "She's a friend."
+       },
+       null
+      ]
+     ]
+    }
+   ],
+   "subtitle": {
+    "de": "Vergangenheit mit na / ka / ya, männlich & weiblich",
+    "en": "past with na / ka / ya, masculine & feminine"
+   }
+  }
+ ]
+}

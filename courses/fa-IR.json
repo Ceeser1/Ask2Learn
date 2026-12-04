@@ -1,0 +1,3944 @@
+{
+ "id": "fa-IR",
+ "language": "fa",
+ "tag": "FA",
+ "name": {
+  "de": "Persisch (Farsi)",
+  "en": "Persian (Farsi)"
+ },
+ "short": {
+  "de": "Persisch",
+  "en": "Persian"
+ },
+ "variant": {
+  "de": "Persisch, wie man es im Iran spricht – Alltagssprache, mit Umschrift",
+  "en": "Persian as spoken in Iran – everyday language, with transliteration"
+ },
+ "level": "A1",
+ "coverage": {
+  "de": "A1 Teile 1–4 – wird erweitert",
+  "en": "A1 parts 1–4 – more coming"
+ },
+ "natives": [
+  "de",
+  "en"
+ ],
+ "romanization": {
+  "de": "Umschrift",
+  "en": "transliteration"
+ },
+ "accents": "ā",
+ "articles": [],
+ "equivalents": {},
+ "units": [
+  {
+   "id": "u0",
+   "title": {
+    "de": "Die Schrift: das persische Alphabet",
+    "en": "The script: the Persian alphabet"
+   },
+   "subtitle": {
+    "de": "Arabische Buchstaben plus vier eigene, von rechts nach links",
+    "en": "Arabic letters plus four of its own, right to left"
+   },
+   "lessons": [
+    {
+     "id": "s01",
+     "type": "grammar",
+     "title": {
+      "de": "So funktioniert die persische Schrift",
+      "en": "How Persian script works"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Persisch schreibt man mit dem arabischen Alphabet, von rechts nach links – plus vier eigene Buchstaben für Laute, die es im Arabischen nicht gibt: پ (p), چ (tsch), ژ (stimmhaftes sch), گ (g)."
+       },
+       {
+        "p": "Die Buchstaben eines Wortes werden verbunden und ändern dabei ihre Form. Sieben Buchstaben (ا د ذ ر ز ژ و) verbinden sich nie mit dem nächsten."
+       },
+       {
+        "h": "Kurze Vokale schreibt man nicht"
+       },
+       {
+        "p": "Lange Vokale sind Buchstaben: ا / آ (ā), و (u), ی (i). Kurze Vokale (a, e, o) schreibt man nicht – man muss das Wort kennen: کتاب = ketāb (Buch)."
+       },
+       {
+        "tip": "In der Umschrift: ā ist ein dunkles, langes a (fast wie „o“), kh = ch wie in „Bach“, gh = Zäpfchen-r, sh = sch, ch = tsch, zh = stimmhaftes sch. Beim Tippen darfst du den Strich auf ā weglassen."
+       }
+      ],
+      "en": [
+       {
+        "p": "Persian uses the Arabic alphabet, written right to left – plus four letters of its own for sounds Arabic doesn't have: پ (p), چ (ch), ژ (zh), گ (g)."
+       },
+       {
+        "p": "The letters of a word are joined and change shape doing so. Seven letters (ا د ذ ر ز ژ و) never join to the next one."
+       },
+       {
+        "h": "Short vowels aren't written"
+       },
+       {
+        "p": "Long vowels are letters: ا / آ (ā), و (u), ی (i). Short vowels (a, e, o) aren't written – you have to know the word: کتاب = ketāb (book)."
+       },
+       {
+        "tip": "In the transliteration: ā is a dark, long a (close to the “a” in “all”), kh = ch in “loch”, gh = a gargled r, sh, ch and zh as in English. You may leave out the bar on ā when typing."
+       }
+      ]
+     },
+     "exercises": [
+      [
+       {
+        "de": "In welche Richtung schreibt man Persisch?",
+        "en": "Which way is Persian written?"
+       },
+       {
+        "de": "von rechts nach links",
+        "en": "right to left"
+       },
+       "",
+       [
+        {
+         "de": "von links nach rechts",
+         "en": "left to right"
+        },
+        {
+         "de": "von rechts nach links",
+         "en": "right to left"
+        }
+       ]
+      ],
+      [
+       {
+        "de": "Welcher Buchstabe ist „p“?",
+        "en": "Which letter is “p”?"
+       },
+       "پ",
+       "",
+       [
+        "پ",
+        "ب",
+        "ت"
+       ]
+      ],
+      [
+       {
+        "de": "Welcher Buchstabe ist „g“?",
+        "en": "Which letter is “g”?"
+       },
+       "گ",
+       "",
+       [
+        "ک",
+        "گ",
+        "ق"
+       ]
+      ],
+      [
+       {
+        "de": "Welche Vokale schreibt man nicht?",
+        "en": "Which vowels aren't written?"
+       },
+       {
+        "de": "die kurzen (a, e, o)",
+        "en": "the short ones (a, e, o)"
+       },
+       "",
+       [
+        {
+         "de": "die kurzen (a, e, o)",
+         "en": "the short ones (a, e, o)"
+        },
+        {
+         "de": "die langen (ā, u, i)",
+         "en": "the long ones (ā, u, i)"
+        }
+       ]
+      ],
+      [
+       "سلام",
+       "salām",
+       "",
+       [
+        "salām",
+        "slām",
+        "selm"
+       ],
+       {
+        "de": "Wie liest man das? (heißt: hallo)",
+        "en": "How do you read this? (means: hello)"
+       }
+      ],
+      [
+       "ایران",
+       [
+        "ایران",
+        "irān"
+       ],
+       "",
+       null,
+       {
+        "de": "Schreib es in Umschrift",
+        "en": "Write it in transliteration"
+       }
+      ]
+     ]
+    },
+    {
+     "id": "s02",
+     "type": "vocab",
+     "letters": true,
+     "title": {
+      "de": "Buchstaben 1: ا bis ش",
+      "en": "Letters 1: ا to ش"
+     },
+     "notes": [
+      {
+       "de": "Gleiche Grundform, andere Punkte = anderer Buchstabe: ب پ ت ث.",
+       "en": "Same basic shape, different dots = different letter: ب پ ت ث."
+      }
+     ],
+     "words": [
+      [
+       [
+        "ا",
+        "ā / a"
+       ],
+       "ā (langes a) oder Träger für Vokale",
+       "ā (long a) or a seat for vowels"
+      ],
+      [
+       [
+        "ب",
+        "b"
+       ],
+       "b",
+       "b"
+      ],
+      [
+       [
+        "پ",
+        "p"
+       ],
+       "p",
+       "p"
+      ],
+      [
+       [
+        "ت",
+        "t"
+       ],
+       "t",
+       "t"
+      ],
+      [
+       [
+        "ث",
+        "s"
+       ],
+       "s (wie س)",
+       "s (same as س)"
+      ],
+      [
+       [
+        "ج",
+        "j"
+       ],
+       "dsch",
+       "j as in “jam”"
+      ],
+      [
+       [
+        "چ",
+        "ch"
+       ],
+       "tsch",
+       "ch as in “church”"
+      ],
+      [
+       [
+        "ح",
+        "h"
+       ],
+       "h (wie ه)",
+       "h (same as ه)"
+      ],
+      [
+       [
+        "خ",
+        "kh"
+       ],
+       "ch wie in „Bach“",
+       "ch as in “loch”"
+      ],
+      [
+       [
+        "د",
+        "d"
+       ],
+       "d",
+       "d"
+      ],
+      [
+       [
+        "ذ",
+        "z"
+       ],
+       "s wie in „Rose“ (wie ز)",
+       "z (same as ز)"
+      ],
+      [
+       [
+        "ر",
+        "r"
+       ],
+       "gerolltes r",
+       "rolled r"
+      ],
+      [
+       [
+        "ز",
+        "z"
+       ],
+       "s wie in „Rose“",
+       "z"
+      ],
+      [
+       [
+        "ژ",
+        "zh"
+       ],
+       "stimmhaftes sch wie in „Garage“",
+       "s as in “pleasure”"
+      ],
+      [
+       [
+        "س",
+        "s"
+       ],
+       "scharfes s",
+       "s"
+      ],
+      [
+       [
+        "ش",
+        "sh"
+       ],
+       "sch",
+       "sh"
+      ]
+     ]
+    },
+    {
+     "id": "s03",
+     "type": "vocab",
+     "letters": true,
+     "title": {
+      "de": "Buchstaben 2: ص bis ی",
+      "en": "Letters 2: ص to ی"
+     },
+     "notes": [
+      {
+       "de": "Mehrere Buchstaben klingen im Persischen gleich (z. B. ز ذ ض ظ = z), weil sie aus dem Arabischen stammen.",
+       "en": "Several letters sound the same in Persian (e.g. ز ذ ض ظ = z) because they come from Arabic."
+      }
+     ],
+     "words": [
+      [
+       [
+        "ص",
+        "s"
+       ],
+       "s (wie س)",
+       "s (same as س)"
+      ],
+      [
+       [
+        "ض",
+        "z"
+       ],
+       "z (wie ز)",
+       "z (same as ز)"
+      ],
+      [
+       [
+        "ط",
+        "t"
+       ],
+       "t (wie ت)",
+       "t (same as ت)"
+      ],
+      [
+       [
+        "ظ",
+        "z"
+       ],
+       "z (wie ز)",
+       "z (same as ز)"
+      ],
+      [
+       [
+        "ع",
+        "'"
+       ],
+       "kurzer Stopp in der Kehle",
+       "short stop in the throat"
+      ],
+      [
+       [
+        "غ",
+        "gh"
+       ],
+       "Zäpfchen-r",
+       "gargled r"
+      ],
+      [
+       [
+        "ف",
+        "f"
+       ],
+       "f",
+       "f"
+      ],
+      [
+       [
+        "ق",
+        "gh"
+       ],
+       "Zäpfchen-r (wie غ)",
+       "gargled r (same as غ)"
+      ],
+      [
+       [
+        "ک",
+        "k"
+       ],
+       "k",
+       "k"
+      ],
+      [
+       [
+        "گ",
+        "g"
+       ],
+       "g",
+       "g"
+      ],
+      [
+       [
+        "ل",
+        "l"
+       ],
+       "l",
+       "l"
+      ],
+      [
+       [
+        "م",
+        "m"
+       ],
+       "m",
+       "m"
+      ],
+      [
+       [
+        "ن",
+        "n"
+       ],
+       "n",
+       "n"
+      ],
+      [
+       [
+        "و",
+        "v / u"
+       ],
+       "w oder langes u",
+       "v or long u"
+      ],
+      [
+       [
+        "ه",
+        "h"
+       ],
+       "h (am Wortende oft: e)",
+       "h (at the end of a word often: e)"
+      ],
+      [
+       [
+        "ی",
+        "y / i"
+       ],
+       "j oder langes i",
+       "y or long i"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u1",
+   "title": {
+    "de": "Grundwortschatz",
+    "en": "Core words"
+   },
+   "subtitle": {
+    "de": "Die Wörter, die du überall brauchst",
+    "en": "The words you need everywhere"
+   },
+   "lessons": [
+    {
+     "id": "v01",
+     "type": "vocab",
+     "title": {
+      "de": "Begrüßen & Höflichkeit",
+      "en": "Greetings & politeness"
+     },
+     "notes": [
+      {
+       "de": "Höflichkeit (ta'ārof) ist im Iran sehr wichtig. Ein Taxifahrer oder Verkäufer sagt vielleicht „ghābel nadāre“ (ist nicht der Rede wert) – das ist Höflichkeit, bezahlen sollst du trotzdem.",
+       "en": "Politeness (ta'ārof) matters a lot in Iran. A taxi driver or shopkeeper may say “ghābel nadāre” (it's not worth anything) – that's politeness, you're still expected to pay."
+      }
+     ],
+     "words": [
+      [
+       [
+        "سلام",
+        "salām"
+       ],
+       "hallo",
+       "hello"
+      ],
+      [
+       [
+        "مرسی",
+        "mersi"
+       ],
+       "danke (alltäglich)",
+       "thanks (everyday)"
+      ],
+      [
+       [
+        "لطفاً",
+        "lotfan"
+       ],
+       "bitte",
+       "please"
+      ],
+      [
+       [
+        "ببخشید",
+        "bebakhshid"
+       ],
+       "Entschuldigung / Verzeihung",
+       "sorry / excuse me"
+      ],
+      [
+       [
+        "خواهش می‌کنم",
+        "khāhesh mikonam"
+       ],
+       "gern geschehen",
+       "you're welcome"
+      ],
+      [
+       [
+        "صبح بخیر",
+        "sobh bekheyr"
+       ],
+       "guten Morgen",
+       "good morning"
+      ],
+      [
+       [
+        "روز بخیر",
+        "ruz bekheyr"
+       ],
+       "guten Tag",
+       "good afternoon / good day"
+      ],
+      [
+       [
+        "عصر بخیر",
+        "asr bekheyr"
+       ],
+       "guten Abend",
+       "good evening"
+      ],
+      [
+       [
+        "حالتون چطوره؟",
+        "hāletun chetore?"
+       ],
+       "wie geht's?",
+       "how are you?"
+      ],
+      [
+       [
+        "خوبم، ممنون",
+        "khubam, mamnun"
+       ],
+       "gut, danke",
+       "fine, thanks"
+      ],
+      [
+       [
+        "خداحافظ",
+        "khodāhāfez"
+       ],
+       "tschüss / auf Wiedersehen",
+       "bye / goodbye"
+      ],
+      [
+       [
+        "بعداً می‌بینمت",
+        "ba'dan mibinamet"
+       ],
+       "bis später",
+       "see you later"
+      ],
+      [
+       [
+        "ممنون",
+        "mamnun"
+       ],
+       "danke (etwas förmlicher)",
+       "thank you (a bit more formal)"
+      ]
+     ]
+    },
+    {
+     "id": "v02",
+     "type": "vocab",
+     "title": {
+      "de": "Kleine Wörter",
+      "en": "Small words"
+     },
+     "words": [
+      [
+       [
+        "بله",
+        "bale"
+       ],
+       "ja",
+       "yes"
+      ],
+      [
+       [
+        "نه",
+        "na"
+       ],
+       "nein",
+       "no"
+      ],
+      [
+       [
+        "وَ",
+        "va"
+       ],
+       "und",
+       "and"
+      ],
+      [
+       [
+        "ولی",
+        "vali"
+       ],
+       "aber",
+       "but"
+      ],
+      [
+       [
+        "یا",
+        "yā"
+       ],
+       "oder",
+       "or"
+      ],
+      [
+       [
+        "با",
+        "bā"
+       ],
+       "mit",
+       "with"
+      ],
+      [
+       [
+        "خیلی",
+        "kheyli"
+       ],
+       "sehr",
+       "very"
+      ],
+      [
+       [
+        "اینجا",
+        "injā"
+       ],
+       "hier",
+       "here"
+      ],
+      [
+       [
+        "آنجا",
+        "ānjā"
+       ],
+       "dort",
+       "there"
+      ],
+      [
+       [
+        "هم",
+        "ham"
+       ],
+       "auch",
+       "also / too"
+      ],
+      [
+       [
+        "شاید",
+        "shāyad"
+       ],
+       "vielleicht",
+       "maybe"
+      ]
+     ]
+    },
+    {
+     "id": "v03",
+     "type": "vocab",
+     "title": {
+      "de": "Personen",
+      "en": "People"
+     },
+     "notes": [
+      {
+       "de": "شما ist die höfliche Form (Sie) und zugleich die Mehrzahl (ihr). او heißt „er“ und „sie“ – Persisch kennt kein grammatisches Geschlecht.",
+       "en": "شما is the polite form and also the plural. او means “he” and “she” – Persian has no grammatical gender."
+      }
+     ],
+     "words": [
+      [
+       [
+        "من",
+        "man"
+       ],
+       "ich",
+       "I"
+      ],
+      [
+       [
+        "تو",
+        "to"
+       ],
+       "du",
+       "you (informal)"
+      ],
+      [
+       [
+        "شما",
+        "shomā"
+       ],
+       "Sie (höflich) / ihr",
+       "you (polite or plural)"
+      ],
+      [
+       [
+        "او",
+        "u"
+       ],
+       "er / sie",
+       "he / she"
+      ],
+      [
+       [
+        "ما",
+        "mā"
+       ],
+       "wir",
+       "we"
+      ],
+      [
+       [
+        "آنها",
+        "ānhā"
+       ],
+       "sie (mehrere)",
+       "they"
+      ],
+      [
+       [
+        "آدم",
+        "ādam"
+       ],
+       "die Person",
+       "the person"
+      ],
+      [
+       [
+        "مرد",
+        "mard"
+       ],
+       "der Mann",
+       "the man"
+      ],
+      [
+       [
+        "زن",
+        "zan"
+       ],
+       "die Frau",
+       "the woman"
+      ],
+      [
+       [
+        "دوست",
+        "dust"
+       ],
+       "der Freund / die Freundin",
+       "the friend"
+      ]
+     ]
+    },
+    {
+     "id": "v04",
+     "type": "vocab",
+     "title": {
+      "de": "Fragewörter",
+      "en": "Question words"
+     },
+     "words": [
+      [
+       [
+        "کجا",
+        "kojā"
+       ],
+       "wo",
+       "where"
+      ],
+      [
+       [
+        "چی",
+        "chi"
+       ],
+       "was",
+       "what"
+      ],
+      [
+       [
+        "کی",
+        "ki"
+       ],
+       "wer",
+       "who"
+      ],
+      [
+       [
+        "چه وقت",
+        "che vaght"
+       ],
+       "wann",
+       "when"
+      ],
+      [
+       [
+        "چطور",
+        "chetor"
+       ],
+       "wie",
+       "how"
+      ],
+      [
+       [
+        "چقدر",
+        "cheghadr"
+       ],
+       "wie viel",
+       "how much"
+      ],
+      [
+       [
+        "کدام",
+        "kodām"
+       ],
+       "welche(r, s)",
+       "which"
+      ],
+      [
+       [
+        "چرا",
+        "cherā"
+       ],
+       "warum",
+       "why"
+      ],
+      [
+       [
+        "چون",
+        "chon"
+       ],
+       "weil",
+       "because"
+      ],
+      [
+       [
+        "از کجا",
+        "az kojā"
+       ],
+       "woher",
+       "where from"
+      ],
+      [
+       [
+        "به کجا",
+        "be kojā"
+       ],
+       "wohin",
+       "where to"
+      ],
+      [
+       [
+        "ساعت چند",
+        "sā'at-e chand"
+       ],
+       "um wie viel Uhr",
+       "at what time"
+      ]
+     ]
+    },
+    {
+     "id": "v05",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Verben 1",
+      "en": "Key verbs 1"
+     },
+     "words": [
+      [
+       [
+        "بودن",
+        "budan"
+       ],
+       "sein",
+       "to be"
+      ],
+      [
+       [
+        "داشتن",
+        "dāshtan"
+       ],
+       "haben",
+       "to have"
+      ],
+      [
+       [
+        "خواستن",
+        "khāstan"
+       ],
+       "wollen",
+       "to want"
+      ],
+      [
+       [
+        "توانستن",
+        "tavānestan"
+       ],
+       "können",
+       "can / to be able to"
+      ],
+      [
+       [
+        "رفتن",
+        "raftan"
+       ],
+       "gehen",
+       "to go"
+      ],
+      [
+       [
+        "آمدن",
+        "āmadan"
+       ],
+       "kommen",
+       "to come"
+      ],
+      [
+       [
+        "صحبت کردن",
+        "sohbat kardan"
+       ],
+       "sprechen",
+       "to speak"
+      ],
+      [
+       [
+        "خوردن",
+        "khordan"
+       ],
+       "essen",
+       "to eat"
+      ],
+      [
+       [
+        "نوشیدن",
+        "nushidan"
+       ],
+       "trinken",
+       "to drink"
+      ],
+      [
+       [
+        "کردن",
+        "kardan"
+       ],
+       "machen / tun",
+       "to do / to make"
+      ],
+      [
+       [
+        "زندگی کردن",
+        "zendegi kardan"
+       ],
+       "wohnen",
+       "to live (reside)"
+      ],
+      [
+       [
+        "دادن",
+        "dādan"
+       ],
+       "geben",
+       "to give"
+      ]
+     ]
+    },
+    {
+     "id": "v06",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Verben 2",
+      "en": "Key verbs 2"
+     },
+     "words": [
+      [
+       [
+        "فهمیدن",
+        "fahmidan"
+       ],
+       "verstehen",
+       "to understand"
+      ],
+      [
+       [
+        "دانستن",
+        "dānestan"
+       ],
+       "wissen",
+       "to know"
+      ],
+      [
+       [
+        "لازم داشتن",
+        "lāzem dāshtan"
+       ],
+       "brauchen",
+       "to need"
+      ],
+      [
+       [
+        "پرداختن",
+        "pardākhtan"
+       ],
+       "bezahlen",
+       "to pay"
+      ],
+      [
+       [
+        "خریدن",
+        "kharidan"
+       ],
+       "kaufen",
+       "to buy"
+      ],
+      [
+       [
+        "دوست داشتن",
+        "dust dāshtan"
+       ],
+       "mögen",
+       "to like"
+      ],
+      [
+       [
+        "دیدن",
+        "didan"
+       ],
+       "sehen",
+       "to see"
+      ],
+      [
+       [
+        "کار کردن",
+        "kār kardan"
+       ],
+       "arbeiten",
+       "to work"
+      ],
+      [
+       [
+        "خواندن",
+        "khāndan"
+       ],
+       "lesen",
+       "to read"
+      ],
+      [
+       [
+        "نوشتن",
+        "neveshtan"
+       ],
+       "schreiben",
+       "to write"
+      ],
+      [
+       [
+        "شنیدن",
+        "shenidan"
+       ],
+       "hören",
+       "to hear"
+      ],
+      [
+       [
+        "خوابیدن",
+        "khābidan"
+       ],
+       "schlafen",
+       "to sleep"
+      ]
+     ]
+    },
+    {
+     "id": "v07",
+     "type": "vocab",
+     "title": {
+      "de": "Zahlen 0–10",
+      "en": "Numbers 0–10"
+     },
+     "words": [
+      [
+       [
+        "صفر",
+        "sefr"
+       ],
+       "null",
+       "zero"
+      ],
+      [
+       [
+        "یک",
+        "yek"
+       ],
+       "eins",
+       "one"
+      ],
+      [
+       [
+        "دو",
+        "do"
+       ],
+       "zwei",
+       "two"
+      ],
+      [
+       [
+        "سه",
+        "se"
+       ],
+       "drei",
+       "three"
+      ],
+      [
+       [
+        "چهار",
+        "chahār"
+       ],
+       "vier",
+       "four"
+      ],
+      [
+       [
+        "پنج",
+        "panj"
+       ],
+       "fünf",
+       "five"
+      ],
+      [
+       [
+        "شش",
+        "shesh"
+       ],
+       "sechs",
+       "six"
+      ],
+      [
+       [
+        "هفت",
+        "haft"
+       ],
+       "sieben",
+       "seven"
+      ],
+      [
+       [
+        "هشت",
+        "hasht"
+       ],
+       "acht",
+       "eight"
+      ],
+      [
+       [
+        "نُه",
+        "noh"
+       ],
+       "neun",
+       "nine"
+      ],
+      [
+       [
+        "ده",
+        "dah"
+       ],
+       "zehn",
+       "ten"
+      ],
+      [
+       [
+        "شماره",
+        "shomāre"
+       ],
+       "die Zahl / die Nummer",
+       "the number"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u2",
+   "title": {
+    "de": "Erste Grammatik",
+    "en": "First grammar"
+   },
+   "lessons": [
+    {
+     "id": "g01",
+     "type": "grammar",
+     "title": {
+      "de": "Ich bin …: هستم und die Endungen",
+      "en": "I am …: هستم and the endings"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "„Sein“ ist entweder ein eigenes Wort (هستم) oder eine kurze Endung. Das Verb steht immer am Satzende."
+       },
+       {
+        "table": [
+         [
+          "Person",
+          "lang",
+          "Endung"
+         ],
+         [
+          [
+           "من",
+           "man"
+          ],
+          [
+           "هستم",
+           "hastam"
+          ],
+          [
+           "ـم",
+           "-am"
+          ]
+         ],
+         [
+          [
+           "تو",
+           "to"
+          ],
+          [
+           "هستی",
+           "hasti"
+          ],
+          [
+           "ـی",
+           "-i"
+          ]
+         ],
+         [
+          [
+           "او",
+           "u"
+          ],
+          [
+           "است",
+           "ast"
+          ],
+          [
+           "ـه",
+           "-e"
+          ]
+         ],
+         [
+          [
+           "ما",
+           "mā"
+          ],
+          [
+           "هستیم",
+           "hastim"
+          ],
+          [
+           "ـیم",
+           "-im"
+          ]
+         ],
+         [
+          [
+           "شما",
+           "shomā"
+          ],
+          [
+           "هستید",
+           "hastid"
+          ],
+          [
+           "ـید",
+           "-id"
+          ]
+         ],
+         [
+          [
+           "آنها",
+           "ānhā"
+          ],
+          [
+           "هستند",
+           "hastand"
+          ],
+          [
+           "ـند",
+           "-and"
+          ]
+         ]
+        ]
+       },
+       {
+        "ex": [
+         [
+          [
+           "من آلمانی هستم.",
+           "man ālmāni hastam."
+          ],
+          "Ich bin Deutsche(r)."
+         ],
+         [
+          [
+           "خوبم.",
+           "khubam."
+          ],
+          "Mir geht's gut. (wörtlich: gut-bin-ich)"
+         ],
+         [
+          [
+           "هوا گرمه.",
+           "havā garme."
+          ],
+          "Es ist warm."
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "“To be” is either a separate word (هستم) or a short ending. The verb always comes at the end of the sentence."
+       },
+       {
+        "table": [
+         [
+          "Person",
+          "long",
+          "ending"
+         ],
+         [
+          [
+           "من",
+           "man"
+          ],
+          [
+           "هستم",
+           "hastam"
+          ],
+          [
+           "ـم",
+           "-am"
+          ]
+         ],
+         [
+          [
+           "تو",
+           "to"
+          ],
+          [
+           "هستی",
+           "hasti"
+          ],
+          [
+           "ـی",
+           "-i"
+          ]
+         ],
+         [
+          [
+           "او",
+           "u"
+          ],
+          [
+           "است",
+           "ast"
+          ],
+          [
+           "ـه",
+           "-e"
+          ]
+         ],
+         [
+          [
+           "ما",
+           "mā"
+          ],
+          [
+           "هستیم",
+           "hastim"
+          ],
+          [
+           "ـیم",
+           "-im"
+          ]
+         ],
+         [
+          [
+           "شما",
+           "shomā"
+          ],
+          [
+           "هستید",
+           "hastid"
+          ],
+          [
+           "ـید",
+           "-id"
+          ]
+         ],
+         [
+          [
+           "آنها",
+           "ānhā"
+          ],
+          [
+           "هستند",
+           "hastand"
+          ],
+          [
+           "ـند",
+           "-and"
+          ]
+         ]
+        ]
+       },
+       {
+        "ex": [
+         [
+          [
+           "من آلمانی هستم.",
+           "man ālmāni hastam."
+          ],
+          "I'm German."
+         ],
+         [
+          [
+           "خوبم.",
+           "khubam."
+          ],
+          "I'm fine. (literally: good-am-I)"
+         ],
+         [
+          [
+           "هوا گرمه.",
+           "havā garme."
+          ],
+          "It's warm."
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       [
+        "من آلمانی ___.",
+        "man ālmāni ___."
+       ],
+       [
+        "هستم",
+        "hastam"
+       ],
+       {
+        "de": "Ich bin Deutsche(r).",
+        "en": "I'm German."
+       },
+       [
+        [
+         "هستم",
+         "hastam"
+        ],
+        [
+         "هستی",
+         "hasti"
+        ],
+        [
+         "است",
+         "ast"
+        ]
+       ]
+      ],
+      [
+       [
+        "شما ایرانی ___؟",
+        "shomā irāni ___?"
+       ],
+       [
+        "هستید",
+        "hastid"
+       ],
+       {
+        "de": "Sind Sie Iraner(in)?",
+        "en": "Are you Iranian?"
+       },
+       [
+        [
+         "هستم",
+         "hastam"
+        ],
+        [
+         "هستید",
+         "hastid"
+        ],
+        [
+         "هستند",
+         "hastand"
+        ]
+       ]
+      ],
+      [
+       [
+        "او معلم ___.",
+        "u mo'allem ___."
+       ],
+       [
+        "است",
+        "ast"
+       ],
+       {
+        "de": "Er/Sie ist Lehrer(in).",
+        "en": "He/She is a teacher."
+       },
+       [
+        [
+         "است",
+         "ast"
+        ],
+        [
+         "هستیم",
+         "hastim"
+        ],
+        [
+         "هستم",
+         "hastam"
+        ]
+       ]
+      ],
+      [
+       [
+        "ما توریست ___.",
+        "mā turist ___."
+       ],
+       [
+        "هستیم",
+        "hastim"
+       ],
+       {
+        "de": "Wir sind Touristen.",
+        "en": "We're tourists."
+       },
+       [
+        [
+         "هستیم",
+         "hastim"
+        ],
+        [
+         "هستند",
+         "hastand"
+        ],
+        [
+         "هستی",
+         "hasti"
+        ]
+       ]
+      ],
+      [
+       [
+        "خوب___.",
+        "khub___."
+       ],
+       [
+        "م",
+        "am"
+       ],
+       {
+        "de": "Mir geht es gut.",
+        "en": "I'm fine."
+       },
+       [
+        [
+         "م",
+         "am"
+        ],
+        [
+         "ید",
+         "id"
+        ]
+       ]
+      ],
+      [
+       [
+        "آنها دوست من ___.",
+        "ānhā dust-e man ___."
+       ],
+       [
+        "هستند",
+        "hastand"
+       ],
+       {
+        "de": "Sie sind meine Freunde.",
+        "en": "They are my friends."
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g02",
+     "type": "grammar",
+     "title": {
+      "de": "Die Ezāfe: das verbindende -e",
+      "en": "The ezāfe: the linking -e"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Wenn ein Nomen eine Ergänzung bekommt (Adjektiv, Besitzer, Name), verbindet man beide mit -e. Diese „Ezāfe“ wird meist nicht geschrieben, aber immer gesprochen."
+       },
+       {
+        "ex": [
+         [
+          [
+           "کتاب من",
+           "ketāb-e man"
+          ],
+          "mein Buch (wörtlich: Buch-von ich)"
+         ],
+         [
+          [
+           "اسم شما",
+           "esm-e shomā"
+          ],
+          "Ihr Name"
+         ],
+         [
+          [
+           "هتل خوب",
+           "hotel-e khub"
+          ],
+          "ein gutes Hotel"
+         ],
+         [
+          [
+           "خیابان فردوسی",
+           "khiyābān-e Ferdowsi"
+          ],
+          "die Ferdowsi-Straße"
+         ]
+        ]
+       },
+       {
+        "tip": "Nach einem Vokal wird die Ezāfe zu -ye: چای سبز = chāy-e sabz, aber دریای خزر = daryā-ye khazar."
+       }
+      ],
+      "en": [
+       {
+        "p": "When a noun gets a modifier (adjective, owner, name), the two are linked with -e. This “ezāfe” is usually not written, but always pronounced."
+       },
+       {
+        "ex": [
+         [
+          [
+           "کتاب من",
+           "ketāb-e man"
+          ],
+          "my book (literally: book-of me)"
+         ],
+         [
+          [
+           "اسم شما",
+           "esm-e shomā"
+          ],
+          "your name"
+         ],
+         [
+          [
+           "هتل خوب",
+           "hotel-e khub"
+          ],
+          "a good hotel"
+         ],
+         [
+          [
+           "خیابان فردوسی",
+           "khiyābān-e Ferdowsi"
+          ],
+          "Ferdowsi Street"
+         ]
+        ]
+       },
+       {
+        "tip": "After a vowel the ezāfe becomes -ye: daryā-ye khazar (the Caspian Sea)."
+       }
+      ]
+     },
+     "exercises": [
+      [
+       {
+        "de": "mein Name",
+        "en": "my name"
+       },
+       [
+        "اسم من",
+        "esm-e man"
+       ],
+       "",
+       [
+        [
+         "اسم من",
+         "esm-e man"
+        ],
+        [
+         "من اسم",
+         "man esm"
+        ]
+       ],
+       {
+        "de": "Wähle die richtige Reihenfolge",
+        "en": "Choose the right word order"
+       }
+      ],
+      [
+       {
+        "de": "ein gutes Hotel",
+        "en": "a good hotel"
+       },
+       [
+        "هتل خوب",
+        "hotel-e khub"
+       ],
+       "",
+       [
+        [
+         "هتل خوب",
+         "hotel-e khub"
+        ],
+        [
+         "خوب هتل",
+         "khub hotel"
+        ]
+       ],
+       {
+        "de": "Wähle die richtige Reihenfolge",
+        "en": "Choose the right word order"
+       }
+      ],
+      [
+       {
+        "de": "Wie heißen Sie?",
+        "en": "What's your name?"
+       },
+       [
+        "اسم شما چیه؟",
+        "esm-e shomā chiye?"
+       ],
+       "",
+       [
+        [
+         "اسم شما چیه؟",
+         "esm-e shomā chiye?"
+        ],
+        [
+         "شما اسم چیه؟",
+         "shomā esm chiye?"
+        ]
+       ],
+       {
+        "de": "Wähle die richtige Reihenfolge",
+        "en": "Choose the right word order"
+       }
+      ],
+      [
+       {
+        "de": "mein Buch",
+        "en": "my book"
+       },
+       [
+        "کتاب من",
+        "ketāb-e man"
+       ],
+       "",
+       [
+        [
+         "کتاب من",
+         "ketāb-e man"
+        ],
+        [
+         "من کتاب",
+         "man ketāb"
+        ]
+       ],
+       {
+        "de": "Wähle die richtige Reihenfolge",
+        "en": "Choose the right word order"
+       }
+      ],
+      [
+       {
+        "de": "die Stadt Teheran",
+        "en": "the city of Tehran"
+       },
+       [
+        "شهر تهران",
+        "shahr-e tehrān"
+       ],
+       "",
+       [
+        [
+         "شهر تهران",
+         "shahr-e tehrān"
+        ],
+        [
+         "تهران شهر",
+         "tehrān shahr"
+        ]
+       ],
+       {
+        "de": "Wähle die richtige Reihenfolge",
+        "en": "Choose the right word order"
+       }
+      ]
+     ]
+    },
+    {
+     "id": "g03",
+     "type": "grammar",
+     "title": {
+      "de": "Verneinung & Fragen",
+      "en": "Negation & questions"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Verben verneint man mit der Vorsilbe نـ (na- / ne-). „Ist nicht“ heißt نیست (nist)."
+       },
+       {
+        "ex": [
+         [
+          [
+           "نمی‌دونم.",
+           "nemidunam."
+          ],
+          "Ich weiß nicht."
+         ],
+         [
+          [
+           "گرون نیست.",
+           "gerun nist."
+          ],
+          "Es ist nicht teuer."
+         ],
+         [
+          [
+           "مشکلی نیست.",
+           "moshkeli nist."
+          ],
+          "Kein Problem."
+         ]
+        ]
+       },
+       {
+        "h": "Fragen"
+       },
+       {
+        "p": "Ja/Nein-Fragen macht man mit der Stimme. Fragewörter stehen meist dort, wo die Antwort stehen würde."
+       },
+       {
+        "ex": [
+         [
+          [
+           "انگلیسی بلدید؟",
+           "engelisi baladid?"
+          ],
+          "Können Sie Englisch?"
+         ],
+         [
+          [
+           "هتل کجاست؟",
+           "hotel kojāst?"
+          ],
+          "Wo ist das Hotel?"
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "Verbs are negated with the prefix نـ (na- / ne-). “Is not” is نیست (nist)."
+       },
+       {
+        "ex": [
+         [
+          [
+           "نمی‌دونم.",
+           "nemidunam."
+          ],
+          "I don't know."
+         ],
+         [
+          [
+           "گرون نیست.",
+           "gerun nist."
+          ],
+          "It isn't expensive."
+         ],
+         [
+          [
+           "مشکلی نیست.",
+           "moshkeli nist."
+          ],
+          "No problem."
+         ]
+        ]
+       },
+       {
+        "h": "Questions"
+       },
+       {
+        "p": "Yes/no questions are made with intonation. Question words usually go where the answer would be."
+       },
+       {
+        "ex": [
+         [
+          [
+           "انگلیسی بلدید؟",
+           "engelisi baladid?"
+          ],
+          "Do you speak English?"
+         ],
+         [
+          [
+           "هتل کجاست؟",
+           "hotel kojāst?"
+          ],
+          "Where is the hotel?"
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       [
+        "گرون ___.",
+        "gerun ___."
+       ],
+       [
+        "نیست",
+        "nist"
+       ],
+       {
+        "de": "Es ist nicht teuer.",
+        "en": "It isn't expensive."
+       },
+       [
+        [
+         "نیست",
+         "nist"
+        ],
+        [
+         "است",
+         "ast"
+        ],
+        [
+         "نه",
+         "na"
+        ]
+       ]
+      ],
+      [
+       [
+        "___دونم.",
+        "___dunam."
+       ],
+       [
+        "نمی",
+        "nemi"
+       ],
+       {
+        "de": "Ich weiß nicht.",
+        "en": "I don't know."
+       },
+       [
+        [
+         "نمی",
+         "nemi"
+        ],
+        [
+         "می",
+         "mi"
+        ]
+       ]
+      ],
+      [
+       [
+        "مشکلی ___.",
+        "moshkeli ___."
+       ],
+       [
+        "نیست",
+        "nist"
+       ],
+       {
+        "de": "Kein Problem.",
+        "en": "No problem."
+       },
+       [
+        [
+         "نیست",
+         "nist"
+        ],
+        [
+         "هست",
+         "hast"
+        ]
+       ]
+      ],
+      [
+       [
+        "هتل ___ است؟",
+        "hotel ___ ast?"
+       ],
+       [
+        "کجا",
+        "kojā"
+       ],
+       {
+        "de": "Wo ist das Hotel?",
+        "en": "Where is the hotel?"
+       },
+       [
+        [
+         "کجا",
+         "kojā"
+        ],
+        [
+         "چی",
+         "chi"
+        ],
+        [
+         "کی",
+         "ki"
+        ]
+       ]
+      ],
+      [
+       [
+        "این ___ه؟",
+        "in ___e?"
+       ],
+       [
+        "چی",
+        "chi"
+       ],
+       {
+        "de": "Was ist das?",
+        "en": "What is this?"
+       },
+       [
+        [
+         "چی",
+         "chi"
+        ],
+        [
+         "کجا",
+         "kojā"
+        ]
+       ]
+      ],
+      [
+       [
+        "___ فهمم.",
+        "___ fahmam."
+       ],
+       [
+        "نمی",
+        "nemi"
+       ],
+       {
+        "de": "Ich verstehe nicht.",
+        "en": "I don't understand."
+       },
+       null
+      ]
+     ]
+    }
+   ],
+   "subtitle": {
+    "de": "Ich bin …, die Ezāfe, Verneinung & Fragen",
+    "en": "I am …, the ezāfe, negation & questions"
+   }
+  },
+  {
+   "id": "u3",
+   "title": {
+    "de": "Einfache Bitten & Fragen",
+    "en": "Simple requests & questions"
+   },
+   "subtitle": {
+    "de": "Wo bin ich? Wo ist …? Können Sie bitte …? Uhrzeit, Datum, bestellen, bezahlen, Fahrkarten",
+    "en": "Where am I? Where is …? Can you please …? Time, date, ordering, paying, tickets"
+   },
+   "lessons": [
+    {
+     "id": "v08",
+     "type": "vocab",
+     "title": {
+      "de": "Wo bin ich? Wo ist …?",
+      "en": "Where am I? Where is …?"
+     },
+     "words": [
+      [
+       [
+        "من کجام؟",
+        "man kojām?"
+       ],
+       "wo bin ich?",
+       "where am I?"
+      ],
+      [
+       [
+        "گم شدم",
+        "gom shodam"
+       ],
+       "ich habe mich verlaufen",
+       "I'm lost"
+      ],
+      [
+       [
+        "دستشویی کجاست؟",
+        "dastshuyi kojāst?"
+       ],
+       "wo ist die Toilette?",
+       "where is the toilet?"
+      ],
+      [
+       [
+        "دستشویی",
+        "dastshuyi"
+       ],
+       "die Toilette",
+       "the toilet"
+      ],
+      [
+       [
+        "… کجاست؟",
+        "… kojāst?"
+       ],
+       "wo ist …?",
+       "where is …?"
+      ],
+      [
+       [
+        "دوره؟",
+        "dure?"
+       ],
+       "ist es weit?",
+       "is it far?"
+      ],
+      [
+       [
+        "چپ",
+        "chap"
+       ],
+       "links",
+       "(on the) left"
+      ],
+      [
+       [
+        "راست",
+        "rāst"
+       ],
+       "rechts",
+       "(on the) right"
+      ],
+      [
+       [
+        "مستقیم",
+        "mostaghim"
+       ],
+       "geradeaus",
+       "straight ahead"
+      ],
+      [
+       [
+        "نزدیک",
+        "nazdik"
+       ],
+       "nah / in der Nähe",
+       "near / close by"
+      ],
+      [
+       [
+        "دور",
+        "dur"
+       ],
+       "weit weg",
+       "far away"
+      ],
+      [
+       [
+        "نقشه",
+        "naghshe"
+       ],
+       "die Landkarte / der Stadtplan",
+       "the map"
+      ]
+     ]
+    },
+    {
+     "id": "v09",
+     "type": "vocab",
+     "title": {
+      "de": "Können Sie bitte …? Einfache Bitten",
+      "en": "Can you please …? Simple requests"
+     },
+     "words": [
+      [
+       [
+        "می‌تونید کمکم کنید؟",
+        "mitunid komakam konid?"
+       ],
+       "können Sie mir helfen?",
+       "can you help me?"
+      ],
+      [
+       [
+        "کمک!",
+        "komak!"
+       ],
+       "Hilfe!",
+       "help!"
+      ],
+      [
+       [
+        "می‌شه بگید …؟",
+        "mishe begid …?"
+       ],
+       "können Sie mir sagen …?",
+       "can you tell me …?"
+      ],
+      [
+       [
+        "می‌شه نشونم بدید؟",
+        "mishe neshunam bedid?"
+       ],
+       "können Sie es mir zeigen?",
+       "can you show me?"
+      ],
+      [
+       [
+        "می‌شه بنویسید؟",
+        "mishe benevisid?"
+       ],
+       "können Sie das aufschreiben?",
+       "can you write it down?"
+      ],
+      [
+       [
+        "می‌تونم …؟",
+        "mitunam …?"
+       ],
+       "darf ich …?",
+       "may I …?"
+      ],
+      [
+       [
+        "… دارید؟",
+        "… dārid?"
+       ],
+       "haben Sie …?",
+       "do you have …?"
+      ],
+      [
+       [
+        "… می‌خواستم",
+        "… mikhāstam"
+       ],
+       "ich hätte gern …",
+       "I'd like …"
+      ],
+      [
+       [
+        "… لازم دارم",
+        "… lāzem dāram"
+       ],
+       "ich brauche …",
+       "I need …"
+      ],
+      [
+       [
+        "یه لحظه",
+        "ye lahze"
+       ],
+       "einen Moment, bitte",
+       "one moment, please"
+      ]
+     ]
+    },
+    {
+     "id": "v10",
+     "type": "vocab",
+     "title": {
+      "de": "Wenn du nicht verstehst",
+      "en": "When you don't understand"
+     },
+     "notes": [
+      {
+       "de": "Die Sätze hier sind gesprochenes Alltagspersisch. Geschrieben sähen manche anders aus: می‌تونم (gesprochen) = می‌توانم (geschrieben).",
+       "en": "These phrases are spoken everyday Persian. In writing some look different: می‌تونم (spoken) = می‌توانم (written)."
+      }
+     ],
+     "words": [
+      [
+       [
+        "متوجه نمی‌شم",
+        "motavajjeh nemisham"
+       ],
+       "ich verstehe nicht",
+       "I don't understand"
+      ],
+      [
+       [
+        "می‌شه تکرار کنید؟",
+        "mishe tekrār konid?"
+       ],
+       "können Sie das wiederholen?",
+       "can you repeat that?"
+      ],
+      [
+       [
+        "آروم‌تر لطفاً",
+        "ārumtar lotfan"
+       ],
+       "langsamer, bitte",
+       "slower, please"
+      ],
+      [
+       [
+        "انگلیسی بلدید؟",
+        "engelisi baladid?"
+       ],
+       "sprechen Sie Englisch?",
+       "do you speak English?"
+      ],
+      [
+       [
+        "نمی‌دونم",
+        "nemidunam"
+       ],
+       "ich weiß nicht",
+       "I don't know"
+      ],
+      [
+       [
+        "… به فارسی چی می‌شه؟",
+        "… be fārsi chi mishe?"
+       ],
+       "wie sagt man … auf Persisch?",
+       "how do you say … in Persian?"
+      ],
+      [
+       [
+        "… یعنی چی؟",
+        "… ya'ni chi?"
+       ],
+       "was bedeutet …?",
+       "what does … mean?"
+      ],
+      [
+       [
+        "کلمه",
+        "kalame"
+       ],
+       "das Wort",
+       "the word"
+      ],
+      [
+       [
+        "باشه",
+        "bāshe"
+       ],
+       "in Ordnung / okay",
+       "OK / all right"
+      ],
+      [
+       [
+        "البته",
+        "albatte"
+       ],
+       "klar / natürlich",
+       "sure / of course"
+      ],
+      [
+       [
+        "مشکلی نیست",
+        "moshkeli nist"
+       ],
+       "kein Problem",
+       "no problem"
+      ]
+     ]
+    },
+    {
+     "id": "v11",
+     "type": "vocab",
+     "title": {
+      "de": "Zahlen 11–30",
+      "en": "Numbers 11–30"
+     },
+     "words": [
+      [
+       [
+        "یازده",
+        "yāzdah"
+       ],
+       "elf",
+       "eleven"
+      ],
+      [
+       [
+        "دوازده",
+        "davāzdah"
+       ],
+       "zwölf",
+       "twelve"
+      ],
+      [
+       [
+        "سیزده",
+        "sizdah"
+       ],
+       "dreizehn",
+       "thirteen"
+      ],
+      [
+       [
+        "چهارده",
+        "chahārdah"
+       ],
+       "vierzehn",
+       "fourteen"
+      ],
+      [
+       [
+        "پانزده",
+        "pānzdah"
+       ],
+       "fünfzehn",
+       "fifteen"
+      ],
+      [
+       [
+        "شانزده",
+        "shānzdah"
+       ],
+       "sechzehn",
+       "sixteen"
+      ],
+      [
+       [
+        "هفده",
+        "hefdah"
+       ],
+       "siebzehn",
+       "seventeen"
+      ],
+      [
+       [
+        "هجده",
+        "hejdah"
+       ],
+       "achtzehn",
+       "eighteen"
+      ],
+      [
+       [
+        "نوزده",
+        "nuzdah"
+       ],
+       "neunzehn",
+       "nineteen"
+      ],
+      [
+       [
+        "بیست",
+        "bist"
+       ],
+       "zwanzig",
+       "twenty"
+      ],
+      [
+       [
+        "بیست و یک",
+        "bist-o yek"
+       ],
+       "einundzwanzig",
+       "twenty-one"
+      ],
+      [
+       [
+        "سی",
+        "si"
+       ],
+       "dreißig",
+       "thirty"
+      ]
+     ]
+    },
+    {
+     "id": "v12",
+     "type": "vocab",
+     "title": {
+      "de": "Wie spät ist es?",
+      "en": "What time is it?"
+     },
+     "words": [
+      [
+       [
+        "ساعت چنده؟",
+        "sā'at chande?"
+       ],
+       "wie spät ist es?",
+       "what time is it?"
+      ],
+      [
+       [
+        "ساعت",
+        "sā'at"
+       ],
+       "die Stunde / die Uhr",
+       "the hour / the clock"
+      ],
+      [
+       [
+        "دقیقه",
+        "daghighe"
+       ],
+       "die Minute",
+       "the minute"
+      ],
+      [
+       [
+        "نیم",
+        "nim"
+       ],
+       "halb",
+       "half"
+      ],
+      [
+       [
+        "الان",
+        "alān"
+       ],
+       "jetzt",
+       "now"
+      ],
+      [
+       [
+        "بعداً",
+        "ba'dan"
+       ],
+       "später",
+       "later"
+      ],
+      [
+       [
+        "قبلاً",
+        "ghablan"
+       ],
+       "vorher",
+       "before"
+      ],
+      [
+       [
+        "زود",
+        "zud"
+       ],
+       "früh",
+       "early"
+      ],
+      [
+       [
+        "دیر",
+        "dir"
+       ],
+       "spät",
+       "late"
+      ],
+      [
+       [
+        "صبح",
+        "sobh"
+       ],
+       "der Morgen",
+       "the morning"
+      ],
+      [
+       [
+        "بعدازظهر",
+        "ba'd az zohr"
+       ],
+       "der Nachmittag",
+       "the afternoon"
+      ],
+      [
+       [
+        "عصر",
+        "asr"
+       ],
+       "der Abend",
+       "the evening"
+      ],
+      [
+       [
+        "شب",
+        "shab"
+       ],
+       "die Nacht",
+       "the night"
+      ]
+     ]
+    },
+    {
+     "id": "v13",
+     "type": "vocab",
+     "title": {
+      "de": "Welcher Tag ist heute?",
+      "en": "What day is it today?"
+     },
+     "notes": [
+      {
+       "de": "Die Woche beginnt am Samstag (شنبه). Die Tage danach zählen einfach weiter: یکشنبه = „eins nach Samstag“ usw. Freitag (جمعه) ist Wochenende.",
+       "en": "The week starts on Saturday (شنبه). The following days just count on: یکشنبه = “one after Saturday” and so on. Friday (جمعه) is the weekend."
+      }
+     ],
+     "words": [
+      [
+       [
+        "امروز چند شنبه است؟",
+        "emruz chand shanbe ast?"
+       ],
+       "welcher Tag ist heute?",
+       "what day is it today?"
+      ],
+      [
+       [
+        "امروز",
+        "emruz"
+       ],
+       "heute",
+       "today"
+      ],
+      [
+       [
+        "فردا",
+        "fardā"
+       ],
+       "morgen",
+       "tomorrow"
+      ],
+      [
+       [
+        "دیروز",
+        "diruz"
+       ],
+       "gestern",
+       "yesterday"
+      ],
+      [
+       [
+        "دوشنبه",
+        "doshanbe"
+       ],
+       "Montag",
+       "Monday"
+      ],
+      [
+       [
+        "سه‌شنبه",
+        "seshanbe"
+       ],
+       "Dienstag",
+       "Tuesday"
+      ],
+      [
+       [
+        "چهارشنبه",
+        "chahārshanbe"
+       ],
+       "Mittwoch",
+       "Wednesday"
+      ],
+      [
+       [
+        "پنجشنبه",
+        "panjshanbe"
+       ],
+       "Donnerstag",
+       "Thursday"
+      ],
+      [
+       [
+        "جمعه",
+        "jom'e"
+       ],
+       "Freitag",
+       "Friday"
+      ],
+      [
+       [
+        "شنبه",
+        "shanbe"
+       ],
+       "Samstag",
+       "Saturday"
+      ],
+      [
+       [
+        "یکشنبه",
+        "yekshanbe"
+       ],
+       "Sonntag",
+       "Sunday"
+      ],
+      [
+       [
+        "روز",
+        "ruz"
+       ],
+       "der Tag",
+       "the day"
+      ],
+      [
+       [
+        "هفته",
+        "hafte"
+       ],
+       "die Woche",
+       "the week"
+      ]
+     ]
+    },
+    {
+     "id": "v14",
+     "type": "vocab",
+     "title": {
+      "de": "Sich vorstellen",
+      "en": "Introducing yourself"
+     },
+     "words": [
+      [
+       [
+        "اسم من … است",
+        "esm-e man … ast"
+       ],
+       "ich heiße …",
+       "my name is …"
+      ],
+      [
+       [
+        "اسم شما چیه؟",
+        "esm-e shomā chiye?"
+       ],
+       "wie heißen Sie?",
+       "what's your name?"
+      ],
+      [
+       [
+        "خوشبختم",
+        "khoshbakhtam"
+       ],
+       "freut mich",
+       "nice to meet you"
+      ],
+      [
+       [
+        "اسم",
+        "esm"
+       ],
+       "der Name",
+       "the name"
+      ],
+      [
+       [
+        "من اهل … هستم",
+        "man ahl-e … hastam"
+       ],
+       "ich komme aus …",
+       "I'm from …"
+      ],
+      [
+       [
+        "اهل کجا هستید؟",
+        "ahl-e kojā hastid?"
+       ],
+       "woher kommen Sie?",
+       "where are you from?"
+      ],
+      [
+       [
+        "من در … زندگی می‌کنم",
+        "man dar … zendegi mikonam"
+       ],
+       "ich wohne in …",
+       "I live in …"
+      ],
+      [
+       [
+        "کمی فارسی بلدم",
+        "kami fārsi baladam"
+       ],
+       "ich spreche ein bisschen Persisch",
+       "I speak a little Persian"
+      ],
+      [
+       [
+        "آلمان",
+        "ālmān"
+       ],
+       "Deutschland",
+       "Germany"
+      ],
+      [
+       [
+        "آلمانی",
+        "ālmāni"
+       ],
+       "Deutsch (die Sprache)",
+       "German (the language)"
+      ],
+      [
+       [
+        "انگلیسی",
+        "engelisi"
+       ],
+       "Englisch (die Sprache)",
+       "English (the language)"
+      ],
+      [
+       [
+        "فارسی",
+        "fārsi"
+       ],
+       "Persisch (die Sprache)",
+       "Persian (the language)"
+      ]
+     ]
+    },
+    {
+     "id": "v15",
+     "type": "vocab",
+     "title": {
+      "de": "Im Café: bestellen",
+      "en": "At the café: ordering"
+     },
+     "words": [
+      [
+       [
+        "قهوه",
+        "ghahve"
+       ],
+       "der Kaffee",
+       "the coffee"
+      ],
+      [
+       [
+        "چای",
+        "chāy"
+       ],
+       "der Tee",
+       "the tea"
+      ],
+      [
+       [
+        "آب",
+        "āb"
+       ],
+       "das Wasser",
+       "the water"
+      ],
+      [
+       [
+        "آبجو",
+        "ābjow"
+       ],
+       "das Bier",
+       "the beer"
+      ],
+      [
+       [
+        "شراب",
+        "sharāb"
+       ],
+       "der Wein",
+       "the wine"
+      ],
+      [
+       [
+        "آبمیوه",
+        "ābmive"
+       ],
+       "der Saft",
+       "the juice"
+      ],
+      [
+       [
+        "شیر",
+        "shir"
+       ],
+       "die Milch",
+       "the milk"
+      ],
+      [
+       [
+        "شکر",
+        "shekar"
+       ],
+       "der Zucker",
+       "the sugar"
+      ],
+      [
+       [
+        "نان",
+        "nān"
+       ],
+       "das Brot",
+       "the bread"
+      ],
+      [
+       [
+        "یکی دیگه",
+        "yeki dige"
+       ],
+       "noch eins, bitte",
+       "one more, please"
+      ],
+      [
+       [
+        "صورت‌حساب لطفاً",
+        "surat-hesāb lotfan"
+       ],
+       "die Rechnung, bitte",
+       "the bill, please"
+      ]
+     ]
+    },
+    {
+     "id": "v16",
+     "type": "vocab",
+     "title": {
+      "de": "Bezahlen: Was kostet das?",
+      "en": "Paying: how much is it?"
+     },
+     "words": [
+      [
+       [
+        "این چنده؟",
+        "in chande?"
+       ],
+       "wie viel kostet das?",
+       "how much is it?"
+      ],
+      [
+       [
+        "پول",
+        "pul"
+       ],
+       "das Geld",
+       "the money"
+      ],
+      [
+       [
+        "تومان",
+        "tomān"
+       ],
+       "der Toman (= 10 Rial)",
+       "the toman (= 10 rials)"
+      ],
+      [
+       [
+        "کارت",
+        "kārt"
+       ],
+       "die Karte (Bankkarte)",
+       "the (bank) card"
+      ],
+      [
+       [
+        "می‌تونم با کارت پرداخت کنم؟",
+        "mitunam bā kārt pardākht konam?"
+       ],
+       "kann ich mit Karte zahlen?",
+       "can I pay by card?"
+      ],
+      [
+       [
+        "نقد",
+        "naghd"
+       ],
+       "bar / das Bargeld",
+       "cash"
+      ],
+      [
+       [
+        "قیمت",
+        "gheymat"
+       ],
+       "der Preis",
+       "the price"
+      ],
+      [
+       [
+        "گران",
+        "gerān"
+       ],
+       "teuer",
+       "expensive"
+      ],
+      [
+       [
+        "ارزان",
+        "arzān"
+       ],
+       "billig",
+       "cheap"
+      ],
+      [
+       [
+        "خیلی گرونه",
+        "kheyli gerune"
+       ],
+       "das ist zu teuer",
+       "that's too expensive"
+      ],
+      [
+       [
+        "کیسه",
+        "kise"
+       ],
+       "die Tüte",
+       "the bag"
+      ],
+      [
+       [
+        "رسید",
+        "resid"
+       ],
+       "die Quittung",
+       "the receipt"
+      ]
+     ]
+    },
+    {
+     "id": "v17",
+     "type": "vocab",
+     "title": {
+      "de": "Unterwegs: Fahrkarten & Verkehrsmittel",
+      "en": "Getting around: tickets & transport"
+     },
+     "words": [
+      [
+       [
+        "بلیط",
+        "belit"
+       ],
+       "die Fahrkarte / das Ticket",
+       "the ticket"
+      ],
+      [
+       [
+        "یک بلیط به …",
+        "yek belit be …"
+       ],
+       "eine Fahrkarte nach …",
+       "a ticket to …"
+      ],
+      [
+       [
+        "… کی حرکت می‌کنه؟",
+        "… key harekat mikone?"
+       ],
+       "wann fährt … ab?",
+       "what time does … leave?"
+      ],
+      [
+       [
+        "اتوبوس",
+        "otobus"
+       ],
+       "der Bus",
+       "the bus"
+      ],
+      [
+       [
+        "قطار",
+        "ghatār"
+       ],
+       "der Zug",
+       "the train"
+      ],
+      [
+       [
+        "مترو",
+        "metro"
+       ],
+       "die U-Bahn",
+       "the underground / metro"
+      ],
+      [
+       [
+        "ایستگاه اتوبوس",
+        "istgāh-e otobus"
+       ],
+       "die Haltestelle",
+       "the stop"
+      ],
+      [
+       [
+        "ایستگاه قطار",
+        "istgāh-e ghatār"
+       ],
+       "der Bahnhof",
+       "the station"
+      ],
+      [
+       [
+        "تاکسی",
+        "tāksi"
+       ],
+       "das Taxi",
+       "the taxi"
+      ],
+      [
+       [
+        "فرودگاه",
+        "forudgāh"
+       ],
+       "der Flughafen",
+       "the airport"
+      ],
+      [
+       [
+        "ماشین",
+        "māshin"
+       ],
+       "das Auto",
+       "the car"
+      ],
+      [
+       [
+        "هواپیما",
+        "havāpeymā"
+       ],
+       "das Flugzeug",
+       "the plane"
+      ]
+     ]
+    },
+    {
+     "id": "v18",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Orte in der Stadt",
+      "en": "Important places in town"
+     },
+     "words": [
+      [
+       [
+        "داروخانه",
+        "dārukhāne"
+       ],
+       "die Apotheke",
+       "the pharmacy"
+      ],
+      [
+       [
+        "سوپرمارکت",
+        "supermārket"
+       ],
+       "der Supermarkt",
+       "the supermarket"
+      ],
+      [
+       [
+        "خودپرداز",
+        "khodpardāz"
+       ],
+       "der Geldautomat",
+       "the cash machine / ATM"
+      ],
+      [
+       [
+        "رستوران",
+        "resturān"
+       ],
+       "das Restaurant",
+       "the restaurant"
+      ],
+      [
+       [
+        "بانک",
+        "bānk"
+       ],
+       "die Bank",
+       "the bank"
+      ],
+      [
+       [
+        "مغازه",
+        "maghāze"
+       ],
+       "der Laden",
+       "the shop"
+      ],
+      [
+       [
+        "بازار",
+        "bāzār"
+       ],
+       "der Markt",
+       "the market"
+      ],
+      [
+       [
+        "بیمارستان",
+        "bimārestān"
+       ],
+       "das Krankenhaus",
+       "the hospital"
+      ],
+      [
+       [
+        "هتل",
+        "hotel"
+       ],
+       "das Hotel",
+       "the hotel"
+      ],
+      [
+       [
+        "باز",
+        "bāz"
+       ],
+       "geöffnet / offen",
+       "open"
+      ],
+      [
+       [
+        "بسته",
+        "baste"
+       ],
+       "geschlossen",
+       "closed"
+      ],
+      [
+       [
+        "خیابان",
+        "khiyābān"
+       ],
+       "die Straße",
+       "the street"
+      ],
+      [
+       [
+        "شهر",
+        "shahr"
+       ],
+       "die Stadt",
+       "the city / town"
+      ]
+     ]
+    },
+    {
+     "id": "v19",
+     "type": "vocab",
+     "title": {
+      "de": "Im Restaurant",
+      "en": "At the restaurant"
+     },
+     "words": [
+      [
+       [
+        "یک میز برای دو نفر",
+        "yek miz barāye do nafar"
+       ],
+       "einen Tisch für zwei, bitte",
+       "a table for two, please"
+      ],
+      [
+       [
+        "منو",
+        "meno"
+       ],
+       "die Speisekarte",
+       "the menu"
+      ],
+      [
+       [
+        "گارسون",
+        "gārson"
+       ],
+       "der Kellner",
+       "the waiter"
+      ],
+      [
+       [
+        "غذا",
+        "ghazā"
+       ],
+       "das Essen",
+       "the food"
+      ],
+      [
+       [
+        "گوشت",
+        "gusht"
+       ],
+       "das Fleisch",
+       "the meat"
+      ],
+      [
+       [
+        "ماهی",
+        "māhi"
+       ],
+       "der Fisch",
+       "the fish"
+      ],
+      [
+       [
+        "من گیاهخوارم",
+        "man giyāhkhāram"
+       ],
+       "vegetarisch",
+       "vegetarian"
+      ],
+      [
+       [
+        "خوشمزه",
+        "khoshmaze"
+       ],
+       "lecker",
+       "delicious"
+      ],
+      [
+       [
+        "صورت‌حساب",
+        "surat-hesāb"
+       ],
+       "die Rechnung",
+       "the bill"
+      ],
+      [
+       [
+        "نوش جان",
+        "nush-e jān"
+       ],
+       "guten Appetit / wohl bekomm's",
+       "enjoy your meal"
+      ],
+      [
+       [
+        "به سلامتی!",
+        "be salāmati!"
+       ],
+       "Prost!",
+       "cheers!"
+      ],
+      [
+       [
+        "شام",
+        "shām"
+       ],
+       "das Abendessen",
+       "the dinner"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u4",
+   "title": {
+    "de": "Einfache Grammatik",
+    "en": "Simple grammar"
+   },
+   "lessons": [
+    {
+     "id": "g04",
+     "type": "grammar",
+     "title": {
+      "de": "Das Präsens: می + Stamm + Endung",
+      "en": "The present tense: می + stem + ending"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Präsens = می (mi-) + Präsensstamm + Personenendung. Den Präsensstamm muss man pro Verb lernen."
+       },
+       {
+        "table": [
+         [
+          "Person",
+          "Endung",
+          "خوردن (essen) → خور"
+         ],
+         [
+          [
+           "من",
+           "man"
+          ],
+          "-am",
+          [
+           "می‌خورم",
+           "mikhoram"
+          ]
+         ],
+         [
+          [
+           "تو",
+           "to"
+          ],
+          "-i",
+          [
+           "می‌خوری",
+           "mikhori"
+          ]
+         ],
+         [
+          [
+           "او",
+           "u"
+          ],
+          "-ad",
+          [
+           "می‌خورد",
+           "mikhorad"
+          ]
+         ],
+         [
+          [
+           "ما",
+           "mā"
+          ],
+          "-im",
+          [
+           "می‌خوریم",
+           "mikhorim"
+          ]
+         ],
+         [
+          [
+           "شما",
+           "shomā"
+          ],
+          "-id",
+          [
+           "می‌خورید",
+           "mikhorid"
+          ]
+         ],
+         [
+          [
+           "آنها",
+           "ānhā"
+          ],
+          "-and",
+          [
+           "می‌خورند",
+           "mikhorand"
+          ]
+         ]
+        ]
+       },
+       {
+        "tip": "Wichtige Stämme: رفتن → رو (gehen), آمدن → آ (kommen), کردن → کن (machen), دانستن → دان (wissen). Verneint: نمی‌خورم (ich esse nicht)."
+       }
+      ],
+      "en": [
+       {
+        "p": "Present = می (mi-) + present stem + person ending. The present stem has to be learned for each verb."
+       },
+       {
+        "table": [
+         [
+          "Person",
+          "Ending",
+          "خوردن (to eat) → خور"
+         ],
+         [
+          [
+           "من",
+           "man"
+          ],
+          "-am",
+          [
+           "می‌خورم",
+           "mikhoram"
+          ]
+         ],
+         [
+          [
+           "تو",
+           "to"
+          ],
+          "-i",
+          [
+           "می‌خوری",
+           "mikhori"
+          ]
+         ],
+         [
+          [
+           "او",
+           "u"
+          ],
+          "-ad",
+          [
+           "می‌خورد",
+           "mikhorad"
+          ]
+         ],
+         [
+          [
+           "ما",
+           "mā"
+          ],
+          "-im",
+          [
+           "می‌خوریم",
+           "mikhorim"
+          ]
+         ],
+         [
+          [
+           "شما",
+           "shomā"
+          ],
+          "-id",
+          [
+           "می‌خورید",
+           "mikhorid"
+          ]
+         ],
+         [
+          [
+           "آنها",
+           "ānhā"
+          ],
+          "-and",
+          [
+           "می‌خورند",
+           "mikhorand"
+          ]
+         ]
+        ]
+       },
+       {
+        "tip": "Key stems: رفتن → رو (go), آمدن → آ (come), کردن → کن (do), دانستن → دان (know). Negative: نمی‌خورم (I don't eat)."
+       }
+      ]
+     },
+     "exercises": [
+      [
+       [
+        "من چای ___.",
+        "man chāy ___."
+       ],
+       [
+        "می‌خورم",
+        "mikhoram"
+       ],
+       {
+        "de": "Ich trinke Tee. (im Persischen „isst“ man Tee)",
+        "en": "I drink tea. (in Persian you “eat” tea)"
+       },
+       [
+        [
+         "می‌خورم",
+         "mikhoram"
+        ],
+        [
+         "می‌خوری",
+         "mikhori"
+        ],
+        [
+         "می‌خورند",
+         "mikhorand"
+        ]
+       ]
+      ],
+      [
+       [
+        "شما کجا ___؟",
+        "shomā kojā ___?"
+       ],
+       [
+        "می‌رید",
+        "mirid"
+       ],
+       {
+        "de": "Wohin gehen Sie?",
+        "en": "Where are you going?"
+       },
+       [
+        [
+         "می‌رم",
+         "miram"
+        ],
+        [
+         "می‌رید",
+         "mirid"
+        ],
+        [
+         "می‌ره",
+         "mire"
+        ]
+       ]
+      ],
+      [
+       [
+        "من گوشت ___.",
+        "man gusht ___."
+       ],
+       [
+        "نمی‌خورم",
+        "nemikhoram"
+       ],
+       {
+        "de": "Ich esse kein Fleisch.",
+        "en": "I don't eat meat."
+       },
+       [
+        [
+         "نمی‌خورم",
+         "nemikhoram"
+        ],
+        [
+         "می‌خورم",
+         "mikhoram"
+        ]
+       ]
+      ],
+      [
+       [
+        "ما فردا ___.",
+        "mā fardā ___."
+       ],
+       [
+        "می‌آییم",
+        "miāyim"
+       ],
+       {
+        "de": "Wir kommen morgen.",
+        "en": "We're coming tomorrow."
+       },
+       [
+        [
+         "می‌آییم",
+         "miāyim"
+        ],
+        [
+         "می‌آیم",
+         "miāyam"
+        ]
+       ]
+      ],
+      [
+       [
+        "او کار ___.",
+        "u kār ___."
+       ],
+       [
+        "می‌کند",
+        "mikonad"
+       ],
+       {
+        "de": "Er/Sie arbeitet.",
+        "en": "He/She works."
+       },
+       [
+        [
+         "می‌کنم",
+         "mikonam"
+        ],
+        [
+         "می‌کند",
+         "mikonad"
+        ]
+       ]
+      ],
+      [
+       [
+        "من به تهران ___.",
+        "man be tehrān ___."
+       ],
+       [
+        "می‌رم",
+        "miram"
+       ],
+       {
+        "de": "Ich fahre nach Teheran.",
+        "en": "I'm going to Tehran."
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g05",
+     "type": "grammar",
+     "title": {
+      "de": "Wollen & können: می‌خوام / می‌تونم",
+      "en": "Want & can: می‌خوام / می‌تونم"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Nach „wollen“ und „können“ folgt das zweite Verb in der Möglichkeitsform mit بـ (be-):"
+       },
+       {
+        "ex": [
+         [
+          [
+           "می‌خوام برم.",
+           "mikhām beram."
+          ],
+          "Ich will gehen."
+         ],
+         [
+          [
+           "می‌تونم با کارت پرداخت کنم؟",
+           "mitunam bā kārt pardākht konam?"
+          ],
+          "Kann ich mit Karte zahlen?"
+         ],
+         [
+          [
+           "می‌خوام یه چای بخورم.",
+           "mikhām ye chāy bekhoram."
+          ],
+          "Ich möchte einen Tee trinken."
+         ]
+        ]
+       },
+       {
+        "tip": "Für Gegenstände reicht می‌خوام + Ding: یه بلیط می‌خوام. (Ich möchte eine Fahrkarte.)"
+       }
+      ],
+      "en": [
+       {
+        "p": "After “want” and “can” the second verb takes the subjunctive with بـ (be-):"
+       },
+       {
+        "ex": [
+         [
+          [
+           "می‌خوام برم.",
+           "mikhām beram."
+          ],
+          "I want to go."
+         ],
+         [
+          [
+           "می‌تونم با کارت پرداخت کنم؟",
+           "mitunam bā kārt pardākht konam?"
+          ],
+          "Can I pay by card?"
+         ],
+         [
+          [
+           "می‌خوام یه چای بخورم.",
+           "mikhām ye chāy bekhoram."
+          ],
+          "I'd like to drink a tea."
+         ]
+        ]
+       },
+       {
+        "tip": "For things, می‌خوام + thing is enough: یه بلیط می‌خوام. (I'd like a ticket.)"
+       }
+      ]
+     },
+     "exercises": [
+      [
+       [
+        "___ برم.",
+        "___ beram."
+       ],
+       [
+        "می‌خوام",
+        "mikhām"
+       ],
+       {
+        "de": "Ich will gehen.",
+        "en": "I want to go."
+       },
+       [
+        [
+         "می‌خوام",
+         "mikhām"
+        ],
+        [
+         "می‌خوری",
+         "mikhori"
+        ]
+       ]
+      ],
+      [
+       [
+        "___ با کارت پرداخت کنم؟",
+        "___ bā kārt pardākht konam?"
+       ],
+       [
+        "می‌تونم",
+        "mitunam"
+       ],
+       {
+        "de": "Kann ich mit Karte zahlen?",
+        "en": "Can I pay by card?"
+       },
+       [
+        [
+         "می‌تونم",
+         "mitunam"
+        ],
+        [
+         "می‌خوام",
+         "mikhām"
+        ]
+       ]
+      ],
+      [
+       [
+        "یه بلیط ___.",
+        "ye belit ___."
+       ],
+       [
+        "می‌خوام",
+        "mikhām"
+       ],
+       {
+        "de": "Ich möchte eine Fahrkarte.",
+        "en": "I'd like a ticket."
+       },
+       [
+        [
+         "می‌خوام",
+         "mikhām"
+        ],
+        [
+         "دارم",
+         "dāram"
+        ]
+       ]
+      ],
+      [
+       [
+        "می‌خوام چای ___.",
+        "mikhām chāy ___."
+       ],
+       [
+        "بخورم",
+        "bekhoram"
+       ],
+       {
+        "de": "Ich möchte Tee trinken.",
+        "en": "I'd like to drink tea."
+       },
+       [
+        [
+         "بخورم",
+         "bekhoram"
+        ],
+        [
+         "می‌خورم",
+         "mikhoram"
+        ]
+       ]
+      ],
+      [
+       [
+        "___ کمکم کنید؟",
+        "___ komakam konid?"
+       ],
+       [
+        "می‌تونید",
+        "mitunid"
+       ],
+       {
+        "de": "Können Sie mir helfen?",
+        "en": "Can you help me?"
+       },
+       null
+      ]
+     ]
+    }
+   ],
+   "subtitle": {
+    "de": "Das Präsens mit می, wollen & können",
+    "en": "the present tense with می, want & can"
+   }
+  }
+ ]
+}

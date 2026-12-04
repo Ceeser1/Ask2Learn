@@ -1,0 +1,2021 @@
+{
+ "id": "ig-NG",
+ "language": "ig",
+ "tag": "IG",
+ "name": {
+  "de": "Igbo",
+  "en": "Igbo"
+ },
+ "short": {
+  "de": "Igbo",
+  "en": "Igbo"
+ },
+ "variant": {
+  "de": "Igbo (Nigeria), Standardsprache",
+  "en": "Igbo (Nigeria), standard language"
+ },
+ "level": "A1",
+ "coverage": {
+  "de": "A1 Teile 1–4 – wird erweitert",
+  "en": "A1 parts 1–4 – more coming"
+ },
+ "natives": [
+  "de",
+  "en"
+ ],
+ "accents": "ịọụṅ",
+ "articles": [],
+ "equivalents": {},
+ "units": [
+  {
+   "id": "u1",
+   "title": {
+    "de": "Grundwortschatz",
+    "en": "Core words"
+   },
+   "subtitle": {
+    "de": "Die Wörter, die du überall brauchst",
+    "en": "The words you need everywhere"
+   },
+   "lessons": [
+    {
+     "id": "v01",
+     "type": "vocab",
+     "title": {
+      "de": "Begrüßen & Höflichkeit",
+      "en": "Greetings & politeness"
+     },
+     "notes": [
+      {
+       "de": "kedụ? ist das alltägliche „Wie geht's?“ – die Antwort ist ọ dị mma (gut). Ältere begrüßt man respektvoll, oft mit einer leichten Verbeugung.",
+       "en": "kedụ? is the everyday “How are you?” – the answer is ọ dị mma (fine). Elders are greeted respectfully, often with a slight bow."
+      }
+     ],
+     "words": [
+      [
+       "ndewo",
+       "hallo",
+       "hello"
+      ],
+      [
+       "daalụ",
+       "danke",
+       "thank you"
+      ],
+      [
+       "biko",
+       "bitte",
+       "please"
+      ],
+      [
+       "ndo",
+       "Entschuldigung / tut mir leid",
+       "sorry"
+      ],
+      [
+       "ọ dịghị ihe",
+       "keine Ursache",
+       "it's nothing"
+      ],
+      [
+       "ụtụtụ ọma",
+       "guten Morgen",
+       "good morning"
+      ],
+      [
+       "ehihie ọma",
+       "guten Tag",
+       "good afternoon / good day"
+      ],
+      [
+       "mgbede ọma",
+       "guten Abend",
+       "good evening"
+      ],
+      [
+       "kedụ?",
+       "wie geht's?",
+       "how are you?"
+      ],
+      [
+       "ọ dị mma, daalụ",
+       "gut, danke",
+       "fine, thanks"
+      ],
+      [
+       "ka ọ dị",
+       "tschüss / auf Wiedersehen",
+       "bye / goodbye"
+      ],
+      [
+       "ka e mesịa",
+       "bis später",
+       "see you later"
+      ]
+     ]
+    },
+    {
+     "id": "v02",
+     "type": "vocab",
+     "title": {
+      "de": "Kleine Wörter",
+      "en": "Small words"
+     },
+     "words": [
+      [
+       "ee",
+       "ja",
+       "yes"
+      ],
+      [
+       "mba",
+       "nein",
+       "no"
+      ],
+      [
+       "na",
+       "und / mit",
+       "and / with"
+      ],
+      [
+       "mana",
+       "aber",
+       "but"
+      ],
+      [
+       "ma ọ bụ",
+       "oder",
+       "or"
+      ],
+      [
+       "nke ukwuu",
+       "sehr",
+       "very"
+      ],
+      [
+       "ebe a",
+       "hier",
+       "here"
+      ],
+      [
+       "ebe ahụ",
+       "dort",
+       "there"
+      ],
+      [
+       "kwa",
+       "auch",
+       "also / too"
+      ],
+      [
+       "ma eleghị anya",
+       "vielleicht",
+       "maybe"
+      ]
+     ]
+    },
+    {
+     "id": "v03",
+     "type": "vocab",
+     "title": {
+      "de": "Personen",
+      "en": "People"
+     },
+     "notes": [
+      {
+       "de": "ya heißt er, sie und es. Igbo kennt kein grammatisches Geschlecht.",
+       "en": "ya means he, she and it. Igbo has no grammatical gender."
+      }
+     ],
+     "words": [
+      [
+       "mụ",
+       "ich",
+       "I"
+      ],
+      [
+       "gị",
+       "du",
+       "you (informal)"
+      ],
+      [
+       "ya",
+       "er / sie / es",
+       "he / she / it"
+      ],
+      [
+       "anyị",
+       "wir",
+       "we"
+      ],
+      [
+       "unu",
+       "ihr",
+       "you (plural)"
+      ],
+      [
+       "ha",
+       "sie (mehrere)",
+       "they"
+      ],
+      [
+       "mmadụ",
+       "die Person",
+       "the person"
+      ],
+      [
+       "nwoke",
+       "der Mann",
+       "the man"
+      ],
+      [
+       "nwanyị",
+       "die Frau",
+       "the woman"
+      ],
+      [
+       "enyi",
+       "der Freund / die Freundin",
+       "the friend"
+      ]
+     ]
+    },
+    {
+     "id": "v04",
+     "type": "vocab",
+     "title": {
+      "de": "Fragewörter",
+      "en": "Question words"
+     },
+     "words": [
+      [
+       "ebee",
+       "wo",
+       "where"
+      ],
+      [
+       "gịnị",
+       "was",
+       "what"
+      ],
+      [
+       "onye",
+       "wer",
+       "who"
+      ],
+      [
+       "olee mgbe",
+       "wann",
+       "when"
+      ],
+      [
+       "kedu ka",
+       "wie (auf welche Weise)",
+       "how (in what way)"
+      ],
+      [
+       "ego ole",
+       "wie viel (Geld)",
+       "how much (money)"
+      ],
+      [
+       "nke ole",
+       "welche(r, s)",
+       "which"
+      ],
+      [
+       "gịnị kpatara",
+       "warum",
+       "why"
+      ],
+      [
+       "n'ihi na",
+       "weil",
+       "because"
+      ],
+      [
+       "si ebee",
+       "woher",
+       "where from"
+      ],
+      [
+       "elekere ole",
+       "um wie viel Uhr",
+       "at what time"
+      ]
+     ]
+    },
+    {
+     "id": "v05",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Verben 1",
+      "en": "Key verbs 1"
+     },
+     "words": [
+      [
+       "bụ",
+       "sein",
+       "to be"
+      ],
+      [
+       "nwere",
+       "haben",
+       "to have"
+      ],
+      [
+       "chọrọ",
+       "wollen",
+       "to want"
+      ],
+      [
+       "nwere ike",
+       "können",
+       "can / to be able to"
+      ],
+      [
+       "gaa",
+       "gehen",
+       "to go"
+      ],
+      [
+       "bịa",
+       "kommen",
+       "to come"
+      ],
+      [
+       "kwuo",
+       "sprechen",
+       "to speak"
+      ],
+      [
+       "rie",
+       "essen",
+       "to eat"
+      ],
+      [
+       "ṅụọ",
+       "trinken",
+       "to drink"
+      ],
+      [
+       "mee",
+       "machen / tun",
+       "to do / to make"
+      ],
+      [
+       "bi",
+       "wohnen",
+       "to live (reside)"
+      ],
+      [
+       "nye",
+       "geben",
+       "to give"
+      ]
+     ]
+    },
+    {
+     "id": "v06",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Verben 2",
+      "en": "Key verbs 2"
+     },
+     "words": [
+      [
+       "ghọta",
+       "verstehen",
+       "to understand"
+      ],
+      [
+       "mara",
+       "wissen",
+       "to know"
+      ],
+      [
+       "mkpa",
+       "der Bedarf / nötig",
+       "need / necessary"
+      ],
+      [
+       "kwụọ ụgwọ",
+       "bezahlen",
+       "to pay"
+      ],
+      [
+       "zụta",
+       "kaufen",
+       "to buy"
+      ],
+      [
+       "masịrị",
+       "gefallen",
+       "to please / to be liked"
+      ],
+      [
+       "hụ",
+       "sehen",
+       "to see"
+      ],
+      [
+       "rụọ ọrụ",
+       "arbeiten",
+       "to work"
+      ],
+      [
+       "gụọ",
+       "lesen",
+       "to read"
+      ],
+      [
+       "dee",
+       "schreiben",
+       "to write"
+      ],
+      [
+       "nụ",
+       "hören",
+       "to hear"
+      ],
+      [
+       "hie ụra",
+       "schlafen",
+       "to sleep"
+      ]
+     ]
+    },
+    {
+     "id": "v07",
+     "type": "vocab",
+     "title": {
+      "de": "Zahlen 0–10",
+      "en": "Numbers 0–10"
+     },
+     "notes": [
+      {
+       "de": "Die Punkte unter ị, ọ, ụ machen die Vokale offener. ṅ ist „ng“. Igbo hat Töne, die man im Alltag aber meist nicht schreibt. Beim Tippen darfst du die Punkte weglassen.",
+       "en": "The dots under ị, ọ, ụ make the vowels more open. ṅ is “ng”. Igbo has tones, which are usually not written in everyday text. You may leave the dots out when typing."
+      }
+     ],
+     "words": [
+      [
+       "efu",
+       "null",
+       "zero"
+      ],
+      [
+       "otu",
+       "eins",
+       "one"
+      ],
+      [
+       "abụọ",
+       "zwei",
+       "two"
+      ],
+      [
+       "atọ",
+       "drei",
+       "three"
+      ],
+      [
+       "anọ",
+       "vier",
+       "four"
+      ],
+      [
+       "ise",
+       "fünf",
+       "five"
+      ],
+      [
+       "isii",
+       "sechs",
+       "six"
+      ],
+      [
+       "asaa",
+       "sieben",
+       "seven"
+      ],
+      [
+       "asatọ",
+       "acht",
+       "eight"
+      ],
+      [
+       "itoolu",
+       "neun",
+       "nine"
+      ],
+      [
+       "iri",
+       "zehn",
+       "ten"
+      ],
+      [
+       "nọmba",
+       "die Zahl / die Nummer",
+       "the number"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u2",
+   "title": {
+    "de": "Erste Grammatik",
+    "en": "First grammar"
+   },
+   "lessons": [
+    {
+     "id": "g01",
+     "type": "grammar",
+     "title": {
+      "de": "Ich bin …: bụ",
+      "en": "I am …: bụ"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Vor dem Verb stehen kurze Personenwörter: m (ich), ị (du), ọ (er/sie/es), anyị (wir), unu (ihr), ha (sie). „Sein“ zwischen zwei Nomen ist bụ."
+       },
+       {
+        "ex": [
+         [
+          "Abụ m onye nkuzi.",
+          "Ich bin Lehrer(in)."
+         ],
+         [
+          "Ọ bụ enyi m.",
+          "Er/Sie ist mein Freund / meine Freundin."
+         ],
+         [
+          "Aha m bụ Ada.",
+          "Ich heiße Ada."
+         ]
+        ]
+       },
+       {
+        "tip": "„Mein“ steht nach dem Nomen: aha m (mein Name), enyi m (mein Freund)."
+       }
+      ],
+      "en": [
+       {
+        "p": "Short person words go before the verb: m (I), ị (you), ọ (he/she/it), anyị (we), unu (you all), ha (they). “To be” between two nouns is bụ."
+       },
+       {
+        "ex": [
+         [
+          "Abụ m onye nkuzi.",
+          "I'm a teacher."
+         ],
+         [
+          "Ọ bụ enyi m.",
+          "He/She is my friend."
+         ],
+         [
+          "Aha m bụ Ada.",
+          "My name is Ada."
+         ]
+        ]
+       },
+       {
+        "tip": "“My” comes after the noun: aha m (my name), enyi m (my friend)."
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "Aha m ___ Ada.",
+       "bụ",
+       {
+        "de": "Ich heiße Ada.",
+        "en": "My name is Ada."
+       },
+       [
+        "bụ",
+        "nọ",
+        "dị"
+       ]
+      ],
+      [
+       "Ọ ___ enyi m.",
+       "bụ",
+       {
+        "de": "Er/Sie ist mein Freund.",
+        "en": "He/She is my friend."
+       },
+       [
+        "bụ",
+        "nwere"
+       ]
+      ],
+      [
+       {
+        "de": "mein Name",
+        "en": "my name"
+       },
+       "aha m",
+       "",
+       [
+        "aha m",
+        "m aha"
+       ],
+       {
+        "de": "Wähle die richtige Reihenfolge",
+        "en": "Choose the right word order"
+       }
+      ],
+      [
+       "___ chọrọ mmiri.",
+       "A",
+       {
+        "de": "Ich möchte Wasser. (A … m)",
+        "en": "I'd like water. (A … m)"
+       },
+       [
+        "A",
+        "Ọ",
+        "Ha"
+       ]
+      ],
+      [
+       "Ha ___ ndị enyi.",
+       "bụ",
+       {
+        "de": "Sie sind Freunde.",
+        "en": "They are friends."
+       },
+       [
+        "bụ",
+        "dị"
+       ]
+      ],
+      [
+       "Aha ___ bụ Emeka.",
+       "m",
+       {
+        "de": "Ich heiße Emeka.",
+        "en": "My name is Emeka."
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g02",
+     "type": "grammar",
+     "title": {
+      "de": "Verneinung mit -ghị",
+      "en": "Negation with -ghị"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Verneint bekommt das Verb ein a- davor und -ghị / -ghi dahinter: ghọta (verstehen) → aghọtaghị m (ich verstehe nicht)."
+       },
+       {
+        "ex": [
+         [
+          "Aghọtaghị m.",
+          "Ich verstehe nicht."
+         ],
+         [
+          "Amaghị m.",
+          "Ich weiß nicht."
+         ],
+         [
+          "Enweghị nsogbu.",
+          "Kein Problem."
+         ],
+         [
+          "Anaghị m eri anụ.",
+          "Ich esse kein Fleisch."
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "In the negative the verb takes a- in front and -ghị / -ghi at the end: ghọta (understand) → aghọtaghị m (I don't understand)."
+       },
+       {
+        "ex": [
+         [
+          "Aghọtaghị m.",
+          "I don't understand."
+         ],
+         [
+          "Amaghị m.",
+          "I don't know."
+         ],
+         [
+          "Enweghị nsogbu.",
+          "No problem."
+         ],
+         [
+          "Anaghị m eri anụ.",
+          "I don't eat meat."
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "Aghọta___ m.",
+       "ghị",
+       {
+        "de": "Ich verstehe nicht.",
+        "en": "I don't understand."
+       },
+       [
+        "ghị",
+        "ra",
+        "na"
+       ]
+      ],
+      [
+       "Ama___ m.",
+       "ghị",
+       {
+        "de": "Ich weiß nicht.",
+        "en": "I don't know."
+       },
+       [
+        "ghị",
+        "ra"
+       ]
+      ],
+      [
+       "Enwe___ nsogbu.",
+       "ghị",
+       {
+        "de": "Kein Problem.",
+        "en": "No problem."
+       },
+       [
+        "ghị",
+        "re"
+       ]
+      ],
+      [
+       "___, daalụ.",
+       "Mba",
+       {
+        "de": "Nein, danke.",
+        "en": "No, thank you."
+       },
+       [
+        "Mba",
+        "Ee"
+       ]
+      ],
+      [
+       "Anaghị m eri ___.",
+       "anụ",
+       {
+        "de": "Ich esse kein Fleisch.",
+        "en": "I don't eat meat."
+       },
+       [
+        "anụ",
+        "azụ"
+       ]
+      ],
+      [
+       "___ghọtaghị m.",
+       "A",
+       {
+        "de": "Ich verstehe nicht.",
+        "en": "I don't understand."
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g03",
+     "type": "grammar",
+     "title": {
+      "de": "Fragen",
+      "en": "Questions"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Ja/Nein-Fragen erkennt man an der Stimme. Fragewörter stehen meist vorne, oft mit ka danach."
+       },
+       {
+        "ex": [
+         [
+          "Ebee ka ụlọ mposi dị?",
+          "Wo ist die Toilette?"
+         ],
+         [
+          "Gịnị bụ nke a?",
+          "Was ist das?"
+         ],
+         [
+          "Ị na-asụ Bekee?",
+          "Sprichst du Englisch?"
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "Yes/no questions are marked by intonation. Question words usually come first, often followed by ka."
+       },
+       {
+        "ex": [
+         [
+          "Ebee ka ụlọ mposi dị?",
+          "Where is the toilet?"
+         ],
+         [
+          "Gịnị bụ nke a?",
+          "What is this?"
+         ],
+         [
+          "Ị na-asụ Bekee?",
+          "Do you speak English?"
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "___ ka ụlọ mposi dị?",
+       "Ebee",
+       {
+        "de": "Wo ist die Toilette?",
+        "en": "Where is the toilet?"
+       },
+       [
+        "Ebee",
+        "Gịnị",
+        "Onye"
+       ]
+      ],
+      [
+       "___ bụ nke a?",
+       "Gịnị",
+       {
+        "de": "Was ist das?",
+        "en": "What is this?"
+       },
+       [
+        "Gịnị",
+        "Ebee",
+        "Olee mgbe"
+       ]
+      ],
+      [
+       "___ bụ gị?",
+       "Onye",
+       {
+        "de": "Wer bist du?",
+        "en": "Who are you?"
+       },
+       [
+        "Onye",
+        "Gịnị",
+        "Ebee"
+       ]
+      ],
+      [
+       "Ọ bụ ego ___?",
+       "ole",
+       {
+        "de": "Wie viel kostet es?",
+        "en": "How much is it?"
+       },
+       [
+        "ole",
+        "ebee"
+       ]
+      ],
+      [
+       "___ aha gị?",
+       "Kedu",
+       {
+        "de": "Wie heißt du?",
+        "en": "What's your name?"
+       },
+       [
+        "Kedu",
+        "Onye"
+       ]
+      ],
+      [
+       "Ebee ka i ___?",
+       "si",
+       {
+        "de": "Woher kommst du?",
+        "en": "Where are you from?"
+       },
+       null
+      ]
+     ]
+    }
+   ],
+   "subtitle": {
+    "de": "Personen & bụ (sein), Verneinung, Fragen",
+    "en": "persons & bụ (to be), negation, questions"
+   }
+  },
+  {
+   "id": "u3",
+   "title": {
+    "de": "Einfache Bitten & Fragen",
+    "en": "Simple requests & questions"
+   },
+   "subtitle": {
+    "de": "Wo bin ich? Wo ist …? Können Sie bitte …? Uhrzeit, Datum, bestellen, bezahlen, Fahrkarten",
+    "en": "Where am I? Where is …? Can you please …? Time, date, ordering, paying, tickets"
+   },
+   "lessons": [
+    {
+     "id": "v08",
+     "type": "vocab",
+     "title": {
+      "de": "Wo bin ich? Wo ist …?",
+      "en": "Where am I? Where is …?"
+     },
+     "words": [
+      [
+       "ebee ka m nọ?",
+       "wo bin ich?",
+       "where am I?"
+      ],
+      [
+       "efuola m",
+       "ich habe mich verlaufen",
+       "I'm lost"
+      ],
+      [
+       "ebee ka ụlọ mposi dị?",
+       "wo ist die Toilette?",
+       "where is the toilet?"
+      ],
+      [
+       "ụlọ mposi",
+       "die Toilette",
+       "the toilet"
+      ],
+      [
+       "ebee ka … dị?",
+       "wo ist …?",
+       "where is …?"
+      ],
+      [
+       "ọ dị anya?",
+       "ist es weit?",
+       "is it far?"
+      ],
+      [
+       "aka ekpe",
+       "links",
+       "(on the) left"
+      ],
+      [
+       "aka nri",
+       "rechts",
+       "(on the) right"
+      ],
+      [
+       "gaa n'ihu",
+       "geradeaus",
+       "straight ahead"
+      ],
+      [
+       "nso",
+       "nah / in der Nähe",
+       "near / close by"
+      ],
+      [
+       "anya",
+       "weit weg",
+       "far away"
+      ],
+      [
+       "maapụ",
+       "die Landkarte / der Stadtplan",
+       "the map"
+      ]
+     ]
+    },
+    {
+     "id": "v09",
+     "type": "vocab",
+     "title": {
+      "de": "Können Sie bitte …? Einfache Bitten",
+      "en": "Can you please …? Simple requests"
+     },
+     "words": [
+      [
+       "biko nyere m aka",
+       "können Sie mir helfen?",
+       "can you help me?"
+      ],
+      [
+       "nyere m aka!",
+       "Hilfe!",
+       "help!"
+      ],
+      [
+       "gwa m …",
+       "sag mir …",
+       "tell me …"
+      ],
+      [
+       "gosi m",
+       "zeig es mir",
+       "show me"
+      ],
+      [
+       "dee ya",
+       "schreib es auf",
+       "write it down"
+      ],
+      [
+       "enwere m ike …?",
+       "darf ich …?",
+       "may I …?"
+      ],
+      [
+       "ị nwere …?",
+       "haben Sie …?",
+       "do you have …?"
+      ],
+      [
+       "achọrọ m …",
+       "ich hätte gern …",
+       "I'd like …"
+      ],
+      [
+       "ọ dị m mkpa …",
+       "ich brauche …",
+       "I need …"
+      ],
+      [
+       "chere ntakịrị",
+       "einen Moment, bitte",
+       "one moment, please"
+      ],
+      [
+       "biko, kwe ka m gafee",
+       "Entschuldigung, darf ich mal?",
+       "excuse me (may I get past?)"
+      ]
+     ]
+    },
+    {
+     "id": "v10",
+     "type": "vocab",
+     "title": {
+      "de": "Wenn du nicht verstehst",
+      "en": "When you don't understand"
+     },
+     "words": [
+      [
+       "aghọtaghị m",
+       "ich verstehe nicht",
+       "I don't understand"
+      ],
+      [
+       "kwughachi ya",
+       "sag es noch einmal",
+       "say it again"
+      ],
+      [
+       "jiri nwayọọ kwuo",
+       "sprich langsam",
+       "speak slowly"
+      ],
+      [
+       "ị na-asụ Bekee?",
+       "sprechen Sie Englisch?",
+       "do you speak English?"
+      ],
+      [
+       "amaghị m",
+       "ich weiß nicht",
+       "I don't know"
+      ],
+      [
+       "kedu ka e si ekwu … n'Igbo?",
+       "wie sagt man … auf Igbo?",
+       "how do you say … in Igbo?"
+      ],
+      [
+       "gịnị bụ … pụtara?",
+       "was bedeutet …?",
+       "what does … mean?"
+      ],
+      [
+       "okwu",
+       "das Wort",
+       "the word"
+      ],
+      [
+       "ọ dị mma",
+       "in Ordnung / okay",
+       "OK / all right"
+      ],
+      [
+       "n'ezie",
+       "klar / natürlich",
+       "sure / of course"
+      ],
+      [
+       "enweghị nsogbu",
+       "kein Problem",
+       "no problem"
+      ]
+     ]
+    },
+    {
+     "id": "v11",
+     "type": "vocab",
+     "title": {
+      "de": "Zahlen 11–30",
+      "en": "Numbers 11–30"
+     },
+     "words": [
+      [
+       "iri na otu",
+       "elf",
+       "eleven"
+      ],
+      [
+       "iri na abụọ",
+       "zwölf",
+       "twelve"
+      ],
+      [
+       "iri na atọ",
+       "dreizehn",
+       "thirteen"
+      ],
+      [
+       "iri na anọ",
+       "vierzehn",
+       "fourteen"
+      ],
+      [
+       "iri na ise",
+       "fünfzehn",
+       "fifteen"
+      ],
+      [
+       "iri na isii",
+       "sechzehn",
+       "sixteen"
+      ],
+      [
+       "iri na asaa",
+       "siebzehn",
+       "seventeen"
+      ],
+      [
+       "iri na asatọ",
+       "achtzehn",
+       "eighteen"
+      ],
+      [
+       "iri na itoolu",
+       "neunzehn",
+       "nineteen"
+      ],
+      [
+       "iri abụọ",
+       "zwanzig",
+       "twenty"
+      ],
+      [
+       "iri abụọ na otu",
+       "einundzwanzig",
+       "twenty-one"
+      ],
+      [
+       "iri atọ",
+       "dreißig",
+       "thirty"
+      ]
+     ]
+    },
+    {
+     "id": "v12",
+     "type": "vocab",
+     "title": {
+      "de": "Wie spät ist es?",
+      "en": "What time is it?"
+     },
+     "words": [
+      [
+       "elekere ole ka ọ bụ?",
+       "wie spät ist es?",
+       "what time is it?"
+      ],
+      [
+       "elekere",
+       "die Stunde / die Uhr",
+       "the hour / the clock"
+      ],
+      [
+       "nkeji",
+       "die Minute",
+       "the minute"
+      ],
+      [
+       "ọkara",
+       "halb",
+       "half"
+      ],
+      [
+       "ugbu a",
+       "jetzt",
+       "now"
+      ],
+      [
+       "emesịa",
+       "später",
+       "later"
+      ],
+      [
+       "tupu",
+       "vorher",
+       "before"
+      ],
+      [
+       "n'oge",
+       "rechtzeitig / früh",
+       "on time / early"
+      ],
+      [
+       "ụtụtụ",
+       "der Morgen",
+       "the morning"
+      ],
+      [
+       "ehihie",
+       "der Nachmittag",
+       "the afternoon"
+      ],
+      [
+       "mgbede",
+       "der Abend",
+       "the evening"
+      ],
+      [
+       "abalị",
+       "die Nacht",
+       "the night"
+      ]
+     ]
+    },
+    {
+     "id": "v13",
+     "type": "vocab",
+     "title": {
+      "de": "Welcher Tag ist heute?",
+      "en": "What day is it today?"
+     },
+     "words": [
+      [
+       "kedu ụbọchị taa?",
+       "welcher Tag ist heute?",
+       "what day is it today?"
+      ],
+      [
+       "taa",
+       "heute",
+       "today"
+      ],
+      [
+       "echi",
+       "morgen",
+       "tomorrow"
+      ],
+      [
+       "ụnyaahụ",
+       "gestern",
+       "yesterday"
+      ],
+      [
+       "Mọnde",
+       "Montag",
+       "Monday"
+      ],
+      [
+       "Tuzde",
+       "Dienstag",
+       "Tuesday"
+      ],
+      [
+       "Wenezde",
+       "Mittwoch",
+       "Wednesday"
+      ],
+      [
+       "Tọọzdee",
+       "Donnerstag",
+       "Thursday"
+      ],
+      [
+       "Fraịdee",
+       "Freitag",
+       "Friday"
+      ],
+      [
+       "Satọdee",
+       "Samstag",
+       "Saturday"
+      ],
+      [
+       "Sọndee",
+       "Sonntag",
+       "Sunday"
+      ],
+      [
+       "ụbọchị",
+       "der Tag",
+       "the day"
+      ],
+      [
+       "izu",
+       "die Woche",
+       "the week"
+      ]
+     ]
+    },
+    {
+     "id": "v14",
+     "type": "vocab",
+     "title": {
+      "de": "Sich vorstellen",
+      "en": "Introducing yourself"
+     },
+     "words": [
+      [
+       "aha m bụ …",
+       "ich heiße …",
+       "my name is …"
+      ],
+      [
+       "kedu aha gị?",
+       "wie heißen Sie?",
+       "what's your name?"
+      ],
+      [
+       "obi dị m ụtọ ịhụ gị",
+       "freut mich",
+       "nice to meet you"
+      ],
+      [
+       "aha",
+       "der Name",
+       "the name"
+      ],
+      [
+       "esi m …",
+       "ich komme aus …",
+       "I'm from …"
+      ],
+      [
+       "ebee ka i si?",
+       "woher kommen Sie?",
+       "where are you from?"
+      ],
+      [
+       "m bi na …",
+       "ich wohne in …",
+       "I live in …"
+      ],
+      [
+       "m na-asụ ntakịrị Igbo",
+       "ich spreche ein bisschen Igbo",
+       "I speak a little Igbo"
+      ],
+      [
+       "Jamanị",
+       "Deutschland",
+       "Germany"
+      ],
+      [
+       "asụsụ Jamanị",
+       "Deutsch (die Sprache)",
+       "German (the language)"
+      ],
+      [
+       "Bekee",
+       "Englisch (die Sprache)",
+       "English (the language)"
+      ],
+      [
+       "asụsụ Igbo",
+       "Igbo (die Sprache)",
+       "Igbo (the language)"
+      ]
+     ]
+    },
+    {
+     "id": "v15",
+     "type": "vocab",
+     "title": {
+      "de": "Im Café: bestellen",
+      "en": "At the café: ordering"
+     },
+     "words": [
+      [
+       "kọfị",
+       "der Kaffee",
+       "the coffee"
+      ],
+      [
+       "tii",
+       "der Tee",
+       "the tea"
+      ],
+      [
+       "mmiri",
+       "das Wasser",
+       "the water"
+      ],
+      [
+       "biya",
+       "das Bier",
+       "the beer"
+      ],
+      [
+       "mmanya",
+       "der Wein / Palmwein / Alkohol",
+       "wine / palm wine / alcohol"
+      ],
+      [
+       "mmiri mkpụrụ osisi",
+       "der Saft",
+       "the juice"
+      ],
+      [
+       "mmiri ara ehi",
+       "die Milch",
+       "the milk"
+      ],
+      [
+       "shuga",
+       "der Zucker",
+       "the sugar"
+      ],
+      [
+       "achịcha",
+       "das Brot",
+       "the bread"
+      ],
+      [
+       "otu ọzọ",
+       "noch eins, bitte",
+       "one more, please"
+      ],
+      [
+       "biko, weta ụgwọ",
+       "die Rechnung, bitte",
+       "the bill, please"
+      ]
+     ]
+    },
+    {
+     "id": "v16",
+     "type": "vocab",
+     "title": {
+      "de": "Bezahlen: Was kostet das?",
+      "en": "Paying: how much is it?"
+     },
+     "words": [
+      [
+       "ọ bụ ego ole?",
+       "wie viel kostet das?",
+       "how much is it?"
+      ],
+      [
+       "ego",
+       "das Geld",
+       "the money"
+      ],
+      [
+       "naịra",
+       "die Naira",
+       "the naira"
+      ],
+      [
+       "kaadị",
+       "die Karte (Bankkarte)",
+       "the (bank) card"
+      ],
+      [
+       "enwere m ike iji kaadị kwụọ?",
+       "kann ich mit Karte zahlen?",
+       "can I pay by card?"
+      ],
+      [
+       "ego aka",
+       "bar / das Bargeld",
+       "cash"
+      ],
+      [
+       "ọnụahịa",
+       "der Preis",
+       "the price"
+      ],
+      [
+       "dị oke ọnụ",
+       "teuer",
+       "expensive"
+      ],
+      [
+       "dị ọnụ ala",
+       "billig",
+       "cheap"
+      ],
+      [
+       "ọ dị oke ọnụ nke ukwuu",
+       "das ist zu teuer",
+       "that's too expensive"
+      ],
+      [
+       "akpa",
+       "die Tüte",
+       "the bag"
+      ],
+      [
+       "akwụkwọ nnata ego",
+       "die Quittung",
+       "the receipt"
+      ]
+     ]
+    },
+    {
+     "id": "v17",
+     "type": "vocab",
+     "title": {
+      "de": "Unterwegs: Fahrkarten & Verkehrsmittel",
+      "en": "Getting around: tickets & transport"
+     },
+     "words": [
+      [
+       "tiketi",
+       "die Fahrkarte / das Ticket",
+       "the ticket"
+      ],
+      [
+       "tiketi gaa …",
+       "eine Fahrkarte nach …",
+       "a ticket to …"
+      ],
+      [
+       "olee mgbe … ga-apụ?",
+       "wann fährt … ab?",
+       "what time does … leave?"
+      ],
+      [
+       "bọs",
+       "der Bus",
+       "the bus"
+      ],
+      [
+       "ụgbọ okporo ígwè",
+       "der Zug",
+       "the train"
+      ],
+      [
+       "ebe ụgbọ na-akwụsị",
+       "die Haltestelle",
+       "the stop"
+      ],
+      [
+       "ọdụ ụgbọ okporo ígwè",
+       "der Bahnhof",
+       "the station"
+      ],
+      [
+       "tagzi",
+       "das Taxi",
+       "the taxi"
+      ],
+      [
+       "ọdụ ụgbọ elu",
+       "der Flughafen",
+       "the airport"
+      ],
+      [
+       "ụgbọ ala",
+       "das Auto",
+       "the car"
+      ],
+      [
+       "ụgbọ elu",
+       "das Flugzeug",
+       "the plane"
+      ]
+     ]
+    },
+    {
+     "id": "v18",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Orte in der Stadt",
+      "en": "Important places in town"
+     },
+     "words": [
+      [
+       "ụlọ ahịa ọgwụ",
+       "die Apotheke",
+       "the pharmacy"
+      ],
+      [
+       "nnukwu ụlọ ahịa",
+       "der Supermarkt",
+       "the supermarket"
+      ],
+      [
+       "ATM",
+       "der Geldautomat",
+       "the cash machine / ATM"
+      ],
+      [
+       "ụlọ oriri",
+       "das Restaurant",
+       "the restaurant"
+      ],
+      [
+       "ụlọ akụ",
+       "die Bank",
+       "the bank"
+      ],
+      [
+       "ụlọ ahịa",
+       "der Laden",
+       "the shop"
+      ],
+      [
+       "ahịa",
+       "der Markt",
+       "the market"
+      ],
+      [
+       "ụlọ ọgwụ",
+       "das Krankenhaus",
+       "the hospital"
+      ],
+      [
+       "họtel",
+       "das Hotel",
+       "the hotel"
+      ],
+      [
+       "ọ meghere",
+       "geöffnet / offen",
+       "open"
+      ],
+      [
+       "ọ mechiri",
+       "geschlossen",
+       "closed"
+      ],
+      [
+       "okporo ụzọ",
+       "die Straße",
+       "the street"
+      ],
+      [
+       "obodo",
+       "die Stadt",
+       "the city / town"
+      ]
+     ]
+    },
+    {
+     "id": "v19",
+     "type": "vocab",
+     "title": {
+      "de": "Im Restaurant",
+      "en": "At the restaurant"
+     },
+     "words": [
+      [
+       "tebụl maka mmadụ abụọ",
+       "einen Tisch für zwei, bitte",
+       "a table for two, please"
+      ],
+      [
+       "ndepụta nri",
+       "die Speisekarte",
+       "the menu"
+      ],
+      [
+       "onye na-ebu nri",
+       "der Kellner",
+       "the waiter"
+      ],
+      [
+       "nri",
+       "das Essen",
+       "the food"
+      ],
+      [
+       "anụ",
+       "das Fleisch",
+       "the meat"
+      ],
+      [
+       "azụ",
+       "der Fisch",
+       "the fish"
+      ],
+      [
+       "anaghị m eri anụ",
+       "ich esse kein Fleisch",
+       "I don't eat meat"
+      ],
+      [
+       "ọ tọrọ ụtọ",
+       "lecker",
+       "delicious"
+      ],
+      [
+       "ụgwọ",
+       "die Rechnung",
+       "the bill"
+      ],
+      [
+       "rie nke ọma",
+       "guten Appetit",
+       "enjoy your meal"
+      ],
+      [
+       "nri abalị",
+       "das Abendessen",
+       "the dinner"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u4",
+   "title": {
+    "de": "Einfache Grammatik",
+    "en": "Simple grammar"
+   },
+   "lessons": [
+    {
+     "id": "g04",
+     "type": "grammar",
+     "title": {
+      "de": "Gegenwart: na-",
+      "en": "Present: na-"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Für „gerade / gewöhnlich“ steht na- vor dem Verb: M na-asụ Igbo (ich spreche Igbo)."
+       },
+       {
+        "ex": [
+         [
+          "M na-asụ ntakịrị Igbo.",
+          "Ich spreche ein bisschen Igbo."
+         ],
+         [
+          "Ọ na-arụ ọrụ.",
+          "Er/Sie arbeitet."
+         ],
+         [
+          "Anyị na-eri nri.",
+          "Wir essen."
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "For “now / usually”, na- goes before the verb: M na-asụ Igbo (I speak Igbo)."
+       },
+       {
+        "ex": [
+         [
+          "M na-asụ ntakịrị Igbo.",
+          "I speak a little Igbo."
+         ],
+         [
+          "Ọ na-arụ ọrụ.",
+          "He/She is working."
+         ],
+         [
+          "Anyị na-eri nri.",
+          "We're eating."
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "M ___-asụ Igbo.",
+       "na",
+       {
+        "de": "Ich spreche Igbo.",
+        "en": "I speak Igbo."
+       },
+       [
+        "na",
+        "ga",
+        "a"
+       ]
+      ],
+      [
+       "Ọ na-___ ọrụ.",
+       "arụ",
+       {
+        "de": "Er/Sie arbeitet.",
+        "en": "He/She is working."
+       },
+       [
+        "arụ",
+        "rụọ"
+       ]
+      ],
+      [
+       "Anyị na-___ nri.",
+       "eri",
+       {
+        "de": "Wir essen.",
+        "en": "We're eating."
+       },
+       [
+        "eri",
+        "rie"
+       ]
+      ],
+      [
+       "Ị na-asụ ___?",
+       "Bekee",
+       {
+        "de": "Sprichst du Englisch?",
+        "en": "Do you speak English?"
+       },
+       [
+        "Bekee",
+        "nri"
+       ]
+      ],
+      [
+       "Ha na-___ Lagos.",
+       "bi",
+       {
+        "de": "Sie wohnen in Lagos.",
+        "en": "They live in Lagos."
+       },
+       [
+        "bi",
+        "rie"
+       ]
+      ],
+      [
+       "M ___-abịa.",
+       "na",
+       {
+        "de": "Ich komme.",
+        "en": "I'm coming."
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g05",
+     "type": "grammar",
+     "title": {
+      "de": "Vergangenheit: -ra / -re …",
+      "en": "Past: -ra / -re …"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Für Vergangenes bekommt das Verb ein -r + Vokal, der den Vokal des Verbs wiederholt: ri → riri (aß), bịa → bịara (kam)."
+       },
+       {
+        "ex": [
+         [
+          "M riri nri.",
+          "Ich habe gegessen."
+         ],
+         [
+          "Ọ bịara ụnyaahụ.",
+          "Er/Sie kam gestern."
+         ],
+         [
+          "Efuola m.",
+          "Ich habe mich verlaufen. (-la = schon)"
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "For the past, the verb takes -r + a vowel that echoes the verb's vowel: ri → riri (ate), bịa → bịara (came)."
+       },
+       {
+        "ex": [
+         [
+          "M riri nri.",
+          "I ate."
+         ],
+         [
+          "Ọ bịara ụnyaahụ.",
+          "He/She came yesterday."
+         ],
+         [
+          "Efuola m.",
+          "I'm lost. (-la = already)"
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "M ri___ nri.",
+       "ri",
+       {
+        "de": "Ich habe gegessen.",
+        "en": "I ate."
+       },
+       [
+        "ri",
+        "ra",
+        "na"
+       ]
+      ],
+      [
+       "Ọ bịa___ ụnyaahụ.",
+       "ra",
+       {
+        "de": "Er/Sie kam gestern.",
+        "en": "He/She came yesterday."
+       },
+       [
+        "ra",
+        "ri",
+        "na"
+       ]
+      ],
+      [
+       "Efu___ m.",
+       "ola",
+       {
+        "de": "Ich habe mich verlaufen.",
+        "en": "I'm lost."
+       },
+       [
+        "ola",
+        "ghị"
+       ]
+      ],
+      [
+       "Ha ga___ ahịa.",
+       "ra",
+       {
+        "de": "Sie gingen zum Markt.",
+        "en": "They went to the market."
+       },
+       [
+        "ra",
+        "ri"
+       ]
+      ],
+      [
+       "Anyị bịa___.",
+       "ra",
+       {
+        "de": "Wir sind gekommen.",
+        "en": "We came."
+       },
+       null
+      ]
+     ]
+    }
+   ],
+   "subtitle": {
+    "de": "Gegenwart mit na-, Vergangenheit mit -rV",
+    "en": "present with na-, past with -rV"
+   }
+  }
+ ]
+}

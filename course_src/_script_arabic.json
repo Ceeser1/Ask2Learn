@@ -1,0 +1,450 @@
+{
+ "title": {
+  "de": "Die Schrift: das arabische Alphabet",
+  "en": "The script: the Arabic alphabet"
+ },
+ "subtitle": {
+  "de": "Von rechts nach links, verbundene Buchstaben, kurze Vokale",
+  "en": "Right to left, joined letters, short vowels"
+ },
+ "lessons": [
+  {
+   "title": {
+    "de": "So funktioniert die arabische Schrift",
+    "en": "How Arabic script works"
+   },
+   "blocks": [
+    {
+     "p": {
+      "de": "{lang_de} schreibt man mit arabischen Buchstaben, von rechts nach links. Das Alphabet hat 28 Buchstaben, alles Konsonanten oder lange Vokale. Großbuchstaben gibt es nicht.",
+      "en": "{lang_en} is written in Arabic letters, from right to left. The alphabet has 28 letters, all consonants or long vowels. There are no capital letters."
+     }
+    },
+    {
+     "p": {
+      "de": "Die Buchstaben eines Wortes werden verbunden und ändern dabei ihre Form – je nachdem, ob sie allein, am Anfang, in der Mitte oder am Ende stehen. Sechs Buchstaben (ا د ذ ر ز و) verbinden sich nie mit dem nächsten.",
+      "en": "The letters of a word are joined and change shape doing so – depending on whether they stand alone, at the start, in the middle or at the end. Six letters (ا د ذ ر ز و) never join to the next one."
+     }
+    },
+    {
+     "table": [
+      [
+       {
+        "de": "allein",
+        "en": "alone"
+       },
+       {
+        "de": "Anfang",
+        "en": "start"
+       },
+       {
+        "de": "Mitte",
+        "en": "middle"
+       },
+       {
+        "de": "Ende",
+        "en": "end"
+       }
+      ],
+      [
+       "ب",
+       "بـ",
+       "ـبـ",
+       "ـب"
+      ],
+      [
+       "ع",
+       "عـ",
+       "ـعـ",
+       "ـع"
+      ],
+      [
+       "ه",
+       "هـ",
+       "ـهـ",
+       "ـه"
+      ]
+     ]
+    },
+    {
+     "h": {
+      "de": "Kurze Vokale schreibt man meist nicht",
+      "en": "Short vowels are usually not written"
+     }
+    },
+    {
+     "p": {
+      "de": "Lange Vokale sind Buchstaben: ا (ā), و (ū), ي (ī). Kurze Vokale (a, i, u) sind nur kleine Striche über oder unter dem Buchstaben – und die lässt man im Alltag fast immer weg. كتب kann also kataba (er schrieb) oder kutub (Bücher) sein.",
+      "en": "Long vowels are letters: ا (ā), و (ū), ي (ī). Short vowels (a, i, u) are only small marks above or below the letter – and in everyday writing they're almost always left out. So كتب can be kataba (he wrote) or kutub (books)."
+     }
+    },
+    {
+     "tip": {
+      "de": "In der Umschrift: ʿ ist ein Kehllaut (ʿayn), ʾ ein kurzer Stopp wie in „be-achten“, Buchstaben mit Punkt darunter (ḥ, ṣ, ḍ, ṭ, ẓ) werden tief im Hals bzw. „dunkel“ gesprochen. Beim Tippen darfst du diese Zeichen weglassen.",
+      "en": "In the transliteration: ʿ is a throat sound (ʿayn), ʾ a short stop like in “uh-oh”, letters with a dot below (ḥ, ṣ, ḍ, ṭ, ẓ) are said deep in the throat or “dark”. You may leave these marks out when typing."
+     }
+    }
+   ],
+   "ex": [
+    [
+     {
+      "de": "In welche Richtung schreibt man {lang_de}?",
+      "en": "Which way is {lang_en} written?"
+     },
+     {
+      "de": "von rechts nach links",
+      "en": "right to left"
+     },
+     "",
+     [
+      {
+       "de": "von links nach rechts",
+       "en": "left to right"
+      },
+      {
+       "de": "von rechts nach links",
+       "en": "right to left"
+      },
+      {
+       "de": "von oben nach unten",
+       "en": "top to bottom"
+      }
+     ]
+    ],
+    [
+     {
+      "de": "Welche Vokale schreibt man im Alltag meist nicht?",
+      "en": "Which vowels are usually not written?"
+     },
+     {
+      "de": "die kurzen (a, i, u)",
+      "en": "the short ones (a, i, u)"
+     },
+     "",
+     [
+      {
+       "de": "die kurzen (a, i, u)",
+       "en": "the short ones (a, i, u)"
+      },
+      {
+       "de": "die langen (ā, ī, ū)",
+       "en": "the long ones (ā, ī, ū)"
+      },
+      {
+       "de": "gar keine",
+       "en": "none at all"
+      }
+     ]
+    ],
+    [
+     {
+      "de": "Welcher Buchstabe steht für langes ā?",
+      "en": "Which letter stands for long ā?"
+     },
+     "ا",
+     "",
+     [
+      "ا",
+      "و",
+      "ي"
+     ]
+    ],
+    [
+     {
+      "de": "Welcher Buchstabe steht für langes ū?",
+      "en": "Which letter stands for long ū?"
+     },
+     "و",
+     "",
+     [
+      "ا",
+      "و",
+      "ي"
+     ]
+    ],
+    [
+     {
+      "de": "Welcher Buchstabe steht für langes ī?",
+      "en": "Which letter stands for long ī?"
+     },
+     "ي",
+     "",
+     [
+      "ا",
+      "و",
+      "ي"
+     ]
+    ],
+    [
+     {
+      "de": "Gibt es in der arabischen Schrift Großbuchstaben?",
+      "en": "Does Arabic script have capital letters?"
+     },
+     {
+      "de": "nein",
+      "en": "no"
+     },
+     "",
+     [
+      {
+       "de": "ja",
+       "en": "yes"
+      },
+      {
+       "de": "nein",
+       "en": "no"
+      }
+     ]
+    ]
+   ]
+  },
+  {
+   "type": "vocab",
+   "title": {
+    "de": "Buchstaben 1: ا bis ص",
+    "en": "Letters 1: ا to ص"
+   },
+   "notes": [
+    {
+     "de": "Die Buchstaben stehen hier in ihrer Einzelform. Gleiche Grundform, andere Punkte = anderer Buchstabe: ب ت ث.",
+     "en": "The letters are shown in their standalone form. Same basic shape, different dots = different letter: ب ت ث."
+    }
+   ],
+   "words": [
+    [
+     [
+      "ا",
+      "alif"
+     ],
+     "ā (langes a) oder Träger für andere Vokale",
+     "ā (long a) or a seat for other vowels"
+    ],
+    [
+     [
+      "ب",
+      "bāʾ"
+     ],
+     "b",
+     "b"
+    ],
+    [
+     [
+      "ت",
+      "tāʾ"
+     ],
+     "t",
+     "t"
+    ],
+    [
+     [
+      "ث",
+      "thāʾ"
+     ],
+     "th wie im englischen „think“",
+     "th as in “think”"
+    ],
+    [
+     [
+      "ج",
+      "jīm"
+     ],
+     "dsch wie in „Dschungel“",
+     "j as in “jam”"
+    ],
+    [
+     [
+      "ح",
+      "ḥāʾ"
+     ],
+     "kräftig gehauchtes h aus dem Hals",
+     "strong breathy h from the throat"
+    ],
+    [
+     [
+      "خ",
+      "khāʾ"
+     ],
+     "ch wie in „Bach“",
+     "ch as in Scottish “loch”"
+    ],
+    [
+     [
+      "د",
+      "dāl"
+     ],
+     "d",
+     "d"
+    ],
+    [
+     [
+      "ذ",
+      "dhāl"
+     ],
+     "th wie im englischen „this“",
+     "th as in “this”"
+    ],
+    [
+     [
+      "ر",
+      "rāʾ"
+     ],
+     "gerolltes r",
+     "rolled r"
+    ],
+    [
+     [
+      "ز",
+      "zāy"
+     ],
+     "stimmhaftes s wie in „Rose“",
+     "z"
+    ],
+    [
+     [
+      "س",
+      "sīn"
+     ],
+     "scharfes s",
+     "s"
+    ],
+    [
+     [
+      "ش",
+      "shīn"
+     ],
+     "sch",
+     "sh"
+    ],
+    [
+     [
+      "ص",
+      "ṣād"
+     ],
+     "dunkles, schweres s",
+     "heavy, dark s"
+    ]
+   ]
+  },
+  {
+   "type": "vocab",
+   "title": {
+    "de": "Buchstaben 2: ض bis ي",
+    "en": "Letters 2: ض to ي"
+   },
+   "words": [
+    [
+     [
+      "ض",
+      "ḍād"
+     ],
+     "dunkles, schweres d",
+     "heavy, dark d"
+    ],
+    [
+     [
+      "ط",
+      "ṭāʾ"
+     ],
+     "dunkles, schweres t",
+     "heavy, dark t"
+    ],
+    [
+     [
+      "ظ",
+      "ẓāʾ"
+     ],
+     "dunkles th wie in „this“",
+     "heavy, dark th as in “this”"
+    ],
+    [
+     [
+      "ع",
+      "ʿayn"
+     ],
+     "gepresster Laut tief aus der Kehle",
+     "squeezed sound deep in the throat"
+    ],
+    [
+     [
+      "غ",
+      "ghayn"
+     ],
+     "Zäpfchen-r wie im deutschen „Rad“",
+     "gargled r, like French r"
+    ],
+    [
+     [
+      "ف",
+      "fāʾ"
+     ],
+     "f",
+     "f"
+    ],
+    [
+     [
+      "ق",
+      "qāf"
+     ],
+     "k ganz hinten im Rachen",
+     "k far back in the throat"
+    ],
+    [
+     [
+      "ك",
+      "kāf"
+     ],
+     "k",
+     "k"
+    ],
+    [
+     [
+      "ل",
+      "lām"
+     ],
+     "l",
+     "l"
+    ],
+    [
+     [
+      "م",
+      "mīm"
+     ],
+     "m",
+     "m"
+    ],
+    [
+     [
+      "ن",
+      "nūn"
+     ],
+     "n",
+     "n"
+    ],
+    [
+     [
+      "ه",
+      "hāʾ"
+     ],
+     "h wie in „Haus“",
+     "h as in “house”"
+    ],
+    [
+     [
+      "و",
+      "wāw"
+     ],
+     "w (wie englisches w) oder langes ū",
+     "w or long ū"
+    ],
+    [
+     [
+      "ي",
+      "yāʾ"
+     ],
+     "j wie in „ja“ oder langes ī",
+     "y or long ī"
+    ]
+   ]
+  }
+ ]
+}

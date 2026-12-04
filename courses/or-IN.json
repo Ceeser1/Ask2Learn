@@ -1,0 +1,3579 @@
+{
+ "id": "or-IN",
+ "language": "or",
+ "tag": "OR",
+ "name": {
+  "de": "Odia (Oriya)",
+  "en": "Odia (Oriya)"
+ },
+ "short": {
+  "de": "Odia",
+  "en": "Odia"
+ },
+ "variant": {
+  "de": "Odia (Odisha) in Odia-Schrift, mit Umschrift",
+  "en": "Odia (Odisha) in Odia script, with transliteration"
+ },
+ "level": "A1",
+ "coverage": {
+  "de": "A1 Teile 1–4 – wird erweitert",
+  "en": "A1 parts 1–4 – more coming"
+ },
+ "natives": [
+  "de",
+  "en"
+ ],
+ "romanization": {
+  "de": "Umschrift",
+  "en": "transliteration"
+ },
+ "accents": "āīūṭḍṇḷśṣṅñṁṛ",
+ "articles": [],
+ "equivalents": {},
+ "units": [
+  {
+   "id": "u0",
+   "title": {
+    "de": "Die Schrift: Odia",
+    "en": "The script: Odia"
+   },
+   "subtitle": {
+    "de": "Runde Buchstaben mit einem „Schirm“ obendrauf",
+    "en": "Round letters with an “umbrella” on top"
+   },
+   "lessons": [
+    {
+     "id": "s01",
+     "type": "grammar",
+     "title": {
+      "de": "So funktioniert die Odia-Schrift",
+      "en": "How Odia script works"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Odia schreibt man von links nach rechts. Typisch ist der runde Bogen über vielen Buchstaben – er stammt aus der Zeit, als man auf Palmblätter schrieb, die gerade Linien zerrissen hätten."
+       },
+       {
+        "p": "Jeder Konsonant enthält ein kurzes „a“ (oft wie „o“ gesprochen): କ = ka. Andere Vokale hängt man als Zeichen an: କା (kā), କି (ki), କୁ (ku), କେ (ke), କୋ (ko)."
+       },
+       {
+        "ex": [
+         [
+          [
+           "ଓଡ଼ିଆ",
+           "oṛiā"
+          ],
+          "Odia"
+         ],
+         [
+          [
+           "ଚା",
+           "cā"
+          ],
+          "Tee"
+         ],
+         [
+          [
+           "ନମସ୍କାର",
+           "namaskāra"
+          ],
+          "hallo"
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "Odia is written from left to right. Typical is the round arch over many letters – it dates from writing on palm leaves, which straight lines would have torn."
+       },
+       {
+        "p": "Every consonant contains a short “a” (often sounding like “o”): କ = ka. Other vowels are attached as signs: କା (kā), କି (ki), କୁ (ku), କେ (ke), କୋ (ko)."
+       },
+       {
+        "ex": [
+         [
+          [
+           "ଓଡ଼ିଆ",
+           "oṛiā"
+          ],
+          "Odia"
+         ],
+         [
+          [
+           "ଚା",
+           "cā"
+          ],
+          "tea"
+         ],
+         [
+          [
+           "ନମସ୍କାର",
+           "namaskāra"
+          ],
+          "hello"
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       {
+        "de": "Warum sind Odia-Buchstaben so rund?",
+        "en": "Why are Odia letters so round?"
+       },
+       {
+        "de": "Gerade Linien hätten Palmblätter zerrissen",
+        "en": "Straight lines would have torn palm leaves"
+       },
+       "",
+       [
+        {
+         "de": "Gerade Linien hätten Palmblätter zerrissen",
+         "en": "Straight lines would have torn palm leaves"
+        },
+        {
+         "de": "Man schreibt von rechts nach links",
+         "en": "It's written right to left"
+        }
+       ]
+      ],
+      [
+       {
+        "de": "Wie spricht man କ allein?",
+        "en": "How do you say କ on its own?"
+       },
+       "ka",
+       "",
+       [
+        "k",
+        "ka",
+        "kā"
+       ]
+      ],
+      [
+       "କା",
+       "kā",
+       "",
+       [
+        "ka",
+        "kā",
+        "ki"
+       ],
+       {
+        "de": "Wie spricht man das aus?",
+        "en": "How is this pronounced?"
+       }
+      ],
+      [
+       "କି",
+       "ki",
+       "",
+       [
+        "ka",
+        "ki",
+        "ku"
+       ],
+       {
+        "de": "Wie spricht man das aus?",
+        "en": "How is this pronounced?"
+       }
+      ],
+      [
+       "ଚା",
+       [
+        "ଚା",
+        "cā"
+       ],
+       "",
+       null,
+       {
+        "de": "Schreib es in Umschrift (heißt: Tee)",
+        "en": "Write it in transliteration (means: tea)"
+       }
+      ]
+     ]
+    },
+    {
+     "id": "s02",
+     "type": "vocab",
+     "letters": true,
+     "title": {
+      "de": "Vokale",
+      "en": "Vowels"
+     },
+     "words": [
+      [
+       [
+        "ଅ",
+        "a"
+       ],
+       "kurzes a (fast wie o)",
+       "short a (close to o)"
+      ],
+      [
+       [
+        "ଆ",
+        "ā"
+       ],
+       "langes a",
+       "long a"
+      ],
+      [
+       [
+        "ଇ",
+        "i"
+       ],
+       "i",
+       "i"
+      ],
+      [
+       [
+        "ଈ",
+        "ī"
+       ],
+       "i (gleich ausgesprochen)",
+       "i (pronounced the same)"
+      ],
+      [
+       [
+        "ଉ",
+        "u"
+       ],
+       "u",
+       "u"
+      ],
+      [
+       [
+        "ଊ",
+        "ū"
+       ],
+       "u (gleich ausgesprochen)",
+       "u (pronounced the same)"
+      ],
+      [
+       [
+        "ଏ",
+        "e"
+       ],
+       "e",
+       "e"
+      ],
+      [
+       [
+        "ଐ",
+        "ai"
+       ],
+       "ai",
+       "ai"
+      ],
+      [
+       [
+        "ଓ",
+        "o"
+       ],
+       "o",
+       "o"
+      ],
+      [
+       [
+        "ଔ",
+        "au"
+       ],
+       "au",
+       "au"
+      ]
+     ]
+    },
+    {
+     "id": "s03",
+     "type": "vocab",
+     "letters": true,
+     "title": {
+      "de": "Wichtige Konsonanten",
+      "en": "Important consonants"
+     },
+     "words": [
+      [
+       [
+        "କ",
+        "ka"
+       ],
+       "k",
+       "k"
+      ],
+      [
+       [
+        "ଗ",
+        "ga"
+       ],
+       "g",
+       "g"
+      ],
+      [
+       [
+        "ଚ",
+        "ca"
+       ],
+       "tsch",
+       "ch"
+      ],
+      [
+       [
+        "ଜ",
+        "ja"
+       ],
+       "dsch",
+       "j"
+      ],
+      [
+       [
+        "ଟ",
+        "ṭa"
+       ],
+       "t (Zunge zurückgebogen)",
+       "t (tongue curled back)"
+      ],
+      [
+       [
+        "ତ",
+        "ta"
+       ],
+       "t (an den Zähnen)",
+       "t (on the teeth)"
+      ],
+      [
+       [
+        "ଦ",
+        "da"
+       ],
+       "d (an den Zähnen)",
+       "d (on the teeth)"
+      ],
+      [
+       [
+        "ନ",
+        "na"
+       ],
+       "n",
+       "n"
+      ],
+      [
+       [
+        "ପ",
+        "pa"
+       ],
+       "p",
+       "p"
+      ],
+      [
+       [
+        "ବ",
+        "ba"
+       ],
+       "b",
+       "b"
+      ],
+      [
+       [
+        "ମ",
+        "ma"
+       ],
+       "m",
+       "m"
+      ],
+      [
+       [
+        "ୟ",
+        "ya"
+       ],
+       "j",
+       "y"
+      ],
+      [
+       [
+        "ର",
+        "ra"
+       ],
+       "r",
+       "r"
+      ],
+      [
+       [
+        "ଲ",
+        "la"
+       ],
+       "l",
+       "l"
+      ],
+      [
+       [
+        "ସ",
+        "sa"
+       ],
+       "s",
+       "s"
+      ],
+      [
+       [
+        "ହ",
+        "ha"
+       ],
+       "h",
+       "h"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u1",
+   "title": {
+    "de": "Grundwortschatz",
+    "en": "Core words"
+   },
+   "subtitle": {
+    "de": "Die Wörter, die du überall brauchst",
+    "en": "The words you need everywhere"
+   },
+   "lessons": [
+    {
+     "id": "v01",
+     "type": "vocab",
+     "title": {
+      "de": "Begrüßen & Höflichkeit",
+      "en": "Greetings & politeness"
+     },
+     "notes": [
+      {
+       "de": "ନମସ୍କାର passt immer, mit zusammengelegten Händen. Odia spricht man vor allem im Bundesstaat Odisha an der Ostküste Indiens.",
+       "en": "ନମସ୍କାର always works, with palms pressed together. Odia is spoken mainly in the state of Odisha on India's east coast."
+      }
+     ],
+     "words": [
+      [
+       [
+        "ନମସ୍କାର",
+        "namaskāra"
+       ],
+       "hallo",
+       "hello"
+      ],
+      [
+       [
+        "ଧନ୍ୟବାଦ",
+        "dhanyabāda"
+       ],
+       "danke",
+       "thank you"
+      ],
+      [
+       [
+        "ଦୟାକରି",
+        "dayākari"
+       ],
+       "bitte",
+       "please"
+      ],
+      [
+       [
+        "କ୍ଷମା କରନ୍ତୁ",
+        "kṣamā karantu"
+       ],
+       "Entschuldigung",
+       "sorry / excuse me"
+      ],
+      [
+       [
+        "କିଛି ନାହିଁ",
+        "kichi nāhiṁ"
+       ],
+       "keine Ursache",
+       "it's nothing"
+      ],
+      [
+       [
+        "ଶୁଭ ସକାଳ",
+        "śubha sakāḷa"
+       ],
+       "guten Morgen",
+       "good morning"
+      ],
+      [
+       [
+        "ଶୁଭ ସନ୍ଧ୍ୟା",
+        "śubha sandhyā"
+       ],
+       "guten Abend",
+       "good evening"
+      ],
+      [
+       [
+        "ଆପଣ କେମିତି ଅଛନ୍ତି?",
+        "āpaṇa kemiti achanti?"
+       ],
+       "wie geht's?",
+       "how are you?"
+      ],
+      [
+       [
+        "ମୁଁ ଭଲ ଅଛି, ଧନ୍ୟବାଦ",
+        "muṁ bhala achi, dhanyabāda"
+       ],
+       "gut, danke",
+       "fine, thanks"
+      ],
+      [
+       [
+        "ଆସୁଛି",
+        "āsuchi"
+       ],
+       "tschüss (wörtlich: ich komme (wieder))",
+       "bye (literally: I'm coming (back))"
+      ],
+      [
+       [
+        "ପରେ ଦେଖା ହେବ",
+        "pare dekhā heba"
+       ],
+       "bis später",
+       "see you later"
+      ]
+     ]
+    },
+    {
+     "id": "v02",
+     "type": "vocab",
+     "title": {
+      "de": "Kleine Wörter",
+      "en": "Small words"
+     },
+     "words": [
+      [
+       [
+        "ହଁ",
+        "haṁ"
+       ],
+       "ja",
+       "yes"
+      ],
+      [
+       [
+        "ନା",
+        "nā"
+       ],
+       "nein",
+       "no"
+      ],
+      [
+       [
+        "ନାହିଁ",
+        "nāhiṁ"
+       ],
+       "nicht / gibt es nicht",
+       "not / there isn't"
+      ],
+      [
+       [
+        "ଏବଂ",
+        "ebaṁ"
+       ],
+       "und",
+       "and"
+      ],
+      [
+       [
+        "କିନ୍ତୁ",
+        "kintu"
+       ],
+       "aber",
+       "but"
+      ],
+      [
+       [
+        "କିମ୍ବା",
+        "kimbā"
+       ],
+       "oder",
+       "or"
+      ],
+      [
+       [
+        "ସହିତ",
+        "sahita"
+       ],
+       "mit",
+       "with"
+      ],
+      [
+       [
+        "ବହୁତ",
+        "bahuta"
+       ],
+       "sehr",
+       "very"
+      ],
+      [
+       [
+        "ଏଠାରେ",
+        "eṭhāre"
+       ],
+       "hier",
+       "here"
+      ],
+      [
+       [
+        "ସେଠାରେ",
+        "seṭhāre"
+       ],
+       "dort",
+       "there"
+      ],
+      [
+       [
+        "ମଧ୍ୟ",
+        "madhya"
+       ],
+       "auch",
+       "also / too"
+      ],
+      [
+       [
+        "ବୋଧହୁଏ",
+        "bodhahue"
+       ],
+       "vielleicht",
+       "maybe"
+      ]
+     ]
+    },
+    {
+     "id": "v03",
+     "type": "vocab",
+     "title": {
+      "de": "Personen",
+      "en": "People"
+     },
+     "notes": [
+      {
+       "de": "ଆପଣ ist die höfliche Form (Sie), ତୁମେ die vertraute. ସେ heißt „er“ und „sie“.",
+       "en": "ଆପଣ is the polite “you”, ତୁମେ the familiar one. ସେ means “he” and “she”."
+      }
+     ],
+     "words": [
+      [
+       [
+        "ମୁଁ",
+        "muṁ"
+       ],
+       "ich",
+       "I"
+      ],
+      [
+       [
+        "ତୁମେ",
+        "tume"
+       ],
+       "du",
+       "you (informal)"
+      ],
+      [
+       [
+        "ଆପଣ",
+        "āpaṇa"
+       ],
+       "Sie (höflich)",
+       "you (polite)"
+      ],
+      [
+       [
+        "ସେ",
+        "se"
+       ],
+       "er / sie",
+       "he / she"
+      ],
+      [
+       [
+        "ଆମେ",
+        "āme"
+       ],
+       "wir",
+       "we"
+      ],
+      [
+       [
+        "ସେମାନେ",
+        "semāne"
+       ],
+       "sie (mehrere)",
+       "they"
+      ],
+      [
+       [
+        "ଲୋକ",
+        "loka"
+       ],
+       "die Person",
+       "the person"
+      ],
+      [
+       [
+        "ପୁରୁଷ",
+        "puruṣa"
+       ],
+       "der Mann",
+       "the man"
+      ],
+      [
+       [
+        "ମହିଳା",
+        "mahiḷā"
+       ],
+       "die Frau",
+       "the woman"
+      ],
+      [
+       [
+        "ସାଙ୍ଗ",
+        "sāṅga"
+       ],
+       "der Freund / die Freundin",
+       "the friend"
+      ]
+     ]
+    },
+    {
+     "id": "v04",
+     "type": "vocab",
+     "title": {
+      "de": "Fragewörter",
+      "en": "Question words"
+     },
+     "words": [
+      [
+       [
+        "କେଉଁଠି",
+        "keuṁṭhi"
+       ],
+       "wo",
+       "where"
+      ],
+      [
+       [
+        "କଣ",
+        "kaṇa"
+       ],
+       "was",
+       "what"
+      ],
+      [
+       [
+        "କିଏ",
+        "kie"
+       ],
+       "wer",
+       "who"
+      ],
+      [
+       [
+        "କେବେ",
+        "kebe"
+       ],
+       "wann",
+       "when"
+      ],
+      [
+       [
+        "କେମିତି",
+        "kemiti"
+       ],
+       "wie",
+       "how"
+      ],
+      [
+       [
+        "କେତେ",
+        "kete"
+       ],
+       "wie viel",
+       "how much"
+      ],
+      [
+       [
+        "କେଉଁଟା",
+        "keuṁṭā"
+       ],
+       "welche(r, s)",
+       "which"
+      ],
+      [
+       [
+        "କାହିଁକି",
+        "kāhiṁki"
+       ],
+       "warum",
+       "why"
+      ],
+      [
+       [
+        "କାରଣ",
+        "kāraṇa"
+       ],
+       "weil",
+       "because"
+      ],
+      [
+       [
+        "କେଉଁଠୁ",
+        "keuṁṭhu"
+       ],
+       "woher",
+       "where from"
+      ],
+      [
+       [
+        "କେତେବେଳେ",
+        "ketebeḷe"
+       ],
+       "um wie viel Uhr / wann",
+       "at what time / when"
+      ]
+     ]
+    },
+    {
+     "id": "v05",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Verben 1",
+      "en": "Key verbs 1"
+     },
+     "words": [
+      [
+       [
+        "ହେବା",
+        "hebā"
+       ],
+       "sein",
+       "to be"
+      ],
+      [
+       [
+        "ଚାହିଁବା",
+        "cāhiṁbā"
+       ],
+       "wollen",
+       "to want"
+      ],
+      [
+       [
+        "ପାରିବା",
+        "pāribā"
+       ],
+       "können",
+       "can / to be able to"
+      ],
+      [
+       [
+        "ଯିବା",
+        "jibā"
+       ],
+       "gehen",
+       "to go"
+      ],
+      [
+       [
+        "ଆସିବା",
+        "āsibā"
+       ],
+       "kommen",
+       "to come"
+      ],
+      [
+       [
+        "କହିବା",
+        "kahibā"
+       ],
+       "sprechen",
+       "to speak"
+      ],
+      [
+       [
+        "ଖାଇବା",
+        "khāibā"
+       ],
+       "essen",
+       "to eat"
+      ],
+      [
+       [
+        "ପିଇବା",
+        "piibā"
+       ],
+       "trinken",
+       "to drink"
+      ],
+      [
+       [
+        "କରିବା",
+        "karibā"
+       ],
+       "machen / tun",
+       "to do / to make"
+      ],
+      [
+       [
+        "ରହିବା",
+        "rahibā"
+       ],
+       "wohnen",
+       "to live (reside)"
+      ],
+      [
+       [
+        "ଦେବା",
+        "debā"
+       ],
+       "geben",
+       "to give"
+      ]
+     ]
+    },
+    {
+     "id": "v06",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Verben 2",
+      "en": "Key verbs 2"
+     },
+     "words": [
+      [
+       [
+        "ବୁଝିବା",
+        "bujhibā"
+       ],
+       "verstehen",
+       "to understand"
+      ],
+      [
+       [
+        "ଜାଣିବା",
+        "jāṇibā"
+       ],
+       "wissen",
+       "to know"
+      ],
+      [
+       [
+        "ଦରକାର",
+        "darakāra"
+       ],
+       "nötig (ମୋର … ଦରକାର = ich brauche …)",
+       "needed (ମୋର … ଦରକାର = I need …)"
+      ],
+      [
+       [
+        "ପଇସା ଦେବା",
+        "paisā debā"
+       ],
+       "bezahlen",
+       "to pay"
+      ],
+      [
+       [
+        "କିଣିବା",
+        "kiṇibā"
+       ],
+       "kaufen",
+       "to buy"
+      ],
+      [
+       [
+        "ଭଲ ପାଇବା",
+        "bhala pāibā"
+       ],
+       "mögen",
+       "to like"
+      ],
+      [
+       [
+        "ଦେଖିବା",
+        "dekhibā"
+       ],
+       "sehen",
+       "to see"
+      ],
+      [
+       [
+        "କାମ କରିବା",
+        "kāma karibā"
+       ],
+       "arbeiten",
+       "to work"
+      ],
+      [
+       [
+        "ପଢ଼ିବା",
+        "paṛhibā"
+       ],
+       "lesen",
+       "to read"
+      ],
+      [
+       [
+        "ଲେଖିବା",
+        "lekhibā"
+       ],
+       "schreiben",
+       "to write"
+      ],
+      [
+       [
+        "ଶୁଣିବା",
+        "śuṇibā"
+       ],
+       "hören",
+       "to hear"
+      ],
+      [
+       [
+        "ଶୋଇବା",
+        "śoibā"
+       ],
+       "schlafen",
+       "to sleep"
+      ]
+     ]
+    },
+    {
+     "id": "v07",
+     "type": "vocab",
+     "title": {
+      "de": "Zahlen 0–10",
+      "en": "Numbers 0–10"
+     },
+     "words": [
+      [
+       [
+        "ଶୂନ୍ୟ",
+        "śūnya"
+       ],
+       "null",
+       "zero"
+      ],
+      [
+       [
+        "ଏକ",
+        "eka"
+       ],
+       "eins",
+       "one"
+      ],
+      [
+       [
+        "ଦୁଇ",
+        "dui"
+       ],
+       "zwei",
+       "two"
+      ],
+      [
+       [
+        "ତିନି",
+        "tini"
+       ],
+       "drei",
+       "three"
+      ],
+      [
+       [
+        "ଚାରି",
+        "cāri"
+       ],
+       "vier",
+       "four"
+      ],
+      [
+       [
+        "ପାଞ୍ଚ",
+        "pāñca"
+       ],
+       "fünf",
+       "five"
+      ],
+      [
+       [
+        "ଛଅ",
+        "chaa"
+       ],
+       "sechs",
+       "six"
+      ],
+      [
+       [
+        "ସାତ",
+        "sāta"
+       ],
+       "sieben",
+       "seven"
+      ],
+      [
+       [
+        "ଆଠ",
+        "āṭha"
+       ],
+       "acht",
+       "eight"
+      ],
+      [
+       [
+        "ନଅ",
+        "naa"
+       ],
+       "neun",
+       "nine"
+      ],
+      [
+       [
+        "ଦଶ",
+        "daśa"
+       ],
+       "zehn",
+       "ten"
+      ],
+      [
+       [
+        "ନମ୍ବର",
+        "nambara"
+       ],
+       "die Zahl / die Nummer",
+       "the number"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u2",
+   "title": {
+    "de": "Erste Grammatik",
+    "en": "First grammar"
+   },
+   "lessons": [
+    {
+     "id": "g01",
+     "type": "grammar",
+     "title": {
+      "de": "Ich bin …: ଅଛି",
+      "en": "I am …: ଅଛି"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "ଅଛି (achi) heißt „bin / ist / da sein“. Die Form hängt von der Person ab. Zwischen zwei Nomen lässt man es oft weg."
+       },
+       {
+        "table": [
+         [
+          "Person",
+          "sein"
+         ],
+         [
+          [
+           "ମୁଁ",
+           "muṁ"
+          ],
+          [
+           "ଅଛି",
+           "achi"
+          ]
+         ],
+         [
+          [
+           "ତୁମେ",
+           "tume"
+          ],
+          [
+           "ଅଛ",
+           "acha"
+          ]
+         ],
+         [
+          [
+           "ସେ",
+           "se"
+          ],
+          [
+           "ଅଛି",
+           "achi"
+          ]
+         ],
+         [
+          [
+           "ଆମେ",
+           "āme"
+          ],
+          [
+           "ଅଛୁ",
+           "achu"
+          ]
+         ],
+         [
+          [
+           "ଆପଣ / ସେମାନେ",
+           "āpaṇa / semāne"
+          ],
+          [
+           "ଅଛନ୍ତି",
+           "achanti"
+          ]
+         ]
+        ]
+       },
+       {
+        "ex": [
+         [
+          [
+           "ମୁଁ ଭଲ ଅଛି.",
+           "muṁ bhala achi."
+          ],
+          "Mir geht es gut."
+         ],
+         [
+          [
+           "ଆପଣ କେମିତି ଅଛନ୍ତି?",
+           "āpaṇa kemiti achanti?"
+          ],
+          "Wie geht es Ihnen?"
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "ଅଛି (achi) means “am / is / be there”. Its form depends on the person. Between two nouns it's often left out."
+       },
+       {
+        "table": [
+         [
+          "Person",
+          "to be"
+         ],
+         [
+          [
+           "ମୁଁ",
+           "muṁ"
+          ],
+          [
+           "ଅଛି",
+           "achi"
+          ]
+         ],
+         [
+          [
+           "ତୁମେ",
+           "tume"
+          ],
+          [
+           "ଅଛ",
+           "acha"
+          ]
+         ],
+         [
+          [
+           "ସେ",
+           "se"
+          ],
+          [
+           "ଅଛି",
+           "achi"
+          ]
+         ],
+         [
+          [
+           "ଆମେ",
+           "āme"
+          ],
+          [
+           "ଅଛୁ",
+           "achu"
+          ]
+         ],
+         [
+          [
+           "ଆପଣ / ସେମାନେ",
+           "āpaṇa / semāne"
+          ],
+          [
+           "ଅଛନ୍ତି",
+           "achanti"
+          ]
+         ]
+        ]
+       },
+       {
+        "ex": [
+         [
+          [
+           "ମୁଁ ଭଲ ଅଛି.",
+           "muṁ bhala achi."
+          ],
+          "I'm fine."
+         ],
+         [
+          [
+           "ଆପଣ କେମିତି ଅଛନ୍ତି?",
+           "āpaṇa kemiti achanti?"
+          ],
+          "How are you?"
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       [
+        "ମୁଁ ଭଲ ___.",
+        "muṁ bhala ___."
+       ],
+       [
+        "ଅଛି",
+        "achi"
+       ],
+       {
+        "de": "Mir geht es gut.",
+        "en": "I'm fine."
+       },
+       [
+        [
+         "ଅଛି",
+         "achi"
+        ],
+        [
+         "ଅଛନ୍ତି",
+         "achanti"
+        ]
+       ]
+      ],
+      [
+       [
+        "ଆପଣ କେମିତି ___?",
+        "āpaṇa kemiti ___?"
+       ],
+       [
+        "ଅଛନ୍ତି",
+        "achanti"
+       ],
+       {
+        "de": "Wie geht es Ihnen?",
+        "en": "How are you?"
+       },
+       [
+        [
+         "ଅଛି",
+         "achi"
+        ],
+        [
+         "ଅଛନ୍ତି",
+         "achanti"
+        ]
+       ]
+      ],
+      [
+       [
+        "ଆମେ ଏଠାରେ ___.",
+        "āme eṭhāre ___."
+       ],
+       [
+        "ଅଛୁ",
+        "achu"
+       ],
+       {
+        "de": "Wir sind hier.",
+        "en": "We're here."
+       },
+       [
+        [
+         "ଅଛୁ",
+         "achu"
+        ],
+        [
+         "ଅଛ",
+         "acha"
+        ]
+       ]
+      ],
+      [
+       [
+        "ତୁମେ କେଉଁଠି ___?",
+        "tume keuṁṭhi ___?"
+       ],
+       [
+        "ଅଛ",
+        "acha"
+       ],
+       {
+        "de": "Wo bist du?",
+        "en": "Where are you?"
+       },
+       [
+        [
+         "ଅଛ",
+         "acha"
+        ],
+        [
+         "ଅଛି",
+         "achi"
+        ]
+       ]
+      ],
+      [
+       [
+        "ମୁଁ କେଉଁଠି ___?",
+        "muṁ keuṁṭhi ___?"
+       ],
+       [
+        "ଅଛି",
+        "achi"
+       ],
+       {
+        "de": "Wo bin ich?",
+        "en": "Where am I?"
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g02",
+     "type": "grammar",
+     "title": {
+      "de": "Endungen für Orte: -ରେ, -ରୁ, -କୁ",
+      "en": "Place endings: -ରେ, -ରୁ, -କୁ"
+     },
+     "explanation": {
+      "de": [
+       {
+        "table": [
+         [
+          "Endung",
+          "Bedeutung",
+          "Beispiel"
+         ],
+         [
+          [
+           "-ରେ",
+           "-re"
+          ],
+          "in",
+          [
+           "ଭୁବନେଶ୍ୱରରେ",
+           "bhubaneśwarare"
+          ]
+         ],
+         [
+          [
+           "-ରୁ",
+           "-ru"
+          ],
+          "aus, von",
+          [
+           "ଜର୍ମାନୀରୁ",
+           "jarmānīru"
+          ]
+         ],
+         [
+          [
+           "-କୁ",
+           "-ku"
+          ],
+          "nach, zu",
+          [
+           "ପୁରୀକୁ",
+           "purīku"
+          ]
+         ]
+        ]
+       },
+       {
+        "p": "Das Verb steht am Satzende: ମୁଁ ଚା ପିଏ (ich Tee trinke)."
+       }
+      ],
+      "en": [
+       {
+        "table": [
+         [
+          "Ending",
+          "Meaning",
+          "Example"
+         ],
+         [
+          [
+           "-ରେ",
+           "-re"
+          ],
+          "in",
+          [
+           "ଭୁବନେଶ୍ୱରରେ",
+           "bhubaneśwarare"
+          ]
+         ],
+         [
+          [
+           "-ରୁ",
+           "-ru"
+          ],
+          "from",
+          [
+           "ଜର୍ମାନୀରୁ",
+           "jarmānīru"
+          ]
+         ],
+         [
+          [
+           "-କୁ",
+           "-ku"
+          ],
+          "to",
+          [
+           "ପୁରୀକୁ",
+           "purīku"
+          ]
+         ]
+        ]
+       },
+       {
+        "p": "The verb comes last: ମୁଁ ଚା ପିଏ (I tea drink)."
+       }
+      ]
+     },
+     "exercises": [
+      [
+       [
+        "ମୁଁ ଭୁବନେଶ୍ୱର___ ରହେ.",
+        "muṁ bhubaneśwara___ rahe."
+       ],
+       [
+        "ରେ",
+        "re"
+       ],
+       {
+        "de": "Ich wohne in Bhubaneswar.",
+        "en": "I live in Bhubaneswar."
+       },
+       [
+        [
+         "ରେ",
+         "re"
+        ],
+        [
+         "ରୁ",
+         "ru"
+        ],
+        [
+         "କୁ",
+         "ku"
+        ]
+       ]
+      ],
+      [
+       [
+        "ମୁଁ ଜର୍ମାନୀ___ ଆସିଛି.",
+        "muṁ jarmānī___ āsichi."
+       ],
+       [
+        "ରୁ",
+        "ru"
+       ],
+       {
+        "de": "Ich komme aus Deutschland.",
+        "en": "I've come from Germany."
+       },
+       [
+        [
+         "ରେ",
+         "re"
+        ],
+        [
+         "ରୁ",
+         "ru"
+        ],
+        [
+         "କୁ",
+         "ku"
+        ]
+       ]
+      ],
+      [
+       [
+        "ମୁଁ ପୁରୀ___ ଯାଉଛି.",
+        "muṁ purī___ jāuchi."
+       ],
+       [
+        "କୁ",
+        "ku"
+       ],
+       {
+        "de": "Ich fahre nach Puri.",
+        "en": "I'm going to Puri."
+       },
+       [
+        [
+         "ରେ",
+         "re"
+        ],
+        [
+         "ରୁ",
+         "ru"
+        ],
+        [
+         "କୁ",
+         "ku"
+        ]
+       ]
+      ],
+      [
+       {
+        "de": "Ich trinke Tee.",
+        "en": "I drink tea."
+       },
+       [
+        "ମୁଁ ଚା ପିଏ.",
+        "muṁ cā pie."
+       ],
+       "",
+       [
+        [
+         "ମୁଁ ଚା ପିଏ.",
+         "muṁ cā pie."
+        ],
+        [
+         "ମୁଁ ପିଏ ଚା.",
+         "muṁ pie cā."
+        ]
+       ],
+       {
+        "de": "Wähle den richtigen Satz",
+        "en": "Choose the correct sentence"
+       }
+      ],
+      [
+       [
+        "ଆପଣ କେଉଁଠୁ ___?",
+        "āpaṇa keuṁṭhu ___?"
+       ],
+       [
+        "ଆସିଛନ୍ତି",
+        "āsichanti"
+       ],
+       {
+        "de": "Woher kommen Sie?",
+        "en": "Where have you come from?"
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g03",
+     "type": "grammar",
+     "title": {
+      "de": "Verneinung & Fragen",
+      "en": "Negation & questions"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "ନାହିଁ (nāhiṁ) steht nach dem Verb und verneint. କି (ki) am Satzende macht eine Ja/Nein-Frage."
+       },
+       {
+        "ex": [
+         [
+          [
+           "ମୁଁ ବୁଝିପାରିଲି ନାହିଁ.",
+           "muṁ bujhipārili nāhiṁ."
+          ],
+          "Ich habe nicht verstanden."
+         ],
+         [
+          [
+           "ଦୂର କି?",
+           "dūra ki?"
+          ],
+          "Ist es weit?"
+         ],
+         [
+          [
+           "ଆପଣ ଇଂରାଜୀ କହନ୍ତି କି?",
+           "āpaṇa iṁrājī kahanti ki?"
+          ],
+          "Sprechen Sie Englisch?"
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "ନାହିଁ (nāhiṁ) comes after the verb and negates. କି (ki) at the end makes a yes/no question."
+       },
+       {
+        "ex": [
+         [
+          [
+           "ମୁଁ ବୁଝିପାରିଲି ନାହିଁ.",
+           "muṁ bujhipārili nāhiṁ."
+          ],
+          "I didn't understand."
+         ],
+         [
+          [
+           "ଦୂର କି?",
+           "dūra ki?"
+          ],
+          "Is it far?"
+         ],
+         [
+          [
+           "ଆପଣ ଇଂରାଜୀ କହନ୍ତି କି?",
+           "āpaṇa iṁrājī kahanti ki?"
+          ],
+          "Do you speak English?"
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       [
+        "କିଛି ଅସୁବିଧା ___.",
+        "kichi asubidhā ___."
+       ],
+       [
+        "ନାହିଁ",
+        "nāhiṁ"
+       ],
+       {
+        "de": "Kein Problem.",
+        "en": "No problem."
+       },
+       [
+        [
+         "ନାହିଁ",
+         "nāhiṁ"
+        ],
+        [
+         "କି",
+         "ki"
+        ]
+       ]
+      ],
+      [
+       [
+        "ଦୂର ___?",
+        "dūra ___?"
+       ],
+       [
+        "କି",
+        "ki"
+       ],
+       {
+        "de": "Ist es weit?",
+        "en": "Is it far?"
+       },
+       [
+        [
+         "କି",
+         "ki"
+        ],
+        [
+         "ନାହିଁ",
+         "nāhiṁ"
+        ]
+       ]
+      ],
+      [
+       [
+        "ଆପଣ ଇଂରାଜୀ କହନ୍ତି ___?",
+        "āpaṇa iṁrājī kahanti ___?"
+       ],
+       [
+        "କି",
+        "ki"
+       ],
+       {
+        "de": "Sprechen Sie Englisch?",
+        "en": "Do you speak English?"
+       },
+       [
+        [
+         "କି",
+         "ki"
+        ],
+        [
+         "ନାହିଁ",
+         "nāhiṁ"
+        ]
+       ]
+      ],
+      [
+       [
+        "ଶୌଚାଳୟ ___?",
+        "śaucāḷaya ___?"
+       ],
+       [
+        "କେଉଁଠି",
+        "keuṁṭhi"
+       ],
+       {
+        "de": "Wo ist die Toilette?",
+        "en": "Where is the toilet?"
+       },
+       [
+        [
+         "କେଉଁଠି",
+         "keuṁṭhi"
+        ],
+        [
+         "କଣ",
+         "kaṇa"
+        ]
+       ]
+      ],
+      [
+       [
+        "ଆପଣଙ୍କ ନାମ ___?",
+        "āpaṇaṅka nāma ___?"
+       ],
+       [
+        "କଣ",
+        "kaṇa"
+       ],
+       {
+        "de": "Wie heißen Sie?",
+        "en": "What's your name?"
+       },
+       null
+      ]
+     ]
+    }
+   ],
+   "subtitle": {
+    "de": "ଅଛି (sein), Endungen für Orte, ନାହିଁ & କି",
+    "en": "ଅଛି (to be), endings for places, ନାହିଁ & କି"
+   }
+  },
+  {
+   "id": "u3",
+   "title": {
+    "de": "Einfache Bitten & Fragen",
+    "en": "Simple requests & questions"
+   },
+   "subtitle": {
+    "de": "Wo bin ich? Wo ist …? Können Sie bitte …? Uhrzeit, Datum, bestellen, bezahlen, Fahrkarten",
+    "en": "Where am I? Where is …? Can you please …? Time, date, ordering, paying, tickets"
+   },
+   "lessons": [
+    {
+     "id": "v08",
+     "type": "vocab",
+     "title": {
+      "de": "Wo bin ich? Wo ist …?",
+      "en": "Where am I? Where is …?"
+     },
+     "words": [
+      [
+       [
+        "ମୁଁ କେଉଁଠି ଅଛି?",
+        "muṁ keuṁṭhi achi?"
+       ],
+       "wo bin ich?",
+       "where am I?"
+      ],
+      [
+       [
+        "ମୁଁ ବାଟ ଭୁଲିଗଲି",
+        "muṁ bāṭa bhuligali"
+       ],
+       "ich habe mich verlaufen",
+       "I'm lost"
+      ],
+      [
+       [
+        "ଶୌଚାଳୟ କେଉଁଠି?",
+        "śaucāḷaya keuṁṭhi?"
+       ],
+       "wo ist die Toilette?",
+       "where is the toilet?"
+      ],
+      [
+       [
+        "ଶୌଚାଳୟ",
+        "śaucāḷaya"
+       ],
+       "die Toilette",
+       "the toilet"
+      ],
+      [
+       [
+        "… କେଉଁଠି?",
+        "… keuṁṭhi?"
+       ],
+       "wo ist …?",
+       "where is …?"
+      ],
+      [
+       [
+        "ଦୂର କି?",
+        "dūra ki?"
+       ],
+       "ist es weit?",
+       "is it far?"
+      ],
+      [
+       [
+        "ବାମ",
+        "bāma"
+       ],
+       "links",
+       "(on the) left"
+      ],
+      [
+       [
+        "ଡାହାଣ",
+        "ḍāhāṇa"
+       ],
+       "rechts",
+       "(on the) right"
+      ],
+      [
+       [
+        "ସିଧା",
+        "sidhā"
+       ],
+       "geradeaus",
+       "straight ahead"
+      ],
+      [
+       [
+        "ପାଖ",
+        "pākha"
+       ],
+       "nah / in der Nähe",
+       "near / close by"
+      ],
+      [
+       [
+        "ଦୂର",
+        "dūra"
+       ],
+       "weit weg",
+       "far away"
+      ],
+      [
+       [
+        "ମାନଚିତ୍ର",
+        "mānacitra"
+       ],
+       "die Landkarte / der Stadtplan",
+       "the map"
+      ]
+     ]
+    },
+    {
+     "id": "v09",
+     "type": "vocab",
+     "title": {
+      "de": "Können Sie bitte …? Einfache Bitten",
+      "en": "Can you please …? Simple requests"
+     },
+     "words": [
+      [
+       [
+        "ମୋତେ ସାହାଯ୍ୟ କରିବେ କି?",
+        "mote sāhājya karibe ki?"
+       ],
+       "können Sie mir helfen?",
+       "can you help me?"
+      ],
+      [
+       [
+        "ବଞ୍ଚାଅ!",
+        "bañcāa!"
+       ],
+       "Hilfe!",
+       "help!"
+      ],
+      [
+       [
+        "ମୋତେ କୁହନ୍ତୁ …",
+        "mote kuhantu …"
+       ],
+       "sagen Sie mir …",
+       "please tell me …"
+      ],
+      [
+       [
+        "ମୋତେ ଦେଖାନ୍ତୁ",
+        "mote dekhāntu"
+       ],
+       "zeigen Sie es mir",
+       "please show me"
+      ],
+      [
+       [
+        "ଲେଖି ଦିଅନ୍ତୁ",
+        "lekhi diantu"
+       ],
+       "schreiben Sie es auf",
+       "please write it down"
+      ],
+      [
+       [
+        "ମୁଁ … ପାରିବି କି?",
+        "muṁ … pāribi ki?"
+       ],
+       "darf ich …?",
+       "may I …?"
+      ],
+      [
+       [
+        "ଆପଣଙ୍କ ପାଖରେ … ଅଛି କି?",
+        "āpaṇaṅka pākhare … achi ki?"
+       ],
+       "haben Sie …?",
+       "do you have …?"
+      ],
+      [
+       [
+        "ମୁଁ … ଚାହେଁ",
+        "muṁ … cāheṁ"
+       ],
+       "ich möchte …",
+       "I'd like …"
+      ],
+      [
+       [
+        "ମୋର … ଦରକାର",
+        "mora … darakāra"
+       ],
+       "ich brauche …",
+       "I need …"
+      ],
+      [
+       [
+        "ଟିକେ ରୁହନ୍ତୁ",
+        "ṭike ruhantu"
+       ],
+       "einen Moment bitte",
+       "one moment, please"
+      ],
+      [
+       [
+        "ଟିକେ ବାଟ ଦିଅନ୍ତୁ",
+        "ṭike bāṭa diantu"
+       ],
+       "Entschuldigung, darf ich mal?",
+       "excuse me (may I get past?)"
+      ]
+     ]
+    },
+    {
+     "id": "v10",
+     "type": "vocab",
+     "title": {
+      "de": "Wenn du nicht verstehst",
+      "en": "When you don't understand"
+     },
+     "words": [
+      [
+       [
+        "ମୁଁ ବୁଝିପାରିଲି ନାହିଁ",
+        "muṁ bujhipārili nāhiṁ"
+       ],
+       "ich verstehe nicht",
+       "I don't understand"
+      ],
+      [
+       [
+        "ପୁଣି କୁହନ୍ତୁ",
+        "puṇi kuhantu"
+       ],
+       "bitte noch einmal sagen",
+       "please say it again"
+      ],
+      [
+       [
+        "ଧୀରେ କୁହନ୍ତୁ",
+        "dhīre kuhantu"
+       ],
+       "bitte langsam sprechen",
+       "please speak slowly"
+      ],
+      [
+       [
+        "ଆପଣ ଇଂରାଜୀ କହନ୍ତି କି?",
+        "āpaṇa iṁrājī kahanti ki?"
+       ],
+       "sprechen Sie Englisch?",
+       "do you speak English?"
+      ],
+      [
+       [
+        "ମୁଁ ଜାଣିନି",
+        "muṁ jāṇini"
+       ],
+       "ich weiß nicht",
+       "I don't know"
+      ],
+      [
+       [
+        "… କୁ ଓଡ଼ିଆରେ କଣ କହନ୍ତି?",
+        "… ku oṛiāre kaṇa kahanti?"
+       ],
+       "wie sagt man … auf Odia?",
+       "how do you say … in Odia?"
+      ],
+      [
+       [
+        "… ର ଅର୍ଥ କଣ?",
+        "… ra artha kaṇa?"
+       ],
+       "was bedeutet …?",
+       "what does … mean?"
+      ],
+      [
+       [
+        "ଶବ୍ଦ",
+        "śabda"
+       ],
+       "das Wort",
+       "the word"
+      ],
+      [
+       [
+        "ଠିକ୍ ଅଛି",
+        "ṭhik achi"
+       ],
+       "in Ordnung / okay",
+       "OK / all right"
+      ],
+      [
+       [
+        "ନିଶ୍ଚୟ",
+        "niścaya"
+       ],
+       "klar / natürlich",
+       "sure / of course"
+      ],
+      [
+       [
+        "କିଛି ଅସୁବିଧା ନାହିଁ",
+        "kichi asubidhā nāhiṁ"
+       ],
+       "kein Problem",
+       "no problem"
+      ]
+     ]
+    },
+    {
+     "id": "v11",
+     "type": "vocab",
+     "title": {
+      "de": "Zahlen 11–30",
+      "en": "Numbers 11–30"
+     },
+     "words": [
+      [
+       [
+        "ଏଗାର",
+        "egāra"
+       ],
+       "elf",
+       "eleven"
+      ],
+      [
+       [
+        "ବାର",
+        "bāra"
+       ],
+       "zwölf",
+       "twelve"
+      ],
+      [
+       [
+        "ତେର",
+        "tera"
+       ],
+       "dreizehn",
+       "thirteen"
+      ],
+      [
+       [
+        "ଚଉଦ",
+        "cauda"
+       ],
+       "vierzehn",
+       "fourteen"
+      ],
+      [
+       [
+        "ପନ୍ଦର",
+        "pandara"
+       ],
+       "fünfzehn",
+       "fifteen"
+      ],
+      [
+       [
+        "ଷୋହଳ",
+        "ṣohaḷa"
+       ],
+       "sechzehn",
+       "sixteen"
+      ],
+      [
+       [
+        "ସତର",
+        "satara"
+       ],
+       "siebzehn",
+       "seventeen"
+      ],
+      [
+       [
+        "ଅଠର",
+        "aṭhara"
+       ],
+       "achtzehn",
+       "eighteen"
+      ],
+      [
+       [
+        "ଉଣେଇଶି",
+        "uṇeiśi"
+       ],
+       "neunzehn",
+       "nineteen"
+      ],
+      [
+       [
+        "କୋଡ଼ିଏ",
+        "koṛie"
+       ],
+       "zwanzig",
+       "twenty"
+      ],
+      [
+       [
+        "ଏକୋଇଶି",
+        "ekoiśi"
+       ],
+       "einundzwanzig",
+       "twenty-one"
+      ],
+      [
+       [
+        "ତିରିଶି",
+        "tiriśi"
+       ],
+       "dreißig",
+       "thirty"
+      ]
+     ]
+    },
+    {
+     "id": "v12",
+     "type": "vocab",
+     "title": {
+      "de": "Wie spät ist es?",
+      "en": "What time is it?"
+     },
+     "words": [
+      [
+       [
+        "କେତେ ବାଜିଲା?",
+        "kete bājilā?"
+       ],
+       "wie spät ist es?",
+       "what time is it?"
+      ],
+      [
+       [
+        "ଘଣ୍ଟା",
+        "ghaṇṭā"
+       ],
+       "die Stunde / die Uhr",
+       "the hour / o'clock"
+      ],
+      [
+       [
+        "ମିନିଟ୍",
+        "miniṭ"
+       ],
+       "die Minute",
+       "the minute"
+      ],
+      [
+       [
+        "ଅଧା",
+        "adhā"
+       ],
+       "halb",
+       "half"
+      ],
+      [
+       [
+        "ଏବେ",
+        "ebe"
+       ],
+       "jetzt",
+       "now"
+      ],
+      [
+       [
+        "ପରେ",
+        "pare"
+       ],
+       "später",
+       "later"
+      ],
+      [
+       [
+        "ଆଗରୁ",
+        "āgaru"
+       ],
+       "vorher",
+       "before"
+      ],
+      [
+       [
+        "ଶୀଘ୍ର",
+        "śīghra"
+       ],
+       "früh",
+       "early"
+      ],
+      [
+       [
+        "ଡେରି",
+        "ḍeri"
+       ],
+       "spät",
+       "late"
+      ],
+      [
+       [
+        "ସକାଳ",
+        "sakāḷa"
+       ],
+       "der Morgen",
+       "the morning"
+      ],
+      [
+       [
+        "ଅପରାହ୍ନ",
+        "aparāhna"
+       ],
+       "der Nachmittag",
+       "the afternoon"
+      ],
+      [
+       [
+        "ସନ୍ଧ୍ୟା",
+        "sandhyā"
+       ],
+       "der Abend",
+       "the evening"
+      ],
+      [
+       [
+        "ରାତି",
+        "rāti"
+       ],
+       "die Nacht",
+       "the night"
+      ]
+     ]
+    },
+    {
+     "id": "v13",
+     "type": "vocab",
+     "title": {
+      "de": "Welcher Tag ist heute?",
+      "en": "What day is it today?"
+     },
+     "notes": [
+      {
+       "de": "କାଲି heißt „morgen“ und „gestern“ – die Zeitform zeigt, was gemeint ist.",
+       "en": "କାଲି means both “tomorrow” and “yesterday” – the tense shows which."
+      }
+     ],
+     "words": [
+      [
+       [
+        "ଆଜି କି ବାର?",
+        "āji ki bāra?"
+       ],
+       "welcher Tag ist heute?",
+       "what day is it today?"
+      ],
+      [
+       [
+        "ଆଜି",
+        "āji"
+       ],
+       "heute",
+       "today"
+      ],
+      [
+       [
+        "କାଲି",
+        "kāli"
+       ],
+       "morgen / gestern (je nach Zeitform)",
+       "tomorrow / yesterday (depends on the tense)"
+      ],
+      [
+       [
+        "ସୋମବାର",
+        "somabāra"
+       ],
+       "Montag",
+       "Monday"
+      ],
+      [
+       [
+        "ମଙ୍ଗଳବାର",
+        "maṅgaḷabāra"
+       ],
+       "Dienstag",
+       "Tuesday"
+      ],
+      [
+       [
+        "ବୁଧବାର",
+        "budhabāra"
+       ],
+       "Mittwoch",
+       "Wednesday"
+      ],
+      [
+       [
+        "ଗୁରୁବାର",
+        "gurubāra"
+       ],
+       "Donnerstag",
+       "Thursday"
+      ],
+      [
+       [
+        "ଶୁକ୍ରବାର",
+        "śukrabāra"
+       ],
+       "Freitag",
+       "Friday"
+      ],
+      [
+       [
+        "ଶନିବାର",
+        "śanibāra"
+       ],
+       "Samstag",
+       "Saturday"
+      ],
+      [
+       [
+        "ରବିବାର",
+        "rabibāra"
+       ],
+       "Sonntag",
+       "Sunday"
+      ],
+      [
+       [
+        "ଦିନ",
+        "dina"
+       ],
+       "der Tag",
+       "the day"
+      ],
+      [
+       [
+        "ସପ୍ତାହ",
+        "saptāha"
+       ],
+       "die Woche",
+       "the week"
+      ]
+     ]
+    },
+    {
+     "id": "v14",
+     "type": "vocab",
+     "title": {
+      "de": "Sich vorstellen",
+      "en": "Introducing yourself"
+     },
+     "words": [
+      [
+       [
+        "ମୋ ନାମ …",
+        "mo nāma …"
+       ],
+       "ich heiße …",
+       "my name is …"
+      ],
+      [
+       [
+        "ଆପଣଙ୍କ ନାମ କଣ?",
+        "āpaṇaṅka nāma kaṇa?"
+       ],
+       "wie heißen Sie?",
+       "what's your name?"
+      ],
+      [
+       [
+        "ଆପଣଙ୍କୁ ଭେଟି ଖୁସି ଲାଗିଲା",
+        "āpaṇaṅku bheṭi khusi lāgilā"
+       ],
+       "freut mich",
+       "nice to meet you"
+      ],
+      [
+       [
+        "ନାମ",
+        "nāma"
+       ],
+       "der Name",
+       "the name"
+      ],
+      [
+       [
+        "ମୁଁ … ରୁ ଆସିଛି",
+        "muṁ … ru āsichi"
+       ],
+       "ich komme aus …",
+       "I'm from …"
+      ],
+      [
+       [
+        "ଆପଣ କେଉଁଠୁ ଆସିଛନ୍ତି?",
+        "āpaṇa keuṁṭhu āsichanti?"
+       ],
+       "woher kommen Sie?",
+       "where are you from?"
+      ],
+      [
+       [
+        "ମୁଁ … ରେ ରହେ",
+        "muṁ … re rahe"
+       ],
+       "ich wohne in …",
+       "I live in …"
+      ],
+      [
+       [
+        "ମୁଁ ଟିକେ ଓଡ଼ିଆ କହିପାରେ",
+        "muṁ ṭike oṛiā kahipāre"
+       ],
+       "ich spreche ein bisschen Odia",
+       "I speak a little Odia"
+      ],
+      [
+       [
+        "ଜର୍ମାନୀ",
+        "jarmānī"
+       ],
+       "Deutschland",
+       "Germany"
+      ],
+      [
+       [
+        "ଜର୍ମାନ",
+        "jarmāna"
+       ],
+       "Deutsch (die Sprache)",
+       "German (the language)"
+      ],
+      [
+       [
+        "ଇଂରାଜୀ",
+        "iṁrājī"
+       ],
+       "Englisch (die Sprache)",
+       "English (the language)"
+      ],
+      [
+       [
+        "ଓଡ଼ିଆ",
+        "oṛiā"
+       ],
+       "Odia (die Sprache)",
+       "Odia (the language)"
+      ]
+     ]
+    },
+    {
+     "id": "v15",
+     "type": "vocab",
+     "title": {
+      "de": "Im Café: bestellen",
+      "en": "At the café: ordering"
+     },
+     "words": [
+      [
+       [
+        "କଫି",
+        "kaphi"
+       ],
+       "der Kaffee",
+       "the coffee"
+      ],
+      [
+       [
+        "ଚା",
+        "cā"
+       ],
+       "der Tee",
+       "the tea"
+      ],
+      [
+       [
+        "ପାଣି",
+        "pāṇi"
+       ],
+       "das Wasser",
+       "the water"
+      ],
+      [
+       [
+        "ବିୟର",
+        "biyara"
+       ],
+       "das Bier",
+       "the beer"
+      ],
+      [
+       [
+        "ୱାଇନ",
+        "wāina"
+       ],
+       "der Wein",
+       "the wine"
+      ],
+      [
+       [
+        "ରସ",
+        "rasa"
+       ],
+       "der Saft",
+       "the juice"
+      ],
+      [
+       [
+        "କ୍ଷୀର",
+        "kṣīra"
+       ],
+       "die Milch",
+       "the milk"
+      ],
+      [
+       [
+        "ଚିନି",
+        "cini"
+       ],
+       "der Zucker",
+       "the sugar"
+      ],
+      [
+       [
+        "ରୁଟି",
+        "ruṭi"
+       ],
+       "das Brot",
+       "the bread"
+      ],
+      [
+       [
+        "ଆଉ ଗୋଟେ",
+        "āu goṭe"
+       ],
+       "noch eins, bitte",
+       "one more, please"
+      ],
+      [
+       [
+        "ବିଲ୍ ଦିଅନ୍ତୁ",
+        "bil diantu"
+       ],
+       "die Rechnung, bitte",
+       "the bill, please"
+      ]
+     ]
+    },
+    {
+     "id": "v16",
+     "type": "vocab",
+     "title": {
+      "de": "Bezahlen: Was kostet das?",
+      "en": "Paying: how much is it?"
+     },
+     "words": [
+      [
+       [
+        "ଏହାର ଦାମ କେତେ?",
+        "ehāra dāma kete?"
+       ],
+       "wie viel kostet das?",
+       "how much is it?"
+      ],
+      [
+       [
+        "ପଇସା",
+        "paisā"
+       ],
+       "das Geld",
+       "the money"
+      ],
+      [
+       [
+        "ଟଙ୍କା",
+        "ṭaṅkā"
+       ],
+       "die Rupie (auf Odia: Taṅkā)",
+       "the rupee (called ṭaṅkā in Odia)"
+      ],
+      [
+       [
+        "କାର୍ଡ",
+        "kārḍa"
+       ],
+       "die Karte (Bankkarte)",
+       "the (bank) card"
+      ],
+      [
+       [
+        "କାର୍ଡରେ ଦେଇହେବ କି?",
+        "kārḍare deiheba ki?"
+       ],
+       "kann ich mit Karte zahlen?",
+       "can I pay by card?"
+      ],
+      [
+       [
+        "ନଗଦ",
+        "nagada"
+       ],
+       "bar / das Bargeld",
+       "cash"
+      ],
+      [
+       [
+        "ଦାମ",
+        "dāma"
+       ],
+       "der Preis",
+       "the price"
+      ],
+      [
+       [
+        "ମହଙ୍ଗା",
+        "mahaṅgā"
+       ],
+       "teuer",
+       "expensive"
+      ],
+      [
+       [
+        "ଶସ୍ତା",
+        "śastā"
+       ],
+       "billig",
+       "cheap"
+      ],
+      [
+       [
+        "ବହୁତ ମହଙ୍ଗା",
+        "bahuta mahaṅgā"
+       ],
+       "das ist zu teuer",
+       "that's too expensive"
+      ],
+      [
+       [
+        "ବ୍ୟାଗ",
+        "byāga"
+       ],
+       "die Tüte",
+       "the bag"
+      ],
+      [
+       [
+        "ରସିଦ",
+        "rasida"
+       ],
+       "die Quittung",
+       "the receipt"
+      ]
+     ]
+    },
+    {
+     "id": "v17",
+     "type": "vocab",
+     "title": {
+      "de": "Unterwegs: Fahrkarten & Verkehrsmittel",
+      "en": "Getting around: tickets & transport"
+     },
+     "words": [
+      [
+       [
+        "ଟିକେଟ୍",
+        "ṭikeṭ"
+       ],
+       "die Fahrkarte / das Ticket",
+       "the ticket"
+      ],
+      [
+       [
+        "… ପାଇଁ ଗୋଟେ ଟିକେଟ୍",
+        "… pāiṁ goṭe ṭikeṭ"
+       ],
+       "eine Fahrkarte nach …",
+       "a ticket to …"
+      ],
+      [
+       [
+        "… କେବେ ଛାଡ଼ିବ?",
+        "… kebe chāṛiba?"
+       ],
+       "wann fährt … ab?",
+       "what time does … leave?"
+      ],
+      [
+       [
+        "ବସ୍",
+        "bas"
+       ],
+       "der Bus",
+       "the bus"
+      ],
+      [
+       [
+        "ଟ୍ରେନ୍",
+        "ṭren"
+       ],
+       "der Zug",
+       "the train"
+      ],
+      [
+       [
+        "ବସ୍ ଷ୍ଟପ୍",
+        "bas sṭap"
+       ],
+       "die Haltestelle",
+       "the stop"
+      ],
+      [
+       [
+        "ଷ୍ଟେସନ",
+        "sṭesana"
+       ],
+       "der Bahnhof",
+       "the station"
+      ],
+      [
+       [
+        "ଟ୍ୟାକ୍ସି",
+        "ṭyāksi"
+       ],
+       "das Taxi",
+       "the taxi"
+      ],
+      [
+       [
+        "ବିମାନବନ୍ଦର",
+        "bimānabandara"
+       ],
+       "der Flughafen",
+       "the airport"
+      ],
+      [
+       [
+        "ଗାଡ଼ି",
+        "gāṛi"
+       ],
+       "das Auto",
+       "the car"
+      ],
+      [
+       [
+        "ଉଡ଼ାଜାହାଜ",
+        "uṛājāhāja"
+       ],
+       "das Flugzeug",
+       "the plane"
+      ]
+     ]
+    },
+    {
+     "id": "v18",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Orte in der Stadt",
+      "en": "Important places in town"
+     },
+     "words": [
+      [
+       [
+        "ଔଷଧ ଦୋକାନ",
+        "auṣadha dokāna"
+       ],
+       "die Apotheke",
+       "the pharmacy"
+      ],
+      [
+       [
+        "ସୁପରମାର୍କେଟ",
+        "suparamārkeṭa"
+       ],
+       "der Supermarkt",
+       "the supermarket"
+      ],
+      [
+       [
+        "ଏଟିଏମ",
+        "eṭiema"
+       ],
+       "der Geldautomat",
+       "the cash machine / ATM"
+      ],
+      [
+       [
+        "ହୋଟେଲ",
+        "hoṭela"
+       ],
+       "das Restaurant (in Indien oft „Hotel“ genannt)",
+       "the restaurant (often called “hotel” in India)"
+      ],
+      [
+       [
+        "ବ୍ୟାଙ୍କ",
+        "byāṅka"
+       ],
+       "die Bank",
+       "the bank"
+      ],
+      [
+       [
+        "ଦୋକାନ",
+        "dokāna"
+       ],
+       "der Laden",
+       "the shop"
+      ],
+      [
+       [
+        "ବଜାର",
+        "bajāra"
+       ],
+       "der Markt",
+       "the market"
+      ],
+      [
+       [
+        "ଡାକ୍ତରଖାନା",
+        "ḍāktarakhānā"
+       ],
+       "das Krankenhaus",
+       "the hospital"
+      ],
+      [
+       [
+        "ଖୋଲା",
+        "kholā"
+       ],
+       "geöffnet / offen",
+       "open"
+      ],
+      [
+       [
+        "ବନ୍ଦ",
+        "banda"
+       ],
+       "geschlossen",
+       "closed"
+      ],
+      [
+       [
+        "ରାସ୍ତା",
+        "rāstā"
+       ],
+       "die Straße",
+       "the street"
+      ],
+      [
+       [
+        "ସହର",
+        "sahara"
+       ],
+       "die Stadt",
+       "the city / town"
+      ]
+     ]
+    },
+    {
+     "id": "v19",
+     "type": "vocab",
+     "title": {
+      "de": "Im Restaurant",
+      "en": "At the restaurant"
+     },
+     "words": [
+      [
+       [
+        "ଦୁଇଜଣଙ୍କ ପାଇଁ ଟେବୁଲ୍",
+        "duijaṇaṅka pāiṁ ṭebul"
+       ],
+       "einen Tisch für zwei, bitte",
+       "a table for two, please"
+      ],
+      [
+       [
+        "ମେନୁ",
+        "menu"
+       ],
+       "die Speisekarte",
+       "the menu"
+      ],
+      [
+       [
+        "ୱେଟର",
+        "weṭara"
+       ],
+       "der Kellner",
+       "the waiter"
+      ],
+      [
+       [
+        "ଖାଦ୍ୟ",
+        "khādya"
+       ],
+       "das Essen",
+       "the food"
+      ],
+      [
+       [
+        "ମାଂସ",
+        "māṁsa"
+       ],
+       "das Fleisch",
+       "the meat"
+      ],
+      [
+       [
+        "ମାଛ",
+        "mācha"
+       ],
+       "der Fisch",
+       "the fish"
+      ],
+      [
+       [
+        "ମୁଁ ନିରାମିଷ",
+        "muṁ nirāmiṣa"
+       ],
+       "ich bin Vegetarier(in)",
+       "I'm vegetarian"
+      ],
+      [
+       [
+        "ସୁସ୍ୱାଦୁ",
+        "susvādu"
+       ],
+       "lecker",
+       "delicious"
+      ],
+      [
+       [
+        "ବିଲ୍",
+        "bil"
+       ],
+       "die Rechnung",
+       "the bill"
+      ],
+      [
+       [
+        "ରାତି ଖାଇବା",
+        "rāti khāibā"
+       ],
+       "das Abendessen",
+       "the dinner"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u4",
+   "title": {
+    "de": "Einfache Grammatik",
+    "en": "Simple grammar"
+   },
+   "lessons": [
+    {
+     "id": "g04",
+     "type": "grammar",
+     "title": {
+      "de": "Das Präsens: -ଏ / -ଉଛି",
+      "en": "The present: -ଏ / -ଉଛି"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Für „gewöhnlich“ hängt man eine einfache Endung an (ମୁଁ କହେ – ich spreche), für „gerade“ -ଉଛି (ମୁଁ କହୁଛି – ich spreche gerade)."
+       },
+       {
+        "table": [
+         [
+          "Person",
+          "gewöhnlich",
+          "gerade"
+         ],
+         [
+          [
+           "ମୁଁ",
+           "muṁ"
+          ],
+          [
+           "କହେ",
+           "kahe"
+          ],
+          [
+           "କହୁଛି",
+           "kahuchi"
+          ]
+         ],
+         [
+          [
+           "ତୁମେ",
+           "tume"
+          ],
+          [
+           "କହ",
+           "kaha"
+          ],
+          [
+           "କହୁଛ",
+           "kahucha"
+          ]
+         ],
+         [
+          [
+           "ସେ",
+           "se"
+          ],
+          [
+           "କହେ",
+           "kahe"
+          ],
+          [
+           "କହୁଛି",
+           "kahuchi"
+          ]
+         ],
+         [
+          [
+           "ଆପଣ",
+           "āpaṇa"
+          ],
+          [
+           "କହନ୍ତି",
+           "kahanti"
+          ],
+          [
+           "କହୁଛନ୍ତି",
+           "kahuchanti"
+          ]
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "For “usually” you add a simple ending (ମୁଁ କହେ – I speak), for “right now” -ଉଛି (ମୁଁ କହୁଛି – I'm speaking)."
+       },
+       {
+        "table": [
+         [
+          "Person",
+          "usually",
+          "right now"
+         ],
+         [
+          [
+           "ମୁଁ",
+           "muṁ"
+          ],
+          [
+           "କହେ",
+           "kahe"
+          ],
+          [
+           "କହୁଛି",
+           "kahuchi"
+          ]
+         ],
+         [
+          [
+           "ତୁମେ",
+           "tume"
+          ],
+          [
+           "କହ",
+           "kaha"
+          ],
+          [
+           "କହୁଛ",
+           "kahucha"
+          ]
+         ],
+         [
+          [
+           "ସେ",
+           "se"
+          ],
+          [
+           "କହେ",
+           "kahe"
+          ],
+          [
+           "କହୁଛି",
+           "kahuchi"
+          ]
+         ],
+         [
+          [
+           "ଆପଣ",
+           "āpaṇa"
+          ],
+          [
+           "କହନ୍ତି",
+           "kahanti"
+          ],
+          [
+           "କହୁଛନ୍ତି",
+           "kahuchanti"
+          ]
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       [
+        "ମୁଁ ଟିକେ ଓଡ଼ିଆ ___.",
+        "muṁ ṭike oṛiā ___."
+       ],
+       [
+        "କହେ",
+        "kahe"
+       ],
+       {
+        "de": "Ich spreche ein bisschen Odia.",
+        "en": "I speak a little Odia."
+       },
+       [
+        [
+         "କହେ",
+         "kahe"
+        ],
+        [
+         "କହନ୍ତି",
+         "kahanti"
+        ]
+       ]
+      ],
+      [
+       [
+        "ଆପଣ କେଉଁଠି ___?",
+        "āpaṇa keuṁṭhi ___?"
+       ],
+       [
+        "ରହନ୍ତି",
+        "rahanti"
+       ],
+       {
+        "de": "Wo wohnen Sie?",
+        "en": "Where do you live?"
+       },
+       [
+        [
+         "ରହନ୍ତି",
+         "rahanti"
+        ],
+        [
+         "ରହେ",
+         "rahe"
+        ]
+       ]
+      ],
+      [
+       [
+        "ମୁଁ ପୁରୀକୁ ___.",
+        "muṁ purīku ___."
+       ],
+       [
+        "ଯାଉଛି",
+        "jāuchi"
+       ],
+       {
+        "de": "Ich fahre (gerade) nach Puri.",
+        "en": "I'm going to Puri."
+       },
+       [
+        [
+         "ଯାଉଛି",
+         "jāuchi"
+        ],
+        [
+         "ଯିବା",
+         "jibā"
+        ]
+       ]
+      ],
+      [
+       [
+        "ସେ ଚା ___.",
+        "se cā ___."
+       ],
+       [
+        "ପିଏ",
+        "pie"
+       ],
+       {
+        "de": "Er/Sie trinkt Tee.",
+        "en": "He/She drinks tea."
+       },
+       [
+        [
+         "ପିଏ",
+         "pie"
+        ],
+        [
+         "ପିଇବା",
+         "piibā"
+        ]
+       ]
+      ],
+      [
+       [
+        "ମୁଁ କାମ ___.",
+        "muṁ kāma ___."
+       ],
+       [
+        "କରେ",
+        "kare"
+       ],
+       {
+        "de": "Ich arbeite.",
+        "en": "I work."
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g05",
+     "type": "grammar",
+     "title": {
+      "de": "ମୋର … ଦରକାର – ich brauche",
+      "en": "ମୋର … ଦରକାର – I need"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "„Ich brauche“: ମୋର (mein) + Ding + ଦରକାର (nötig). „Ich möchte“: ମୁଁ … ଚାହେଁ."
+       },
+       {
+        "ex": [
+         [
+          [
+           "ମୋର ପାଣି ଦରକାର.",
+           "mora pāṇi darakāra."
+          ],
+          "Ich brauche Wasser."
+         ],
+         [
+          [
+           "ମୁଁ ଚା ଚାହେଁ.",
+           "muṁ cā cāheṁ."
+          ],
+          "Ich hätte gern Tee."
+         ],
+         [
+          [
+           "ଆପଣଙ୍କୁ କଣ ଦରକାର?",
+           "āpaṇaṅku kaṇa darakāra?"
+          ],
+          "Was brauchen Sie?"
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "“I need”: ମୋର (my) + thing + ଦରକାର (needed). “I'd like”: ମୁଁ … ଚାହେଁ."
+       },
+       {
+        "ex": [
+         [
+          [
+           "ମୋର ପାଣି ଦରକାର.",
+           "mora pāṇi darakāra."
+          ],
+          "I need water."
+         ],
+         [
+          [
+           "ମୁଁ ଚା ଚାହେଁ.",
+           "muṁ cā cāheṁ."
+          ],
+          "I'd like tea."
+         ],
+         [
+          [
+           "ଆପଣଙ୍କୁ କଣ ଦରକାର?",
+           "āpaṇaṅku kaṇa darakāra?"
+          ],
+          "What do you need?"
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       [
+        "___ ପାଣି ଦରକାର.",
+        "___ pāṇi darakāra."
+       ],
+       [
+        "ମୋର",
+        "mora"
+       ],
+       {
+        "de": "Ich brauche Wasser.",
+        "en": "I need water."
+       },
+       [
+        [
+         "ମୋର",
+         "mora"
+        ],
+        [
+         "ମୁଁ",
+         "muṁ"
+        ]
+       ]
+      ],
+      [
+       [
+        "ମୁଁ ଚା ___.",
+        "muṁ cā ___."
+       ],
+       [
+        "ଚାହେଁ",
+        "cāheṁ"
+       ],
+       {
+        "de": "Ich hätte gern Tee.",
+        "en": "I'd like tea."
+       },
+       [
+        [
+         "ଚାହେଁ",
+         "cāheṁ"
+        ],
+        [
+         "ଦରକାର",
+         "darakāra"
+        ]
+       ]
+      ],
+      [
+       [
+        "ମୋର ଦୁଇଟି ଟିକେଟ୍ ___.",
+        "mora duiṭi ṭikeṭ ___."
+       ],
+       [
+        "ଦରକାର",
+        "darakāra"
+       ],
+       {
+        "de": "Ich brauche zwei Fahrkarten.",
+        "en": "I need two tickets."
+       },
+       [
+        [
+         "ଦରକାର",
+         "darakāra"
+        ],
+        [
+         "ନାହିଁ",
+         "nāhiṁ"
+        ]
+       ]
+      ],
+      [
+       [
+        "ଆପଣଙ୍କୁ କଣ ___?",
+        "āpaṇaṅku kaṇa ___?"
+       ],
+       [
+        "ଦରକାର",
+        "darakāra"
+       ],
+       {
+        "de": "Was brauchen Sie?",
+        "en": "What do you need?"
+       },
+       [
+        [
+         "ଦରକାର",
+         "darakāra"
+        ],
+        [
+         "ଅଛି",
+         "achi"
+        ]
+       ]
+      ],
+      [
+       [
+        "ମୁଁ ଗୋଟେ କଫି ___.",
+        "muṁ goṭe kaphi ___."
+       ],
+       [
+        "ଚାହେଁ",
+        "cāheṁ"
+       ],
+       {
+        "de": "Ich hätte gern einen Kaffee.",
+        "en": "I'd like a coffee."
+       },
+       null
+      ]
+     ]
+    }
+   ],
+   "subtitle": {
+    "de": "Das Präsens, ମୋର … ଦରକାର",
+    "en": "the present tense, ମୋର … ଦରକାର"
+   }
+  }
+ ]
+}

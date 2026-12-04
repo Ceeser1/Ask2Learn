@@ -1,0 +1,3550 @@
+{
+ "id": "ur-PK",
+ "language": "ur",
+ "tag": "UR",
+ "name": {
+  "de": "Urdu",
+  "en": "Urdu"
+ },
+ "short": {
+  "de": "Urdu",
+  "en": "Urdu"
+ },
+ "variant": {
+  "de": "Urdu (Pakistan) in persisch-arabischer Schrift, mit Umschrift",
+  "en": "Urdu (Pakistan) in Perso-Arabic script, with transliteration"
+ },
+ "level": "A1",
+ "coverage": {
+  "de": "A1 Teile 1–4 – wird erweitert",
+  "en": "A1 parts 1–4 – more coming"
+ },
+ "natives": [
+  "de",
+  "en"
+ ],
+ "romanization": {
+  "de": "Umschrift",
+  "en": "transliteration"
+ },
+ "accents": "āīūṭḍṛśṁ",
+ "articles": [],
+ "equivalents": {},
+ "units": [
+  {
+   "id": "u0",
+   "title": {
+    "de": "Die Schrift: das Urdu-Alphabet",
+    "en": "The script: the Urdu alphabet"
+   },
+   "subtitle": {
+    "de": "Persisch-arabische Buchstaben, von rechts nach links",
+    "en": "Perso-Arabic letters, right to left"
+   },
+   "lessons": [
+    {
+     "id": "s01",
+     "type": "grammar",
+     "title": {
+      "de": "So funktioniert die Urdu-Schrift",
+      "en": "How Urdu script works"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Urdu schreibt man mit einer Erweiterung des persisch-arabischen Alphabets, von rechts nach links. Gedruckt wird meist im schwungvollen Nastaliq-Stil, in dem die Buchstaben schräg nach unten laufen."
+       },
+       {
+        "p": "Wie im Arabischen verbinden sich die Buchstaben und kurze Vokale schreibt man meist nicht. Dazu kommen Buchstaben für Laute des Urdu: ٹ ڈ ڑ (Zunge zurückgebogen), ھ (Hauch: بھ = bh), ں (nasal) und ے (e am Wortende)."
+       },
+       {
+        "ex": [
+         [
+          [
+           "اردو",
+           "urdū"
+          ],
+          "Urdu"
+         ],
+         [
+          [
+           "پاکستان",
+           "pākistān"
+          ],
+          "Pakistan"
+         ],
+         [
+          [
+           "چائے",
+           "cāy"
+          ],
+          "Tee"
+         ]
+        ]
+       },
+       {
+        "tip": "Gesprochen ist Urdu fast gleich wie Hindi – nur die Schrift und einige Wörter (aus dem Persischen und Arabischen) unterscheiden sich."
+       }
+      ],
+      "en": [
+       {
+        "p": "Urdu is written in an extended Perso-Arabic alphabet, from right to left. It's usually printed in the flowing Nastaliq style, where letters slope downwards."
+       },
+       {
+        "p": "As in Arabic, letters join and short vowels are usually not written. Urdu adds letters for its own sounds: ٹ ڈ ڑ (tongue curled back), ھ (aspiration: بھ = bh), ں (nasal) and ے (e at the end of a word)."
+       },
+       {
+        "ex": [
+         [
+          [
+           "اردو",
+           "urdū"
+          ],
+          "Urdu"
+         ],
+         [
+          [
+           "پاکستان",
+           "pākistān"
+          ],
+          "Pakistan"
+         ],
+         [
+          [
+           "چائے",
+           "cāy"
+          ],
+          "tea"
+         ]
+        ]
+       },
+       {
+        "tip": "Spoken Urdu is almost the same as Hindi – only the script and some words (from Persian and Arabic) differ."
+       }
+      ]
+     },
+     "exercises": [
+      [
+       {
+        "de": "In welche Richtung schreibt man Urdu?",
+        "en": "Which way is Urdu written?"
+       },
+       {
+        "de": "von rechts nach links",
+        "en": "right to left"
+       },
+       "",
+       [
+        {
+         "de": "von links nach rechts",
+         "en": "left to right"
+        },
+        {
+         "de": "von rechts nach links",
+         "en": "right to left"
+        }
+       ]
+      ],
+      [
+       {
+        "de": "Welcher Buchstabe ist das zurückgebogene „ṭ“?",
+        "en": "Which letter is the retroflex “ṭ”?"
+       },
+       "ٹ",
+       "",
+       [
+        "ت",
+        "ٹ",
+        "ث"
+       ]
+      ],
+      [
+       {
+        "de": "Was macht ھ?",
+        "en": "What does ھ do?"
+       },
+       {
+        "de": "fügt einen Hauch hinzu (bh, kh …)",
+        "en": "adds aspiration (bh, kh …)"
+       },
+       "",
+       [
+        {
+         "de": "fügt einen Hauch hinzu (bh, kh …)",
+         "en": "adds aspiration (bh, kh …)"
+        },
+        {
+         "de": "macht den Vokal lang",
+         "en": "makes the vowel long"
+        }
+       ]
+      ],
+      [
+       {
+        "de": "Welche Sprache klingt fast gleich wie Urdu?",
+        "en": "Which language sounds almost the same as Urdu?"
+       },
+       {
+        "de": "Hindi",
+        "en": "Hindi"
+       },
+       "",
+       [
+        {
+         "de": "Hindi",
+         "en": "Hindi"
+        },
+        {
+         "de": "Arabisch",
+         "en": "Arabic"
+        },
+        {
+         "de": "Persisch",
+         "en": "Persian"
+        }
+       ]
+      ],
+      [
+       "چائے",
+       [
+        "چائے",
+        "cāy"
+       ],
+       "",
+       null,
+       {
+        "de": "Schreib es in Umschrift (heißt: Tee)",
+        "en": "Write it in transliteration (means: tea)"
+       }
+      ]
+     ]
+    },
+    {
+     "id": "s02",
+     "type": "vocab",
+     "letters": true,
+     "title": {
+      "de": "Buchstaben",
+      "en": "Letters"
+     },
+     "notes": [
+      {
+       "de": "Die wichtigsten Buchstaben in ihrer Einzelform. Gleiche Grundform, andere Punkte = anderer Buchstabe: ب پ ت ٹ.",
+       "en": "The most important letters in their standalone form. Same basic shape, different dots = different letter: ب پ ت ٹ."
+      }
+     ],
+     "words": [
+      [
+       [
+        "ا",
+        "ā"
+       ],
+       "ā (langes a) oder Träger für Vokale",
+       "ā (long a) or a seat for vowels"
+      ],
+      [
+       [
+        "ب",
+        "b"
+       ],
+       "b",
+       "b"
+      ],
+      [
+       [
+        "پ",
+        "p"
+       ],
+       "p",
+       "p"
+      ],
+      [
+       [
+        "ت",
+        "t"
+       ],
+       "t (Zunge an den Zähnen)",
+       "t (tongue on the teeth)"
+      ],
+      [
+       [
+        "ٹ",
+        "ṭ"
+       ],
+       "t (Zunge zurückgebogen)",
+       "t (tongue curled back)"
+      ],
+      [
+       [
+        "ج",
+        "j"
+       ],
+       "dsch",
+       "j as in “jam”"
+      ],
+      [
+       [
+        "چ",
+        "c"
+       ],
+       "tsch",
+       "ch as in “church”"
+      ],
+      [
+       [
+        "د",
+        "d"
+       ],
+       "d (Zunge an den Zähnen)",
+       "d (tongue on the teeth)"
+      ],
+      [
+       [
+        "ڈ",
+        "ḍ"
+       ],
+       "d (Zunge zurückgebogen)",
+       "d (tongue curled back)"
+      ],
+      [
+       [
+        "ر",
+        "r"
+       ],
+       "gerolltes r",
+       "rolled r"
+      ],
+      [
+       [
+        "ڑ",
+        "ṛ"
+       ],
+       "r mit zurückgebogener Zunge",
+       "flapped r, tongue curled back"
+      ],
+      [
+       [
+        "س",
+        "s"
+       ],
+       "s",
+       "s"
+      ],
+      [
+       [
+        "ش",
+        "ś"
+       ],
+       "sch",
+       "sh"
+      ],
+      [
+       [
+        "ک",
+        "k"
+       ],
+       "k",
+       "k"
+      ],
+      [
+       [
+        "گ",
+        "g"
+       ],
+       "g",
+       "g"
+      ],
+      [
+       [
+        "ل",
+        "l"
+       ],
+       "l",
+       "l"
+      ],
+      [
+       [
+        "م",
+        "m"
+       ],
+       "m",
+       "m"
+      ],
+      [
+       [
+        "ن",
+        "n"
+       ],
+       "n",
+       "n"
+      ],
+      [
+       [
+        "ں",
+        "ṁ"
+       ],
+       "macht den Vokal davor nasal",
+       "makes the vowel before it nasal"
+      ],
+      [
+       [
+        "ہ",
+        "h"
+       ],
+       "h",
+       "h"
+      ],
+      [
+       [
+        "ھ",
+        "h (Hauch)"
+       ],
+       "Hauch nach dem Konsonanten (bh, kh …)",
+       "aspiration after a consonant (bh, kh …)"
+      ],
+      [
+       [
+        "ی",
+        "y / ī"
+       ],
+       "j oder langes i",
+       "y or long i"
+      ],
+      [
+       [
+        "ے",
+        "e"
+       ],
+       "e am Wortende",
+       "e at the end of a word"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u1",
+   "title": {
+    "de": "Grundwortschatz",
+    "en": "Core words"
+   },
+   "subtitle": {
+    "de": "Die Wörter, die du überall brauchst",
+    "en": "The words you need everywhere"
+   },
+   "lessons": [
+    {
+     "id": "v01",
+     "type": "vocab",
+     "title": {
+      "de": "Begrüßen & Höflichkeit",
+      "en": "Greetings & politeness"
+     },
+     "notes": [
+      {
+       "de": "Auf السلام علیکم antwortet man وعلیکم السلام (va ʿalaikum assalām). جی (jī) macht fast alles höflicher: جی ہاں (ja), جی نہیں (nein), جی؟ (wie bitte?).",
+       "en": "The answer to السلام علیکم is وعلیکم السلام (va ʿalaikum assalām). جی (jī) makes almost anything polite: جی ہاں (yes), جی نہیں (no), جی؟ (pardon?)."
+      }
+     ],
+     "words": [
+      [
+       [
+        "السلام علیکم",
+        "assalāmu ʿalaikum"
+       ],
+       "guten Tag (wörtlich: Friede sei mit Ihnen)",
+       "hello (literally: peace be upon you)"
+      ],
+      [
+       [
+        "شکریہ",
+        "śukriyā"
+       ],
+       "danke",
+       "thank you"
+      ],
+      [
+       [
+        "مہربانی کر کے",
+        "mehrbānī kar ke"
+       ],
+       "bitte",
+       "please"
+      ],
+      [
+       [
+        "معاف کیجیے",
+        "māf kījie"
+       ],
+       "Entschuldigung",
+       "sorry / excuse me"
+      ],
+      [
+       [
+        "کوئی بات نہیں",
+        "koī bāt nahīṁ"
+       ],
+       "keine Ursache / macht nichts",
+       "you're welcome / never mind"
+      ],
+      [
+       [
+        "صبح بخیر",
+        "subah bakhair"
+       ],
+       "guten Morgen",
+       "good morning"
+      ],
+      [
+       [
+        "شام بخیر",
+        "śām bakhair"
+       ],
+       "guten Abend",
+       "good evening"
+      ],
+      [
+       [
+        "آپ کیسے ہیں؟",
+        "āp kaise haiṁ?"
+       ],
+       "wie geht's?",
+       "how are you?"
+      ],
+      [
+       [
+        "میں ٹھیک ہوں، شکریہ",
+        "maiṁ ṭhīk hūṁ, śukriyā"
+       ],
+       "gut, danke",
+       "fine, thanks"
+      ],
+      [
+       [
+        "خدا حافظ",
+        "khudā hāfiz"
+       ],
+       "auf Wiedersehen (wörtlich: Gott schütze dich)",
+       "goodbye (literally: God protect you)"
+      ],
+      [
+       [
+        "پھر ملیں گے",
+        "phir mileṁ ge"
+       ],
+       "bis später",
+       "see you later"
+      ]
+     ]
+    },
+    {
+     "id": "v02",
+     "type": "vocab",
+     "title": {
+      "de": "Kleine Wörter",
+      "en": "Small words"
+     },
+     "words": [
+      [
+       [
+        "جی ہاں",
+        "jī hāṁ"
+       ],
+       "ja (höflich)",
+       "yes (polite)"
+      ],
+      [
+       [
+        "جی نہیں",
+        "jī nahīṁ"
+       ],
+       "nein (höflich)",
+       "no (polite)"
+      ],
+      [
+       [
+        "نہیں",
+        "nahīṁ"
+       ],
+       "nicht / nein",
+       "not / no"
+      ],
+      [
+       [
+        "اور",
+        "aur"
+       ],
+       "und",
+       "and"
+      ],
+      [
+       [
+        "لیکن",
+        "lekin"
+       ],
+       "aber",
+       "but"
+      ],
+      [
+       [
+        "یا",
+        "yā"
+       ],
+       "oder",
+       "or"
+      ],
+      [
+       [
+        "کے ساتھ",
+        "ke sāth"
+       ],
+       "mit",
+       "with"
+      ],
+      [
+       [
+        "بہت",
+        "bahut"
+       ],
+       "sehr",
+       "very"
+      ],
+      [
+       [
+        "یہاں",
+        "yahāṁ"
+       ],
+       "hier",
+       "here"
+      ],
+      [
+       [
+        "وہاں",
+        "vahāṁ"
+       ],
+       "dort",
+       "there"
+      ],
+      [
+       [
+        "بھی",
+        "bhī"
+       ],
+       "auch",
+       "also / too"
+      ],
+      [
+       [
+        "شاید",
+        "śāyad"
+       ],
+       "vielleicht",
+       "maybe"
+      ]
+     ]
+    },
+    {
+     "id": "v03",
+     "type": "vocab",
+     "title": {
+      "de": "Personen",
+      "en": "People"
+     },
+     "notes": [
+      {
+       "de": "آپ ist die höfliche Form und auch für Fremde richtig. وہ heißt „er“ und „sie“.",
+       "en": "آپ is the polite form and right for strangers. وہ means “he” and “she”."
+      }
+     ],
+     "words": [
+      [
+       [
+        "میں",
+        "maiṁ"
+       ],
+       "ich",
+       "I"
+      ],
+      [
+       [
+        "تم",
+        "tum"
+       ],
+       "du",
+       "you (informal)"
+      ],
+      [
+       [
+        "آپ",
+        "āp"
+       ],
+       "Sie (höflich)",
+       "you (polite)"
+      ],
+      [
+       [
+        "وہ",
+        "vo"
+       ],
+       "er / sie",
+       "he / she"
+      ],
+      [
+       [
+        "ہم",
+        "ham"
+       ],
+       "wir",
+       "we"
+      ],
+      [
+       [
+        "وہ لوگ",
+        "vo log"
+       ],
+       "sie (mehrere)",
+       "they"
+      ],
+      [
+       [
+        "شخص",
+        "śakhs"
+       ],
+       "die Person",
+       "the person"
+      ],
+      [
+       [
+        "آدمی",
+        "ādmī"
+       ],
+       "der Mann",
+       "the man"
+      ],
+      [
+       [
+        "عورت",
+        "aurat"
+       ],
+       "die Frau",
+       "the woman"
+      ],
+      [
+       [
+        "دوست",
+        "dost"
+       ],
+       "der Freund / die Freundin",
+       "the friend"
+      ]
+     ]
+    },
+    {
+     "id": "v04",
+     "type": "vocab",
+     "title": {
+      "de": "Fragewörter",
+      "en": "Question words"
+     },
+     "words": [
+      [
+       [
+        "کہاں",
+        "kahāṁ"
+       ],
+       "wo",
+       "where"
+      ],
+      [
+       [
+        "کیا",
+        "kyā"
+       ],
+       "was",
+       "what"
+      ],
+      [
+       [
+        "کون",
+        "kaun"
+       ],
+       "wer",
+       "who"
+      ],
+      [
+       [
+        "کب",
+        "kab"
+       ],
+       "wann",
+       "when"
+      ],
+      [
+       [
+        "کیسے",
+        "kaise"
+       ],
+       "wie",
+       "how"
+      ],
+      [
+       [
+        "کتنا",
+        "kitnā"
+       ],
+       "wie viel",
+       "how much"
+      ],
+      [
+       [
+        "کون سا",
+        "kaun sā"
+       ],
+       "welche(r, s)",
+       "which"
+      ],
+      [
+       [
+        "کیوں",
+        "kyoṁ"
+       ],
+       "warum",
+       "why"
+      ],
+      [
+       [
+        "کیونکہ",
+        "kyoṁki"
+       ],
+       "weil",
+       "because"
+      ],
+      [
+       [
+        "کہاں سے",
+        "kahāṁ se"
+       ],
+       "woher",
+       "where from"
+      ],
+      [
+       [
+        "کتنے بجے",
+        "kitne baje"
+       ],
+       "um wie viel Uhr",
+       "at what time"
+      ]
+     ]
+    },
+    {
+     "id": "v05",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Verben 1",
+      "en": "Key verbs 1"
+     },
+     "words": [
+      [
+       [
+        "ہونا",
+        "honā"
+       ],
+       "sein",
+       "to be"
+      ],
+      [
+       [
+        "چاہنا",
+        "cāhnā"
+       ],
+       "wollen",
+       "to want"
+      ],
+      [
+       [
+        "سکنا",
+        "saknā"
+       ],
+       "können",
+       "can / to be able to"
+      ],
+      [
+       [
+        "جانا",
+        "jānā"
+       ],
+       "gehen",
+       "to go"
+      ],
+      [
+       [
+        "آنا",
+        "ānā"
+       ],
+       "kommen",
+       "to come"
+      ],
+      [
+       [
+        "بولنا",
+        "bolnā"
+       ],
+       "sprechen",
+       "to speak"
+      ],
+      [
+       [
+        "کھانا",
+        "khānā"
+       ],
+       "essen",
+       "to eat"
+      ],
+      [
+       [
+        "پینا",
+        "pīnā"
+       ],
+       "trinken",
+       "to drink"
+      ],
+      [
+       [
+        "کرنا",
+        "karnā"
+       ],
+       "machen / tun",
+       "to do / to make"
+      ],
+      [
+       [
+        "رہنا",
+        "rahnā"
+       ],
+       "wohnen",
+       "to live (reside)"
+      ],
+      [
+       [
+        "دینا",
+        "denā"
+       ],
+       "geben",
+       "to give"
+      ]
+     ]
+    },
+    {
+     "id": "v06",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Verben 2",
+      "en": "Key verbs 2"
+     },
+     "words": [
+      [
+       [
+        "سمجھنا",
+        "samajhnā"
+       ],
+       "verstehen",
+       "to understand"
+      ],
+      [
+       [
+        "جاننا",
+        "jānnā"
+       ],
+       "wissen",
+       "to know"
+      ],
+      [
+       [
+        "ضرورت ہونا",
+        "zarūrat honā"
+       ],
+       "brauchen",
+       "to need"
+      ],
+      [
+       [
+        "پیسے دینا",
+        "paise denā"
+       ],
+       "bezahlen",
+       "to pay"
+      ],
+      [
+       [
+        "خریدنا",
+        "kharīdnā"
+       ],
+       "kaufen",
+       "to buy"
+      ],
+      [
+       [
+        "پسند کرنا",
+        "pasand karnā"
+       ],
+       "mögen",
+       "to like"
+      ],
+      [
+       [
+        "دیکھنا",
+        "dekhnā"
+       ],
+       "sehen",
+       "to see"
+      ],
+      [
+       [
+        "کام کرنا",
+        "kām karnā"
+       ],
+       "arbeiten",
+       "to work"
+      ],
+      [
+       [
+        "پڑھنا",
+        "paṛhnā"
+       ],
+       "lesen",
+       "to read"
+      ],
+      [
+       [
+        "لکھنا",
+        "likhnā"
+       ],
+       "schreiben",
+       "to write"
+      ],
+      [
+       [
+        "سننا",
+        "sunnā"
+       ],
+       "hören",
+       "to hear"
+      ],
+      [
+       [
+        "سونا",
+        "sonā"
+       ],
+       "schlafen",
+       "to sleep"
+      ]
+     ]
+    },
+    {
+     "id": "v07",
+     "type": "vocab",
+     "title": {
+      "de": "Zahlen 0–10",
+      "en": "Numbers 0–10"
+     },
+     "words": [
+      [
+       [
+        "صفر",
+        "sifar"
+       ],
+       "null",
+       "zero"
+      ],
+      [
+       [
+        "ایک",
+        "ek"
+       ],
+       "eins",
+       "one"
+      ],
+      [
+       [
+        "دو",
+        "do"
+       ],
+       "zwei",
+       "two"
+      ],
+      [
+       [
+        "تین",
+        "tīn"
+       ],
+       "drei",
+       "three"
+      ],
+      [
+       [
+        "چار",
+        "cār"
+       ],
+       "vier",
+       "four"
+      ],
+      [
+       [
+        "پانچ",
+        "pāṁc"
+       ],
+       "fünf",
+       "five"
+      ],
+      [
+       [
+        "چھ",
+        "chah"
+       ],
+       "sechs",
+       "six"
+      ],
+      [
+       [
+        "سات",
+        "sāt"
+       ],
+       "sieben",
+       "seven"
+      ],
+      [
+       [
+        "آٹھ",
+        "āṭh"
+       ],
+       "acht",
+       "eight"
+      ],
+      [
+       [
+        "نو",
+        "nau"
+       ],
+       "neun",
+       "nine"
+      ],
+      [
+       [
+        "دس",
+        "das"
+       ],
+       "zehn",
+       "ten"
+      ],
+      [
+       [
+        "نمبر",
+        "nambar"
+       ],
+       "die Zahl / die Nummer",
+       "the number"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u2",
+   "title": {
+    "de": "Erste Grammatik",
+    "en": "First grammar"
+   },
+   "lessons": [
+    {
+     "id": "g01",
+     "type": "grammar",
+     "title": {
+      "de": "Ich bin …: ہونا",
+      "en": "I am …: ہونا"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "„Sein“ hat im Präsens vier Formen. Sie stehen am Satzende."
+       },
+       {
+        "table": [
+         [
+          "Person",
+          "sein"
+         ],
+         [
+          [
+           "میں",
+           "maiṁ"
+          ],
+          [
+           "ہوں",
+           "hūṁ"
+          ]
+         ],
+         [
+          [
+           "تم",
+           "tum"
+          ],
+          [
+           "ہو",
+           "ho"
+          ]
+         ],
+         [
+          [
+           "وہ / یہ",
+           "vo / yah"
+          ],
+          [
+           "ہے",
+           "hai"
+          ]
+         ],
+         [
+          [
+           "ہم / آپ / وہ لوگ",
+           "ham / āp / vo log"
+          ],
+          [
+           "ہیں",
+           "haiṁ"
+          ]
+         ]
+        ]
+       },
+       {
+        "ex": [
+         [
+          [
+           "میں جرمن ہوں۔",
+           "maiṁ jarman hūṁ."
+          ],
+          "Ich bin Deutsche(r)."
+         ],
+         [
+          [
+           "آپ کیسے ہیں؟",
+           "āp kaise haiṁ?"
+          ],
+          "Wie geht es Ihnen?"
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "“To be” has four forms in the present. They come at the end of the sentence."
+       },
+       {
+        "table": [
+         [
+          "Person",
+          "to be"
+         ],
+         [
+          [
+           "میں",
+           "maiṁ"
+          ],
+          [
+           "ہوں",
+           "hūṁ"
+          ]
+         ],
+         [
+          [
+           "تم",
+           "tum"
+          ],
+          [
+           "ہو",
+           "ho"
+          ]
+         ],
+         [
+          [
+           "وہ / یہ",
+           "vo / yah"
+          ],
+          [
+           "ہے",
+           "hai"
+          ]
+         ],
+         [
+          [
+           "ہم / آپ / وہ لوگ",
+           "ham / āp / vo log"
+          ],
+          [
+           "ہیں",
+           "haiṁ"
+          ]
+         ]
+        ]
+       },
+       {
+        "ex": [
+         [
+          [
+           "میں جرمن ہوں۔",
+           "maiṁ jarman hūṁ."
+          ],
+          "I'm German."
+         ],
+         [
+          [
+           "آپ کیسے ہیں؟",
+           "āp kaise haiṁ?"
+          ],
+          "How are you?"
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       [
+        "میں جرمن ___۔",
+        "maiṁ jarman ___."
+       ],
+       [
+        "ہوں",
+        "hūṁ"
+       ],
+       {
+        "de": "Ich bin Deutsche(r).",
+        "en": "I'm German."
+       },
+       [
+        [
+         "ہوں",
+         "hūṁ"
+        ],
+        [
+         "ہے",
+         "hai"
+        ],
+        [
+         "ہیں",
+         "haiṁ"
+        ]
+       ]
+      ],
+      [
+       [
+        "آپ کیسے ___؟",
+        "āp kaise ___?"
+       ],
+       [
+        "ہیں",
+        "haiṁ"
+       ],
+       {
+        "de": "Wie geht es Ihnen?",
+        "en": "How are you?"
+       },
+       [
+        [
+         "ہے",
+         "hai"
+        ],
+        [
+         "ہیں",
+         "haiṁ"
+        ],
+        [
+         "ہو",
+         "ho"
+        ]
+       ]
+      ],
+      [
+       [
+        "وہ ڈاکٹر ___۔",
+        "vo ḍākṭar ___."
+       ],
+       [
+        "ہے",
+        "hai"
+       ],
+       {
+        "de": "Er/Sie ist Arzt/Ärztin.",
+        "en": "He/She is a doctor."
+       },
+       [
+        [
+         "ہے",
+         "hai"
+        ],
+        [
+         "ہوں",
+         "hūṁ"
+        ]
+       ]
+      ],
+      [
+       [
+        "تم کہاں ___؟",
+        "tum kahāṁ ___?"
+       ],
+       [
+        "ہو",
+        "ho"
+       ],
+       {
+        "de": "Wo bist du?",
+        "en": "Where are you?"
+       },
+       [
+        [
+         "ہو",
+         "ho"
+        ],
+        [
+         "ہوں",
+         "hūṁ"
+        ]
+       ]
+      ],
+      [
+       [
+        "ہم دوست ___۔",
+        "ham dost ___."
+       ],
+       [
+        "ہیں",
+        "haiṁ"
+       ],
+       {
+        "de": "Wir sind Freunde.",
+        "en": "We're friends."
+       },
+       [
+        [
+         "ہیں",
+         "haiṁ"
+        ],
+        [
+         "ہے",
+         "hai"
+        ]
+       ]
+      ],
+      [
+       [
+        "میں ٹھیک ___۔",
+        "maiṁ ṭhīk ___."
+       ],
+       [
+        "ہوں",
+        "hūṁ"
+       ],
+       {
+        "de": "Mir geht es gut.",
+        "en": "I'm fine."
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g02",
+     "type": "grammar",
+     "title": {
+      "de": "Das Verb am Ende & Nachsilben",
+      "en": "Verb last & postpositions"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Urdu stellt das Verb ans Ende. „In, aus, mit“ stehen nach dem Nomen:"
+       },
+       {
+        "table": [
+         [
+          "Urdu",
+          "Bedeutung",
+          "Beispiel"
+         ],
+         [
+          [
+           "میں",
+           "meṁ"
+          ],
+          "in",
+          [
+           "لاہور میں",
+           "lāhaur meṁ"
+          ]
+         ],
+         [
+          [
+           "سے",
+           "se"
+          ],
+          "aus, von",
+          [
+           "جرمنی سے",
+           "jarmanī se"
+          ]
+         ],
+         [
+          [
+           "کے ساتھ",
+           "ke sāth"
+          ],
+          "mit",
+          [
+           "دوست کے ساتھ",
+           "dost ke sāth"
+          ]
+         ]
+        ]
+       },
+       {
+        "tip": "میں heißt „ich“ (maiṁ) und „in“ (meṁ) – gleich geschrieben, unterschiedlich gesprochen."
+       }
+      ],
+      "en": [
+       {
+        "p": "Urdu puts the verb at the end. “In, from, with” come after the noun:"
+       },
+       {
+        "table": [
+         [
+          "Urdu",
+          "Meaning",
+          "Example"
+         ],
+         [
+          [
+           "میں",
+           "meṁ"
+          ],
+          "in",
+          [
+           "لاہور میں",
+           "lāhaur meṁ"
+          ]
+         ],
+         [
+          [
+           "سے",
+           "se"
+          ],
+          "from",
+          [
+           "جرمنی سے",
+           "jarmanī se"
+          ]
+         ],
+         [
+          [
+           "کے ساتھ",
+           "ke sāth"
+          ],
+          "with",
+          [
+           "دوست کے ساتھ",
+           "dost ke sāth"
+          ]
+         ]
+        ]
+       },
+       {
+        "tip": "میں means both “I” (maiṁ) and “in” (meṁ) – written the same, pronounced differently."
+       }
+      ]
+     },
+     "exercises": [
+      [
+       [
+        "میں لاہور ___ رہتا ہوں۔",
+        "maiṁ lāhaur ___ rahtā hūṁ."
+       ],
+       [
+        "میں",
+        "meṁ"
+       ],
+       {
+        "de": "Ich wohne in Lahore.",
+        "en": "I live in Lahore."
+       },
+       [
+        [
+         "میں",
+         "meṁ"
+        ],
+        [
+         "سے",
+         "se"
+        ]
+       ]
+      ],
+      [
+       [
+        "میں جرمنی ___ ہوں۔",
+        "maiṁ jarmanī ___ hūṁ."
+       ],
+       [
+        "سے",
+        "se"
+       ],
+       {
+        "de": "Ich komme aus Deutschland.",
+        "en": "I'm from Germany."
+       },
+       [
+        [
+         "میں",
+         "meṁ"
+        ],
+        [
+         "سے",
+         "se"
+        ]
+       ]
+      ],
+      [
+       [
+        "میں دوست کے ___ ہوں۔",
+        "maiṁ dost ke ___ hūṁ."
+       ],
+       [
+        "ساتھ",
+        "sāth"
+       ],
+       {
+        "de": "Ich bin mit einem Freund unterwegs.",
+        "en": "I'm with a friend."
+       },
+       [
+        [
+         "ساتھ",
+         "sāth"
+        ],
+        [
+         "سے",
+         "se"
+        ]
+       ]
+      ],
+      [
+       {
+        "de": "Ich trinke Tee.",
+        "en": "I drink tea."
+       },
+       [
+        "میں چائے پیتا ہوں۔",
+        "maiṁ cāy pītā hūṁ."
+       ],
+       "",
+       [
+        [
+         "میں چائے پیتا ہوں۔",
+         "maiṁ cāy pītā hūṁ."
+        ],
+        [
+         "میں پیتا ہوں چائے۔",
+         "maiṁ pītā hūṁ cāy."
+        ]
+       ],
+       {
+        "de": "Wähle den richtigen Satz",
+        "en": "Choose the correct sentence"
+       }
+      ],
+      [
+       [
+        "آپ کہاں ___ ہیں؟",
+        "āp kahāṁ ___ haiṁ?"
+       ],
+       [
+        "سے",
+        "se"
+       ],
+       {
+        "de": "Woher kommen Sie?",
+        "en": "Where are you from?"
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g03",
+     "type": "grammar",
+     "title": {
+      "de": "Verneinung & Fragen: نہیں & کیا",
+      "en": "Negation & questions: نہیں & کیا"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "نہیں steht vor dem Verb. کیا am Satzanfang macht eine Ja/Nein-Frage."
+       },
+       {
+        "ex": [
+         [
+          [
+           "مجھے نہیں پتا۔",
+           "mujhe nahīṁ patā."
+          ],
+          "Ich weiß nicht."
+         ],
+         [
+          [
+           "کیا آپ انگریزی بولتے ہیں؟",
+           "kyā āp angrezī bolte haiṁ?"
+          ],
+          "Sprechen Sie Englisch?"
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "نہیں goes before the verb. کیا at the start makes a yes/no question."
+       },
+       {
+        "ex": [
+         [
+          [
+           "مجھے نہیں پتا۔",
+           "mujhe nahīṁ patā."
+          ],
+          "I don't know."
+         ],
+         [
+          [
+           "کیا آپ انگریزی بولتے ہیں؟",
+           "kyā āp angrezī bolte haiṁ?"
+          ],
+          "Do you speak English?"
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       [
+        "میں جرمن ___ ہوں۔",
+        "maiṁ jarman ___ hūṁ."
+       ],
+       [
+        "نہیں",
+        "nahīṁ"
+       ],
+       {
+        "de": "Ich bin kein Deutscher.",
+        "en": "I'm not German."
+       },
+       [
+        [
+         "نہیں",
+         "nahīṁ"
+        ],
+        [
+         "کیا",
+         "kyā"
+        ]
+       ]
+      ],
+      [
+       [
+        "___ آپ انگریزی بولتے ہیں؟",
+        "___ āp angrezī bolte haiṁ?"
+       ],
+       [
+        "کیا",
+        "kyā"
+       ],
+       {
+        "de": "Sprechen Sie Englisch?",
+        "en": "Do you speak English?"
+       },
+       [
+        [
+         "کیا",
+         "kyā"
+        ],
+        [
+         "نہیں",
+         "nahīṁ"
+        ]
+       ]
+      ],
+      [
+       [
+        "یہ مہنگا ___ ہے۔",
+        "yah mahaṁgā ___ hai."
+       ],
+       [
+        "نہیں",
+        "nahīṁ"
+       ],
+       {
+        "de": "Das ist nicht teuer.",
+        "en": "This isn't expensive."
+       },
+       [
+        [
+         "نہیں",
+         "nahīṁ"
+        ],
+        [
+         "کیا",
+         "kyā"
+        ]
+       ]
+      ],
+      [
+       [
+        "آپ ___ چاہتے ہیں؟",
+        "āp ___ cāhte haiṁ?"
+       ],
+       [
+        "کیا",
+        "kyā"
+       ],
+       {
+        "de": "Was möchten Sie?",
+        "en": "What would you like?"
+       },
+       [
+        [
+         "کیا",
+         "kyā"
+        ],
+        [
+         "کون",
+         "kaun"
+        ]
+       ]
+      ],
+      [
+       [
+        "مجھے ___ پتا۔",
+        "mujhe ___ patā."
+       ],
+       [
+        "نہیں",
+        "nahīṁ"
+       ],
+       {
+        "de": "Ich weiß nicht.",
+        "en": "I don't know."
+       },
+       null
+      ]
+     ]
+    }
+   ],
+   "subtitle": {
+    "de": "ہونا (sein), das Verb am Ende, نہیں & کیا",
+    "en": "ہونا (to be), the verb last, نہیں & کیا"
+   }
+  },
+  {
+   "id": "u3",
+   "title": {
+    "de": "Einfache Bitten & Fragen",
+    "en": "Simple requests & questions"
+   },
+   "subtitle": {
+    "de": "Wo bin ich? Wo ist …? Können Sie bitte …? Uhrzeit, Datum, bestellen, bezahlen, Fahrkarten",
+    "en": "Where am I? Where is …? Can you please …? Time, date, ordering, paying, tickets"
+   },
+   "lessons": [
+    {
+     "id": "v08",
+     "type": "vocab",
+     "title": {
+      "de": "Wo bin ich? Wo ist …?",
+      "en": "Where am I? Where is …?"
+     },
+     "words": [
+      [
+       [
+        "میں کہاں ہوں؟",
+        "maiṁ kahāṁ hūṁ?"
+       ],
+       "wo bin ich?",
+       "where am I?"
+      ],
+      [
+       [
+        "میں راستہ بھول گیا ہوں",
+        "maiṁ rāstā bhūl gayā hūṁ"
+       ],
+       "ich habe mich verlaufen (Mann; Frau: gayī)",
+       "I'm lost (man; woman: gayī)"
+      ],
+      [
+       [
+        "ٹوائلٹ کہاں ہے؟",
+        "ṭāyleṭ kahāṁ hai?"
+       ],
+       "wo ist die Toilette?",
+       "where is the toilet?"
+      ],
+      [
+       [
+        "ٹوائلٹ",
+        "ṭāyleṭ"
+       ],
+       "die Toilette",
+       "the toilet"
+      ],
+      [
+       [
+        "… کہاں ہے؟",
+        "… kahāṁ hai?"
+       ],
+       "wo ist …?",
+       "where is …?"
+      ],
+      [
+       [
+        "کیا یہ دور ہے؟",
+        "kyā yah dūr hai?"
+       ],
+       "ist es weit?",
+       "is it far?"
+      ],
+      [
+       [
+        "بائیں",
+        "bāeṁ"
+       ],
+       "links",
+       "(on the) left"
+      ],
+      [
+       [
+        "دائیں",
+        "dāeṁ"
+       ],
+       "rechts",
+       "(on the) right"
+      ],
+      [
+       [
+        "سیدھا",
+        "sīdhā"
+       ],
+       "geradeaus",
+       "straight ahead"
+      ],
+      [
+       [
+        "قریب",
+        "qarīb"
+       ],
+       "nah / in der Nähe",
+       "near / close by"
+      ],
+      [
+       [
+        "دور",
+        "dūr"
+       ],
+       "weit weg",
+       "far away"
+      ],
+      [
+       [
+        "نقشہ",
+        "naqśā"
+       ],
+       "die Landkarte / der Stadtplan",
+       "the map"
+      ]
+     ]
+    },
+    {
+     "id": "v09",
+     "type": "vocab",
+     "title": {
+      "de": "Können Sie bitte …? Einfache Bitten",
+      "en": "Can you please …? Simple requests"
+     },
+     "words": [
+      [
+       [
+        "کیا آپ میری مدد کر سکتے ہیں؟",
+        "kyā āp merī madad kar sakte haiṁ?"
+       ],
+       "können Sie mir helfen?",
+       "can you help me?"
+      ],
+      [
+       [
+        "بچاؤ!",
+        "bacāo!"
+       ],
+       "Hilfe!",
+       "help!"
+      ],
+      [
+       [
+        "کیا آپ مجھے بتا سکتے ہیں …؟",
+        "kyā āp mujhe batā sakte haiṁ …?"
+       ],
+       "können Sie mir sagen …?",
+       "can you tell me …?"
+      ],
+      [
+       [
+        "کیا آپ مجھے دکھا سکتے ہیں؟",
+        "kyā āp mujhe dikhā sakte haiṁ?"
+       ],
+       "können Sie es mir zeigen?",
+       "can you show me?"
+      ],
+      [
+       [
+        "کیا آپ لکھ سکتے ہیں؟",
+        "kyā āp likh sakte haiṁ?"
+       ],
+       "können Sie das aufschreiben?",
+       "can you write it down?"
+      ],
+      [
+       [
+        "کیا میں … سکتا ہوں؟",
+        "kyā maiṁ … saktā hūṁ?"
+       ],
+       "kann ich …? / darf ich …? (Mann; Frau: saktī)",
+       "can I …? / may I …? (man; woman: saktī)"
+      ],
+      [
+       [
+        "کیا آپ کے پاس … ہے؟",
+        "kyā āp ke pās … hai?"
+       ],
+       "haben Sie …?",
+       "do you have …?"
+      ],
+      [
+       [
+        "مجھے … چاہیے",
+        "mujhe … cāhiye"
+       ],
+       "ich hätte gern … / ich brauche …",
+       "I'd like … / I need …"
+      ],
+      [
+       [
+        "مجھے … کی ضرورت ہے",
+        "mujhe … kī zarūrat hai"
+       ],
+       "ich brauche …",
+       "I need …"
+      ],
+      [
+       [
+        "ایک منٹ",
+        "ek minaṭ"
+       ],
+       "einen Moment, bitte",
+       "one moment, please"
+      ],
+      [
+       [
+        "ذرا راستہ دیجیے",
+        "zarā rāstā dījie"
+       ],
+       "Entschuldigung, darf ich mal?",
+       "excuse me (may I get past?)"
+      ]
+     ]
+    },
+    {
+     "id": "v10",
+     "type": "vocab",
+     "title": {
+      "de": "Wenn du nicht verstehst",
+      "en": "When you don't understand"
+     },
+     "words": [
+      [
+       [
+        "مجھے سمجھ نہیں آیا",
+        "mujhe samajh nahīṁ āyā"
+       ],
+       "ich verstehe nicht",
+       "I don't understand"
+      ],
+      [
+       [
+        "دوبارہ کہیے",
+        "dobārā kahie"
+       ],
+       "bitte noch einmal sagen",
+       "please say it again"
+      ],
+      [
+       [
+        "آہستہ بولیے",
+        "āhista bolie"
+       ],
+       "bitte langsam sprechen",
+       "please speak slowly"
+      ],
+      [
+       [
+        "کیا آپ انگریزی بولتے ہیں؟",
+        "kyā āp angrezī bolte haiṁ?"
+       ],
+       "sprechen Sie Englisch?",
+       "do you speak English?"
+      ],
+      [
+       [
+        "مجھے نہیں پتا",
+        "mujhe nahīṁ patā"
+       ],
+       "ich weiß nicht",
+       "I don't know"
+      ],
+      [
+       [
+        "… کو اردو میں کیا کہتے ہیں؟",
+        "… ko urdū meṁ kyā kahte haiṁ?"
+       ],
+       "wie sagt man … auf Urdu?",
+       "how do you say … in Urdu?"
+      ],
+      [
+       [
+        "… کا مطلب کیا ہے؟",
+        "… kā matlab kyā hai?"
+       ],
+       "was bedeutet …?",
+       "what does … mean?"
+      ],
+      [
+       [
+        "لفظ",
+        "lafz"
+       ],
+       "das Wort",
+       "the word"
+      ],
+      [
+       [
+        "ٹھیک ہے",
+        "ṭhīk hai"
+       ],
+       "in Ordnung / okay",
+       "OK / all right"
+      ],
+      [
+       [
+        "ضرور",
+        "zarūr"
+       ],
+       "klar / natürlich",
+       "sure / of course"
+      ],
+      [
+       [
+        "کوئی مسئلہ نہیں",
+        "koī masla nahīṁ"
+       ],
+       "kein Problem",
+       "no problem"
+      ]
+     ]
+    },
+    {
+     "id": "v11",
+     "type": "vocab",
+     "title": {
+      "de": "Zahlen 11–30",
+      "en": "Numbers 11–30"
+     },
+     "words": [
+      [
+       [
+        "گیارہ",
+        "gyārah"
+       ],
+       "elf",
+       "eleven"
+      ],
+      [
+       [
+        "بارہ",
+        "bārah"
+       ],
+       "zwölf",
+       "twelve"
+      ],
+      [
+       [
+        "تیرہ",
+        "terah"
+       ],
+       "dreizehn",
+       "thirteen"
+      ],
+      [
+       [
+        "چودہ",
+        "caudah"
+       ],
+       "vierzehn",
+       "fourteen"
+      ],
+      [
+       [
+        "پندرہ",
+        "pandrah"
+       ],
+       "fünfzehn",
+       "fifteen"
+      ],
+      [
+       [
+        "سولہ",
+        "solah"
+       ],
+       "sechzehn",
+       "sixteen"
+      ],
+      [
+       [
+        "سترہ",
+        "satrah"
+       ],
+       "siebzehn",
+       "seventeen"
+      ],
+      [
+       [
+        "اٹھارہ",
+        "aṭhārah"
+       ],
+       "achtzehn",
+       "eighteen"
+      ],
+      [
+       [
+        "انیس",
+        "unnīs"
+       ],
+       "neunzehn",
+       "nineteen"
+      ],
+      [
+       [
+        "بیس",
+        "bīs"
+       ],
+       "zwanzig",
+       "twenty"
+      ],
+      [
+       [
+        "اکیس",
+        "ikkīs"
+       ],
+       "einundzwanzig",
+       "twenty-one"
+      ],
+      [
+       [
+        "تیس",
+        "tīs"
+       ],
+       "dreißig",
+       "thirty"
+      ]
+     ]
+    },
+    {
+     "id": "v12",
+     "type": "vocab",
+     "title": {
+      "de": "Wie spät ist es?",
+      "en": "What time is it?"
+     },
+     "words": [
+      [
+       [
+        "کتنے بجے ہیں؟",
+        "kitne baje haiṁ?"
+       ],
+       "wie spät ist es?",
+       "what time is it?"
+      ],
+      [
+       [
+        "بجے",
+        "baje"
+       ],
+       "Uhr (bei Uhrzeiten)",
+       "o'clock"
+      ],
+      [
+       [
+        "منٹ",
+        "minaṭ"
+       ],
+       "die Minute",
+       "the minute"
+      ],
+      [
+       [
+        "آدھا",
+        "ādhā"
+       ],
+       "halb",
+       "half"
+      ],
+      [
+       [
+        "ابھی",
+        "abhī"
+       ],
+       "jetzt",
+       "now"
+      ],
+      [
+       [
+        "بعد میں",
+        "bād meṁ"
+       ],
+       "später",
+       "later"
+      ],
+      [
+       [
+        "پہلے",
+        "pehle"
+       ],
+       "vorher",
+       "before"
+      ],
+      [
+       [
+        "جلدی",
+        "jaldī"
+       ],
+       "früh",
+       "early"
+      ],
+      [
+       [
+        "دیر سے",
+        "der se"
+       ],
+       "spät",
+       "late"
+      ],
+      [
+       [
+        "صبح",
+        "subah"
+       ],
+       "der Morgen",
+       "the morning"
+      ],
+      [
+       [
+        "دوپہر",
+        "dopahar"
+       ],
+       "der Nachmittag",
+       "the afternoon"
+      ],
+      [
+       [
+        "شام",
+        "śām"
+       ],
+       "der Abend",
+       "the evening"
+      ],
+      [
+       [
+        "رات",
+        "rāt"
+       ],
+       "die Nacht",
+       "the night"
+      ],
+      [
+       [
+        "گھنٹہ",
+        "ghanṭā"
+       ],
+       "die Stunde (Dauer)",
+       "the hour (duration)"
+      ]
+     ]
+    },
+    {
+     "id": "v13",
+     "type": "vocab",
+     "title": {
+      "de": "Welcher Tag ist heute?",
+      "en": "What day is it today?"
+     },
+     "notes": [
+      {
+       "de": "کل heißt „morgen“ und „gestern“. ہفتہ heißt „Woche“ und „Samstag“. Die Zeitform bzw. der Zusammenhang zeigt, was gemeint ist.",
+       "en": "کل means both “tomorrow” and “yesterday”. ہفتہ means both “week” and “Saturday”. The tense or context shows which."
+      }
+     ],
+     "words": [
+      [
+       [
+        "آج کون سا دن ہے؟",
+        "āj kaun sā din hai?"
+       ],
+       "welcher Tag ist heute?",
+       "what day is it today?"
+      ],
+      [
+       [
+        "آج",
+        "āj"
+       ],
+       "heute",
+       "today"
+      ],
+      [
+       [
+        "کل",
+        "kal"
+       ],
+       "morgen / gestern (je nach Zeitform)",
+       "tomorrow / yesterday (depends on the tense)"
+      ],
+      [
+       [
+        "پیر",
+        "pīr"
+       ],
+       "Montag",
+       "Monday"
+      ],
+      [
+       [
+        "منگل",
+        "maṅgal"
+       ],
+       "Dienstag",
+       "Tuesday"
+      ],
+      [
+       [
+        "بدھ",
+        "budh"
+       ],
+       "Mittwoch",
+       "Wednesday"
+      ],
+      [
+       [
+        "جمعرات",
+        "jumerāt"
+       ],
+       "Donnerstag",
+       "Thursday"
+      ],
+      [
+       [
+        "جمعہ",
+        "jumʿa"
+       ],
+       "Freitag",
+       "Friday"
+      ],
+      [
+       [
+        "ہفتہ",
+        "haftā"
+       ],
+       "Samstag / die Woche",
+       "Saturday / the week"
+      ],
+      [
+       [
+        "اتوار",
+        "itvār"
+       ],
+       "Sonntag",
+       "Sunday"
+      ],
+      [
+       [
+        "دن",
+        "din"
+       ],
+       "der Tag",
+       "the day"
+      ]
+     ]
+    },
+    {
+     "id": "v14",
+     "type": "vocab",
+     "title": {
+      "de": "Sich vorstellen",
+      "en": "Introducing yourself"
+     },
+     "words": [
+      [
+       [
+        "میرا نام … ہے",
+        "merā nām … hai"
+       ],
+       "ich heiße …",
+       "my name is …"
+      ],
+      [
+       [
+        "آپ کا نام کیا ہے؟",
+        "āp kā nām kyā hai?"
+       ],
+       "wie heißen Sie?",
+       "what's your name?"
+      ],
+      [
+       [
+        "آپ سے مل کر خوشی ہوئی",
+        "āp se mil kar khuśī huī"
+       ],
+       "freut mich",
+       "nice to meet you"
+      ],
+      [
+       [
+        "نام",
+        "nām"
+       ],
+       "der Name",
+       "the name"
+      ],
+      [
+       [
+        "میں … سے ہوں",
+        "maiṁ … se hūṁ"
+       ],
+       "ich komme aus …",
+       "I'm from …"
+      ],
+      [
+       [
+        "آپ کہاں سے ہیں؟",
+        "āp kahāṁ se haiṁ?"
+       ],
+       "woher kommen Sie?",
+       "where are you from?"
+      ],
+      [
+       [
+        "میں … میں رہتا ہوں",
+        "maiṁ … meṁ rahtā hūṁ"
+       ],
+       "ich wohne in … (Mann; Frau: rahtī)",
+       "I live in … (man; woman: rahtī)"
+      ],
+      [
+       [
+        "میں تھوڑی اردو بولتا ہوں",
+        "maiṁ thoṛī urdū boltā hūṁ"
+       ],
+       "ich spreche ein bisschen Urdu (Mann; Frau: boltī)",
+       "I speak a little Urdu (man; woman: boltī)"
+      ],
+      [
+       [
+        "جرمنی",
+        "jarmanī"
+       ],
+       "Deutschland",
+       "Germany"
+      ],
+      [
+       [
+        "جرمن",
+        "jarman"
+       ],
+       "Deutsch (die Sprache)",
+       "German (the language)"
+      ],
+      [
+       [
+        "انگریزی",
+        "angrezī"
+       ],
+       "Englisch (die Sprache)",
+       "English (the language)"
+      ],
+      [
+       [
+        "اردو",
+        "urdū"
+       ],
+       "Urdu (die Sprache)",
+       "Urdu (the language)"
+      ]
+     ]
+    },
+    {
+     "id": "v15",
+     "type": "vocab",
+     "title": {
+      "de": "Im Café: bestellen",
+      "en": "At the café: ordering"
+     },
+     "words": [
+      [
+       [
+        "کافی",
+        "kāfī"
+       ],
+       "der Kaffee",
+       "the coffee"
+      ],
+      [
+       [
+        "چائے",
+        "cāy"
+       ],
+       "der Tee",
+       "the tea"
+      ],
+      [
+       [
+        "پانی",
+        "pānī"
+       ],
+       "das Wasser",
+       "the water"
+      ],
+      [
+       [
+        "بیئر",
+        "bīyar"
+       ],
+       "das Bier",
+       "the beer"
+      ],
+      [
+       [
+        "شراب",
+        "śarāb"
+       ],
+       "der Wein",
+       "the wine"
+      ],
+      [
+       [
+        "جوس",
+        "jūs"
+       ],
+       "der Saft",
+       "the juice"
+      ],
+      [
+       [
+        "دودھ",
+        "dūdh"
+       ],
+       "die Milch",
+       "the milk"
+      ],
+      [
+       [
+        "چینی",
+        "cīnī"
+       ],
+       "der Zucker",
+       "the sugar"
+      ],
+      [
+       [
+        "روٹی",
+        "roṭī"
+       ],
+       "das Fladenbrot (Roti)",
+       "the flatbread (roti)"
+      ],
+      [
+       [
+        "ایک اور",
+        "ek aur"
+       ],
+       "noch eins, bitte",
+       "one more, please"
+      ],
+      [
+       [
+        "بل لائیے",
+        "bil lāie"
+       ],
+       "die Rechnung, bitte",
+       "the bill, please"
+      ]
+     ]
+    },
+    {
+     "id": "v16",
+     "type": "vocab",
+     "title": {
+      "de": "Bezahlen: Was kostet das?",
+      "en": "Paying: how much is it?"
+     },
+     "words": [
+      [
+       [
+        "یہ کتنے کا ہے؟",
+        "yah kitne kā hai?"
+       ],
+       "wie viel kostet das?",
+       "how much is it?"
+      ],
+      [
+       [
+        "پیسے",
+        "paise"
+       ],
+       "das Geld",
+       "the money"
+      ],
+      [
+       [
+        "روپیہ",
+        "rupaya"
+       ],
+       "die (pakistanische) Rupie",
+       "the (Pakistani) rupee"
+      ],
+      [
+       [
+        "کارڈ",
+        "kārḍ"
+       ],
+       "die Karte (Bankkarte)",
+       "the (bank) card"
+      ],
+      [
+       [
+        "کیا میں کارڈ سے ادائیگی کر سکتا ہوں؟",
+        "kyā maiṁ kārḍ se adāigī kar saktā hūṁ?"
+       ],
+       "kann ich mit Karte zahlen? (Mann; Frau: saktī)",
+       "can I pay by card? (man; woman: saktī)"
+      ],
+      [
+       [
+        "نقد",
+        "naqd"
+       ],
+       "bar / das Bargeld",
+       "cash"
+      ],
+      [
+       [
+        "قیمت",
+        "qīmat"
+       ],
+       "der Preis",
+       "the price"
+      ],
+      [
+       [
+        "مہنگا",
+        "mahaṁgā"
+       ],
+       "teuer",
+       "expensive"
+      ],
+      [
+       [
+        "سستا",
+        "sastā"
+       ],
+       "billig",
+       "cheap"
+      ],
+      [
+       [
+        "بہت مہنگا ہے",
+        "bahut mahaṁgā hai"
+       ],
+       "das ist zu teuer",
+       "that's too expensive"
+      ],
+      [
+       [
+        "تھیلا",
+        "thailā"
+       ],
+       "die Tüte",
+       "the bag"
+      ],
+      [
+       [
+        "رسید",
+        "rasīd"
+       ],
+       "die Quittung",
+       "the receipt"
+      ]
+     ]
+    },
+    {
+     "id": "v17",
+     "type": "vocab",
+     "title": {
+      "de": "Unterwegs: Fahrkarten & Verkehrsmittel",
+      "en": "Getting around: tickets & transport"
+     },
+     "words": [
+      [
+       [
+        "ٹکٹ",
+        "ṭikaṭ"
+       ],
+       "die Fahrkarte / das Ticket",
+       "the ticket"
+      ],
+      [
+       [
+        "… کا ایک ٹکٹ",
+        "… kā ek ṭikaṭ"
+       ],
+       "eine Fahrkarte nach …",
+       "a ticket to …"
+      ],
+      [
+       [
+        "… کب روانہ ہوگی؟",
+        "… kab ravāna hogī?"
+       ],
+       "wann fährt … ab?",
+       "what time does … leave?"
+      ],
+      [
+       [
+        "بس",
+        "bas"
+       ],
+       "der Bus",
+       "the bus"
+      ],
+      [
+       [
+        "ٹرین",
+        "ṭren"
+       ],
+       "der Zug",
+       "the train"
+      ],
+      [
+       [
+        "میٹرو",
+        "meṭro"
+       ],
+       "die U-Bahn",
+       "the underground / metro"
+      ],
+      [
+       [
+        "بس اسٹاپ",
+        "bas isṭāp"
+       ],
+       "die Haltestelle",
+       "the stop"
+      ],
+      [
+       [
+        "اسٹیشن",
+        "isṭeśan"
+       ],
+       "der Bahnhof",
+       "the station"
+      ],
+      [
+       [
+        "ٹیکسی",
+        "ṭaiksī"
+       ],
+       "das Taxi",
+       "the taxi"
+      ],
+      [
+       [
+        "ہوائی اڈہ",
+        "havāī aḍḍā"
+       ],
+       "der Flughafen",
+       "the airport"
+      ],
+      [
+       [
+        "گاڑی",
+        "gāṛī"
+       ],
+       "das Auto",
+       "the car"
+      ],
+      [
+       [
+        "ہوائی جہاز",
+        "havāī jahāz"
+       ],
+       "das Flugzeug",
+       "the plane"
+      ]
+     ]
+    },
+    {
+     "id": "v18",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Orte in der Stadt",
+      "en": "Important places in town"
+     },
+     "words": [
+      [
+       [
+        "دواخانہ",
+        "davākhāna"
+       ],
+       "die Apotheke",
+       "the pharmacy"
+      ],
+      [
+       [
+        "سپر مارکیٹ",
+        "supar mārkeṭ"
+       ],
+       "der Supermarkt",
+       "the supermarket"
+      ],
+      [
+       [
+        "اے ٹی ایم",
+        "e ṭī em"
+       ],
+       "der Geldautomat",
+       "the cash machine / ATM"
+      ],
+      [
+       [
+        "ریسٹورنٹ",
+        "resṭorenṭ"
+       ],
+       "das Restaurant",
+       "the restaurant"
+      ],
+      [
+       [
+        "بینک",
+        "baiṅk"
+       ],
+       "die Bank",
+       "the bank"
+      ],
+      [
+       [
+        "دکان",
+        "dukān"
+       ],
+       "der Laden",
+       "the shop"
+      ],
+      [
+       [
+        "بازار",
+        "bāzār"
+       ],
+       "der Markt",
+       "the market"
+      ],
+      [
+       [
+        "ہسپتال",
+        "haspatāl"
+       ],
+       "das Krankenhaus",
+       "the hospital"
+      ],
+      [
+       [
+        "ہوٹل",
+        "hoṭal"
+       ],
+       "das Hotel",
+       "the hotel"
+      ],
+      [
+       [
+        "کھلا",
+        "khulā"
+       ],
+       "geöffnet / offen",
+       "open"
+      ],
+      [
+       [
+        "بند",
+        "band"
+       ],
+       "geschlossen",
+       "closed"
+      ],
+      [
+       [
+        "سڑک",
+        "saṛak"
+       ],
+       "die Straße",
+       "the street"
+      ],
+      [
+       [
+        "شہر",
+        "śahr"
+       ],
+       "die Stadt",
+       "the city / town"
+      ]
+     ]
+    },
+    {
+     "id": "v19",
+     "type": "vocab",
+     "title": {
+      "de": "Im Restaurant",
+      "en": "At the restaurant"
+     },
+     "words": [
+      [
+       [
+        "دو لوگوں کے لیے میز",
+        "do logoṁ ke liye mez"
+       ],
+       "einen Tisch für zwei, bitte",
+       "a table for two, please"
+      ],
+      [
+       [
+        "مینیو",
+        "menyū"
+       ],
+       "die Speisekarte",
+       "the menu"
+      ],
+      [
+       [
+        "ویٹر",
+        "veṭar"
+       ],
+       "der Kellner",
+       "the waiter"
+      ],
+      [
+       [
+        "گوشت",
+        "gośt"
+       ],
+       "das Fleisch",
+       "the meat"
+      ],
+      [
+       [
+        "مچھلی",
+        "machlī"
+       ],
+       "der Fisch",
+       "the fish"
+      ],
+      [
+       [
+        "میں سبزی خور ہوں",
+        "maiṁ sabzī khor hūṁ"
+       ],
+       "vegetarisch",
+       "vegetarian"
+      ],
+      [
+       [
+        "مزیدار",
+        "mazedār"
+       ],
+       "lecker",
+       "delicious"
+      ],
+      [
+       [
+        "بل",
+        "bil"
+       ],
+       "die Rechnung",
+       "the bill"
+      ],
+      [
+       [
+        "رات کا کھانا",
+        "rāt kā khānā"
+       ],
+       "das Abendessen",
+       "the dinner"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u4",
+   "title": {
+    "de": "Einfache Grammatik",
+    "en": "Simple grammar"
+   },
+   "lessons": [
+    {
+     "id": "g04",
+     "type": "grammar",
+     "title": {
+      "de": "Das Präsens: میں بولتا ہوں",
+      "en": "The present: میں بولتا ہوں"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Stamm + -tā / -tī / -te + Form von „sein“ – wie im Hindi. Männer sagen بولتا (boltā), Frauen بولتی (boltī)."
+       },
+       {
+        "table": [
+         [
+          "Person",
+          "männlich",
+          "weiblich"
+         ],
+         [
+          [
+           "میں",
+           "maiṁ"
+          ],
+          [
+           "بولتا ہوں",
+           "boltā hūṁ"
+          ],
+          [
+           "بولتی ہوں",
+           "boltī hūṁ"
+          ]
+         ],
+         [
+          [
+           "وہ",
+           "vo"
+          ],
+          [
+           "بولتا ہے",
+           "boltā hai"
+          ],
+          [
+           "بولتی ہے",
+           "boltī hai"
+          ]
+         ],
+         [
+          [
+           "آپ / ہم",
+           "āp / ham"
+          ],
+          [
+           "بولتے ہیں",
+           "bolte haiṁ"
+          ],
+          [
+           "بولتی ہیں",
+           "boltī haiṁ"
+          ]
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "Stem + -tā / -tī / -te + form of “to be” – just like Hindi. Men say بولتا (boltā), women بولتی (boltī)."
+       },
+       {
+        "table": [
+         [
+          "Person",
+          "masculine",
+          "feminine"
+         ],
+         [
+          [
+           "میں",
+           "maiṁ"
+          ],
+          [
+           "بولتا ہوں",
+           "boltā hūṁ"
+          ],
+          [
+           "بولتی ہوں",
+           "boltī hūṁ"
+          ]
+         ],
+         [
+          [
+           "وہ",
+           "vo"
+          ],
+          [
+           "بولتا ہے",
+           "boltā hai"
+          ],
+          [
+           "بولتی ہے",
+           "boltī hai"
+          ]
+         ],
+         [
+          [
+           "آپ / ہم",
+           "āp / ham"
+          ],
+          [
+           "بولتے ہیں",
+           "bolte haiṁ"
+          ],
+          [
+           "بولتی ہیں",
+           "boltī haiṁ"
+          ]
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       [
+        "میں چائے ___ ہوں۔",
+        "maiṁ cāy ___ hūṁ."
+       ],
+       [
+        "پیتا",
+        "pītā"
+       ],
+       {
+        "de": "Ich trinke Tee. (Mann)",
+        "en": "I drink tea. (man)"
+       },
+       [
+        [
+         "پیتا",
+         "pītā"
+        ],
+        [
+         "پینا",
+         "pīnā"
+        ],
+        [
+         "پیتے",
+         "pīte"
+        ]
+       ]
+      ],
+      [
+       [
+        "وہ اردو ___ ہے۔",
+        "vo urdū ___ hai."
+       ],
+       [
+        "بولتی",
+        "boltī"
+       ],
+       {
+        "de": "Sie spricht Urdu.",
+        "en": "She speaks Urdu."
+       },
+       [
+        [
+         "بولتا",
+         "boltā"
+        ],
+        [
+         "بولتی",
+         "boltī"
+        ]
+       ]
+      ],
+      [
+       [
+        "آپ کہاں ___ ہیں؟",
+        "āp kahāṁ ___ haiṁ?"
+       ],
+       [
+        "رہتے",
+        "rahte"
+       ],
+       {
+        "de": "Wo wohnen Sie?",
+        "en": "Where do you live?"
+       },
+       [
+        [
+         "رہتا",
+         "rahtā"
+        ],
+        [
+         "رہتے",
+         "rahte"
+        ]
+       ]
+      ],
+      [
+       [
+        "ہم گوشت نہیں ___۔",
+        "ham gośt nahīṁ ___."
+       ],
+       [
+        "کھاتے",
+        "khāte"
+       ],
+       {
+        "de": "Wir essen kein Fleisch.",
+        "en": "We don't eat meat."
+       },
+       [
+        [
+         "کھاتا",
+         "khātā"
+        ],
+        [
+         "کھاتے",
+         "khāte"
+        ]
+       ]
+      ],
+      [
+       [
+        "وہ کام ___ ہے۔",
+        "vo kām ___ hai."
+       ],
+       [
+        "کرتا",
+        "kartā"
+       ],
+       {
+        "de": "Er arbeitet.",
+        "en": "He works."
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g05",
+     "type": "grammar",
+     "title": {
+      "de": "مجھے … چاہیے – ich hätte gern",
+      "en": "مجھے … چاہیے – I'd like"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "„Ich möchte / ich brauche“: مجھے (mir) + Ding + چاہیے (nötig)."
+       },
+       {
+        "ex": [
+         [
+          [
+           "مجھے پانی چاہیے۔",
+           "mujhe pānī cāhiye."
+          ],
+          "Ich hätte gern Wasser."
+         ],
+         [
+          [
+           "آپ کو کیا چاہیے؟",
+           "āp ko kyā cāhiye?"
+          ],
+          "Was möchten Sie?"
+         ],
+         [
+          [
+           "مجھے پاکستان پسند ہے۔",
+           "mujhe pākistān pasand hai."
+          ],
+          "Mir gefällt Pakistan."
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "“I'd like / I need”: مجھے (to me) + thing + چاہیے (needed)."
+       },
+       {
+        "ex": [
+         [
+          [
+           "مجھے پانی چاہیے۔",
+           "mujhe pānī cāhiye."
+          ],
+          "I'd like water."
+         ],
+         [
+          [
+           "آپ کو کیا چاہیے؟",
+           "āp ko kyā cāhiye?"
+          ],
+          "What would you like?"
+         ],
+         [
+          [
+           "مجھے پاکستان پسند ہے۔",
+           "mujhe pākistān pasand hai."
+          ],
+          "I like Pakistan."
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       [
+        "___ پانی چاہیے۔",
+        "___ pānī cāhiye."
+       ],
+       [
+        "مجھے",
+        "mujhe"
+       ],
+       {
+        "de": "Ich hätte gern Wasser.",
+        "en": "I'd like water."
+       },
+       [
+        [
+         "مجھے",
+         "mujhe"
+        ],
+        [
+         "میں",
+         "maiṁ"
+        ]
+       ]
+      ],
+      [
+       [
+        "مجھے دو ٹکٹ ___۔",
+        "mujhe do ṭikaṭ ___."
+       ],
+       [
+        "چاہیے",
+        "cāhiye"
+       ],
+       {
+        "de": "Ich möchte zwei Fahrkarten.",
+        "en": "I'd like two tickets."
+       },
+       [
+        [
+         "چاہیے",
+         "cāhiye"
+        ],
+        [
+         "ہے",
+         "hai"
+        ]
+       ]
+      ],
+      [
+       [
+        "آپ ___ کیا چاہیے؟",
+        "āp ___ kyā cāhiye?"
+       ],
+       [
+        "کو",
+        "ko"
+       ],
+       {
+        "de": "Was möchten Sie?",
+        "en": "What would you like?"
+       },
+       [
+        [
+         "کو",
+         "ko"
+        ],
+        [
+         "سے",
+         "se"
+        ]
+       ]
+      ],
+      [
+       [
+        "مجھے اردو ___ ہے۔",
+        "mujhe urdū ___ hai."
+       ],
+       [
+        "پسند",
+        "pasand"
+       ],
+       {
+        "de": "Ich mag Urdu.",
+        "en": "I like Urdu."
+       },
+       [
+        [
+         "پسند",
+         "pasand"
+        ],
+        [
+         "چاہیے",
+         "cāhiye"
+        ]
+       ]
+      ],
+      [
+       [
+        "مجھے ایک کافی ___۔",
+        "mujhe ek kāfī ___."
+       ],
+       [
+        "چاہیے",
+        "cāhiye"
+       ],
+       {
+        "de": "Ich hätte gern einen Kaffee.",
+        "en": "I'd like a coffee."
+       },
+       null
+      ]
+     ]
+    }
+   ],
+   "subtitle": {
+    "de": "Das Präsens, مجھے … چاہیے",
+    "en": "the present tense, مجھے … چاہیے"
+   }
+  }
+ ]
+}

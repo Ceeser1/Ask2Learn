@@ -1,0 +1,3428 @@
+{
+ "id": "yue-HK",
+ "language": "yue",
+ "tag": "YUE",
+ "name": {
+  "de": "Kantonesisch",
+  "en": "Cantonese"
+ },
+ "short": {
+  "de": "Kantonesisch",
+  "en": "Cantonese"
+ },
+ "variant": {
+  "de": "Kantonesisch (Hongkong) in Langzeichen, mit Jyutping",
+  "en": "Cantonese (Hong Kong) in traditional characters, with Jyutping"
+ },
+ "level": "A1",
+ "coverage": {
+  "de": "A1 Teile 1–4 – wird erweitert",
+  "en": "A1 parts 1–4 – more coming"
+ },
+ "natives": [
+  "de",
+  "en"
+ ],
+ "romanization": {
+  "de": "Jyutping",
+  "en": "Jyutping"
+ },
+ "accents": "123456",
+ "articles": [],
+ "equivalents": {
+  "1": "",
+  "2": "",
+  "3": "",
+  "4": "",
+  "5": "",
+  "6": ""
+ },
+ "units": [
+  {
+   "id": "u0",
+   "title": {
+    "de": "Die Schrift: Zeichen, Jyutping & Töne",
+    "en": "The script: characters, Jyutping & tones"
+   },
+   "subtitle": {
+    "de": "Langzeichen lesen, Jyutping tippen, sechs Töne hören",
+    "en": "read traditional characters, type Jyutping, hear six tones"
+   },
+   "lessons": [
+    {
+     "id": "s01",
+     "type": "grammar",
+     "title": {
+      "de": "Schriftzeichen & Jyutping",
+      "en": "Characters & Jyutping"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Kantonesisch schreibt man mit chinesischen Schriftzeichen – in Hongkong mit den traditionellen Langzeichen. Jedes Zeichen ist eine Silbe mit Bedeutung."
+       },
+       {
+        "p": "Jyutping ist eine Umschrift in lateinischen Buchstaben. Die Zahl am Ende jeder Silbe zeigt den Ton: nei5 hou2 (你好)."
+       },
+       {
+        "ex": [
+         [
+          [
+           "你好",
+           "nei5 hou2"
+          ],
+          "hallo"
+         ],
+         [
+          [
+           "香港",
+           "hoeng1 gong2"
+          ],
+          "Hongkong"
+         ],
+         [
+          [
+           "唔該",
+           "m4 goi1"
+          ],
+          "danke / bitte"
+         ]
+        ]
+       },
+       {
+        "tip": "Tippen darfst du Jyutping auch ohne Tonzahlen – das zählt dann als „fast richtig“. Gesprochenes Kantonesisch benutzt einige eigene Zeichen, die es im Hochchinesischen nicht gibt: 嘅, 咗, 冇, 嚟."
+       }
+      ],
+      "en": [
+       {
+        "p": "Cantonese is written with Chinese characters – in Hong Kong with traditional characters. Each character is a syllable with a meaning."
+       },
+       {
+        "p": "Jyutping is a spelling in Latin letters. The number at the end of each syllable shows the tone: nei5 hou2 (你好)."
+       },
+       {
+        "ex": [
+         [
+          [
+           "你好",
+           "nei5 hou2"
+          ],
+          "hello"
+         ],
+         [
+          [
+           "香港",
+           "hoeng1 gong2"
+          ],
+          "Hong Kong"
+         ],
+         [
+          [
+           "唔該",
+           "m4 goi1"
+          ],
+          "thank you / please"
+         ]
+        ]
+       },
+       {
+        "tip": "You may type Jyutping without the tone numbers – that counts as “almost correct”. Spoken Cantonese uses some characters of its own that Mandarin doesn't have: 嘅, 咗, 冇, 嚟."
+       }
+      ]
+     },
+     "exercises": [
+      [
+       {
+        "de": "Was zeigt die Zahl in Jyutping?",
+        "en": "What does the number in Jyutping show?"
+       },
+       {
+        "de": "den Ton",
+        "en": "the tone"
+       },
+       "",
+       [
+        {
+         "de": "den Ton",
+         "en": "the tone"
+        },
+        {
+         "de": "die Silbenzahl",
+         "en": "the number of syllables"
+        },
+        {
+         "de": "die Betonung im Satz",
+         "en": "sentence stress"
+        }
+       ]
+      ],
+      [
+       {
+        "de": "Welche Zeichen benutzt man in Hongkong?",
+        "en": "Which characters are used in Hong Kong?"
+       },
+       {
+        "de": "Langzeichen (traditionell)",
+        "en": "traditional characters"
+       },
+       "",
+       [
+        {
+         "de": "Langzeichen (traditionell)",
+         "en": "traditional characters"
+        },
+        {
+         "de": "Kurzzeichen (vereinfacht)",
+         "en": "simplified characters"
+        }
+       ]
+      ],
+      [
+       "你好",
+       "nei5 hou2",
+       "",
+       [
+        "nei5 hou2",
+        "ni3 hao3",
+        "m4 goi1"
+       ],
+       {
+        "de": "Wie liest man das?",
+        "en": "How do you read this?"
+       }
+      ],
+      [
+       "香港",
+       [
+        "香港",
+        "hoeng1 gong2"
+       ],
+       "",
+       null,
+       {
+        "de": "Schreib es in Jyutping",
+        "en": "Write it in Jyutping"
+       }
+      ]
+     ]
+    },
+    {
+     "id": "s02",
+     "type": "grammar",
+     "title": {
+      "de": "Die sechs Töne",
+      "en": "The six tones"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Kantonesisch hat sechs Töne. Dieselbe Silbe si bedeutet je nach Ton etwas ganz anderes:"
+       },
+       {
+        "table": [
+         [
+          "Ton",
+          "so klingt er",
+          "Beispiel",
+          "heißt"
+         ],
+         [
+          "1",
+          "hoch, gleichbleibend",
+          [
+           "詩",
+           "si1"
+          ],
+          "Gedicht"
+         ],
+         [
+          "2",
+          "steigend (hoch)",
+          [
+           "史",
+           "si2"
+          ],
+          "Geschichte"
+         ],
+         [
+          "3",
+          "mittel, gleichbleibend",
+          [
+           "試",
+           "si3"
+          ],
+          "versuchen"
+         ],
+         [
+          "4",
+          "tief, fallend",
+          [
+           "時",
+           "si4"
+          ],
+          "Zeit"
+         ],
+         [
+          "5",
+          "steigend (tief)",
+          [
+           "市",
+           "si5"
+          ],
+          "Markt / Stadt"
+         ],
+         [
+          "6",
+          "tief, gleichbleibend",
+          [
+           "是",
+           "si6"
+          ],
+          "sein"
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "Cantonese has six tones. The same syllable si means something completely different depending on the tone:"
+       },
+       {
+        "table": [
+         [
+          "Tone",
+          "how it sounds",
+          "Example",
+          "means"
+         ],
+         [
+          "1",
+          "high, level",
+          [
+           "詩",
+           "si1"
+          ],
+          "poem"
+         ],
+         [
+          "2",
+          "rising (high)",
+          [
+           "史",
+           "si2"
+          ],
+          "history"
+         ],
+         [
+          "3",
+          "mid, level",
+          [
+           "試",
+           "si3"
+          ],
+          "to try"
+         ],
+         [
+          "4",
+          "low, falling",
+          [
+           "時",
+           "si4"
+          ],
+          "time"
+         ],
+         [
+          "5",
+          "rising (low)",
+          [
+           "市",
+           "si5"
+          ],
+          "market / city"
+         ],
+         [
+          "6",
+          "low, level",
+          [
+           "是",
+           "si6"
+          ],
+          "to be"
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       {
+        "de": "Wie viele Töne hat Kantonesisch?",
+        "en": "How many tones does Cantonese have?"
+       },
+       "6",
+       "",
+       [
+        "4",
+        "5",
+        "6"
+       ]
+      ],
+      [
+       {
+        "de": "Welcher Ton ist hoch und gleichbleibend?",
+        "en": "Which tone is high and level?"
+       },
+       "1",
+       "",
+       [
+        "1",
+        "4",
+        "6"
+       ]
+      ],
+      [
+       {
+        "de": "Welches Wort heißt „Zeit“?",
+        "en": "Which word means “time”?"
+       },
+       [
+        "時",
+        "si4"
+       ],
+       "",
+       [
+        [
+         "詩",
+         "si1"
+        ],
+        [
+         "時",
+         "si4"
+        ],
+        [
+         "市",
+         "si5"
+        ]
+       ]
+      ],
+      [
+       {
+        "de": "Welches Wort heißt „Gedicht“?",
+        "en": "Which word means “poem”?"
+       },
+       [
+        "詩",
+        "si1"
+       ],
+       "",
+       [
+        [
+         "詩",
+         "si1"
+        ],
+        [
+         "史",
+         "si2"
+        ],
+        [
+         "是",
+         "si6"
+        ]
+       ]
+      ],
+      [
+       {
+        "de": "Welcher Ton ist tief und fallend?",
+        "en": "Which tone is low and falling?"
+       },
+       "4",
+       "",
+       [
+        "2",
+        "4",
+        "5"
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u1",
+   "title": {
+    "de": "Grundwortschatz",
+    "en": "Core words"
+   },
+   "subtitle": {
+    "de": "Die Wörter, die du überall brauchst",
+    "en": "The words you need everywhere"
+   },
+   "lessons": [
+    {
+     "id": "v01",
+     "type": "vocab",
+     "title": {
+      "de": "Begrüßen & Höflichkeit",
+      "en": "Greetings & politeness"
+     },
+     "notes": [
+      {
+       "de": "Zwei Arten „danke“: 唔該 (m4 goi1) für einen Dienst – an der Kasse, beim Kellner, im Taxi – und 多謝 (do1 ze6) für ein Geschenk oder Lob. 唔該 heißt auch „bitte“ und „Entschuldigung“.",
+       "en": "Two kinds of “thank you”: 唔該 (m4 goi1) for a service – at the till, to the waiter, in a taxi – and 多謝 (do1 ze6) for a gift or compliment. 唔該 also means “please” and “excuse me”."
+      }
+     ],
+     "words": [
+      [
+       [
+        "你好",
+        "nei5 hou2"
+       ],
+       "hallo",
+       "hello"
+      ],
+      [
+       [
+        "唔該",
+        "m4 goi1"
+       ],
+       "danke (für einen Dienst) / bitte / Entschuldigung",
+       "thanks (for a service) / please / excuse me"
+      ],
+      [
+       [
+        "對唔住",
+        "deoi3 m4 zyu6"
+       ],
+       "Entschuldigung",
+       "sorry / excuse me"
+      ],
+      [
+       [
+        "唔使客氣",
+        "m4 sai2 haak3 hei3"
+       ],
+       "gern geschehen",
+       "you're welcome"
+      ],
+      [
+       [
+        "早晨",
+        "zou2 san4"
+       ],
+       "guten Morgen",
+       "good morning"
+      ],
+      [
+       [
+        "你好嗎？",
+        "nei5 hou2 maa3?"
+       ],
+       "wie geht's?",
+       "how are you?"
+      ],
+      [
+       [
+        "幾好，唔該",
+        "gei2 hou2, m4 goi1"
+       ],
+       "gut, danke",
+       "fine, thanks"
+      ],
+      [
+       [
+        "拜拜",
+        "baai1 baai3"
+       ],
+       "tschüss / auf Wiedersehen",
+       "bye / goodbye"
+      ],
+      [
+       [
+        "遲啲見",
+        "ci4 di1 gin3"
+       ],
+       "bis später",
+       "see you later"
+      ],
+      [
+       [
+        "多謝",
+        "do1 ze6"
+       ],
+       "danke (für ein Geschenk / Lob)",
+       "thank you (for a gift / compliment)"
+      ]
+     ]
+    },
+    {
+     "id": "v02",
+     "type": "vocab",
+     "title": {
+      "de": "Kleine Wörter",
+      "en": "Small words"
+     },
+     "words": [
+      [
+       [
+        "係",
+        "hai6"
+       ],
+       "ja (wörtlich: ist so) / sein",
+       "yes (literally: is so) / to be"
+      ],
+      [
+       [
+        "唔係",
+        "m4 hai6"
+       ],
+       "nein (ist nicht so)",
+       "no (isn't so)"
+      ],
+      [
+       [
+        "唔",
+        "m4"
+       ],
+       "nicht",
+       "not"
+      ],
+      [
+       [
+        "同",
+        "tung4"
+       ],
+       "und / mit",
+       "and / with"
+      ],
+      [
+       [
+        "但係",
+        "daan6 hai6"
+       ],
+       "aber",
+       "but"
+      ],
+      [
+       [
+        "或者",
+        "waak6 ze2"
+       ],
+       "oder",
+       "or"
+      ],
+      [
+       [
+        "好",
+        "hou2"
+       ],
+       "sehr (auch: gut)",
+       "very (also: good)"
+      ],
+      [
+       [
+        "呢度",
+        "ni1 dou6"
+       ],
+       "hier",
+       "here"
+      ],
+      [
+       [
+        "嗰度",
+        "go2 dou6"
+       ],
+       "dort",
+       "there"
+      ],
+      [
+       [
+        "都",
+        "dou1"
+       ],
+       "auch",
+       "also / too"
+      ],
+      [
+       [
+        "可能",
+        "ho2 nang4"
+       ],
+       "vielleicht",
+       "maybe"
+      ]
+     ]
+    },
+    {
+     "id": "v03",
+     "type": "vocab",
+     "title": {
+      "de": "Personen",
+      "en": "People"
+     },
+     "notes": [
+      {
+       "de": "佢 (keoi5) heißt „er“ und „sie“. Die Mehrzahl macht 哋 (dei6): 我哋 (wir), 佢哋 (sie).",
+       "en": "佢 (keoi5) means “he” and “she”. 哋 (dei6) makes the plural: 我哋 (we), 佢哋 (they)."
+      }
+     ],
+     "words": [
+      [
+       [
+        "我",
+        "ngo5"
+       ],
+       "ich",
+       "I"
+      ],
+      [
+       [
+        "你",
+        "nei5"
+       ],
+       "du",
+       "you (informal)"
+      ],
+      [
+       [
+        "佢",
+        "keoi5"
+       ],
+       "er / sie",
+       "he / she"
+      ],
+      [
+       [
+        "我哋",
+        "ngo5 dei6"
+       ],
+       "wir",
+       "we"
+      ],
+      [
+       [
+        "你哋",
+        "nei5 dei6"
+       ],
+       "ihr",
+       "you (plural)"
+      ],
+      [
+       [
+        "佢哋",
+        "keoi5 dei6"
+       ],
+       "sie (mehrere)",
+       "they"
+      ],
+      [
+       [
+        "人",
+        "jan4"
+       ],
+       "die Person",
+       "the person"
+      ],
+      [
+       [
+        "男人",
+        "naam4 jan2"
+       ],
+       "der Mann",
+       "the man"
+      ],
+      [
+       [
+        "女人",
+        "neoi5 jan2"
+       ],
+       "die Frau",
+       "the woman"
+      ],
+      [
+       [
+        "朋友",
+        "pang4 jau5"
+       ],
+       "der Freund / die Freundin",
+       "the friend"
+      ]
+     ]
+    },
+    {
+     "id": "v04",
+     "type": "vocab",
+     "title": {
+      "de": "Fragewörter",
+      "en": "Question words"
+     },
+     "words": [
+      [
+       [
+        "邊度",
+        "bin1 dou6"
+       ],
+       "wo",
+       "where"
+      ],
+      [
+       [
+        "乜嘢",
+        "mat1 je5"
+       ],
+       "was",
+       "what"
+      ],
+      [
+       [
+        "邊個",
+        "bin1 go3"
+       ],
+       "wer",
+       "who"
+      ],
+      [
+       [
+        "幾時",
+        "gei2 si4"
+       ],
+       "wann",
+       "when"
+      ],
+      [
+       [
+        "點樣",
+        "dim2 joeng2"
+       ],
+       "wie",
+       "how"
+      ],
+      [
+       [
+        "幾多",
+        "gei2 do1"
+       ],
+       "wie viel",
+       "how much"
+      ],
+      [
+       [
+        "點解",
+        "dim2 gaai2"
+       ],
+       "warum",
+       "why"
+      ],
+      [
+       [
+        "因為",
+        "jan1 wai6"
+       ],
+       "weil",
+       "because"
+      ],
+      [
+       [
+        "由邊度",
+        "jau4 bin1 dou6"
+       ],
+       "woher",
+       "where from"
+      ],
+      [
+       [
+        "去邊度",
+        "heoi3 bin1 dou6"
+       ],
+       "wohin",
+       "where to"
+      ],
+      [
+       [
+        "幾點",
+        "gei2 dim2"
+       ],
+       "um wie viel Uhr",
+       "at what time"
+      ]
+     ]
+    },
+    {
+     "id": "v05",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Verben 1",
+      "en": "Key verbs 1"
+     },
+     "words": [
+      [
+       [
+        "有",
+        "jau5"
+       ],
+       "haben",
+       "to have"
+      ],
+      [
+       [
+        "要",
+        "jiu3"
+       ],
+       "wollen",
+       "to want"
+      ],
+      [
+       [
+        "可以",
+        "ho2 ji5"
+       ],
+       "können",
+       "can / to be able to"
+      ],
+      [
+       [
+        "去",
+        "heoi3"
+       ],
+       "gehen",
+       "to go"
+      ],
+      [
+       [
+        "嚟",
+        "lai4"
+       ],
+       "kommen",
+       "to come"
+      ],
+      [
+       [
+        "講",
+        "gong2"
+       ],
+       "sprechen",
+       "to speak"
+      ],
+      [
+       [
+        "食",
+        "sik6"
+       ],
+       "essen",
+       "to eat"
+      ],
+      [
+       [
+        "飲",
+        "jam2"
+       ],
+       "trinken",
+       "to drink"
+      ],
+      [
+       [
+        "做",
+        "zou6"
+       ],
+       "machen / tun",
+       "to do / to make"
+      ],
+      [
+       [
+        "住",
+        "zyu6"
+       ],
+       "wohnen",
+       "to live (reside)"
+      ],
+      [
+       [
+        "畀",
+        "bei2"
+       ],
+       "geben",
+       "to give"
+      ]
+     ]
+    },
+    {
+     "id": "v06",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Verben 2",
+      "en": "Key verbs 2"
+     },
+     "words": [
+      [
+       [
+        "明",
+        "ming4"
+       ],
+       "verstehen",
+       "to understand"
+      ],
+      [
+       [
+        "知",
+        "zi1"
+       ],
+       "wissen",
+       "to know"
+      ],
+      [
+       [
+        "需要",
+        "seoi1 jiu3"
+       ],
+       "brauchen",
+       "to need"
+      ],
+      [
+       [
+        "畀錢",
+        "bei2 cin2"
+       ],
+       "bezahlen",
+       "to pay"
+      ],
+      [
+       [
+        "買",
+        "maai5"
+       ],
+       "kaufen",
+       "to buy"
+      ],
+      [
+       [
+        "鍾意",
+        "zung1 ji3"
+       ],
+       "mögen",
+       "to like"
+      ],
+      [
+       [
+        "睇",
+        "tai2"
+       ],
+       "sehen / schauen",
+       "to see / look"
+      ],
+      [
+       [
+        "做嘢",
+        "zou6 je5"
+       ],
+       "arbeiten",
+       "to work"
+      ],
+      [
+       [
+        "讀",
+        "duk6"
+       ],
+       "lesen",
+       "to read"
+      ],
+      [
+       [
+        "寫",
+        "se2"
+       ],
+       "schreiben",
+       "to write"
+      ],
+      [
+       [
+        "聽",
+        "teng1"
+       ],
+       "hören",
+       "to hear"
+      ],
+      [
+       [
+        "瞓覺",
+        "fan3 gaau3"
+       ],
+       "schlafen",
+       "to sleep"
+      ]
+     ]
+    },
+    {
+     "id": "v07",
+     "type": "vocab",
+     "title": {
+      "de": "Zahlen 0–10",
+      "en": "Numbers 0–10"
+     },
+     "notes": [
+      {
+       "de": "Kantonesisch und Mandarin schreibt man ähnlich, spricht sie aber sehr unterschiedlich – Sprecher verstehen sich gegenseitig kaum.",
+       "en": "Cantonese and Mandarin look similar in writing but sound very different – speakers barely understand each other."
+      }
+     ],
+     "words": [
+      [
+       [
+        "零",
+        "ling4"
+       ],
+       "null",
+       "zero"
+      ],
+      [
+       [
+        "一",
+        "jat1"
+       ],
+       "eins",
+       "one"
+      ],
+      [
+       [
+        "二",
+        "ji6"
+       ],
+       "zwei",
+       "two"
+      ],
+      [
+       [
+        "三",
+        "saam1"
+       ],
+       "drei",
+       "three"
+      ],
+      [
+       [
+        "四",
+        "sei3"
+       ],
+       "vier",
+       "four"
+      ],
+      [
+       [
+        "五",
+        "ng5"
+       ],
+       "fünf",
+       "five"
+      ],
+      [
+       [
+        "六",
+        "luk6"
+       ],
+       "sechs",
+       "six"
+      ],
+      [
+       [
+        "七",
+        "cat1"
+       ],
+       "sieben",
+       "seven"
+      ],
+      [
+       [
+        "八",
+        "baat3"
+       ],
+       "acht",
+       "eight"
+      ],
+      [
+       [
+        "九",
+        "gau2"
+       ],
+       "neun",
+       "nine"
+      ],
+      [
+       [
+        "十",
+        "sap6"
+       ],
+       "zehn",
+       "ten"
+      ],
+      [
+       [
+        "號碼",
+        "hou6 maa5"
+       ],
+       "die Zahl / die Nummer",
+       "the number"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u2",
+   "title": {
+    "de": "Erste Grammatik",
+    "en": "First grammar"
+   },
+   "lessons": [
+    {
+     "id": "g01",
+     "type": "grammar",
+     "title": {
+      "de": "係 – sein",
+      "en": "係 – to be"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "係 (hai6) verbindet zwei Nomen. Verben ändern sich nie. Vor Adjektiven steht kein „sein“, sondern oft 好 (hou2, „sehr“)."
+       },
+       {
+        "ex": [
+         [
+          [
+           "我係德國人。",
+           "ngo5 hai6 dak1 gwok3 jan4."
+          ],
+          "Ich bin Deutsche(r)."
+         ],
+         [
+          [
+           "佢係我朋友。",
+           "keoi5 hai6 ngo5 pang4 jau5."
+          ],
+          "Er/Sie ist mein Freund."
+         ],
+         [
+          [
+           "好貴！",
+           "hou2 gwai3!"
+          ],
+          "(Das ist) sehr teuer!"
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "係 (hai6) links two nouns. Verbs never change. There's no “to be” before adjectives – often 好 (hou2, “very”) instead."
+       },
+       {
+        "ex": [
+         [
+          [
+           "我係德國人。",
+           "ngo5 hai6 dak1 gwok3 jan4."
+          ],
+          "I'm German."
+         ],
+         [
+          [
+           "佢係我朋友。",
+           "keoi5 hai6 ngo5 pang4 jau5."
+          ],
+          "He/She is my friend."
+         ],
+         [
+          [
+           "好貴！",
+           "hou2 gwai3!"
+          ],
+          "(That's) very expensive!"
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       [
+        "我___德國人。",
+        "ngo5 ___ dak1 gwok3 jan4."
+       ],
+       [
+        "係",
+        "hai6"
+       ],
+       {
+        "de": "Ich bin Deutsche(r).",
+        "en": "I'm German."
+       },
+       [
+        [
+         "係",
+         "hai6"
+        ],
+        [
+         "好",
+         "hou2"
+        ],
+        [
+         "有",
+         "jau5"
+        ]
+       ]
+      ],
+      [
+       [
+        "呢個___貴。",
+        "ni1 go3 ___ gwai3."
+       ],
+       [
+        "好",
+        "hou2"
+       ],
+       {
+        "de": "Das hier ist sehr teuer.",
+        "en": "This is very expensive."
+       },
+       [
+        [
+         "係",
+         "hai6"
+        ],
+        [
+         "好",
+         "hou2"
+        ]
+       ]
+      ],
+      [
+       [
+        "佢___我朋友。",
+        "keoi5 ___ ngo5 pang4 jau5."
+       ],
+       [
+        "係",
+        "hai6"
+       ],
+       {
+        "de": "Er/Sie ist mein Freund.",
+        "en": "He/She is my friend."
+       },
+       [
+        [
+         "係",
+         "hai6"
+        ],
+        [
+         "有",
+         "jau5"
+        ]
+       ]
+      ],
+      [
+       [
+        "我哋___遊客。",
+        "ngo5 dei6 ___ jau4 haak3."
+       ],
+       [
+        "係",
+        "hai6"
+       ],
+       {
+        "de": "Wir sind Touristen.",
+        "en": "We're tourists."
+       },
+       [
+        [
+         "係",
+         "hai6"
+        ],
+        [
+         "好",
+         "hou2"
+        ]
+       ]
+      ],
+      [
+       [
+        "今日___熱。",
+        "gam1 jat6 ___ jit6."
+       ],
+       [
+        "好",
+        "hou2"
+       ],
+       {
+        "de": "Heute ist es heiß.",
+        "en": "It's hot today."
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g02",
+     "type": "grammar",
+     "title": {
+      "de": "Verneinung: 唔 & 冇",
+      "en": "Negation: 唔 & 冇"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "唔 (m4) vor dem Verb verneint fast alles. 有 (haben / es gibt) wird mit 冇 (mou5) verneint – ein eigenes Zeichen."
+       },
+       {
+        "ex": [
+         [
+          [
+           "我唔明。",
+           "ngo5 m4 ming4."
+          ],
+          "Ich verstehe nicht."
+         ],
+         [
+          [
+           "我唔食肉。",
+           "ngo5 m4 sik6 juk6."
+          ],
+          "Ich esse kein Fleisch."
+         ],
+         [
+          [
+           "冇問題。",
+           "mou5 man6 tai4."
+          ],
+          "Kein Problem."
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "唔 (m4) before the verb negates almost everything. 有 (to have / there is) is negated with 冇 (mou5) – a character of its own."
+       },
+       {
+        "ex": [
+         [
+          [
+           "我唔明。",
+           "ngo5 m4 ming4."
+          ],
+          "I don't understand."
+         ],
+         [
+          [
+           "我唔食肉。",
+           "ngo5 m4 sik6 juk6."
+          ],
+          "I don't eat meat."
+         ],
+         [
+          [
+           "冇問題。",
+           "mou5 man6 tai4."
+          ],
+          "No problem."
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       [
+        "我___明。",
+        "ngo5 ___ ming4."
+       ],
+       [
+        "唔",
+        "m4"
+       ],
+       {
+        "de": "Ich verstehe nicht.",
+        "en": "I don't understand."
+       },
+       [
+        [
+         "唔",
+         "m4"
+        ],
+        [
+         "冇",
+         "mou5"
+        ]
+       ]
+      ],
+      [
+       [
+        "___問題。",
+        "___ man6 tai4."
+       ],
+       [
+        "冇",
+        "mou5"
+       ],
+       {
+        "de": "Kein Problem.",
+        "en": "No problem."
+       },
+       [
+        [
+         "唔",
+         "m4"
+        ],
+        [
+         "冇",
+         "mou5"
+        ]
+       ]
+      ],
+      [
+       [
+        "我___錢。",
+        "ngo5 ___ cin2."
+       ],
+       [
+        "冇",
+        "mou5"
+       ],
+       {
+        "de": "Ich habe kein Geld.",
+        "en": "I have no money."
+       },
+       [
+        [
+         "唔",
+         "m4"
+        ],
+        [
+         "冇",
+         "mou5"
+        ]
+       ]
+      ],
+      [
+       [
+        "我___知。",
+        "ngo5 ___ zi1."
+       ],
+       [
+        "唔",
+        "m4"
+       ],
+       {
+        "de": "Ich weiß nicht.",
+        "en": "I don't know."
+       },
+       [
+        [
+         "唔",
+         "m4"
+        ],
+        [
+         "冇",
+         "mou5"
+        ]
+       ]
+      ],
+      [
+       [
+        "我___食肉。",
+        "ngo5 ___ sik6 juk6."
+       ],
+       [
+        "唔",
+        "m4"
+       ],
+       {
+        "de": "Ich esse kein Fleisch.",
+        "en": "I don't eat meat."
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g03",
+     "type": "grammar",
+     "title": {
+      "de": "Fragen: A-唔-A",
+      "en": "Questions: A-not-A"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Eine typische Ja/Nein-Frage stellt Verb und verneintes Verb nebeneinander: 遠唔遠？ (weit nicht weit? = ist es weit?). Bei 有 heißt es 有冇."
+       },
+       {
+        "ex": [
+         [
+          [
+           "你識唔識講英文？",
+           "nei5 sik1 m4 sik1 gong2 jing1 man2?"
+          ],
+          "Sprichst du Englisch?"
+         ],
+         [
+          [
+           "有冇水？",
+           "jau5 mou5 seoi2?"
+          ],
+          "Gibt es Wasser?"
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "A typical yes/no question puts the verb and its negation side by side: 遠唔遠？ (far not far? = is it far?). With 有 it's 有冇."
+       },
+       {
+        "ex": [
+         [
+          [
+           "你識唔識講英文？",
+           "nei5 sik1 m4 sik1 gong2 jing1 man2?"
+          ],
+          "Do you speak English?"
+         ],
+         [
+          [
+           "有冇水？",
+           "jau5 mou5 seoi2?"
+          ],
+          "Is there water?"
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       [
+        "遠___遠？",
+        "jyun5 ___ jyun5?"
+       ],
+       [
+        "唔",
+        "m4"
+       ],
+       {
+        "de": "Ist es weit?",
+        "en": "Is it far?"
+       },
+       [
+        [
+         "唔",
+         "m4"
+        ],
+        [
+         "冇",
+         "mou5"
+        ]
+       ]
+      ],
+      [
+       [
+        "有___水？",
+        "jau5 ___ seoi2?"
+       ],
+       [
+        "冇",
+        "mou5"
+       ],
+       {
+        "de": "Gibt es Wasser?",
+        "en": "Is there water?"
+       },
+       [
+        [
+         "唔",
+         "m4"
+        ],
+        [
+         "冇",
+         "mou5"
+        ]
+       ]
+      ],
+      [
+       [
+        "貴唔___？",
+        "gwai3 m4 ___?"
+       ],
+       [
+        "貴",
+        "gwai3"
+       ],
+       {
+        "de": "Ist es teuer?",
+        "en": "Is it expensive?"
+       },
+       [
+        [
+         "貴",
+         "gwai3"
+        ],
+        [
+         "平",
+         "peng4"
+        ]
+       ]
+      ],
+      [
+       [
+        "洗手間喺___？",
+        "sai2 sau2 gaan1 hai2 ___?"
+       ],
+       [
+        "邊度",
+        "bin1 dou6"
+       ],
+       {
+        "de": "Wo ist die Toilette?",
+        "en": "Where is the toilet?"
+       },
+       [
+        [
+         "邊度",
+         "bin1 dou6"
+        ],
+        [
+         "乜嘢",
+         "mat1 je5"
+        ]
+       ]
+      ],
+      [
+       [
+        "你識___識講英文？",
+        "nei5 sik1 ___ sik1 gong2 jing1 man2?"
+       ],
+       [
+        "唔",
+        "m4"
+       ],
+       {
+        "de": "Sprichst du Englisch?",
+        "en": "Do you speak English?"
+       },
+       null
+      ]
+     ]
+    }
+   ],
+   "subtitle": {
+    "de": "係 (sein), 唔 & 冇, Fragen",
+    "en": "係 (to be), 唔 & 冇, questions"
+   }
+  },
+  {
+   "id": "u3",
+   "title": {
+    "de": "Einfache Bitten & Fragen",
+    "en": "Simple requests & questions"
+   },
+   "subtitle": {
+    "de": "Wo bin ich? Wo ist …? Können Sie bitte …? Uhrzeit, Datum, bestellen, bezahlen, Fahrkarten",
+    "en": "Where am I? Where is …? Can you please …? Time, date, ordering, paying, tickets"
+   },
+   "lessons": [
+    {
+     "id": "v08",
+     "type": "vocab",
+     "title": {
+      "de": "Wo bin ich? Wo ist …?",
+      "en": "Where am I? Where is …?"
+     },
+     "words": [
+      [
+       [
+        "我喺邊度？",
+        "ngo5 hai2 bin1 dou6?"
+       ],
+       "wo bin ich?",
+       "where am I?"
+      ],
+      [
+       [
+        "我蕩失路",
+        "ngo5 dong6 sat1 lou6"
+       ],
+       "ich habe mich verlaufen",
+       "I'm lost"
+      ],
+      [
+       [
+        "洗手間喺邊度？",
+        "sai2 sau2 gaan1 hai2 bin1 dou6?"
+       ],
+       "wo ist die Toilette?",
+       "where is the toilet?"
+      ],
+      [
+       [
+        "洗手間",
+        "sai2 sau2 gaan1"
+       ],
+       "die Toilette",
+       "the toilet"
+      ],
+      [
+       [
+        "……喺邊度？",
+        "… hai2 bin1 dou6?"
+       ],
+       "wo ist …?",
+       "where is …?"
+      ],
+      [
+       [
+        "遠唔遠？",
+        "jyun5 m4 jyun5?"
+       ],
+       "ist es weit?",
+       "is it far?"
+      ],
+      [
+       [
+        "左邊",
+        "zo2 bin1"
+       ],
+       "links",
+       "(on the) left"
+      ],
+      [
+       [
+        "右邊",
+        "jau6 bin1"
+       ],
+       "rechts",
+       "(on the) right"
+      ],
+      [
+       [
+        "直行",
+        "zik6 haang4"
+       ],
+       "geradeaus",
+       "straight ahead"
+      ],
+      [
+       [
+        "近",
+        "kan5"
+       ],
+       "nah / in der Nähe",
+       "near / close by"
+      ],
+      [
+       [
+        "遠",
+        "jyun5"
+       ],
+       "weit weg",
+       "far away"
+      ],
+      [
+       [
+        "地圖",
+        "dei6 tou4"
+       ],
+       "die Landkarte / der Stadtplan",
+       "the map"
+      ]
+     ]
+    },
+    {
+     "id": "v09",
+     "type": "vocab",
+     "title": {
+      "de": "Können Sie bitte …? Einfache Bitten",
+      "en": "Can you please …? Simple requests"
+     },
+     "words": [
+      [
+       [
+        "可唔可以幫我？",
+        "ho2 m4 ho2 ji5 bong1 ngo5?"
+       ],
+       "können Sie mir helfen?",
+       "can you help me?"
+      ],
+      [
+       [
+        "救命！",
+        "gau3 meng6!"
+       ],
+       "Hilfe!",
+       "help!"
+      ],
+      [
+       [
+        "請問……",
+        "cing2 man6 …"
+       ],
+       "Entschuldigung, darf ich fragen …?",
+       "excuse me, may I ask …?"
+      ],
+      [
+       [
+        "畀我睇吓",
+        "bei2 ngo5 tai2 haa5"
+       ],
+       "lass mich mal sehen",
+       "let me have a look"
+      ],
+      [
+       [
+        "寫低佢",
+        "se2 dai1 keoi5"
+       ],
+       "schreib es auf",
+       "write it down"
+      ],
+      [
+       [
+        "我可唔可以……？",
+        "ngo5 ho2 m4 ho2 ji5 …?"
+       ],
+       "darf ich …?",
+       "may I …?"
+      ],
+      [
+       [
+        "有冇……？",
+        "jau5 mou5 …?"
+       ],
+       "haben Sie …?",
+       "do you have …?"
+      ],
+      [
+       [
+        "我要……",
+        "ngo5 jiu3 …"
+       ],
+       "ich hätte gern …",
+       "I'd like …"
+      ],
+      [
+       [
+        "我需要……",
+        "ngo5 seoi1 jiu3 …"
+       ],
+       "ich brauche …",
+       "I need …"
+      ],
+      [
+       [
+        "等一陣",
+        "dang2 jat1 zan6"
+       ],
+       "einen Moment, bitte",
+       "one moment, please"
+      ],
+      [
+       [
+        "唔該借借",
+        "m4 goi1 ze3 ze3"
+       ],
+       "Entschuldigung, darf ich mal?",
+       "excuse me (may I get past?)"
+      ]
+     ]
+    },
+    {
+     "id": "v10",
+     "type": "vocab",
+     "title": {
+      "de": "Wenn du nicht verstehst",
+      "en": "When you don't understand"
+     },
+     "words": [
+      [
+       [
+        "我唔明",
+        "ngo5 m4 ming4"
+       ],
+       "ich verstehe nicht",
+       "I don't understand"
+      ],
+      [
+       [
+        "唔該再講一次",
+        "m4 goi1 zoi3 gong2 jat1 ci3"
+       ],
+       "bitte noch einmal sagen",
+       "please say it again"
+      ],
+      [
+       [
+        "講慢啲",
+        "gong2 maan6 di1"
+       ],
+       "bitte langsamer sprechen",
+       "please speak more slowly"
+      ],
+      [
+       [
+        "你識唔識講英文？",
+        "nei5 sik1 m4 sik1 gong2 jing1 man2?"
+       ],
+       "sprechen Sie Englisch?",
+       "do you speak English?"
+      ],
+      [
+       [
+        "我唔知",
+        "ngo5 m4 zi1"
+       ],
+       "ich weiß nicht",
+       "I don't know"
+      ],
+      [
+       [
+        "……廣東話點講？",
+        "… gwong2 dung1 waa2 dim2 gong2?"
+       ],
+       "wie sagt man … auf Kantonesisch?",
+       "how do you say … in Cantonese?"
+      ],
+      [
+       [
+        "……係乜嘢意思？",
+        "… hai6 mat1 je5 ji3 si1?"
+       ],
+       "was bedeutet …?",
+       "what does … mean?"
+      ],
+      [
+       [
+        "字",
+        "zi6"
+       ],
+       "das Wort",
+       "the word"
+      ],
+      [
+       [
+        "好呀",
+        "hou2 aa3"
+       ],
+       "in Ordnung / okay",
+       "OK / all right"
+      ],
+      [
+       [
+        "當然",
+        "dong1 jin4"
+       ],
+       "klar / natürlich",
+       "sure / of course"
+      ],
+      [
+       [
+        "冇問題",
+        "mou5 man6 tai4"
+       ],
+       "kein Problem",
+       "no problem"
+      ]
+     ]
+    },
+    {
+     "id": "v11",
+     "type": "vocab",
+     "title": {
+      "de": "Zahlen 11–30",
+      "en": "Numbers 11–30"
+     },
+     "words": [
+      [
+       [
+        "十一",
+        "sap6 jat1"
+       ],
+       "elf",
+       "eleven"
+      ],
+      [
+       [
+        "十二",
+        "sap6 ji6"
+       ],
+       "zwölf",
+       "twelve"
+      ],
+      [
+       [
+        "十三",
+        "sap6 saam1"
+       ],
+       "dreizehn",
+       "thirteen"
+      ],
+      [
+       [
+        "十四",
+        "sap6 sei3"
+       ],
+       "vierzehn",
+       "fourteen"
+      ],
+      [
+       [
+        "十五",
+        "sap6 ng5"
+       ],
+       "fünfzehn",
+       "fifteen"
+      ],
+      [
+       [
+        "十六",
+        "sap6 luk6"
+       ],
+       "sechzehn",
+       "sixteen"
+      ],
+      [
+       [
+        "十七",
+        "sap6 cat1"
+       ],
+       "siebzehn",
+       "seventeen"
+      ],
+      [
+       [
+        "十八",
+        "sap6 baat3"
+       ],
+       "achtzehn",
+       "eighteen"
+      ],
+      [
+       [
+        "十九",
+        "sap6 gau2"
+       ],
+       "neunzehn",
+       "nineteen"
+      ],
+      [
+       [
+        "二十",
+        "ji6 sap6"
+       ],
+       "zwanzig",
+       "twenty"
+      ],
+      [
+       [
+        "廿一",
+        "jaa6 jat1"
+       ],
+       "einundzwanzig",
+       "twenty-one"
+      ],
+      [
+       [
+        "三十",
+        "saam1 sap6"
+       ],
+       "dreißig",
+       "thirty"
+      ]
+     ]
+    },
+    {
+     "id": "v12",
+     "type": "vocab",
+     "title": {
+      "de": "Wie spät ist es?",
+      "en": "What time is it?"
+     },
+     "words": [
+      [
+       [
+        "而家幾點？",
+        "ji4 gaa1 gei2 dim2?"
+       ],
+       "wie spät ist es?",
+       "what time is it?"
+      ],
+      [
+       [
+        "點",
+        "dim2"
+       ],
+       "Uhr (bei Uhrzeiten)",
+       "o'clock"
+      ],
+      [
+       [
+        "分鐘",
+        "fan1 zung1"
+       ],
+       "die Minute",
+       "the minute"
+      ],
+      [
+       [
+        "半",
+        "bun3"
+       ],
+       "halb",
+       "half"
+      ],
+      [
+       [
+        "而家",
+        "ji4 gaa1"
+       ],
+       "jetzt",
+       "now"
+      ],
+      [
+       [
+        "遲啲",
+        "ci4 di1"
+       ],
+       "später",
+       "later"
+      ],
+      [
+       [
+        "之前",
+        "zi1 cin4"
+       ],
+       "vorher",
+       "before"
+      ],
+      [
+       [
+        "早",
+        "zou2"
+       ],
+       "früh",
+       "early"
+      ],
+      [
+       [
+        "遲",
+        "ci4"
+       ],
+       "spät",
+       "late"
+      ],
+      [
+       [
+        "朝早",
+        "ziu1 zou2"
+       ],
+       "der Morgen",
+       "the morning"
+      ],
+      [
+       [
+        "下晝",
+        "haa6 zau3"
+       ],
+       "der Nachmittag",
+       "the afternoon"
+      ],
+      [
+       [
+        "夜晚",
+        "je6 maan5"
+       ],
+       "der Abend / die Nacht",
+       "the evening / the night"
+      ],
+      [
+       [
+        "鐘頭",
+        "zung1 tau4"
+       ],
+       "die Stunde (Dauer)",
+       "the hour (duration)"
+      ]
+     ]
+    },
+    {
+     "id": "v13",
+     "type": "vocab",
+     "title": {
+      "de": "Welcher Tag ist heute?",
+      "en": "What day is it today?"
+     },
+     "words": [
+      [
+       [
+        "今日星期幾？",
+        "gam1 jat6 sing1 kei4 gei2?"
+       ],
+       "welcher Tag ist heute?",
+       "what day is it today?"
+      ],
+      [
+       [
+        "今日",
+        "gam1 jat6"
+       ],
+       "heute",
+       "today"
+      ],
+      [
+       [
+        "聽日",
+        "ting1 jat6"
+       ],
+       "morgen",
+       "tomorrow"
+      ],
+      [
+       [
+        "琴日",
+        "kam4 jat6"
+       ],
+       "gestern",
+       "yesterday"
+      ],
+      [
+       [
+        "星期一",
+        "sing1 kei4 jat1"
+       ],
+       "Montag",
+       "Monday"
+      ],
+      [
+       [
+        "星期二",
+        "sing1 kei4 ji6"
+       ],
+       "Dienstag",
+       "Tuesday"
+      ],
+      [
+       [
+        "星期三",
+        "sing1 kei4 saam1"
+       ],
+       "Mittwoch",
+       "Wednesday"
+      ],
+      [
+       [
+        "星期四",
+        "sing1 kei4 sei3"
+       ],
+       "Donnerstag",
+       "Thursday"
+      ],
+      [
+       [
+        "星期五",
+        "sing1 kei4 ng5"
+       ],
+       "Freitag",
+       "Friday"
+      ],
+      [
+       [
+        "星期六",
+        "sing1 kei4 luk6"
+       ],
+       "Samstag",
+       "Saturday"
+      ],
+      [
+       [
+        "星期日",
+        "sing1 kei4 jat6"
+       ],
+       "Sonntag",
+       "Sunday"
+      ],
+      [
+       [
+        "日",
+        "jat6"
+       ],
+       "der Tag",
+       "the day"
+      ],
+      [
+       [
+        "星期",
+        "sing1 kei4"
+       ],
+       "die Woche",
+       "the week"
+      ]
+     ]
+    },
+    {
+     "id": "v14",
+     "type": "vocab",
+     "title": {
+      "de": "Sich vorstellen",
+      "en": "Introducing yourself"
+     },
+     "words": [
+      [
+       [
+        "我叫……",
+        "ngo5 giu3 …"
+       ],
+       "ich heiße …",
+       "my name is …"
+      ],
+      [
+       [
+        "你叫咩名？",
+        "nei5 giu3 me1 meng2?"
+       ],
+       "wie heißen Sie?",
+       "what's your name?"
+      ],
+      [
+       [
+        "好高興認識你",
+        "hou2 gou1 hing3 jing6 sik1 nei5"
+       ],
+       "freut mich",
+       "nice to meet you"
+      ],
+      [
+       [
+        "名",
+        "meng2"
+       ],
+       "der Name",
+       "the name"
+      ],
+      [
+       [
+        "我係……人",
+        "ngo5 hai6 … jan4"
+       ],
+       "ich komme aus … (wörtlich: ich bin …-Mensch)",
+       "I'm from … (literally: I am a …-person)"
+      ],
+      [
+       [
+        "你係邊度人？",
+        "nei5 hai6 bin1 dou6 jan4?"
+       ],
+       "woher kommen Sie?",
+       "where are you from?"
+      ],
+      [
+       [
+        "我住喺……",
+        "ngo5 zyu6 hai2 …"
+       ],
+       "ich wohne in …",
+       "I live in …"
+      ],
+      [
+       [
+        "我識講少少廣東話",
+        "ngo5 sik1 gong2 siu2 siu2 gwong2 dung1 waa2"
+       ],
+       "ich spreche ein bisschen Kantonesisch",
+       "I speak a little Cantonese"
+      ],
+      [
+       [
+        "德國",
+        "dak1 gwok3"
+       ],
+       "Deutschland",
+       "Germany"
+      ],
+      [
+       [
+        "德文",
+        "dak1 man2"
+       ],
+       "Deutsch (die Sprache)",
+       "German (the language)"
+      ],
+      [
+       [
+        "英文",
+        "jing1 man2"
+       ],
+       "Englisch (die Sprache)",
+       "English (the language)"
+      ],
+      [
+       [
+        "廣東話",
+        "gwong2 dung1 waa2"
+       ],
+       "Kantonesisch (die Sprache)",
+       "Cantonese (the language)"
+      ]
+     ]
+    },
+    {
+     "id": "v15",
+     "type": "vocab",
+     "title": {
+      "de": "Im Café: bestellen",
+      "en": "At the café: ordering"
+     },
+     "words": [
+      [
+       [
+        "咖啡",
+        "gaa3 fe1"
+       ],
+       "der Kaffee",
+       "the coffee"
+      ],
+      [
+       [
+        "茶",
+        "caa4"
+       ],
+       "der Tee",
+       "the tea"
+      ],
+      [
+       [
+        "水",
+        "seoi2"
+       ],
+       "das Wasser",
+       "the water"
+      ],
+      [
+       [
+        "啤酒",
+        "be1 zau2"
+       ],
+       "das Bier",
+       "the beer"
+      ],
+      [
+       [
+        "紅酒",
+        "hung4 zau2"
+       ],
+       "der (Rot-)Wein",
+       "the (red) wine"
+      ],
+      [
+       [
+        "果汁",
+        "gwo2 zap1"
+       ],
+       "der Saft",
+       "the juice"
+      ],
+      [
+       [
+        "牛奶",
+        "ngau4 naai5"
+       ],
+       "die Milch",
+       "the milk"
+      ],
+      [
+       [
+        "糖",
+        "tong2"
+       ],
+       "der Zucker",
+       "the sugar"
+      ],
+      [
+       [
+        "麵包",
+        "min6 baau1"
+       ],
+       "das Brot",
+       "the bread"
+      ],
+      [
+       [
+        "再嚟一個",
+        "zoi3 lai4 jat1 go3"
+       ],
+       "noch eins, bitte",
+       "one more, please"
+      ],
+      [
+       [
+        "唔該埋單",
+        "m4 goi1 maai4 daan1"
+       ],
+       "zahlen, bitte",
+       "the bill, please"
+      ]
+     ]
+    },
+    {
+     "id": "v16",
+     "type": "vocab",
+     "title": {
+      "de": "Bezahlen: Was kostet das?",
+      "en": "Paying: how much is it?"
+     },
+     "words": [
+      [
+       [
+        "幾多錢？",
+        "gei2 do1 cin2?"
+       ],
+       "wie viel kostet das?",
+       "how much is it?"
+      ],
+      [
+       [
+        "錢",
+        "cin2"
+       ],
+       "das Geld",
+       "the money"
+      ],
+      [
+       [
+        "蚊",
+        "man1"
+       ],
+       "Dollar (gesprochen, Hongkong-Dollar)",
+       "dollar (spoken, Hong Kong dollar)"
+      ],
+      [
+       [
+        "卡",
+        "kaat1"
+       ],
+       "die Karte (Bankkarte)",
+       "the (bank) card"
+      ],
+      [
+       [
+        "可唔可以碌卡？",
+        "ho2 m4 ho2 ji5 luk1 kaat1?"
+       ],
+       "kann ich mit Karte zahlen?",
+       "can I pay by card?"
+      ],
+      [
+       [
+        "現金",
+        "jin6 gam1"
+       ],
+       "bar / das Bargeld",
+       "cash"
+      ],
+      [
+       [
+        "價錢",
+        "gaa3 cin4"
+       ],
+       "der Preis",
+       "the price"
+      ],
+      [
+       [
+        "貴",
+        "gwai3"
+       ],
+       "teuer",
+       "expensive"
+      ],
+      [
+       [
+        "平",
+        "peng4"
+       ],
+       "billig",
+       "cheap"
+      ],
+      [
+       [
+        "太貴喇",
+        "taai3 gwai3 laa3"
+       ],
+       "das ist zu teuer",
+       "that's too expensive"
+      ],
+      [
+       [
+        "袋",
+        "doi2"
+       ],
+       "die Tüte",
+       "the bag"
+      ],
+      [
+       [
+        "收據",
+        "sau1 geoi3"
+       ],
+       "die Quittung",
+       "the receipt"
+      ]
+     ]
+    },
+    {
+     "id": "v17",
+     "type": "vocab",
+     "title": {
+      "de": "Unterwegs: Fahrkarten & Verkehrsmittel",
+      "en": "Getting around: tickets & transport"
+     },
+     "words": [
+      [
+       [
+        "飛",
+        "fei1"
+       ],
+       "die Fahrkarte / das Ticket",
+       "the ticket"
+      ],
+      [
+       [
+        "一張去……嘅飛",
+        "jat1 zoeng1 heoi3 … ge3 fei1"
+       ],
+       "eine Fahrkarte nach …",
+       "a ticket to …"
+      ],
+      [
+       [
+        "……幾點開？",
+        "… gei2 dim2 hoi1?"
+       ],
+       "wann fährt … ab?",
+       "what time does … leave?"
+      ],
+      [
+       [
+        "巴士",
+        "baa1 si2"
+       ],
+       "der Bus",
+       "the bus"
+      ],
+      [
+       [
+        "火車",
+        "fo2 ce1"
+       ],
+       "der Zug",
+       "the train"
+      ],
+      [
+       [
+        "港鐵",
+        "gong2 tit3"
+       ],
+       "die U-Bahn (MTR)",
+       "the metro (MTR)"
+      ],
+      [
+       [
+        "車站",
+        "ce1 zaam6"
+       ],
+       "die Haltestelle",
+       "the stop"
+      ],
+      [
+       [
+        "站",
+        "zaam6"
+       ],
+       "der Bahnhof",
+       "the station"
+      ],
+      [
+       [
+        "的士",
+        "dik1 si2"
+       ],
+       "das Taxi",
+       "the taxi"
+      ],
+      [
+       [
+        "機場",
+        "gei1 coeng4"
+       ],
+       "der Flughafen",
+       "the airport"
+      ],
+      [
+       [
+        "車",
+        "ce1"
+       ],
+       "das Auto",
+       "the car"
+      ],
+      [
+       [
+        "飛機",
+        "fei1 gei1"
+       ],
+       "das Flugzeug",
+       "the plane"
+      ]
+     ]
+    },
+    {
+     "id": "v18",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Orte in der Stadt",
+      "en": "Important places in town"
+     },
+     "words": [
+      [
+       [
+        "藥房",
+        "joek6 fong4"
+       ],
+       "die Apotheke",
+       "the pharmacy"
+      ],
+      [
+       [
+        "超級市場",
+        "ciu1 kap1 si5 coeng4"
+       ],
+       "der Supermarkt",
+       "the supermarket"
+      ],
+      [
+       [
+        "櫃員機",
+        "gwai6 jyun4 gei1"
+       ],
+       "der Geldautomat",
+       "the cash machine / ATM"
+      ],
+      [
+       [
+        "餐廳",
+        "caan1 teng1"
+       ],
+       "das Restaurant",
+       "the restaurant"
+      ],
+      [
+       [
+        "銀行",
+        "ngan4 hong4"
+       ],
+       "die Bank",
+       "the bank"
+      ],
+      [
+       [
+        "舖頭",
+        "pou3 tau2"
+       ],
+       "der Laden",
+       "the shop"
+      ],
+      [
+       [
+        "街市",
+        "gaai1 si5"
+       ],
+       "der Markt",
+       "the market"
+      ],
+      [
+       [
+        "醫院",
+        "ji1 jyun2"
+       ],
+       "das Krankenhaus",
+       "the hospital"
+      ],
+      [
+       [
+        "酒店",
+        "zau2 dim3"
+       ],
+       "das Hotel",
+       "the hotel"
+      ],
+      [
+       [
+        "開門",
+        "hoi1 mun4"
+       ],
+       "geöffnet / offen",
+       "open"
+      ],
+      [
+       [
+        "閂門",
+        "saan1 mun4"
+       ],
+       "geschlossen",
+       "closed"
+      ],
+      [
+       [
+        "街",
+        "gaai1"
+       ],
+       "die Straße",
+       "the street"
+      ],
+      [
+       [
+        "城市",
+        "sing4 si5"
+       ],
+       "die Stadt",
+       "the city / town"
+      ]
+     ]
+    },
+    {
+     "id": "v19",
+     "type": "vocab",
+     "title": {
+      "de": "Im Restaurant",
+      "en": "At the restaurant"
+     },
+     "words": [
+      [
+       [
+        "兩位",
+        "loeng5 wai2"
+       ],
+       "zwei Personen (beim Hereinkommen)",
+       "two people (when you come in)"
+      ],
+      [
+       [
+        "餐牌",
+        "caan1 paai2"
+       ],
+       "die Speisekarte",
+       "the menu"
+      ],
+      [
+       [
+        "伙記",
+        "fo2 gei3"
+       ],
+       "die Bedienung (umgangssprachlich)",
+       "the waiter (casual)"
+      ],
+      [
+       [
+        "嘢食",
+        "je5 sik6"
+       ],
+       "das Essen",
+       "the food"
+      ],
+      [
+       [
+        "肉",
+        "juk6"
+       ],
+       "das Fleisch",
+       "the meat"
+      ],
+      [
+       [
+        "魚",
+        "jyu2"
+       ],
+       "der Fisch",
+       "the fish"
+      ],
+      [
+       [
+        "我食齋",
+        "ngo5 sik6 zaai1"
+       ],
+       "ich esse vegetarisch",
+       "I'm vegetarian"
+      ],
+      [
+       [
+        "好食",
+        "hou2 sik6"
+       ],
+       "lecker",
+       "delicious"
+      ],
+      [
+       [
+        "單",
+        "daan1"
+       ],
+       "die Rechnung",
+       "the bill"
+      ],
+      [
+       [
+        "慢慢食",
+        "maan6 maan2 sik6"
+       ],
+       "guten Appetit (wörtlich: iss langsam)",
+       "enjoy (literally: eat slowly)"
+      ],
+      [
+       [
+        "飲勝！",
+        "jam2 sing3!"
+       ],
+       "Prost!",
+       "cheers!"
+      ],
+      [
+       [
+        "晚飯",
+        "maan5 faan6"
+       ],
+       "das Abendessen",
+       "the dinner"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u4",
+   "title": {
+    "de": "Einfache Grammatik",
+    "en": "Simple grammar"
+   },
+   "lessons": [
+    {
+     "id": "g04",
+     "type": "grammar",
+     "title": {
+      "de": "Zählwörter: 個, 杯, 張",
+      "en": "Classifiers: 個, 杯, 張"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Zwischen Zahl und Nomen steht ein Zählwort. Auch „dieser / jener“ braucht eins: 呢個 (dieses), 嗰個 (jenes)."
+       },
+       {
+        "table": [
+         [
+          "Zählwort",
+          "für",
+          "Beispiel"
+         ],
+         [
+          [
+           "個",
+           "go3"
+          ],
+          "fast alles, Menschen",
+          [
+           "一個人",
+           "jat1 go3 jan4"
+          ]
+         ],
+         [
+          [
+           "杯",
+           "bui1"
+          ],
+          "Getränke",
+          [
+           "兩杯咖啡",
+           "loeng5 bui1 gaa3 fe1"
+          ]
+         ],
+         [
+          [
+           "張",
+           "zoeng1"
+          ],
+          "Flaches: Tickets, Tische",
+          [
+           "一張飛",
+           "jat1 zoeng1 fei1"
+          ]
+         ]
+        ]
+       },
+       {
+        "tip": "„Zwei“ vor einem Zählwort ist 兩 (loeng5), nicht 二."
+       }
+      ],
+      "en": [
+       {
+        "p": "A classifier goes between the number and the noun. “This / that” need one too: 呢個 (this one), 嗰個 (that one)."
+       },
+       {
+        "table": [
+         [
+          "Classifier",
+          "for",
+          "Example"
+         ],
+         [
+          [
+           "個",
+           "go3"
+          ],
+          "almost anything, people",
+          [
+           "一個人",
+           "jat1 go3 jan4"
+          ]
+         ],
+         [
+          [
+           "杯",
+           "bui1"
+          ],
+          "drinks",
+          [
+           "兩杯咖啡",
+           "loeng5 bui1 gaa3 fe1"
+          ]
+         ],
+         [
+          [
+           "張",
+           "zoeng1"
+          ],
+          "flat things: tickets, tables",
+          [
+           "一張飛",
+           "jat1 zoeng1 fei1"
+          ]
+         ]
+        ]
+       },
+       {
+        "tip": "“Two” before a classifier is 兩 (loeng5), not 二."
+       }
+      ]
+     },
+     "exercises": [
+      [
+       [
+        "兩___咖啡",
+        "loeng5 ___ gaa3 fe1"
+       ],
+       [
+        "杯",
+        "bui1"
+       ],
+       {
+        "de": "zwei Kaffee",
+        "en": "two coffees"
+       },
+       [
+        [
+         "杯",
+         "bui1"
+        ],
+        [
+         "張",
+         "zoeng1"
+        ],
+        [
+         "個",
+         "go3"
+        ]
+       ]
+      ],
+      [
+       [
+        "一___飛",
+        "jat1 ___ fei1"
+       ],
+       [
+        "張",
+        "zoeng1"
+       ],
+       {
+        "de": "eine Fahrkarte",
+        "en": "one ticket"
+       },
+       [
+        [
+         "杯",
+         "bui1"
+        ],
+        [
+         "張",
+         "zoeng1"
+        ]
+       ]
+      ],
+      [
+       [
+        "我要呢___。",
+        "ngo5 jiu3 ni1 ___."
+       ],
+       [
+        "個",
+        "go3"
+       ],
+       {
+        "de": "Ich hätte gern das hier.",
+        "en": "I'd like this one."
+       },
+       [
+        [
+         "個",
+         "go3"
+        ],
+        [
+         "係",
+         "hai6"
+        ]
+       ]
+      ],
+      [
+       [
+        "___杯茶",
+        "___ bui1 caa4"
+       ],
+       [
+        "兩",
+        "loeng5"
+       ],
+       {
+        "de": "zwei Tassen Tee",
+        "en": "two cups of tea"
+       },
+       [
+        [
+         "二",
+         "ji6"
+        ],
+        [
+         "兩",
+         "loeng5"
+        ]
+       ]
+      ],
+      [
+       [
+        "三___人",
+        "saam1 ___ jan4"
+       ],
+       [
+        "個",
+        "go3"
+       ],
+       {
+        "de": "drei Personen",
+        "en": "three people"
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g05",
+     "type": "grammar",
+     "title": {
+      "de": "咗 (schon) & 緊 (gerade)",
+      "en": "咗 (done) & 緊 (in progress)"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Nach dem Verb zeigt 咗 (zo2), dass etwas passiert ist, und 緊 (gan2), dass es gerade passiert."
+       },
+       {
+        "ex": [
+         [
+          [
+           "我食咗飯。",
+           "ngo5 sik6 zo2 faan6."
+          ],
+          "Ich habe gegessen."
+         ],
+         [
+          [
+           "我食緊飯。",
+           "ngo5 sik6 gan2 faan6."
+          ],
+          "Ich esse gerade."
+         ],
+         [
+          [
+           "巴士走咗。",
+           "baa1 si2 zau2 zo2."
+          ],
+          "Der Bus ist weg."
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "After the verb, 咗 (zo2) shows something has happened and 緊 (gan2) that it's happening right now."
+       },
+       {
+        "ex": [
+         [
+          [
+           "我食咗飯。",
+           "ngo5 sik6 zo2 faan6."
+          ],
+          "I've eaten."
+         ],
+         [
+          [
+           "我食緊飯。",
+           "ngo5 sik6 gan2 faan6."
+          ],
+          "I'm eating."
+         ],
+         [
+          [
+           "巴士走咗。",
+           "baa1 si2 zau2 zo2."
+          ],
+          "The bus has left."
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       [
+        "我食___飯。",
+        "ngo5 sik6 ___ faan6."
+       ],
+       [
+        "咗",
+        "zo2"
+       ],
+       {
+        "de": "Ich habe gegessen.",
+        "en": "I've eaten."
+       },
+       [
+        [
+         "咗",
+         "zo2"
+        ],
+        [
+         "緊",
+         "gan2"
+        ]
+       ]
+      ],
+      [
+       [
+        "我食___飯。",
+        "ngo5 sik6 ___ faan6."
+       ],
+       [
+        "緊",
+        "gan2"
+       ],
+       {
+        "de": "Ich esse gerade.",
+        "en": "I'm eating right now."
+       },
+       [
+        [
+         "咗",
+         "zo2"
+        ],
+        [
+         "緊",
+         "gan2"
+        ]
+       ]
+      ],
+      [
+       [
+        "巴士走___。",
+        "baa1 si2 zau2 ___."
+       ],
+       [
+        "咗",
+        "zo2"
+       ],
+       {
+        "de": "Der Bus ist weg.",
+        "en": "The bus has left."
+       },
+       [
+        [
+         "咗",
+         "zo2"
+        ],
+        [
+         "緊",
+         "gan2"
+        ]
+       ]
+      ],
+      [
+       [
+        "佢嚟___。",
+        "keoi5 lai4 ___."
+       ],
+       [
+        "緊",
+        "gan2"
+       ],
+       {
+        "de": "Er/Sie ist unterwegs (kommt gerade).",
+        "en": "He/She is on the way."
+       },
+       [
+        [
+         "咗",
+         "zo2"
+        ],
+        [
+         "緊",
+         "gan2"
+        ]
+       ]
+      ],
+      [
+       [
+        "我買___飛。",
+        "ngo5 maai5 ___ fei1."
+       ],
+       [
+        "咗",
+        "zo2"
+       ],
+       {
+        "de": "Ich habe die Fahrkarte gekauft.",
+        "en": "I've bought the ticket."
+       },
+       null
+      ]
+     ]
+    }
+   ],
+   "subtitle": {
+    "de": "Zählwörter, 咗 & 緊",
+    "en": "classifiers, 咗 & 緊"
+   }
+  }
+ ]
+}

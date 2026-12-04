@@ -1,0 +1,2272 @@
+{
+ "id": "sw-TZ",
+ "language": "sw",
+ "tag": "SW",
+ "name": {
+  "de": "Suaheli (Kiswahili)",
+  "en": "Swahili"
+ },
+ "short": {
+  "de": "Suaheli",
+  "en": "Swahili"
+ },
+ "variant": {
+  "de": "Kiswahili, wie man es in Tansania und Kenia spricht",
+  "en": "Swahili as spoken in Tanzania and Kenya"
+ },
+ "level": "A1",
+ "coverage": {
+  "de": "A1 Teile 1–4 – wird erweitert",
+  "en": "A1 parts 1–4 – more coming"
+ },
+ "natives": [
+  "de",
+  "en"
+ ],
+ "accents": "",
+ "articles": [],
+ "equivalents": {},
+ "units": [
+  {
+   "id": "u1",
+   "title": {
+    "de": "Grundwortschatz",
+    "en": "Core words"
+   },
+   "subtitle": {
+    "de": "Die Wörter, die du überall brauchst",
+    "en": "The words you need everywhere"
+   },
+   "lessons": [
+    {
+     "id": "v01",
+     "type": "vocab",
+     "title": {
+      "de": "Begrüßen & Höflichkeit",
+      "en": "Greetings & politeness"
+     },
+     "notes": [
+      {
+       "de": "Begrüßungen sind wichtig und dauern: Man fragt nach dem Befinden, der Familie, der Arbeit. Auf hujambo? antwortet man sijambo (mir geht's gut). Älteren sagt man respektvoll shikamoo – Antwort: marahaba.",
+       "en": "Greetings matter and take time: you ask about someone's health, family, work. The answer to hujambo? is sijambo (I'm fine). To elders you say shikamoo out of respect – answer: marahaba."
+      }
+     ],
+     "words": [
+      [
+       "habari",
+       "hallo (wörtlich: Neuigkeiten?)",
+       "hello (literally: news?)"
+      ],
+      [
+       "asante",
+       "danke",
+       "thank you"
+      ],
+      [
+       "tafadhali",
+       "bitte",
+       "please"
+      ],
+      [
+       "samahani",
+       "Entschuldigung",
+       "sorry / excuse me"
+      ],
+      [
+       "karibu",
+       "willkommen / bitte schön",
+       "welcome / you're welcome"
+      ],
+      [
+       "habari za asubuhi",
+       "guten Morgen",
+       "good morning"
+      ],
+      [
+       "habari za mchana",
+       "guten Tag",
+       "good afternoon / good day"
+      ],
+      [
+       "habari za jioni",
+       "guten Abend",
+       "good evening"
+      ],
+      [
+       "hujambo?",
+       "wie geht's? (Antwort: sijambo)",
+       "how are you? (answer: sijambo)"
+      ],
+      [
+       "nzuri, asante",
+       "gut, danke",
+       "fine, thanks"
+      ],
+      [
+       "kwa heri",
+       "tschüss / auf Wiedersehen",
+       "bye / goodbye"
+      ],
+      [
+       "tutaonana",
+       "bis später",
+       "see you later"
+      ],
+      [
+       "jambo",
+       "hallo (zu Touristen)",
+       "hello (to tourists)"
+      ],
+      [
+       "mambo?",
+       "na, wie läuft's? (Antwort: poa)",
+       "what's up? (answer: poa)"
+      ]
+     ]
+    },
+    {
+     "id": "v02",
+     "type": "vocab",
+     "title": {
+      "de": "Kleine Wörter",
+      "en": "Small words"
+     },
+     "words": [
+      [
+       "ndiyo",
+       "ja",
+       "yes"
+      ],
+      [
+       "hapana",
+       "nein",
+       "no"
+      ],
+      [
+       "si",
+       "ist nicht / bin nicht",
+       "is not / am not"
+      ],
+      [
+       "na",
+       "und / mit",
+       "and / with"
+      ],
+      [
+       "lakini",
+       "aber",
+       "but"
+      ],
+      [
+       "au",
+       "oder",
+       "or"
+      ],
+      [
+       "sana",
+       "sehr",
+       "very"
+      ],
+      [
+       "hapa",
+       "hier",
+       "here"
+      ],
+      [
+       "pale",
+       "dort",
+       "there"
+      ],
+      [
+       "pia",
+       "auch",
+       "also / too"
+      ],
+      [
+       "labda",
+       "vielleicht",
+       "maybe"
+      ]
+     ]
+    },
+    {
+     "id": "v03",
+     "type": "vocab",
+     "title": {
+      "de": "Personen",
+      "en": "People"
+     },
+     "words": [
+      [
+       "mimi",
+       "ich",
+       "I"
+      ],
+      [
+       "wewe",
+       "du",
+       "you (informal)"
+      ],
+      [
+       "yeye",
+       "er / sie",
+       "he / she"
+      ],
+      [
+       "sisi",
+       "wir",
+       "we"
+      ],
+      [
+       "ninyi",
+       "ihr",
+       "you (plural)"
+      ],
+      [
+       "wao",
+       "sie (mehrere)",
+       "they"
+      ],
+      [
+       "mtu",
+       "die Person",
+       "the person"
+      ],
+      [
+       "mwanamume",
+       "der Mann",
+       "the man"
+      ],
+      [
+       "mwanamke",
+       "die Frau",
+       "the woman"
+      ],
+      [
+       "rafiki",
+       "der Freund / die Freundin",
+       "the friend"
+      ]
+     ]
+    },
+    {
+     "id": "v04",
+     "type": "vocab",
+     "title": {
+      "de": "Fragewörter",
+      "en": "Question words"
+     },
+     "words": [
+      [
+       "wapi",
+       "wo",
+       "where"
+      ],
+      [
+       "nini",
+       "was",
+       "what"
+      ],
+      [
+       "nani",
+       "wer",
+       "who"
+      ],
+      [
+       "lini",
+       "wann",
+       "when"
+      ],
+      [
+       "vipi",
+       "wie",
+       "how"
+      ],
+      [
+       "ngapi",
+       "wie viele",
+       "how many"
+      ],
+      [
+       "ipi",
+       "welche(r, s)",
+       "which"
+      ],
+      [
+       "kwa nini",
+       "warum",
+       "why"
+      ],
+      [
+       "kwa sababu",
+       "weil",
+       "because"
+      ],
+      [
+       "kutoka wapi",
+       "woher",
+       "where from"
+      ],
+      [
+       "saa ngapi",
+       "um wie viel Uhr",
+       "at what time"
+      ]
+     ]
+    },
+    {
+     "id": "v05",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Verben 1",
+      "en": "Key verbs 1"
+     },
+     "notes": [
+      {
+       "de": "Die Grundform der Verben beginnt mit ku-: kula (essen), kunywa (trinken). Im Satz fällt ku- weg und Vorsilben für Person und Zeit kommen dazu.",
+       "en": "The infinitive starts with ku-: kula (to eat), kunywa (to drink). In a sentence ku- drops and prefixes for person and tense are added."
+      }
+     ],
+     "words": [
+      [
+       "kuwa",
+       "sein",
+       "to be"
+      ],
+      [
+       "kuwa na",
+       "haben",
+       "to have"
+      ],
+      [
+       "kutaka",
+       "wollen",
+       "to want"
+      ],
+      [
+       "kuweza",
+       "können",
+       "can / to be able to"
+      ],
+      [
+       "kwenda",
+       "gehen",
+       "to go"
+      ],
+      [
+       "kuja",
+       "kommen",
+       "to come"
+      ],
+      [
+       "kuongea",
+       "sprechen",
+       "to speak"
+      ],
+      [
+       "kula",
+       "essen",
+       "to eat"
+      ],
+      [
+       "kunywa",
+       "trinken",
+       "to drink"
+      ],
+      [
+       "kufanya",
+       "machen / tun",
+       "to do / to make"
+      ],
+      [
+       "kuishi",
+       "wohnen",
+       "to live (reside)"
+      ],
+      [
+       "kupa",
+       "geben",
+       "to give"
+      ]
+     ]
+    },
+    {
+     "id": "v06",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Verben 2",
+      "en": "Key verbs 2"
+     },
+     "words": [
+      [
+       "kuelewa",
+       "verstehen",
+       "to understand"
+      ],
+      [
+       "kujua",
+       "wissen",
+       "to know"
+      ],
+      [
+       "kuhitaji",
+       "brauchen",
+       "to need"
+      ],
+      [
+       "kulipa",
+       "bezahlen",
+       "to pay"
+      ],
+      [
+       "kununua",
+       "kaufen",
+       "to buy"
+      ],
+      [
+       "kupenda",
+       "mögen / lieben",
+       "to like / to love"
+      ],
+      [
+       "kuona",
+       "sehen",
+       "to see"
+      ],
+      [
+       "kufanya kazi",
+       "arbeiten",
+       "to work"
+      ],
+      [
+       "kusoma",
+       "lesen",
+       "to read"
+      ],
+      [
+       "kuandika",
+       "schreiben",
+       "to write"
+      ],
+      [
+       "kusikia",
+       "hören",
+       "to hear"
+      ],
+      [
+       "kulala",
+       "schlafen",
+       "to sleep"
+      ]
+     ]
+    },
+    {
+     "id": "v07",
+     "type": "vocab",
+     "title": {
+      "de": "Zahlen 0–10",
+      "en": "Numbers 0–10"
+     },
+     "notes": [
+      {
+       "de": "Swahili liest sich fast wie Deutsch: Jeder Buchstabe wird gesprochen, die Betonung liegt immer auf der vorletzten Silbe.",
+       "en": "Swahili reads very regularly: every letter is pronounced, and the stress is always on the second-to-last syllable."
+      }
+     ],
+     "words": [
+      [
+       "sifuri",
+       "null",
+       "zero"
+      ],
+      [
+       "moja",
+       "eins",
+       "one"
+      ],
+      [
+       "mbili",
+       "zwei",
+       "two"
+      ],
+      [
+       "tatu",
+       "drei",
+       "three"
+      ],
+      [
+       "nne",
+       "vier",
+       "four"
+      ],
+      [
+       "tano",
+       "fünf",
+       "five"
+      ],
+      [
+       "sita",
+       "sechs",
+       "six"
+      ],
+      [
+       "saba",
+       "sieben",
+       "seven"
+      ],
+      [
+       "nane",
+       "acht",
+       "eight"
+      ],
+      [
+       "tisa",
+       "neun",
+       "nine"
+      ],
+      [
+       "kumi",
+       "zehn",
+       "ten"
+      ],
+      [
+       "namba",
+       "die Zahl / die Nummer",
+       "the number"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u2",
+   "title": {
+    "de": "Erste Grammatik",
+    "en": "First grammar"
+   },
+   "lessons": [
+    {
+     "id": "g01",
+     "type": "grammar",
+     "title": {
+      "de": "ni – „sein“",
+      "en": "ni – “to be”"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "ni heißt „bin, bist, ist, sind“ – für alle Personen gleich. Verneint: si."
+       },
+       {
+        "ex": [
+         [
+          "Mimi ni mwalimu.",
+          "Ich bin Lehrer(in)."
+         ],
+         [
+          "Yeye ni rafiki yangu.",
+          "Er/Sie ist mein Freund / meine Freundin."
+         ],
+         [
+          "Mimi si Mjerumani.",
+          "Ich bin kein Deutscher."
+         ],
+         [
+          "Ni ghali sana.",
+          "Es ist sehr teuer."
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "ni means “am, are, is” – the same for every person. Negative: si."
+       },
+       {
+        "ex": [
+         [
+          "Mimi ni mwalimu.",
+          "I'm a teacher."
+         ],
+         [
+          "Yeye ni rafiki yangu.",
+          "He/She is my friend."
+         ],
+         [
+          "Mimi si Mjerumani.",
+          "I'm not German."
+         ],
+         [
+          "Ni ghali sana.",
+          "It's very expensive."
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "Mimi ___ mwalimu.",
+       "ni",
+       {
+        "de": "Ich bin Lehrer(in).",
+        "en": "I'm a teacher."
+       },
+       [
+        "ni",
+        "si",
+        "na"
+       ]
+      ],
+      [
+       "Mimi ___ Mwingereza.",
+       "si",
+       {
+        "de": "Ich bin kein Engländer.",
+        "en": "I'm not English."
+       },
+       [
+        "ni",
+        "si"
+       ]
+      ],
+      [
+       "Yeye ___ rafiki yangu.",
+       "ni",
+       {
+        "de": "Er/Sie ist mein Freund.",
+        "en": "He/She is my friend."
+       },
+       [
+        "ni",
+        "si",
+        "na"
+       ]
+      ],
+      [
+       "___ mbali?",
+       "Ni",
+       {
+        "de": "Ist es weit?",
+        "en": "Is it far?"
+       },
+       [
+        "Ni",
+        "Na",
+        "Si"
+       ]
+      ],
+      [
+       "Sisi ___ watalii.",
+       "ni",
+       {
+        "de": "Wir sind Touristen.",
+        "en": "We're tourists."
+       },
+       [
+        "ni",
+        "na"
+       ]
+      ],
+      [
+       "___ ghali sana.",
+       "Ni",
+       {
+        "de": "Es ist sehr teuer.",
+        "en": "It's very expensive."
+       },
+       null
+      ],
+      [
+       "Mimi ___ Mjerumani.",
+       "ni",
+       {
+        "de": "Ich bin Deutsche(r).",
+        "en": "I'm German."
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g02",
+     "type": "grammar",
+     "title": {
+      "de": "Das Präsens: ni-na-penda",
+      "en": "The present tense: ni-na-penda"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Ein Verb setzt sich aus Bausteinen zusammen: Person + Zeit + Stamm. -na- zeigt die Gegenwart."
+       },
+       {
+        "table": [
+         [
+          "Person",
+          "Vorsilbe",
+          "kupenda (mögen)"
+         ],
+         [
+          "mimi",
+          "ni-",
+          "ninapenda"
+         ],
+         [
+          "wewe",
+          "u-",
+          "unapenda"
+         ],
+         [
+          "yeye",
+          "a-",
+          "anapenda"
+         ],
+         [
+          "sisi",
+          "tu-",
+          "tunapenda"
+         ],
+         [
+          "ninyi",
+          "m-",
+          "mnapenda"
+         ],
+         [
+          "wao",
+          "wa-",
+          "wanapenda"
+         ]
+        ]
+       },
+       {
+        "ex": [
+         [
+          "Ninapenda chai.",
+          "Ich mag Tee."
+         ],
+         [
+          "Unaongea Kiingereza?",
+          "Sprichst du Englisch?"
+         ],
+         [
+          "Wanakula.",
+          "Sie essen."
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "A verb is built from pieces: person + tense + stem. -na- marks the present."
+       },
+       {
+        "table": [
+         [
+          "Person",
+          "Prefix",
+          "kupenda (to like)"
+         ],
+         [
+          "mimi",
+          "ni-",
+          "ninapenda"
+         ],
+         [
+          "wewe",
+          "u-",
+          "unapenda"
+         ],
+         [
+          "yeye",
+          "a-",
+          "anapenda"
+         ],
+         [
+          "sisi",
+          "tu-",
+          "tunapenda"
+         ],
+         [
+          "ninyi",
+          "m-",
+          "mnapenda"
+         ],
+         [
+          "wao",
+          "wa-",
+          "wanapenda"
+         ]
+        ]
+       },
+       {
+        "ex": [
+         [
+          "Ninapenda chai.",
+          "I like tea."
+         ],
+         [
+          "Unaongea Kiingereza?",
+          "Do you speak English?"
+         ],
+         [
+          "Wanakula.",
+          "They're eating."
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "___napenda chai.",
+       "Ni",
+       {
+        "de": "Ich mag Tee.",
+        "en": "I like tea."
+       },
+       [
+        "Ni",
+        "U",
+        "A"
+       ]
+      ],
+      [
+       "___naongea Kiingereza?",
+       "U",
+       {
+        "de": "Sprichst du Englisch?",
+        "en": "Do you speak English?"
+       },
+       [
+        "Ni",
+        "U",
+        "Tu"
+       ]
+      ],
+      [
+       "Yeye ___nakula.",
+       "a",
+       {
+        "de": "Er/Sie isst.",
+        "en": "He/She is eating."
+       },
+       [
+        "a",
+        "wa",
+        "ni"
+       ]
+      ],
+      [
+       "Sisi ___nakwenda sokoni.",
+       "tu",
+       {
+        "de": "Wir gehen zum Markt.",
+        "en": "We're going to the market."
+       },
+       [
+        "tu",
+        "wa",
+        "m"
+       ]
+      ],
+      [
+       "Wao ___nakunywa kahawa.",
+       "wa",
+       {
+        "de": "Sie trinken Kaffee.",
+        "en": "They drink coffee."
+       },
+       [
+        "a",
+        "wa",
+        "tu"
+       ]
+      ],
+      [
+       "Ni___ishi Berlin.",
+       "na",
+       {
+        "de": "Ich wohne in Berlin.",
+        "en": "I live in Berlin."
+       },
+       null
+      ],
+      [
+       "___nataka maji.",
+       "Ni",
+       {
+        "de": "Ich möchte Wasser.",
+        "en": "I'd like water."
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g03",
+     "type": "grammar",
+     "title": {
+      "de": "Verneinung",
+      "en": "Negation"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Verneint ändern sich die Vorsilben, -na- fällt weg, und das Verb endet auf -i statt -a:"
+       },
+       {
+        "table": [
+         [
+          "bejaht",
+          "verneint",
+          "Bedeutung"
+         ],
+         [
+          "ninaelewa",
+          "sielewi",
+          "ich verstehe (nicht)"
+         ],
+         [
+          "ninajua",
+          "sijui",
+          "ich weiß (nicht)"
+         ],
+         [
+          "unaelewa",
+          "huelewi",
+          "du verstehst (nicht)"
+         ],
+         [
+          "anataka",
+          "hataki",
+          "er/sie will (nicht)"
+         ]
+        ]
+       },
+       {
+        "tip": "Die wichtigsten zwei Sätze für den Anfang: sielewi (ich verstehe nicht) und sijui (ich weiß nicht)."
+       }
+      ],
+      "en": [
+       {
+        "p": "In the negative the prefixes change, -na- drops, and the verb ends in -i instead of -a:"
+       },
+       {
+        "table": [
+         [
+          "positive",
+          "negative",
+          "meaning"
+         ],
+         [
+          "ninaelewa",
+          "sielewi",
+          "I (don't) understand"
+         ],
+         [
+          "ninajua",
+          "sijui",
+          "I (don't) know"
+         ],
+         [
+          "unaelewa",
+          "huelewi",
+          "you (don't) understand"
+         ],
+         [
+          "anataka",
+          "hataki",
+          "he/she (doesn't) want"
+         ]
+        ]
+       },
+       {
+        "tip": "The two most useful sentences to start with: sielewi (I don't understand) and sijui (I don't know)."
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "___elewi.",
+       "Si",
+       {
+        "de": "Ich verstehe nicht.",
+        "en": "I don't understand."
+       },
+       [
+        "Si",
+        "Ni",
+        "Hu"
+       ]
+      ],
+      [
+       "Si___.",
+       "jui",
+       {
+        "de": "Ich weiß nicht.",
+        "en": "I don't know."
+       },
+       [
+        "jui",
+        "jua",
+        "najua"
+       ]
+      ],
+      [
+       "Yeye ___taki.",
+       "ha",
+       {
+        "de": "Er/Sie will nicht.",
+        "en": "He/She doesn't want to."
+       },
+       [
+        "ha",
+        "si",
+        "a"
+       ]
+      ],
+      [
+       "Wewe ___elewi?",
+       "hu",
+       {
+        "de": "Verstehst du nicht?",
+        "en": "Don't you understand?"
+       },
+       [
+        "hu",
+        "si",
+        "u"
+       ]
+      ],
+      [
+       "Sitaki nyama, ___.",
+       "asante",
+       {
+        "de": "Ich möchte kein Fleisch, danke.",
+        "en": "I don't want meat, thanks."
+       },
+       [
+        "asante",
+        "karibu"
+       ]
+      ],
+      [
+       "Si___ Kiswahili vizuri.",
+       "ongei",
+       {
+        "de": "Ich spreche nicht gut Swahili.",
+        "en": "I don't speak Swahili well."
+       },
+       null
+      ],
+      [
+       "Sita___ chai.",
+       "ki",
+       {
+        "de": "Ich will keinen Tee.",
+        "en": "I don't want tea."
+       },
+       null
+      ]
+     ]
+    }
+   ],
+   "subtitle": {
+    "de": "ni (sein), das Präsens mit -na-, Verneinung",
+    "en": "ni (to be), the -na- present, negation"
+   }
+  },
+  {
+   "id": "u3",
+   "title": {
+    "de": "Einfache Bitten & Fragen",
+    "en": "Simple requests & questions"
+   },
+   "subtitle": {
+    "de": "Wo bin ich? Wo ist …? Können Sie bitte …? Uhrzeit, Datum, bestellen, bezahlen, Fahrkarten",
+    "en": "Where am I? Where is …? Can you please …? Time, date, ordering, paying, tickets"
+   },
+   "lessons": [
+    {
+     "id": "v08",
+     "type": "vocab",
+     "title": {
+      "de": "Wo bin ich? Wo ist …?",
+      "en": "Where am I? Where is …?"
+     },
+     "words": [
+      [
+       "niko wapi?",
+       "wo bin ich?",
+       "where am I?"
+      ],
+      [
+       "nimepotea",
+       "ich habe mich verlaufen",
+       "I'm lost"
+      ],
+      [
+       "choo kiko wapi?",
+       "wo ist die Toilette?",
+       "where is the toilet?"
+      ],
+      [
+       "choo",
+       "die Toilette",
+       "the toilet"
+      ],
+      [
+       "… iko wapi?",
+       "wo ist …?",
+       "where is …?"
+      ],
+      [
+       "ni mbali?",
+       "ist es weit?",
+       "is it far?"
+      ],
+      [
+       "kushoto",
+       "links",
+       "(on the) left"
+      ],
+      [
+       "kulia",
+       "rechts",
+       "(on the) right"
+      ],
+      [
+       "moja kwa moja",
+       "geradeaus",
+       "straight ahead"
+      ],
+      [
+       "karibu na",
+       "nahe bei",
+       "close to"
+      ],
+      [
+       "mbali",
+       "weit weg",
+       "far away"
+      ],
+      [
+       "ramani",
+       "die Landkarte / der Stadtplan",
+       "the map"
+      ]
+     ]
+    },
+    {
+     "id": "v09",
+     "type": "vocab",
+     "title": {
+      "de": "Können Sie bitte …? Einfache Bitten",
+      "en": "Can you please …? Simple requests"
+     },
+     "words": [
+      [
+       "unaweza kunisaidia?",
+       "können Sie mir helfen?",
+       "can you help me?"
+      ],
+      [
+       "msaada!",
+       "Hilfe!",
+       "help!"
+      ],
+      [
+       "niambie …",
+       "sag mir …",
+       "tell me …"
+      ],
+      [
+       "nionyeshe",
+       "zeig es mir",
+       "show me"
+      ],
+      [
+       "niandikie",
+       "schreib es mir auf",
+       "write it down for me"
+      ],
+      [
+       "naweza …?",
+       "darf ich …?",
+       "may I …?"
+      ],
+      [
+       "una …?",
+       "haben Sie …?",
+       "do you have …?"
+      ],
+      [
+       "ningependa …",
+       "ich hätte gern …",
+       "I'd like …"
+      ],
+      [
+       "nahitaji …",
+       "ich brauche …",
+       "I need …"
+      ],
+      [
+       "subiri kidogo",
+       "einen Moment, bitte",
+       "one moment, please"
+      ]
+     ]
+    },
+    {
+     "id": "v10",
+     "type": "vocab",
+     "title": {
+      "de": "Wenn du nicht verstehst",
+      "en": "When you don't understand"
+     },
+     "words": [
+      [
+       "sielewi",
+       "ich verstehe nicht",
+       "I don't understand"
+      ],
+      [
+       "rudia, tafadhali",
+       "können Sie das wiederholen?",
+       "can you repeat that?"
+      ],
+      [
+       "polepole, tafadhali",
+       "langsamer, bitte",
+       "slower, please"
+      ],
+      [
+       "unaongea Kiingereza?",
+       "sprechen Sie Englisch?",
+       "do you speak English?"
+      ],
+      [
+       "sijui",
+       "ich weiß nicht",
+       "I don't know"
+      ],
+      [
+       "… kwa Kiswahili ni nini?",
+       "wie sagt man … auf Suaheli?",
+       "how do you say … in Swahili?"
+      ],
+      [
+       "… maana yake nini?",
+       "was bedeutet …?",
+       "what does … mean?"
+      ],
+      [
+       "neno",
+       "das Wort",
+       "the word"
+      ],
+      [
+       "sawa",
+       "in Ordnung / okay",
+       "OK / all right"
+      ],
+      [
+       "bila shaka",
+       "klar / natürlich",
+       "sure / of course"
+      ],
+      [
+       "hakuna shida",
+       "kein Problem",
+       "no problem"
+      ]
+     ]
+    },
+    {
+     "id": "v11",
+     "type": "vocab",
+     "title": {
+      "de": "Zahlen 11–30",
+      "en": "Numbers 11–30"
+     },
+     "words": [
+      [
+       "kumi na moja",
+       "elf",
+       "eleven"
+      ],
+      [
+       "kumi na mbili",
+       "zwölf",
+       "twelve"
+      ],
+      [
+       "kumi na tatu",
+       "dreizehn",
+       "thirteen"
+      ],
+      [
+       "kumi na nne",
+       "vierzehn",
+       "fourteen"
+      ],
+      [
+       "kumi na tano",
+       "fünfzehn",
+       "fifteen"
+      ],
+      [
+       "kumi na sita",
+       "sechzehn",
+       "sixteen"
+      ],
+      [
+       "kumi na saba",
+       "siebzehn",
+       "seventeen"
+      ],
+      [
+       "kumi na nane",
+       "achtzehn",
+       "eighteen"
+      ],
+      [
+       "kumi na tisa",
+       "neunzehn",
+       "nineteen"
+      ],
+      [
+       "ishirini",
+       "zwanzig",
+       "twenty"
+      ],
+      [
+       "ishirini na moja",
+       "einundzwanzig",
+       "twenty-one"
+      ],
+      [
+       "thelathini",
+       "dreißig",
+       "thirty"
+      ]
+     ]
+    },
+    {
+     "id": "v12",
+     "type": "vocab",
+     "title": {
+      "de": "Wie spät ist es?",
+      "en": "What time is it?"
+     },
+     "notes": [
+      {
+       "de": "Die Uhr zählt ab Sonnenaufgang (6 Uhr): saa moja (Stunde eins) ist 7 Uhr, saa mbili 8 Uhr. Rechne also immer 6 Stunden dazu.",
+       "en": "Swahili time counts from sunrise (6 am): saa moja (hour one) is 7 o'clock, saa mbili is 8. So always add 6 hours."
+      }
+     ],
+     "words": [
+      [
+       "ni saa ngapi?",
+       "wie spät ist es?",
+       "what time is it?"
+      ],
+      [
+       "saa",
+       "die Uhr / die Stunde",
+       "the clock / the hour"
+      ],
+      [
+       "dakika",
+       "die Minute",
+       "the minute"
+      ],
+      [
+       "na nusu",
+       "und eine halbe",
+       "and a half"
+      ],
+      [
+       "sasa",
+       "jetzt",
+       "now"
+      ],
+      [
+       "baadaye",
+       "später",
+       "later"
+      ],
+      [
+       "kabla",
+       "vorher",
+       "before"
+      ],
+      [
+       "mapema",
+       "früh",
+       "early"
+      ],
+      [
+       "kuchelewa",
+       "sich verspäten / spät sein",
+       "to be late"
+      ],
+      [
+       "asubuhi",
+       "der Morgen",
+       "the morning"
+      ],
+      [
+       "mchana",
+       "der Nachmittag",
+       "the afternoon"
+      ],
+      [
+       "jioni",
+       "der Abend",
+       "the evening"
+      ],
+      [
+       "usiku",
+       "die Nacht",
+       "the night"
+      ]
+     ]
+    },
+    {
+     "id": "v13",
+     "type": "vocab",
+     "title": {
+      "de": "Welcher Tag ist heute?",
+      "en": "What day is it today?"
+     },
+     "words": [
+      [
+       "leo ni siku gani?",
+       "welcher Tag ist heute?",
+       "what day is it today?"
+      ],
+      [
+       "leo",
+       "heute",
+       "today"
+      ],
+      [
+       "kesho",
+       "morgen",
+       "tomorrow"
+      ],
+      [
+       "jana",
+       "gestern",
+       "yesterday"
+      ],
+      [
+       "Jumatatu",
+       "Montag",
+       "Monday"
+      ],
+      [
+       "Jumanne",
+       "Dienstag",
+       "Tuesday"
+      ],
+      [
+       "Jumatano",
+       "Mittwoch",
+       "Wednesday"
+      ],
+      [
+       "Alhamisi",
+       "Donnerstag",
+       "Thursday"
+      ],
+      [
+       "Ijumaa",
+       "Freitag",
+       "Friday"
+      ],
+      [
+       "Jumamosi",
+       "Samstag",
+       "Saturday"
+      ],
+      [
+       "Jumapili",
+       "Sonntag",
+       "Sunday"
+      ],
+      [
+       "siku",
+       "der Tag",
+       "the day"
+      ],
+      [
+       "wiki",
+       "die Woche",
+       "the week"
+      ]
+     ]
+    },
+    {
+     "id": "v14",
+     "type": "vocab",
+     "title": {
+      "de": "Sich vorstellen",
+      "en": "Introducing yourself"
+     },
+     "words": [
+      [
+       "jina langu ni …",
+       "ich heiße …",
+       "my name is …"
+      ],
+      [
+       "jina lako nani?",
+       "wie heißen Sie?",
+       "what's your name?"
+      ],
+      [
+       "nimefurahi kukutana nawe",
+       "freut mich",
+       "nice to meet you"
+      ],
+      [
+       "jina",
+       "der Name",
+       "the name"
+      ],
+      [
+       "natoka …",
+       "ich komme aus …",
+       "I'm from …"
+      ],
+      [
+       "unatoka wapi?",
+       "woher kommen Sie?",
+       "where are you from?"
+      ],
+      [
+       "ninaishi …",
+       "ich wohne in …",
+       "I live in …"
+      ],
+      [
+       "ninaongea Kiswahili kidogo",
+       "ich spreche ein bisschen Suaheli",
+       "I speak a little Swahili"
+      ],
+      [
+       "Ujerumani",
+       "Deutschland",
+       "Germany"
+      ],
+      [
+       "Kijerumani",
+       "Deutsch (die Sprache)",
+       "German (the language)"
+      ],
+      [
+       "Kiingereza",
+       "Englisch (die Sprache)",
+       "English (the language)"
+      ],
+      [
+       "Kiswahili",
+       "Suaheli (die Sprache)",
+       "Swahili (the language)"
+      ]
+     ]
+    },
+    {
+     "id": "v15",
+     "type": "vocab",
+     "title": {
+      "de": "Im Café: bestellen",
+      "en": "At the café: ordering"
+     },
+     "words": [
+      [
+       "kahawa",
+       "der Kaffee",
+       "the coffee"
+      ],
+      [
+       "chai",
+       "der Tee",
+       "the tea"
+      ],
+      [
+       "maji",
+       "das Wasser",
+       "the water"
+      ],
+      [
+       "bia",
+       "das Bier",
+       "the beer"
+      ],
+      [
+       "mvinyo",
+       "der Wein",
+       "the wine"
+      ],
+      [
+       "juisi",
+       "der Saft",
+       "the juice"
+      ],
+      [
+       "maziwa",
+       "die Milch",
+       "the milk"
+      ],
+      [
+       "sukari",
+       "der Zucker",
+       "the sugar"
+      ],
+      [
+       "mkate",
+       "das Brot",
+       "the bread"
+      ],
+      [
+       "nyingine moja",
+       "noch eins, bitte",
+       "one more, please"
+      ],
+      [
+       "lete bili, tafadhali",
+       "die Rechnung, bitte",
+       "the bill, please"
+      ]
+     ]
+    },
+    {
+     "id": "v16",
+     "type": "vocab",
+     "title": {
+      "de": "Bezahlen: Was kostet das?",
+      "en": "Paying: how much is it?"
+     },
+     "words": [
+      [
+       "bei gani?",
+       "wie viel kostet das?",
+       "how much is it?"
+      ],
+      [
+       "pesa",
+       "das Geld",
+       "the money"
+      ],
+      [
+       "shilingi",
+       "der Schilling",
+       "the shilling"
+      ],
+      [
+       "kadi",
+       "die Karte (Bankkarte)",
+       "the (bank) card"
+      ],
+      [
+       "naweza kulipa kwa kadi?",
+       "kann ich mit Karte zahlen?",
+       "can I pay by card?"
+      ],
+      [
+       "pesa taslimu",
+       "bar / das Bargeld",
+       "cash"
+      ],
+      [
+       "bei",
+       "der Preis",
+       "the price"
+      ],
+      [
+       "ghali",
+       "teuer",
+       "expensive"
+      ],
+      [
+       "rahisi",
+       "billig",
+       "cheap"
+      ],
+      [
+       "ni ghali sana",
+       "das ist zu teuer",
+       "that's too expensive"
+      ],
+      [
+       "mfuko",
+       "die Tüte",
+       "the bag"
+      ],
+      [
+       "risiti",
+       "die Quittung",
+       "the receipt"
+      ]
+     ]
+    },
+    {
+     "id": "v17",
+     "type": "vocab",
+     "title": {
+      "de": "Unterwegs: Fahrkarten & Verkehrsmittel",
+      "en": "Getting around: tickets & transport"
+     },
+     "words": [
+      [
+       "tiketi",
+       "die Fahrkarte / das Ticket",
+       "the ticket"
+      ],
+      [
+       "tiketi ya kwenda …",
+       "eine Fahrkarte nach …",
+       "a ticket to …"
+      ],
+      [
+       "… inaondoka saa ngapi?",
+       "wann fährt … ab?",
+       "what time does … leave?"
+      ],
+      [
+       "basi",
+       "der Bus",
+       "the bus"
+      ],
+      [
+       "treni",
+       "der Zug",
+       "the train"
+      ],
+      [
+       "kituo",
+       "die Haltestelle",
+       "the stop"
+      ],
+      [
+       "stesheni",
+       "der Bahnhof",
+       "the station"
+      ],
+      [
+       "teksi",
+       "das Taxi",
+       "the taxi"
+      ],
+      [
+       "uwanja wa ndege",
+       "der Flughafen",
+       "the airport"
+      ],
+      [
+       "gari",
+       "das Auto",
+       "the car"
+      ],
+      [
+       "ndege",
+       "das Flugzeug",
+       "the plane"
+      ]
+     ]
+    },
+    {
+     "id": "v18",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Orte in der Stadt",
+      "en": "Important places in town"
+     },
+     "words": [
+      [
+       "duka la dawa",
+       "die Apotheke",
+       "the pharmacy"
+      ],
+      [
+       "supamaketi",
+       "der Supermarkt",
+       "the supermarket"
+      ],
+      [
+       "ATM",
+       "der Geldautomat",
+       "the cash machine / ATM"
+      ],
+      [
+       "mgahawa",
+       "das Restaurant",
+       "the restaurant"
+      ],
+      [
+       "benki",
+       "die Bank",
+       "the bank"
+      ],
+      [
+       "duka",
+       "der Laden",
+       "the shop"
+      ],
+      [
+       "soko",
+       "der Markt",
+       "the market"
+      ],
+      [
+       "hospitali",
+       "das Krankenhaus",
+       "the hospital"
+      ],
+      [
+       "hoteli",
+       "das Hotel",
+       "the hotel"
+      ],
+      [
+       "wazi",
+       "geöffnet / offen",
+       "open"
+      ],
+      [
+       "imefungwa",
+       "geschlossen",
+       "closed"
+      ],
+      [
+       "mtaa",
+       "die Straße",
+       "the street"
+      ],
+      [
+       "mji",
+       "die Stadt",
+       "the city / town"
+      ]
+     ]
+    },
+    {
+     "id": "v19",
+     "type": "vocab",
+     "title": {
+      "de": "Im Restaurant",
+      "en": "At the restaurant"
+     },
+     "words": [
+      [
+       "meza ya watu wawili",
+       "einen Tisch für zwei, bitte",
+       "a table for two, please"
+      ],
+      [
+       "menyu",
+       "die Speisekarte",
+       "the menu"
+      ],
+      [
+       "mhudumu",
+       "der Kellner",
+       "the waiter"
+      ],
+      [
+       "chakula",
+       "das Essen",
+       "the food"
+      ],
+      [
+       "nyama",
+       "das Fleisch",
+       "the meat"
+      ],
+      [
+       "samaki",
+       "der Fisch",
+       "the fish"
+      ],
+      [
+       "mimi ni mla mboga",
+       "vegetarisch",
+       "vegetarian"
+      ],
+      [
+       "tamu",
+       "lecker",
+       "delicious"
+      ],
+      [
+       "bili",
+       "die Rechnung",
+       "the bill"
+      ],
+      [
+       "karibu chakula",
+       "guten Appetit",
+       "enjoy your meal"
+      ],
+      [
+       "afya!",
+       "Prost!",
+       "cheers!"
+      ],
+      [
+       "chakula cha jioni",
+       "das Abendessen",
+       "the dinner"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u4",
+   "title": {
+    "de": "Einfache Grammatik",
+    "en": "Simple grammar"
+   },
+   "lessons": [
+    {
+     "id": "g04",
+     "type": "grammar",
+     "title": {
+      "de": "Vergangenheit & Zukunft: -li- und -ta-",
+      "en": "Past & future: -li- and -ta-"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Die Zeit steckt in der Mitte des Verbs: -na- (jetzt), -li- (Vergangenheit), -ta- (Zukunft)."
+       },
+       {
+        "table": [
+         [
+          "Zeit",
+          "Beispiel",
+          "Bedeutung"
+         ],
+         [
+          "Gegenwart",
+          "ninakula",
+          "ich esse"
+         ],
+         [
+          "Vergangenheit",
+          "nilikula",
+          "ich aß"
+         ],
+         [
+          "Zukunft",
+          "nitakula",
+          "ich werde essen"
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "The tense sits in the middle of the verb: -na- (now), -li- (past), -ta- (future)."
+       },
+       {
+        "table": [
+         [
+          "Tense",
+          "Example",
+          "Meaning"
+         ],
+         [
+          "present",
+          "ninakula",
+          "I eat"
+         ],
+         [
+          "past",
+          "nilikula",
+          "I ate"
+         ],
+         [
+          "future",
+          "nitakula",
+          "I will eat"
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "Jana ni___kula samaki.",
+       "li",
+       {
+        "de": "Gestern habe ich Fisch gegessen.",
+        "en": "Yesterday I ate fish."
+       },
+       [
+        "na",
+        "li",
+        "ta"
+       ]
+      ],
+      [
+       "Kesho ni___kwenda Mombasa.",
+       "ta",
+       {
+        "de": "Morgen fahre ich nach Mombasa.",
+        "en": "Tomorrow I'll go to Mombasa."
+       },
+       [
+        "na",
+        "li",
+        "ta"
+       ]
+      ],
+      [
+       "Sasa ni___kunywa chai.",
+       "na",
+       {
+        "de": "Jetzt trinke ich Tee.",
+        "en": "Now I'm drinking tea."
+       },
+       [
+        "na",
+        "li",
+        "ta"
+       ]
+      ],
+      [
+       "Basi li___ondoka.",
+       "li",
+       {
+        "de": "Der Bus ist abgefahren.",
+        "en": "The bus left."
+       },
+       [
+        "na",
+        "li",
+        "ta"
+       ]
+      ],
+      [
+       "Tu___onana kesho.",
+       "ta",
+       {
+        "de": "Wir sehen uns morgen.",
+        "en": "See you tomorrow."
+       },
+       [
+        "na",
+        "li",
+        "ta"
+       ]
+      ],
+      [
+       "Ni___fika jana.",
+       "li",
+       {
+        "de": "Ich bin gestern angekommen.",
+        "en": "I arrived yesterday."
+       },
+       null
+      ],
+      [
+       "Ni___rudi kesho.",
+       "ta",
+       {
+        "de": "Ich komme morgen zurück.",
+        "en": "I'll come back tomorrow."
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g05",
+     "type": "grammar",
+     "title": {
+      "de": "Nomenklassen: m-/wa- und ki-/vi-",
+      "en": "Noun classes: m-/wa- and ki-/vi-"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Swahili ordnet Nomen in Klassen ein – die Vorsilbe zeigt Einzahl und Mehrzahl. Die zwei häufigsten:"
+       },
+       {
+        "table": [
+         [
+          "Klasse",
+          "Einzahl",
+          "Mehrzahl",
+          "Bedeutung"
+         ],
+         [
+          "m- / wa-",
+          "mtu",
+          "watu",
+          "Mensch / Menschen"
+         ],
+         [
+          "m- / wa-",
+          "mtoto",
+          "watoto",
+          "Kind / Kinder"
+         ],
+         [
+          "ki- / vi-",
+          "kitabu",
+          "vitabu",
+          "Buch / Bücher"
+         ],
+         [
+          "ki- / vi-",
+          "kiti",
+          "viti",
+          "Stuhl / Stühle"
+         ]
+        ]
+       },
+       {
+        "tip": "Die Klasse wirkt sich auf andere Wörter aus: mtu mmoja (ein Mensch), watu wawili (zwei Menschen), kitabu kimoja (ein Buch)."
+       }
+      ],
+      "en": [
+       {
+        "p": "Swahili sorts nouns into classes – the prefix shows singular and plural. The two most common:"
+       },
+       {
+        "table": [
+         [
+          "Class",
+          "Singular",
+          "Plural",
+          "Meaning"
+         ],
+         [
+          "m- / wa-",
+          "mtu",
+          "watu",
+          "person / people"
+         ],
+         [
+          "m- / wa-",
+          "mtoto",
+          "watoto",
+          "child / children"
+         ],
+         [
+          "ki- / vi-",
+          "kitabu",
+          "vitabu",
+          "book / books"
+         ],
+         [
+          "ki- / vi-",
+          "kiti",
+          "viti",
+          "chair / chairs"
+         ]
+        ]
+       },
+       {
+        "tip": "The class affects other words too: mtu mmoja (one person), watu wawili (two people), kitabu kimoja (one book)."
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "mtu → ___tu",
+       "wa",
+       {
+        "de": "Menschen",
+        "en": "people"
+       },
+       [
+        "wa",
+        "vi",
+        "mi"
+       ]
+      ],
+      [
+       "kitabu → ___tabu",
+       "vi",
+       {
+        "de": "Bücher",
+        "en": "books"
+       },
+       [
+        "wa",
+        "vi",
+        "ma"
+       ]
+      ],
+      [
+       "mtoto → ___toto",
+       "wa",
+       {
+        "de": "Kinder",
+        "en": "children"
+       },
+       [
+        "wa",
+        "vi"
+       ]
+      ],
+      [
+       "kiti → ___ti",
+       "vi",
+       {
+        "de": "Stühle",
+        "en": "chairs"
+       },
+       [
+        "wa",
+        "vi"
+       ]
+      ],
+      [
+       "meza ya ___ wawili",
+       "watu",
+       {
+        "de": "ein Tisch für zwei Personen",
+        "en": "a table for two people"
+       },
+       [
+        "watu",
+        "mtu"
+       ]
+      ],
+      [
+       "___toto wawili",
+       "wa",
+       {
+        "de": "zwei Kinder",
+        "en": "two children"
+       },
+       null
+      ],
+      [
+       "___tabu vitatu",
+       "vi",
+       {
+        "de": "drei Bücher",
+        "en": "three books"
+       },
+       null
+      ]
+     ]
+    }
+   ],
+   "subtitle": {
+    "de": "Vergangenheit & Zukunft, Nomenklassen",
+    "en": "past & future, noun classes"
+   }
+  }
+ ]
+}

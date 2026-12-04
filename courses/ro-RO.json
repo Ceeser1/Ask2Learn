@@ -1,0 +1,2357 @@
+{
+ "id": "ro-RO",
+ "language": "ro",
+ "tag": "RO",
+ "name": {
+  "de": "Rumänisch",
+  "en": "Romanian"
+ },
+ "short": {
+  "de": "Rumänisch",
+  "en": "Romanian"
+ },
+ "variant": {
+  "de": "Rumänisch",
+  "en": "Romanian"
+ },
+ "level": "A1",
+ "coverage": {
+  "de": "A1 Teile 1–4 – wird erweitert",
+  "en": "A1 parts 1–4 – more coming"
+ },
+ "natives": [
+  "de",
+  "en"
+ ],
+ "accents": "ăâîșț",
+ "articles": [
+  "a",
+  "un",
+  "o"
+ ],
+ "equivalents": {
+  "ş": "ș",
+  "ţ": "ț"
+ },
+ "units": [
+  {
+   "id": "u1",
+   "title": {
+    "de": "Grundwortschatz",
+    "en": "Core words"
+   },
+   "subtitle": {
+    "de": "Die Wörter, die du überall brauchst",
+    "en": "The words you need everywhere"
+   },
+   "lessons": [
+    {
+     "id": "v01",
+     "type": "vocab",
+     "title": {
+      "de": "Begrüßen & Höflichkeit",
+      "en": "Greetings & politeness"
+     },
+     "words": [
+      [
+       "bună ziua",
+       "guten Tag",
+       "hello / good day"
+      ],
+      [
+       "mulțumesc",
+       "danke",
+       "thank you"
+      ],
+      [
+       "vă rog",
+       "bitte",
+       "please"
+      ],
+      [
+       "scuzați",
+       "Entschuldigung",
+       "sorry / excuse me"
+      ],
+      [
+       "cu plăcere",
+       "gern geschehen",
+       "you're welcome"
+      ],
+      [
+       "bună dimineața",
+       "guten Morgen",
+       "good morning"
+      ],
+      [
+       "bună seara",
+       "guten Abend",
+       "good evening"
+      ],
+      [
+       "ce mai faceți?",
+       "wie geht's?",
+       "how are you?"
+      ],
+      [
+       "bine, mulțumesc",
+       "gut, danke",
+       "fine, thanks"
+      ],
+      [
+       "la revedere",
+       "tschüss / auf Wiedersehen",
+       "bye / goodbye"
+      ],
+      [
+       "pe curând",
+       "bis später",
+       "see you later"
+      ],
+      [
+       "salut",
+       "hallo / tschüss (locker)",
+       "hi / bye (casual)"
+      ]
+     ]
+    },
+    {
+     "id": "v02",
+     "type": "vocab",
+     "title": {
+      "de": "Kleine Wörter",
+      "en": "Small words"
+     },
+     "words": [
+      [
+       "da",
+       "ja",
+       "yes"
+      ],
+      [
+       "nu",
+       "nein / nicht",
+       "no / not"
+      ],
+      [
+       "și",
+       "und",
+       "and"
+      ],
+      [
+       "dar",
+       "aber",
+       "but"
+      ],
+      [
+       "sau",
+       "oder",
+       "or"
+      ],
+      [
+       "cu",
+       "mit",
+       "with"
+      ],
+      [
+       "foarte",
+       "sehr",
+       "very"
+      ],
+      [
+       "aici",
+       "hier",
+       "here"
+      ],
+      [
+       "acolo",
+       "dort",
+       "there"
+      ],
+      [
+       "de asemenea",
+       "auch",
+       "also / too"
+      ],
+      [
+       "poate",
+       "vielleicht",
+       "maybe"
+      ]
+     ]
+    },
+    {
+     "id": "v03",
+     "type": "vocab",
+     "title": {
+      "de": "Personen",
+      "en": "People"
+     },
+     "notes": [
+      {
+       "de": "dumneavoastră ist die höfliche Form (Sie). Unter Freunden sagt man tu.",
+       "en": "dumneavoastră is the polite “you”. Among friends people say tu."
+      }
+     ],
+     "words": [
+      [
+       "eu",
+       "ich",
+       "I"
+      ],
+      [
+       "tu",
+       "du",
+       "you (informal)"
+      ],
+      [
+       "dumneavoastră",
+       "Sie (höflich)",
+       "you (polite)"
+      ],
+      [
+       "el",
+       "er",
+       "he"
+      ],
+      [
+       "ea",
+       "sie (eine Person)",
+       "she"
+      ],
+      [
+       "noi",
+       "wir",
+       "we"
+      ],
+      [
+       "voi",
+       "ihr",
+       "you (plural)"
+      ],
+      [
+       "ei",
+       "sie (mehrere)",
+       "they"
+      ],
+      [
+       "persoana",
+       "die Person",
+       "the person"
+      ],
+      [
+       "bărbatul",
+       "der Mann",
+       "the man"
+      ],
+      [
+       "femeia",
+       "die Frau",
+       "the woman"
+      ],
+      [
+       "prietenul / prietena",
+       "der Freund / die Freundin",
+       "the friend"
+      ]
+     ]
+    },
+    {
+     "id": "v04",
+     "type": "vocab",
+     "title": {
+      "de": "Fragewörter",
+      "en": "Question words"
+     },
+     "words": [
+      [
+       "unde",
+       "wo",
+       "where"
+      ],
+      [
+       "ce",
+       "was",
+       "what"
+      ],
+      [
+       "cine",
+       "wer",
+       "who"
+      ],
+      [
+       "când",
+       "wann",
+       "when"
+      ],
+      [
+       "cum",
+       "wie",
+       "how"
+      ],
+      [
+       "cât",
+       "wie viel",
+       "how much"
+      ],
+      [
+       "care",
+       "welche(r, s)",
+       "which"
+      ],
+      [
+       "de ce",
+       "warum",
+       "why"
+      ],
+      [
+       "pentru că",
+       "weil",
+       "because"
+      ],
+      [
+       "de unde",
+       "woher",
+       "where from"
+      ],
+      [
+       "încotro",
+       "wohin",
+       "where to"
+      ],
+      [
+       "la ce oră",
+       "um wie viel Uhr",
+       "at what time"
+      ]
+     ]
+    },
+    {
+     "id": "v05",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Verben 1",
+      "en": "Key verbs 1"
+     },
+     "words": [
+      [
+       "a fi",
+       "sein",
+       "to be"
+      ],
+      [
+       "a avea",
+       "haben",
+       "to have"
+      ],
+      [
+       "a vrea",
+       "wollen",
+       "to want"
+      ],
+      [
+       "a putea",
+       "können",
+       "can / to be able to"
+      ],
+      [
+       "a merge",
+       "gehen",
+       "to go"
+      ],
+      [
+       "a veni",
+       "kommen",
+       "to come"
+      ],
+      [
+       "a vorbi",
+       "sprechen",
+       "to speak"
+      ],
+      [
+       "a mânca",
+       "essen",
+       "to eat"
+      ],
+      [
+       "a bea",
+       "trinken",
+       "to drink"
+      ],
+      [
+       "a face",
+       "machen / tun",
+       "to do / to make"
+      ],
+      [
+       "a locui",
+       "wohnen",
+       "to live (reside)"
+      ],
+      [
+       "a da",
+       "geben",
+       "to give"
+      ]
+     ]
+    },
+    {
+     "id": "v06",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Verben 2",
+      "en": "Key verbs 2"
+     },
+     "words": [
+      [
+       "a înțelege",
+       "verstehen",
+       "to understand"
+      ],
+      [
+       "a ști",
+       "wissen",
+       "to know"
+      ],
+      [
+       "a avea nevoie de",
+       "brauchen",
+       "to need"
+      ],
+      [
+       "a plăti",
+       "bezahlen",
+       "to pay"
+      ],
+      [
+       "a cumpăra",
+       "kaufen",
+       "to buy"
+      ],
+      [
+       "a-i plăcea",
+       "gefallen (îmi place = mir gefällt)",
+       "to be pleasing (îmi place = I like)"
+      ],
+      [
+       "a vedea",
+       "sehen",
+       "to see"
+      ],
+      [
+       "a lucra",
+       "arbeiten",
+       "to work"
+      ],
+      [
+       "a citi",
+       "lesen",
+       "to read"
+      ],
+      [
+       "a scrie",
+       "schreiben",
+       "to write"
+      ],
+      [
+       "a auzi",
+       "hören",
+       "to hear"
+      ],
+      [
+       "a dormi",
+       "schlafen",
+       "to sleep"
+      ]
+     ]
+    },
+    {
+     "id": "v07",
+     "type": "vocab",
+     "title": {
+      "de": "Zahlen 0–10",
+      "en": "Numbers 0–10"
+     },
+     "notes": [
+      {
+       "de": "Aussprache: ă ist ein dumpfes e (wie in „bitte“), â / î ein dumpfes i weit hinten im Mund, ș = sch, ț = z, ce / ci = tsche / tschi, che / chi = ke / ki.",
+       "en": "Pronunciation: ă is like the “a” in “about”, â / î a dull “i” far back in the mouth, ș = sh, ț = ts, ce / ci = che / chi, che / chi = ke / ki."
+      }
+     ],
+     "words": [
+      [
+       "zero",
+       "null",
+       "zero"
+      ],
+      [
+       "unu",
+       "eins",
+       "one"
+      ],
+      [
+       "doi",
+       "zwei",
+       "two"
+      ],
+      [
+       "trei",
+       "drei",
+       "three"
+      ],
+      [
+       "patru",
+       "vier",
+       "four"
+      ],
+      [
+       "cinci",
+       "fünf",
+       "five"
+      ],
+      [
+       "șase",
+       "sechs",
+       "six"
+      ],
+      [
+       "șapte",
+       "sieben",
+       "seven"
+      ],
+      [
+       "opt",
+       "acht",
+       "eight"
+      ],
+      [
+       "nouă",
+       "neun",
+       "nine"
+      ],
+      [
+       "zece",
+       "zehn",
+       "ten"
+      ],
+      [
+       "numărul",
+       "die Zahl / die Nummer",
+       "the number"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u2",
+   "title": {
+    "de": "Erste Grammatik",
+    "en": "First grammar"
+   },
+   "lessons": [
+    {
+     "id": "g01",
+     "type": "grammar",
+     "title": {
+      "de": "Der Artikel hängt hinten dran",
+      "en": "The article goes on the end"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "„Der/die/das“ wird ans Wortende gehängt: männlich meist -ul, weiblich -a. „Ein/eine“ steht davor: un (männlich), o (weiblich)."
+       },
+       {
+        "table": [
+         [
+          "ohne",
+          "ein / eine",
+          "der / die"
+         ],
+         [
+          "tren",
+          "un tren",
+          "trenul"
+         ],
+         [
+          "hotel",
+          "un hotel",
+          "hotelul"
+         ],
+         [
+          "masă",
+          "o masă",
+          "masa"
+         ],
+         [
+          "stradă",
+          "o stradă",
+          "strada"
+         ]
+        ]
+       },
+       {
+        "tip": "Wörter auf -ă tauschen das -ă gegen -a: o cafea → cafeaua, o stradă → strada."
+       }
+      ],
+      "en": [
+       {
+        "p": "“The” is attached to the end of the word: masculine usually -ul, feminine -a. “A / an” goes in front: un (masculine), o (feminine)."
+       },
+       {
+        "table": [
+         [
+          "bare",
+          "a / an",
+          "the"
+         ],
+         [
+          "tren",
+          "un tren",
+          "trenul"
+         ],
+         [
+          "hotel",
+          "un hotel",
+          "hotelul"
+         ],
+         [
+          "masă",
+          "o masă",
+          "masa"
+         ],
+         [
+          "stradă",
+          "o stradă",
+          "strada"
+         ]
+        ]
+       },
+       {
+        "tip": "Words in -ă swap the -ă for -a: o stradă → strada."
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "tren___",
+       "ul",
+       {
+        "de": "der Zug",
+        "en": "the train"
+       },
+       [
+        "ul",
+        "a",
+        "le"
+       ]
+      ],
+      [
+       "___ bilet",
+       "un",
+       {
+        "de": "eine Fahrkarte",
+        "en": "a ticket"
+       },
+       [
+        "un",
+        "o"
+       ]
+      ],
+      [
+       "___ masă pentru doi",
+       "o",
+       {
+        "de": "ein Tisch für zwei",
+        "en": "a table for two"
+       },
+       [
+        "un",
+        "o"
+       ]
+      ],
+      [
+       "strad___",
+       "a",
+       {
+        "de": "die Straße",
+        "en": "the street"
+       },
+       [
+        "ul",
+        "a"
+       ]
+      ],
+      [
+       "hotel___",
+       "ul",
+       {
+        "de": "das Hotel",
+        "en": "the hotel"
+       },
+       [
+        "ul",
+        "a"
+       ]
+      ],
+      [
+       "___ cafea, vă rog",
+       "o",
+       {
+        "de": "einen Kaffee, bitte",
+        "en": "a coffee, please"
+       },
+       null
+      ],
+      [
+       "Unde este gar___?",
+       "a",
+       {
+        "de": "Wo ist der Bahnhof?",
+        "en": "Where is the station?"
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g02",
+     "type": "grammar",
+     "title": {
+      "de": "a fi & a avea (sein & haben)",
+      "en": "a fi & a avea (to be & to have)"
+     },
+     "explanation": {
+      "de": [
+       {
+        "table": [
+         [
+          "Person",
+          "a fi",
+          "a avea"
+         ],
+         [
+          "eu",
+          "sunt",
+          "am"
+         ],
+         [
+          "tu",
+          "ești",
+          "ai"
+         ],
+         [
+          "el / ea",
+          "este (e)",
+          "are"
+         ],
+         [
+          "noi",
+          "suntem",
+          "avem"
+         ],
+         [
+          "voi / dumneavoastră",
+          "sunteți",
+          "aveți"
+         ],
+         [
+          "ei / ele",
+          "sunt",
+          "au"
+         ]
+        ]
+       },
+       {
+        "ex": [
+         [
+          "Sunt din Germania.",
+          "Ich komme aus Deutschland."
+         ],
+         [
+          "Aveți o cameră liberă?",
+          "Haben Sie ein freies Zimmer?"
+         ],
+         [
+          "E prea scump.",
+          "Das ist zu teuer."
+         ]
+        ]
+       },
+       {
+        "tip": "Das Pronomen lässt man meist weg: Sunt obosit. (Ich bin müde.)"
+       }
+      ],
+      "en": [
+       {
+        "table": [
+         [
+          "Person",
+          "a fi",
+          "a avea"
+         ],
+         [
+          "eu",
+          "sunt",
+          "am"
+         ],
+         [
+          "tu",
+          "ești",
+          "ai"
+         ],
+         [
+          "el / ea",
+          "este (e)",
+          "are"
+         ],
+         [
+          "noi",
+          "suntem",
+          "avem"
+         ],
+         [
+          "voi / dumneavoastră",
+          "sunteți",
+          "aveți"
+         ],
+         [
+          "ei / ele",
+          "sunt",
+          "au"
+         ]
+        ]
+       },
+       {
+        "ex": [
+         [
+          "Sunt din Germania.",
+          "I'm from Germany."
+         ],
+         [
+          "Aveți o cameră liberă?",
+          "Do you have a free room?"
+         ],
+         [
+          "E prea scump.",
+          "It's too expensive."
+         ]
+        ]
+       },
+       {
+        "tip": "The pronoun is usually dropped: Sunt obosit. (I'm tired.)"
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "___ din Germania.",
+       "Sunt",
+       {
+        "de": "Ich komme aus Deutschland.",
+        "en": "I'm from Germany."
+       },
+       [
+        "Sunt",
+        "Este",
+        "Suntem"
+       ]
+      ],
+      [
+       "___ o cameră liberă?",
+       "Aveți",
+       {
+        "de": "Haben Sie ein freies Zimmer?",
+        "en": "Do you have a free room?"
+       },
+       [
+        "Aveți",
+        "Am",
+        "Are"
+       ]
+      ],
+      [
+       "El ___ medic.",
+       "este",
+       {
+        "de": "Er ist Arzt.",
+        "en": "He's a doctor."
+       },
+       [
+        "este",
+        "sunt",
+        "ești"
+       ]
+      ],
+      [
+       "Noi ___ turiști.",
+       "suntem",
+       {
+        "de": "Wir sind Touristen.",
+        "en": "We're tourists."
+       },
+       [
+        "suntem",
+        "sunteți",
+        "sunt"
+       ]
+      ],
+      [
+       "___ o întrebare.",
+       "Am",
+       {
+        "de": "Ich habe eine Frage.",
+        "en": "I have a question."
+       },
+       [
+        "Am",
+        "Ai",
+        "Are"
+       ]
+      ],
+      [
+       "Tu ___ obosit?",
+       "ești",
+       {
+        "de": "Bist du müde?",
+        "en": "Are you tired?"
+       },
+       null
+      ],
+      [
+       "Ei ___ doi copii.",
+       "au",
+       {
+        "de": "Sie haben zwei Kinder.",
+        "en": "They have two children."
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g03",
+     "type": "grammar",
+     "title": {
+      "de": "Verneinung & Fragen",
+      "en": "Negation & questions"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "nu steht vor dem Verb. Ja/Nein-Fragen macht man nur mit der Stimme."
+       },
+       {
+        "ex": [
+         [
+          "Nu înțeleg.",
+          "Ich verstehe nicht."
+         ],
+         [
+          "Nu e departe.",
+          "Es ist nicht weit."
+         ],
+         [
+          "Vorbiți germana?",
+          "Sprechen Sie Deutsch?"
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "nu goes before the verb. Yes/no questions are made with intonation only."
+       },
+       {
+        "ex": [
+         [
+          "Nu înțeleg.",
+          "I don't understand."
+         ],
+         [
+          "Nu e departe.",
+          "It isn't far."
+         ],
+         [
+          "Vorbiți germana?",
+          "Do you speak German?"
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "___ înțeleg.",
+       "Nu",
+       {
+        "de": "Ich verstehe nicht.",
+        "en": "I don't understand."
+       },
+       [
+        "Nu",
+        "Da",
+        "Ce"
+       ]
+      ],
+      [
+       "Nu ___ departe.",
+       "e",
+       {
+        "de": "Es ist nicht weit.",
+        "en": "It isn't far."
+       },
+       [
+        "e",
+        "sunt",
+        "am"
+       ]
+      ],
+      [
+       "___ știu.",
+       "Nu",
+       {
+        "de": "Ich weiß nicht.",
+        "en": "I don't know."
+       },
+       [
+        "Nu",
+        "Da"
+       ]
+      ],
+      [
+       "___ costă?",
+       "Cât",
+       {
+        "de": "Was kostet das?",
+        "en": "How much is it?"
+       },
+       [
+        "Cât",
+        "Cine",
+        "Când"
+       ]
+      ],
+      [
+       "___ este gara?",
+       "Unde",
+       {
+        "de": "Wo ist der Bahnhof?",
+        "en": "Where is the station?"
+       },
+       [
+        "Unde",
+        "Ce",
+        "Cum"
+       ]
+      ],
+      [
+       "Nu ___ timp.",
+       "am",
+       {
+        "de": "Ich habe keine Zeit.",
+        "en": "I don't have time."
+       },
+       null
+      ],
+      [
+       "___ vă numiți?",
+       "Cum",
+       {
+        "de": "Wie heißen Sie?",
+        "en": "What's your name?"
+       },
+       null
+      ]
+     ]
+    }
+   ],
+   "subtitle": {
+    "de": "Der Artikel am Wortende, a fi & a avea, nu",
+    "en": "the article at the end of the word, a fi & a avea, nu"
+   }
+  },
+  {
+   "id": "u3",
+   "title": {
+    "de": "Einfache Bitten & Fragen",
+    "en": "Simple requests & questions"
+   },
+   "subtitle": {
+    "de": "Wo bin ich? Wo ist …? Können Sie bitte …? Uhrzeit, Datum, bestellen, bezahlen, Fahrkarten",
+    "en": "Where am I? Where is …? Can you please …? Time, date, ordering, paying, tickets"
+   },
+   "lessons": [
+    {
+     "id": "v08",
+     "type": "vocab",
+     "title": {
+      "de": "Wo bin ich? Wo ist …?",
+      "en": "Where am I? Where is …?"
+     },
+     "words": [
+      [
+       "unde sunt?",
+       "wo bin ich?",
+       "where am I?"
+      ],
+      [
+       "m-am rătăcit",
+       "ich habe mich verlaufen",
+       "I'm lost"
+      ],
+      [
+       "unde este toaleta?",
+       "wo ist die Toilette?",
+       "where is the toilet?"
+      ],
+      [
+       "toaleta",
+       "die Toilette",
+       "the toilet"
+      ],
+      [
+       "unde este …?",
+       "wo ist …?",
+       "where is …?"
+      ],
+      [
+       "este departe?",
+       "ist es weit?",
+       "is it far?"
+      ],
+      [
+       "la stânga",
+       "links",
+       "(on the) left"
+      ],
+      [
+       "la dreapta",
+       "rechts",
+       "(on the) right"
+      ],
+      [
+       "drept înainte",
+       "geradeaus",
+       "straight ahead"
+      ],
+      [
+       "aproape",
+       "nah / in der Nähe",
+       "near / close by"
+      ],
+      [
+       "departe",
+       "weit weg",
+       "far away"
+      ],
+      [
+       "harta",
+       "die Landkarte / der Stadtplan",
+       "the map"
+      ]
+     ]
+    },
+    {
+     "id": "v09",
+     "type": "vocab",
+     "title": {
+      "de": "Können Sie bitte …? Einfache Bitten",
+      "en": "Can you please …? Simple requests"
+     },
+     "words": [
+      [
+       "mă puteți ajuta?",
+       "können Sie mir helfen?",
+       "can you help me?"
+      ],
+      [
+       "ajutor!",
+       "Hilfe!",
+       "help!"
+      ],
+      [
+       "îmi puteți spune …?",
+       "können Sie mir sagen …?",
+       "can you tell me …?"
+      ],
+      [
+       "îmi puteți arăta?",
+       "können Sie es mir zeigen?",
+       "can you show me?"
+      ],
+      [
+       "puteți să scrieți?",
+       "können Sie das aufschreiben?",
+       "can you write it down?"
+      ],
+      [
+       "pot …?",
+       "darf ich …?",
+       "may I …?"
+      ],
+      [
+       "aveți …?",
+       "haben Sie …?",
+       "do you have …?"
+      ],
+      [
+       "aș vrea …",
+       "ich hätte gern …",
+       "I'd like …"
+      ],
+      [
+       "am nevoie de …",
+       "ich brauche …",
+       "I need …"
+      ],
+      [
+       "un moment, vă rog",
+       "einen Moment, bitte",
+       "one moment, please"
+      ],
+      [
+       "pardon, pot să trec?",
+       "Entschuldigung, darf ich mal?",
+       "excuse me (may I get past?)"
+      ]
+     ]
+    },
+    {
+     "id": "v10",
+     "type": "vocab",
+     "title": {
+      "de": "Wenn du nicht verstehst",
+      "en": "When you don't understand"
+     },
+     "words": [
+      [
+       "nu înțeleg",
+       "ich verstehe nicht",
+       "I don't understand"
+      ],
+      [
+       "puteți repeta?",
+       "können Sie das wiederholen?",
+       "can you repeat that?"
+      ],
+      [
+       "mai încet, vă rog",
+       "langsamer, bitte",
+       "slower, please"
+      ],
+      [
+       "vorbiți engleză?",
+       "sprechen Sie Englisch?",
+       "do you speak English?"
+      ],
+      [
+       "nu știu",
+       "ich weiß nicht",
+       "I don't know"
+      ],
+      [
+       "cum se spune … în română?",
+       "wie sagt man … auf Rumänisch?",
+       "how do you say … in Romanian?"
+      ],
+      [
+       "ce înseamnă …?",
+       "was bedeutet …?",
+       "what does … mean?"
+      ],
+      [
+       "cuvântul",
+       "das Wort",
+       "the word"
+      ],
+      [
+       "în regulă",
+       "in Ordnung / okay",
+       "OK / all right"
+      ],
+      [
+       "desigur",
+       "klar / natürlich",
+       "sure / of course"
+      ],
+      [
+       "nicio problemă",
+       "kein Problem",
+       "no problem"
+      ]
+     ]
+    },
+    {
+     "id": "v11",
+     "type": "vocab",
+     "title": {
+      "de": "Zahlen 11–30",
+      "en": "Numbers 11–30"
+     },
+     "words": [
+      [
+       "unsprezece",
+       "elf",
+       "eleven"
+      ],
+      [
+       "doisprezece",
+       "zwölf",
+       "twelve"
+      ],
+      [
+       "treisprezece",
+       "dreizehn",
+       "thirteen"
+      ],
+      [
+       "paisprezece",
+       "vierzehn",
+       "fourteen"
+      ],
+      [
+       "cincisprezece",
+       "fünfzehn",
+       "fifteen"
+      ],
+      [
+       "șaisprezece",
+       "sechzehn",
+       "sixteen"
+      ],
+      [
+       "șaptesprezece",
+       "siebzehn",
+       "seventeen"
+      ],
+      [
+       "optsprezece",
+       "achtzehn",
+       "eighteen"
+      ],
+      [
+       "nouăsprezece",
+       "neunzehn",
+       "nineteen"
+      ],
+      [
+       "douăzeci",
+       "zwanzig",
+       "twenty"
+      ],
+      [
+       "douăzeci și unu",
+       "einundzwanzig",
+       "twenty-one"
+      ],
+      [
+       "treizeci",
+       "dreißig",
+       "thirty"
+      ]
+     ]
+    },
+    {
+     "id": "v12",
+     "type": "vocab",
+     "title": {
+      "de": "Wie spät ist es?",
+      "en": "What time is it?"
+     },
+     "words": [
+      [
+       "cât e ceasul?",
+       "wie spät ist es?",
+       "what time is it?"
+      ],
+      [
+       "ora",
+       "die Stunde / die Uhr",
+       "the hour / o'clock"
+      ],
+      [
+       "minutul",
+       "die Minute",
+       "the minute"
+      ],
+      [
+       "și jumătate",
+       "halb (… Uhr dreißig)",
+       "half past"
+      ],
+      [
+       "acum",
+       "jetzt",
+       "now"
+      ],
+      [
+       "mai târziu",
+       "später",
+       "later"
+      ],
+      [
+       "înainte",
+       "vorher",
+       "before"
+      ],
+      [
+       "devreme",
+       "früh",
+       "early"
+      ],
+      [
+       "târziu",
+       "spät",
+       "late"
+      ],
+      [
+       "dimineața",
+       "der Morgen",
+       "the morning"
+      ],
+      [
+       "după-amiaza",
+       "der Nachmittag",
+       "the afternoon"
+      ],
+      [
+       "seara",
+       "der Abend",
+       "the evening"
+      ],
+      [
+       "noaptea",
+       "die Nacht",
+       "the night"
+      ]
+     ]
+    },
+    {
+     "id": "v13",
+     "type": "vocab",
+     "title": {
+      "de": "Welcher Tag ist heute?",
+      "en": "What day is it today?"
+     },
+     "words": [
+      [
+       "ce zi e azi?",
+       "welcher Tag ist heute?",
+       "what day is it today?"
+      ],
+      [
+       "azi",
+       "heute",
+       "today"
+      ],
+      [
+       "mâine",
+       "morgen",
+       "tomorrow"
+      ],
+      [
+       "ieri",
+       "gestern",
+       "yesterday"
+      ],
+      [
+       "luni",
+       "Montag",
+       "Monday"
+      ],
+      [
+       "marți",
+       "Dienstag",
+       "Tuesday"
+      ],
+      [
+       "miercuri",
+       "Mittwoch",
+       "Wednesday"
+      ],
+      [
+       "joi",
+       "Donnerstag",
+       "Thursday"
+      ],
+      [
+       "vineri",
+       "Freitag",
+       "Friday"
+      ],
+      [
+       "sâmbătă",
+       "Samstag",
+       "Saturday"
+      ],
+      [
+       "duminică",
+       "Sonntag",
+       "Sunday"
+      ],
+      [
+       "ziua",
+       "der Tag",
+       "the day"
+      ],
+      [
+       "săptămâna",
+       "die Woche",
+       "the week"
+      ]
+     ]
+    },
+    {
+     "id": "v14",
+     "type": "vocab",
+     "title": {
+      "de": "Sich vorstellen",
+      "en": "Introducing yourself"
+     },
+     "notes": [
+      {
+       "de": "Rumänisch ist eine romanische Sprache – mit Italienisch, Französisch oder Spanisch im Kopf erkennst du viele Wörter wieder.",
+       "en": "Romanian is a Romance language – if you know Italian, French or Spanish you'll recognise many words."
+      }
+     ],
+     "words": [
+      [
+       "mă numesc …",
+       "ich heiße …",
+       "my name is …"
+      ],
+      [
+       "cum vă numiți?",
+       "wie heißen Sie?",
+       "what's your name?"
+      ],
+      [
+       "îmi pare bine",
+       "freut mich",
+       "nice to meet you"
+      ],
+      [
+       "numele",
+       "der Name",
+       "the name"
+      ],
+      [
+       "sunt din …",
+       "ich komme aus …",
+       "I'm from …"
+      ],
+      [
+       "de unde sunteți?",
+       "woher kommen Sie?",
+       "where are you from?"
+      ],
+      [
+       "locuiesc în …",
+       "ich wohne in …",
+       "I live in …"
+      ],
+      [
+       "vorbesc puțin românește",
+       "ich spreche ein bisschen Rumänisch",
+       "I speak a little Romanian"
+      ],
+      [
+       "Germania",
+       "Deutschland",
+       "Germany"
+      ],
+      [
+       "germana",
+       "Deutsch (die Sprache)",
+       "German (the language)"
+      ],
+      [
+       "engleza",
+       "Englisch (die Sprache)",
+       "English (the language)"
+      ],
+      [
+       "româna",
+       "Rumänisch (die Sprache)",
+       "Romanian (the language)"
+      ]
+     ]
+    },
+    {
+     "id": "v15",
+     "type": "vocab",
+     "title": {
+      "de": "Im Café: bestellen",
+      "en": "At the café: ordering"
+     },
+     "words": [
+      [
+       "cafeaua",
+       "der Kaffee",
+       "the coffee"
+      ],
+      [
+       "ceaiul",
+       "der Tee",
+       "the tea"
+      ],
+      [
+       "apa",
+       "das Wasser",
+       "the water"
+      ],
+      [
+       "berea",
+       "das Bier",
+       "the beer"
+      ],
+      [
+       "vinul",
+       "der Wein",
+       "the wine"
+      ],
+      [
+       "sucul",
+       "der Saft",
+       "the juice"
+      ],
+      [
+       "laptele",
+       "die Milch",
+       "the milk"
+      ],
+      [
+       "zahărul",
+       "der Zucker",
+       "the sugar"
+      ],
+      [
+       "pâinea",
+       "das Brot",
+       "the bread"
+      ],
+      [
+       "încă unul, vă rog",
+       "noch eins, bitte",
+       "one more, please"
+      ],
+      [
+       "nota, vă rog",
+       "die Rechnung, bitte",
+       "the bill, please"
+      ]
+     ]
+    },
+    {
+     "id": "v16",
+     "type": "vocab",
+     "title": {
+      "de": "Bezahlen: Was kostet das?",
+      "en": "Paying: how much is it?"
+     },
+     "words": [
+      [
+       "cât costă?",
+       "wie viel kostet das?",
+       "how much is it?"
+      ],
+      [
+       "banii",
+       "das Geld",
+       "the money"
+      ],
+      [
+       "leul",
+       "der Leu",
+       "the leu"
+      ],
+      [
+       "cardul",
+       "die Karte (Bankkarte)",
+       "the (bank) card"
+      ],
+      [
+       "pot plăti cu cardul?",
+       "kann ich mit Karte zahlen?",
+       "can I pay by card?"
+      ],
+      [
+       "numerar",
+       "bar / Bargeld",
+       "cash"
+      ],
+      [
+       "prețul",
+       "der Preis",
+       "the price"
+      ],
+      [
+       "scump",
+       "teuer",
+       "expensive"
+      ],
+      [
+       "ieftin",
+       "billig",
+       "cheap"
+      ],
+      [
+       "e prea scump",
+       "das ist zu teuer",
+       "that's too expensive"
+      ],
+      [
+       "punga",
+       "die Tüte",
+       "the bag"
+      ],
+      [
+       "bonul",
+       "die Quittung",
+       "the receipt"
+      ]
+     ]
+    },
+    {
+     "id": "v17",
+     "type": "vocab",
+     "title": {
+      "de": "Unterwegs: Fahrkarten & Verkehrsmittel",
+      "en": "Getting around: tickets & transport"
+     },
+     "words": [
+      [
+       "biletul",
+       "die Fahrkarte / das Ticket",
+       "the ticket"
+      ],
+      [
+       "un bilet până la …",
+       "eine Fahrkarte nach …",
+       "a ticket to …"
+      ],
+      [
+       "la ce oră pleacă …?",
+       "wann fährt … ab?",
+       "what time does … leave?"
+      ],
+      [
+       "autobuzul",
+       "der Bus",
+       "the bus"
+      ],
+      [
+       "trenul",
+       "der Zug",
+       "the train"
+      ],
+      [
+       "metroul",
+       "die U-Bahn",
+       "the underground / metro"
+      ],
+      [
+       "stația",
+       "die Haltestelle",
+       "the stop"
+      ],
+      [
+       "gara",
+       "der Bahnhof",
+       "the station"
+      ],
+      [
+       "taxiul",
+       "das Taxi",
+       "the taxi"
+      ],
+      [
+       "aeroportul",
+       "der Flughafen",
+       "the airport"
+      ],
+      [
+       "mașina",
+       "das Auto",
+       "the car"
+      ],
+      [
+       "avionul",
+       "das Flugzeug",
+       "the plane"
+      ]
+     ]
+    },
+    {
+     "id": "v18",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Orte in der Stadt",
+      "en": "Important places in town"
+     },
+     "words": [
+      [
+       "farmacia",
+       "die Apotheke",
+       "the pharmacy"
+      ],
+      [
+       "supermarketul",
+       "der Supermarkt",
+       "the supermarket"
+      ],
+      [
+       "bancomatul",
+       "der Geldautomat",
+       "the cash machine / ATM"
+      ],
+      [
+       "restaurantul",
+       "das Restaurant",
+       "the restaurant"
+      ],
+      [
+       "banca",
+       "die Bank",
+       "the bank"
+      ],
+      [
+       "magazinul",
+       "der Laden",
+       "the shop"
+      ],
+      [
+       "piața",
+       "der Markt",
+       "the market"
+      ],
+      [
+       "spitalul",
+       "das Krankenhaus",
+       "the hospital"
+      ],
+      [
+       "hotelul",
+       "das Hotel",
+       "the hotel"
+      ],
+      [
+       "deschis",
+       "geöffnet / offen",
+       "open"
+      ],
+      [
+       "închis",
+       "geschlossen",
+       "closed"
+      ],
+      [
+       "strada",
+       "die Straße",
+       "the street"
+      ],
+      [
+       "orașul",
+       "die Stadt",
+       "the city / town"
+      ]
+     ]
+    },
+    {
+     "id": "v19",
+     "type": "vocab",
+     "title": {
+      "de": "Im Restaurant",
+      "en": "At the restaurant"
+     },
+     "words": [
+      [
+       "o masă pentru doi, vă rog",
+       "einen Tisch für zwei, bitte",
+       "a table for two, please"
+      ],
+      [
+       "meniul",
+       "die Speisekarte",
+       "the menu"
+      ],
+      [
+       "ospătarul",
+       "der Kellner",
+       "the waiter"
+      ],
+      [
+       "mâncarea",
+       "das Essen",
+       "the food"
+      ],
+      [
+       "carnea",
+       "das Fleisch",
+       "the meat"
+      ],
+      [
+       "peștele",
+       "der Fisch",
+       "the fish"
+      ],
+      [
+       "sunt vegetarian / vegetariană",
+       "ich bin Vegetarier / Vegetarierin",
+       "I'm vegetarian (man / woman)"
+      ],
+      [
+       "delicios",
+       "lecker",
+       "delicious"
+      ],
+      [
+       "nota",
+       "die Rechnung",
+       "the bill"
+      ],
+      [
+       "poftă bună",
+       "guten Appetit",
+       "enjoy your meal"
+      ],
+      [
+       "noroc!",
+       "Prost!",
+       "cheers!"
+      ],
+      [
+       "cina",
+       "das Abendessen",
+       "the dinner"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u4",
+   "title": {
+    "de": "Einfache Grammatik",
+    "en": "Simple grammar"
+   },
+   "lessons": [
+    {
+     "id": "g04",
+     "type": "grammar",
+     "title": {
+      "de": "Das Präsens",
+      "en": "The present tense"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Viele Verben bekommen in der Gegenwart -ez oder -esc. Zwei Beispiele:"
+       },
+       {
+        "table": [
+         [
+          "Person",
+          "a lucra",
+          "a vorbi"
+         ],
+         [
+          "eu",
+          "lucrez",
+          "vorbesc"
+         ],
+         [
+          "tu",
+          "lucrezi",
+          "vorbești"
+         ],
+         [
+          "el / ea",
+          "lucrează",
+          "vorbește"
+         ],
+         [
+          "noi",
+          "lucrăm",
+          "vorbim"
+         ],
+         [
+          "voi / dumneavoastră",
+          "lucrați",
+          "vorbiți"
+         ],
+         [
+          "ei / ele",
+          "lucrează",
+          "vorbesc"
+         ]
+        ]
+       },
+       {
+        "ex": [
+         [
+          "Vorbesc puțin românește.",
+          "Ich spreche ein bisschen Rumänisch."
+         ],
+         [
+          "Unde lucrați?",
+          "Wo arbeiten Sie?"
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "Many verbs add -ez or -esc in the present. Two examples:"
+       },
+       {
+        "table": [
+         [
+          "Person",
+          "a lucra",
+          "a vorbi"
+         ],
+         [
+          "eu",
+          "lucrez",
+          "vorbesc"
+         ],
+         [
+          "tu",
+          "lucrezi",
+          "vorbești"
+         ],
+         [
+          "el / ea",
+          "lucrează",
+          "vorbește"
+         ],
+         [
+          "noi",
+          "lucrăm",
+          "vorbim"
+         ],
+         [
+          "voi / dumneavoastră",
+          "lucrați",
+          "vorbiți"
+         ],
+         [
+          "ei / ele",
+          "lucrează",
+          "vorbesc"
+         ]
+        ]
+       },
+       {
+        "ex": [
+         [
+          "Vorbesc puțin românește.",
+          "I speak a little Romanian."
+         ],
+         [
+          "Unde lucrați?",
+          "Where do you work?"
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "___ puțin românește.",
+       "Vorbesc",
+       {
+        "de": "Ich spreche ein bisschen Rumänisch.",
+        "en": "I speak a little Romanian."
+       },
+       [
+        "Vorbesc",
+        "Vorbește",
+        "Vorbim"
+       ]
+      ],
+      [
+       "Unde ___ (dumneavoastră)?",
+       "lucrați",
+       {
+        "de": "Wo arbeiten Sie?",
+        "en": "Where do you work?"
+       },
+       [
+        "lucrez",
+        "lucrați",
+        "lucrăm"
+       ]
+      ],
+      [
+       "Ea ___ engleză.",
+       "vorbește",
+       {
+        "de": "Sie spricht Englisch.",
+        "en": "She speaks English."
+       },
+       [
+        "vorbesc",
+        "vorbește",
+        "vorbim"
+       ]
+      ],
+      [
+       "Noi ___ în Berlin.",
+       "lucrăm",
+       {
+        "de": "Wir arbeiten in Berlin.",
+        "en": "We work in Berlin."
+       },
+       [
+        "lucrăm",
+        "lucrez",
+        "lucrează"
+       ]
+      ],
+      [
+       "___ în București.",
+       "Locuiesc",
+       {
+        "de": "Ich wohne in Bukarest.",
+        "en": "I live in Bucharest."
+       },
+       [
+        "Locuiesc",
+        "Locuiește",
+        "Locuim"
+       ]
+      ],
+      [
+       "Eu ___ la un hotel.",
+       "lucrez",
+       {
+        "de": "Ich arbeite in einem Hotel.",
+        "en": "I work at a hotel."
+       },
+       null
+      ],
+      [
+       "___ germana? (dumneavoastră)",
+       "Vorbiți",
+       {
+        "de": "Sprechen Sie Deutsch?",
+        "en": "Do you speak German?"
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g05",
+     "type": "grammar",
+     "title": {
+      "de": "vreau / pot + să",
+      "en": "vreau / pot + să"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Nach „wollen“ und „können“ folgt să + Verb (statt der Grundform):"
+       },
+       {
+        "table": [
+         [
+          "Person",
+          "a vrea",
+          "a putea"
+         ],
+         [
+          "eu",
+          "vreau",
+          "pot"
+         ],
+         [
+          "tu",
+          "vrei",
+          "poți"
+         ],
+         [
+          "el / ea",
+          "vrea",
+          "poate"
+         ],
+         [
+          "dumneavoastră",
+          "vreți",
+          "puteți"
+         ]
+        ]
+       },
+       {
+        "ex": [
+         [
+          "Vreau să plătesc.",
+          "Ich möchte bezahlen."
+         ],
+         [
+          "Pot să plătesc cu cardul?",
+          "Kann ich mit Karte zahlen?"
+         ],
+         [
+          "Aș vrea o cafea.",
+          "Ich hätte gern einen Kaffee."
+         ]
+        ]
+       },
+       {
+        "tip": "aș vrea (ich hätte gern) ist höflicher als vreau (ich will)."
+       }
+      ],
+      "en": [
+       {
+        "p": "After “want” and “can” comes să + verb (instead of the infinitive):"
+       },
+       {
+        "table": [
+         [
+          "Person",
+          "a vrea",
+          "a putea"
+         ],
+         [
+          "eu",
+          "vreau",
+          "pot"
+         ],
+         [
+          "tu",
+          "vrei",
+          "poți"
+         ],
+         [
+          "el / ea",
+          "vrea",
+          "poate"
+         ],
+         [
+          "dumneavoastră",
+          "vreți",
+          "puteți"
+         ]
+        ]
+       },
+       {
+        "ex": [
+         [
+          "Vreau să plătesc.",
+          "I'd like to pay."
+         ],
+         [
+          "Pot să plătesc cu cardul?",
+          "Can I pay by card?"
+         ],
+         [
+          "Aș vrea o cafea.",
+          "I'd like a coffee."
+         ]
+        ]
+       },
+       {
+        "tip": "aș vrea (I would like) is more polite than vreau (I want)."
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "___ să plătesc.",
+       "Vreau",
+       {
+        "de": "Ich möchte bezahlen.",
+        "en": "I'd like to pay."
+       },
+       [
+        "Vreau",
+        "Vrea",
+        "Vreți"
+       ]
+      ],
+      [
+       "Pot ___ plătesc cu cardul?",
+       "să",
+       {
+        "de": "Kann ich mit Karte zahlen?",
+        "en": "Can I pay by card?"
+       },
+       [
+        "să",
+        "a",
+        "că"
+       ]
+      ],
+      [
+       "Mă ___ ajuta?",
+       "puteți",
+       {
+        "de": "Können Sie mir helfen?",
+        "en": "Can you help me?"
+       },
+       [
+        "pot",
+        "puteți",
+        "poate"
+       ]
+      ],
+      [
+       "Aș ___ o cafea.",
+       "vrea",
+       {
+        "de": "Ich hätte gern einen Kaffee.",
+        "en": "I'd like a coffee."
+       },
+       [
+        "vrea",
+        "vreau",
+        "vrei"
+       ]
+      ],
+      [
+       "Ce ___ (dumneavoastră)?",
+       "vreți",
+       {
+        "de": "Was möchten Sie?",
+        "en": "What would you like?"
+       },
+       [
+        "vreți",
+        "vreau",
+        "vrea"
+       ]
+      ],
+      [
+       "Nu ___ să vin mâine.",
+       "pot",
+       {
+        "de": "Ich kann morgen nicht kommen.",
+        "en": "I can't come tomorrow."
+       },
+       null
+      ],
+      [
+       "Vreau ___ merg la gară.",
+       "să",
+       {
+        "de": "Ich will zum Bahnhof gehen.",
+        "en": "I want to go to the station."
+       },
+       null
+      ]
+     ]
+    }
+   ],
+   "subtitle": {
+    "de": "Das Präsens, vreau / pot + să",
+    "en": "the present tense, vreau / pot + să"
+   }
+  }
+ ]
+}

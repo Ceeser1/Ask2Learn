@@ -1,0 +1,2272 @@
+{
+ "id": "ms-MY",
+ "language": "ms",
+ "tag": "MS",
+ "name": {
+  "de": "Malaiisch",
+  "en": "Malay"
+ },
+ "short": {
+  "de": "Malaiisch",
+  "en": "Malay"
+ },
+ "variant": {
+  "de": "Bahasa Melayu, wie man es in Malaysia spricht",
+  "en": "Bahasa Melayu as spoken in Malaysia"
+ },
+ "level": "A1",
+ "coverage": {
+  "de": "A1 Teile 1–4 – wird erweitert",
+  "en": "A1 parts 1–4 – more coming"
+ },
+ "natives": [
+  "de",
+  "en"
+ ],
+ "accents": "",
+ "articles": [],
+ "equivalents": {},
+ "units": [
+  {
+   "id": "u1",
+   "title": {
+    "de": "Grundwortschatz",
+    "en": "Core words"
+   },
+   "subtitle": {
+    "de": "Die Wörter, die du überall brauchst",
+    "en": "The words you need everywhere"
+   },
+   "lessons": [
+    {
+     "id": "v01",
+     "type": "vocab",
+     "title": {
+      "de": "Begrüßen & Höflichkeit",
+      "en": "Greetings & politeness"
+     },
+     "notes": [
+      {
+       "de": "Malaiisch und Indonesisch sind eng verwandt und verstehen sich gut – viele Alltagswörter unterscheiden sich aber: kereta ist hier das Auto, tandas die Toilette.",
+       "en": "Malay and Indonesian are closely related and mutually understandable – but many everyday words differ: kereta here means car, tandas toilet."
+      }
+     ],
+     "words": [
+      [
+       "helo",
+       "hallo",
+       "hello"
+      ],
+      [
+       "terima kasih",
+       "danke",
+       "thank you"
+      ],
+      [
+       "tolong",
+       "bitte (bei einer Bitte) / Hilfe!",
+       "please (asking for something) / help!"
+      ],
+      [
+       "maaf",
+       "Entschuldigung",
+       "sorry / excuse me"
+      ],
+      [
+       "sama-sama",
+       "gern geschehen",
+       "you're welcome"
+      ],
+      [
+       "selamat pagi",
+       "guten Morgen",
+       "good morning"
+      ],
+      [
+       "selamat tengah hari",
+       "guten Tag (mittags)",
+       "good day (around midday)"
+      ],
+      [
+       "selamat petang",
+       "guten Nachmittag / guten Abend",
+       "good afternoon / good evening"
+      ],
+      [
+       "apa khabar?",
+       "wie geht's?",
+       "how are you?"
+      ],
+      [
+       "baik, terima kasih",
+       "gut, danke",
+       "fine, thanks"
+      ],
+      [
+       "selamat tinggal",
+       "tschüss / auf Wiedersehen",
+       "bye / goodbye"
+      ],
+      [
+       "jumpa lagi",
+       "bis später",
+       "see you later"
+      ],
+      [
+       "silakan",
+       "bitte (beim Anbieten: bitte schön)",
+       "please (offering: go ahead)"
+      ]
+     ]
+    },
+    {
+     "id": "v02",
+     "type": "vocab",
+     "title": {
+      "de": "Kleine Wörter",
+      "en": "Small words"
+     },
+     "words": [
+      [
+       "ya",
+       "ja",
+       "yes"
+      ],
+      [
+       "tidak",
+       "nein / nicht",
+       "no / not"
+      ],
+      [
+       "bukan",
+       "nicht / kein (vor Nomen)",
+       "not (before nouns)"
+      ],
+      [
+       "dan",
+       "und",
+       "and"
+      ],
+      [
+       "tetapi",
+       "aber",
+       "but"
+      ],
+      [
+       "atau",
+       "oder",
+       "or"
+      ],
+      [
+       "dengan",
+       "mit",
+       "with"
+      ],
+      [
+       "sangat",
+       "sehr",
+       "very"
+      ],
+      [
+       "di sini",
+       "hier",
+       "here"
+      ],
+      [
+       "di sana",
+       "dort",
+       "there"
+      ],
+      [
+       "juga",
+       "auch",
+       "also / too"
+      ],
+      [
+       "mungkin",
+       "vielleicht",
+       "maybe"
+      ]
+     ]
+    },
+    {
+     "id": "v03",
+     "type": "vocab",
+     "title": {
+      "de": "Personen",
+      "en": "People"
+     },
+     "notes": [
+      {
+       "de": "Zwei Wörter für „wir“: kita schließt die angesprochene Person ein, kami nicht. Encik (Herr) und Puan (Frau) sind höfliche Anreden.",
+       "en": "Two words for “we”: kita includes the person you're talking to, kami doesn't. Encik (Mr) and Puan (Mrs) are polite forms of address."
+      }
+     ],
+     "words": [
+      [
+       "saya",
+       "ich",
+       "I"
+      ],
+      [
+       "awak",
+       "du",
+       "you (informal)"
+      ],
+      [
+       "anda",
+       "Sie (höflich)",
+       "you (polite)"
+      ],
+      [
+       "dia",
+       "er / sie (eine Person)",
+       "he / she"
+      ],
+      [
+       "kita",
+       "wir (mit dir)",
+       "we (including you)"
+      ],
+      [
+       "kamu semua",
+       "ihr",
+       "you (plural)"
+      ],
+      [
+       "mereka",
+       "sie (mehrere)",
+       "they"
+      ],
+      [
+       "orang",
+       "die Person",
+       "the person"
+      ],
+      [
+       "lelaki",
+       "der Mann",
+       "the man"
+      ],
+      [
+       "perempuan",
+       "die Frau",
+       "the woman"
+      ],
+      [
+       "kawan",
+       "der Freund / die Freundin",
+       "the friend"
+      ],
+      [
+       "kami",
+       "wir (ohne dich)",
+       "we (not including you)"
+      ]
+     ]
+    },
+    {
+     "id": "v04",
+     "type": "vocab",
+     "title": {
+      "de": "Fragewörter",
+      "en": "Question words"
+     },
+     "words": [
+      [
+       "di mana",
+       "wo",
+       "where"
+      ],
+      [
+       "apa",
+       "was",
+       "what"
+      ],
+      [
+       "siapa",
+       "wer",
+       "who"
+      ],
+      [
+       "kapan",
+       "wann",
+       "when"
+      ],
+      [
+       "bagaimana",
+       "wie",
+       "how"
+      ],
+      [
+       "berapa",
+       "wie viel",
+       "how much"
+      ],
+      [
+       "yang mana",
+       "welche(r, s)",
+       "which"
+      ],
+      [
+       "kenapa",
+       "warum",
+       "why"
+      ],
+      [
+       "kerana",
+       "weil",
+       "because"
+      ],
+      [
+       "dari mana",
+       "woher",
+       "where from"
+      ],
+      [
+       "ke mana",
+       "wohin",
+       "where to"
+      ],
+      [
+       "pukul berapa",
+       "um wie viel Uhr",
+       "at what time"
+      ]
+     ]
+    },
+    {
+     "id": "v05",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Verben 1",
+      "en": "Key verbs 1"
+     },
+     "words": [
+      [
+       "ialah",
+       "sein (förmlich, meist weggelassen)",
+       "to be (formal, usually left out)"
+      ],
+      [
+       "ada",
+       "haben",
+       "to have"
+      ],
+      [
+       "mahu",
+       "wollen",
+       "to want"
+      ],
+      [
+       "boleh",
+       "können",
+       "can / to be able to"
+      ],
+      [
+       "pergi",
+       "gehen",
+       "to go"
+      ],
+      [
+       "datang",
+       "kommen",
+       "to come"
+      ],
+      [
+       "bercakap",
+       "sprechen",
+       "to speak"
+      ],
+      [
+       "makan",
+       "essen",
+       "to eat"
+      ],
+      [
+       "minum",
+       "trinken",
+       "to drink"
+      ],
+      [
+       "buat",
+       "machen / tun",
+       "to do / to make"
+      ],
+      [
+       "tinggal",
+       "wohnen",
+       "to live (reside)"
+      ],
+      [
+       "beri",
+       "geben",
+       "to give"
+      ]
+     ]
+    },
+    {
+     "id": "v06",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Verben 2",
+      "en": "Key verbs 2"
+     },
+     "words": [
+      [
+       "faham",
+       "verstehen",
+       "to understand"
+      ],
+      [
+       "tahu",
+       "wissen",
+       "to know"
+      ],
+      [
+       "perlu",
+       "brauchen",
+       "to need"
+      ],
+      [
+       "bayar",
+       "bezahlen",
+       "to pay"
+      ],
+      [
+       "beli",
+       "kaufen",
+       "to buy"
+      ],
+      [
+       "suka",
+       "mögen",
+       "to like"
+      ],
+      [
+       "nampak",
+       "sehen",
+       "to see"
+      ],
+      [
+       "bekerja",
+       "arbeiten",
+       "to work"
+      ],
+      [
+       "membaca",
+       "lesen",
+       "to read"
+      ],
+      [
+       "menulis",
+       "schreiben",
+       "to write"
+      ],
+      [
+       "dengar",
+       "hören",
+       "to hear"
+      ],
+      [
+       "tidur",
+       "schlafen",
+       "to sleep"
+      ]
+     ]
+    },
+    {
+     "id": "v07",
+     "type": "vocab",
+     "title": {
+      "de": "Zahlen 0–10",
+      "en": "Numbers 0–10"
+     },
+     "notes": [
+      {
+       "de": "Malaiisch liest sich wie es geschrieben wird: c = tsch, j = dsch, sy = sch.",
+       "en": "Malay is read as written: c = ch, j as in “jam”, sy = sh."
+      }
+     ],
+     "words": [
+      [
+       "kosong",
+       "null",
+       "zero"
+      ],
+      [
+       "satu",
+       "eins",
+       "one"
+      ],
+      [
+       "dua",
+       "zwei",
+       "two"
+      ],
+      [
+       "tiga",
+       "drei",
+       "three"
+      ],
+      [
+       "empat",
+       "vier",
+       "four"
+      ],
+      [
+       "lima",
+       "fünf",
+       "five"
+      ],
+      [
+       "enam",
+       "sechs",
+       "six"
+      ],
+      [
+       "tujuh",
+       "sieben",
+       "seven"
+      ],
+      [
+       "lapan",
+       "acht",
+       "eight"
+      ],
+      [
+       "sembilan",
+       "neun",
+       "nine"
+      ],
+      [
+       "sepuluh",
+       "zehn",
+       "ten"
+      ],
+      [
+       "nombor",
+       "die Zahl / die Nummer",
+       "the number"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u2",
+   "title": {
+    "de": "Erste Grammatik",
+    "en": "First grammar"
+   },
+   "lessons": [
+    {
+     "id": "g01",
+     "type": "grammar",
+     "title": {
+      "de": "Keine Endungen, kein „sein“",
+      "en": "No endings, no “to be”"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Malaiische Verben ändern sich nie – nicht nach Person, nicht nach Zeit. Und „sein“ lässt man meist einfach weg."
+       },
+       {
+        "ex": [
+         [
+          "Saya guru.",
+          "Ich (bin) Lehrer(in)."
+         ],
+         [
+          "Dia di rumah.",
+          "Er/Sie (ist) zu Hause."
+         ],
+         [
+          "Kami makan nasi.",
+          "Wir essen Reis."
+         ],
+         [
+          "Mereka makan nasi.",
+          "Sie essen Reis. (gleiches Verb!)"
+         ]
+        ]
+       },
+       {
+        "tip": "Adjektive stehen nach dem Nomen: rumah besar = Haus groß = ein großes Haus."
+       }
+      ],
+      "en": [
+       {
+        "p": "Malay verbs never change – not for the person, not for the tense. And “to be” is usually just left out."
+       },
+       {
+        "ex": [
+         [
+          "Saya guru.",
+          "I (am a) teacher."
+         ],
+         [
+          "Dia di rumah.",
+          "He/She (is) at home."
+         ],
+         [
+          "Kami makan nasi.",
+          "We eat rice."
+         ],
+         [
+          "Mereka makan nasi.",
+          "They eat rice. (same verb!)"
+         ]
+        ]
+       },
+       {
+        "tip": "Adjectives come after the noun: rumah besar = house big = a big house."
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "Saya ___ kopi.",
+       "minum",
+       {
+        "de": "Ich trinke Kaffee.",
+        "en": "I drink coffee."
+       },
+       [
+        "minum",
+        "minuman",
+        "meminum-minum"
+       ]
+      ],
+      [
+       "Mereka ___ di Kuala Lumpur.",
+       "tinggal",
+       {
+        "de": "Sie wohnen in Kuala Lumpur.",
+        "en": "They live in Kuala Lumpur."
+       },
+       [
+        "tinggal",
+        "tinggalnya",
+        "ditinggal"
+       ]
+      ],
+      [
+       {
+        "de": "ein großes Haus",
+        "en": "a big house"
+       },
+       "rumah besar",
+       "",
+       [
+        "rumah besar",
+        "besar rumah"
+       ],
+       {
+        "de": "Wähle die richtige Reihenfolge",
+        "en": "Choose the right word order"
+       }
+      ],
+      [
+       {
+        "de": "Ich bin Lehrer.",
+        "en": "I'm a teacher."
+       },
+       "Saya guru.",
+       "",
+       [
+        "Saya guru.",
+        "Saya adalah adalah guru.",
+        "Guru saya adalah."
+       ],
+       {
+        "de": "Wähle den richtigen Satz",
+        "en": "Choose the correct sentence"
+       }
+      ],
+      [
+       {
+        "de": "ein gutes Hotel",
+        "en": "a good hotel"
+       },
+       "hotel bagus",
+       "",
+       [
+        "hotel bagus",
+        "bagus hotel"
+       ],
+       {
+        "de": "Wähle die richtige Reihenfolge",
+        "en": "Choose the right word order"
+       }
+      ],
+      [
+       "Dia ___ di rumah sakit.",
+       "bekerja",
+       {
+        "de": "Er/Sie arbeitet im Krankenhaus.",
+        "en": "He/She works at the hospital."
+       },
+       null
+      ],
+      [
+       "Kami ___ nasi goreng.",
+       "makan",
+       {
+        "de": "Wir essen gebratenen Reis.",
+        "en": "We eat fried rice."
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g02",
+     "type": "grammar",
+     "title": {
+      "de": "Verneinung: tidak & bukan",
+      "en": "Negation: tidak & bukan"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "tidak verneint Verben und Adjektive. bukan verneint Nomen („kein …“, „nicht der …“)."
+       },
+       {
+        "ex": [
+         [
+          "Saya tidak faham.",
+          "Ich verstehe nicht."
+         ],
+         [
+          "Ini tidak mahal.",
+          "Das ist nicht teuer."
+         ],
+         [
+          "Saya bukan orang Inggris.",
+          "Ich bin kein Engländer."
+         ]
+        ]
+       },
+       {
+        "tip": "Im Alltag hört man statt tidak oft tak: Saya tak tahu."
+       }
+      ],
+      "en": [
+       {
+        "p": "tidak negates verbs and adjectives. bukan negates nouns (“not a …”)."
+       },
+       {
+        "ex": [
+         [
+          "Saya tidak faham.",
+          "I don't understand."
+         ],
+         [
+          "Ini tidak mahal.",
+          "This isn't expensive."
+         ],
+         [
+          "Saya bukan orang Inggris.",
+          "I'm not English."
+         ]
+        ]
+       },
+       {
+        "tip": "In everyday speech you'll often hear tak instead of tidak: Saya tak tahu."
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "Saya ___ faham.",
+       "tidak",
+       {
+        "de": "Ich verstehe nicht.",
+        "en": "I don't understand."
+       },
+       [
+        "tidak",
+        "bukan"
+       ]
+      ],
+      [
+       "Saya ___ guru.",
+       "bukan",
+       {
+        "de": "Ich bin kein Lehrer.",
+        "en": "I'm not a teacher."
+       },
+       [
+        "tidak",
+        "bukan"
+       ]
+      ],
+      [
+       "Ini ___ mahal.",
+       "tidak",
+       {
+        "de": "Das ist nicht teuer.",
+        "en": "This isn't expensive."
+       },
+       [
+        "tidak",
+        "bukan"
+       ]
+      ],
+      [
+       "Dia ___ orang Jerman.",
+       "bukan",
+       {
+        "de": "Er/Sie ist kein(e) Deutsche(r).",
+        "en": "He/She isn't German."
+       },
+       [
+        "tidak",
+        "bukan"
+       ]
+      ],
+      [
+       "Hotel itu ___ jauh.",
+       "tidak",
+       {
+        "de": "Das Hotel ist nicht weit.",
+        "en": "That hotel isn't far."
+       },
+       [
+        "tidak",
+        "bukan"
+       ]
+      ],
+      [
+       "Saya ___ tahu.",
+       "tidak",
+       {
+        "de": "Ich weiß nicht.",
+        "en": "I don't know."
+       },
+       null
+      ],
+      [
+       "Itu ___ tas saya.",
+       "bukan",
+       {
+        "de": "Das ist nicht meine Tasche.",
+        "en": "That's not my bag."
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g03",
+     "type": "grammar",
+     "title": {
+      "de": "Mehrzahl & Fragen",
+      "en": "Plural & questions"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Für die Mehrzahl verdoppelt man das Wort – wenn sie überhaupt wichtig ist. Meist reicht eine Zahl oder banyak (viele)."
+       },
+       {
+        "ex": [
+         [
+          "buku → buku-buku",
+          "Buch → Bücher"
+         ],
+         [
+          "dua buku",
+          "zwei Bücher (keine Verdopplung nötig)"
+         ],
+         [
+          "banyak orang",
+          "viele Leute"
+         ]
+        ]
+       },
+       {
+        "h": "Fragen"
+       },
+       {
+        "p": "Ja/Nein-Fragen macht meist die Stimme. Förmlicher setzt man apakah an den Anfang. Fragewörter stehen oft am Ende."
+       },
+       {
+        "ex": [
+         [
+          "Adakah anda boleh cakap bahasa Inggeris?",
+          "Sprechen Sie Englisch?"
+         ],
+         [
+          "Hotel itu di mana?",
+          "Wo ist das Hotel?"
+         ],
+         [
+          "Ini berapa?",
+          "Wie viel kostet das?"
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "For the plural you double the word – if it matters at all. Usually a number or banyak (many) is enough."
+       },
+       {
+        "ex": [
+         [
+          "buku → buku-buku",
+          "book → books"
+         ],
+         [
+          "dua buku",
+          "two books (no doubling needed)"
+         ],
+         [
+          "banyak orang",
+          "many people"
+         ]
+        ]
+       },
+       {
+        "h": "Questions"
+       },
+       {
+        "p": "Yes/no questions are usually made with intonation. More formally, apakah goes at the start. Question words often go at the end."
+       },
+       {
+        "ex": [
+         [
+          "Adakah anda boleh cakap bahasa Inggeris?",
+          "Do you speak English?"
+         ],
+         [
+          "Hotel itu di mana?",
+          "Where is the hotel?"
+         ],
+         [
+          "Ini berapa?",
+          "How much is this?"
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "Saya punya dua ___.",
+       "buku",
+       {
+        "de": "Ich habe zwei Bücher. (nach Zahlen keine Verdopplung)",
+        "en": "I have two books. (no doubling after numbers)"
+       },
+       [
+        "buku",
+        "buku-buku"
+       ]
+      ],
+      [
+       "___ anda orang Jerman?",
+       "Adakah",
+       {
+        "de": "Sind Sie Deutsche(r)?",
+        "en": "Are you German?"
+       },
+       [
+        "Adakah",
+        "Apa",
+        "Siapa"
+       ]
+      ],
+      [
+       "Stesen ___?",
+       "di mana",
+       {
+        "de": "Wo ist der Bahnhof?",
+        "en": "Where is the station?"
+       },
+       [
+        "di mana",
+        "siapa",
+        "kapan"
+       ]
+      ],
+      [
+       "Ini ___?",
+       "berapa",
+       {
+        "de": "Wie viel kostet das?",
+        "en": "How much is this?"
+       },
+       [
+        "berapa",
+        "siapa",
+        "mana"
+       ]
+      ],
+      [
+       "anda dari ___?",
+       "mana",
+       {
+        "de": "Woher kommen Sie?",
+        "en": "Where are you from?"
+       },
+       [
+        "mana",
+        "apa",
+        "siapa"
+       ]
+      ],
+      [
+       "Nama anda ___?",
+       "siapa",
+       {
+        "de": "Wie heißen Sie?",
+        "en": "What's your name?"
+       },
+       null
+      ],
+      [
+       "Ada ___ orang di sana.",
+       "banyak",
+       {
+        "de": "Dort sind viele Leute.",
+        "en": "There are many people there."
+       },
+       null
+      ]
+     ]
+    }
+   ],
+   "subtitle": {
+    "de": "Keine Konjugation, tidak & bukan, Mehrzahl & Fragen",
+    "en": "no conjugation, tidak & bukan, plural & questions"
+   }
+  },
+  {
+   "id": "u3",
+   "title": {
+    "de": "Einfache Bitten & Fragen",
+    "en": "Simple requests & questions"
+   },
+   "subtitle": {
+    "de": "Wo bin ich? Wo ist …? Können Sie bitte …? Uhrzeit, Datum, bestellen, bezahlen, Fahrkarten",
+    "en": "Where am I? Where is …? Can you please …? Time, date, ordering, paying, tickets"
+   },
+   "lessons": [
+    {
+     "id": "v08",
+     "type": "vocab",
+     "title": {
+      "de": "Wo bin ich? Wo ist …?",
+      "en": "Where am I? Where is …?"
+     },
+     "words": [
+      [
+       "saya di mana?",
+       "wo bin ich?",
+       "where am I?"
+      ],
+      [
+       "saya sesat",
+       "ich habe mich verlaufen",
+       "I'm lost"
+      ],
+      [
+       "tandas di mana?",
+       "wo ist die Toilette?",
+       "where is the toilet?"
+      ],
+      [
+       "tandas",
+       "die Toilette",
+       "the toilet"
+      ],
+      [
+       "… di mana?",
+       "wo ist …?",
+       "where is …?"
+      ],
+      [
+       "jauhkah?",
+       "ist es weit?",
+       "is it far?"
+      ],
+      [
+       "kiri",
+       "links",
+       "(on the) left"
+      ],
+      [
+       "kanan",
+       "rechts",
+       "(on the) right"
+      ],
+      [
+       "lurus",
+       "geradeaus",
+       "straight ahead"
+      ],
+      [
+       "dekat",
+       "nah / in der Nähe",
+       "near / close by"
+      ],
+      [
+       "jauh",
+       "weit weg",
+       "far away"
+      ],
+      [
+       "peta",
+       "die Landkarte / der Stadtplan",
+       "the map"
+      ]
+     ]
+    },
+    {
+     "id": "v09",
+     "type": "vocab",
+     "title": {
+      "de": "Können Sie bitte …? Einfache Bitten",
+      "en": "Can you please …? Simple requests"
+     },
+     "words": [
+      [
+       "boleh tolong saya?",
+       "können Sie mir helfen?",
+       "can you help me?"
+      ],
+      [
+       "boleh beritahu …?",
+       "können Sie mir sagen …?",
+       "can you tell me …?"
+      ],
+      [
+       "boleh tunjukkan?",
+       "können Sie es mir zeigen?",
+       "can you show me?"
+      ],
+      [
+       "boleh tuliskan?",
+       "können Sie das aufschreiben?",
+       "can you write it down?"
+      ],
+      [
+       "boleh saya …?",
+       "darf ich …?",
+       "may I …?"
+      ],
+      [
+       "ada …?",
+       "gibt es …? / haben Sie …?",
+       "is there …? / do you have …?"
+      ],
+      [
+       "saya mahu …",
+       "ich hätte gern …",
+       "I'd like …"
+      ],
+      [
+       "saya perlu …",
+       "ich brauche …",
+       "I need …"
+      ],
+      [
+       "sekejap, ya",
+       "einen Moment, bitte",
+       "one moment, please"
+      ],
+      [
+       "tumpang lalu",
+       "Entschuldigung, darf ich mal?",
+       "excuse me (may I get past?)"
+      ]
+     ]
+    },
+    {
+     "id": "v10",
+     "type": "vocab",
+     "title": {
+      "de": "Wenn du nicht verstehst",
+      "en": "When you don't understand"
+     },
+     "words": [
+      [
+       "saya tidak faham",
+       "ich verstehe nicht",
+       "I don't understand"
+      ],
+      [
+       "boleh ulang?",
+       "können Sie das wiederholen?",
+       "can you repeat that?"
+      ],
+      [
+       "perlahan-lahan, ya",
+       "langsamer, bitte",
+       "slower, please"
+      ],
+      [
+       "boleh cakap bahasa Inggeris?",
+       "sprechen Sie Englisch?",
+       "do you speak English?"
+      ],
+      [
+       "saya tidak tahu",
+       "ich weiß nicht",
+       "I don't know"
+      ],
+      [
+       "apa … dalam bahasa Melayu?",
+       "wie sagt man … auf Malaiisch?",
+       "how do you say … in Malay?"
+      ],
+      [
+       "apa maksud …?",
+       "was bedeutet …?",
+       "what does … mean?"
+      ],
+      [
+       "kata",
+       "das Wort",
+       "the word"
+      ],
+      [
+       "okey",
+       "in Ordnung / okay",
+       "OK / all right"
+      ],
+      [
+       "sudah tentu",
+       "klar / natürlich",
+       "sure / of course"
+      ],
+      [
+       "tidak apa-apa",
+       "kein Problem",
+       "no problem"
+      ]
+     ]
+    },
+    {
+     "id": "v11",
+     "type": "vocab",
+     "title": {
+      "de": "Zahlen 11–30",
+      "en": "Numbers 11–30"
+     },
+     "words": [
+      [
+       "sebelas",
+       "elf",
+       "eleven"
+      ],
+      [
+       "dua belas",
+       "zwölf",
+       "twelve"
+      ],
+      [
+       "tiga belas",
+       "dreizehn",
+       "thirteen"
+      ],
+      [
+       "empat belas",
+       "vierzehn",
+       "fourteen"
+      ],
+      [
+       "lima belas",
+       "fünfzehn",
+       "fifteen"
+      ],
+      [
+       "enam belas",
+       "sechzehn",
+       "sixteen"
+      ],
+      [
+       "tujuh belas",
+       "siebzehn",
+       "seventeen"
+      ],
+      [
+       "lapan belas",
+       "achtzehn",
+       "eighteen"
+      ],
+      [
+       "sembilan belas",
+       "neunzehn",
+       "nineteen"
+      ],
+      [
+       "dua puluh",
+       "zwanzig",
+       "twenty"
+      ],
+      [
+       "dua puluh satu",
+       "einundzwanzig",
+       "twenty-one"
+      ],
+      [
+       "tiga puluh",
+       "dreißig",
+       "thirty"
+      ]
+     ]
+    },
+    {
+     "id": "v12",
+     "type": "vocab",
+     "title": {
+      "de": "Wie spät ist es?",
+      "en": "What time is it?"
+     },
+     "words": [
+      [
+       "pukul berapa sekarang?",
+       "wie spät ist es?",
+       "what time is it?"
+      ],
+      [
+       "jam",
+       "die Stunde",
+       "the hour"
+      ],
+      [
+       "menit",
+       "die Minute",
+       "the minute"
+      ],
+      [
+       "setengah",
+       "halb",
+       "half"
+      ],
+      [
+       "sekarang",
+       "jetzt",
+       "now"
+      ],
+      [
+       "nanti",
+       "später",
+       "later"
+      ],
+      [
+       "sebelum",
+       "vorher",
+       "before"
+      ],
+      [
+       "awal",
+       "früh",
+       "early"
+      ],
+      [
+       "lewat",
+       "spät",
+       "late"
+      ],
+      [
+       "pagi",
+       "der Morgen",
+       "the morning"
+      ],
+      [
+       "petang",
+       "der Nachmittag",
+       "the afternoon"
+      ],
+      [
+       "malam",
+       "der Abend / die Nacht",
+       "the evening / the night"
+      ],
+      [
+       "tengah hari",
+       "der Mittag",
+       "midday"
+      ]
+     ]
+    },
+    {
+     "id": "v13",
+     "type": "vocab",
+     "title": {
+      "de": "Welcher Tag ist heute?",
+      "en": "What day is it today?"
+     },
+     "words": [
+      [
+       "hari ini hari apa?",
+       "welcher Tag ist heute?",
+       "what day is it today?"
+      ],
+      [
+       "hari ini",
+       "heute",
+       "today"
+      ],
+      [
+       "esok",
+       "morgen",
+       "tomorrow"
+      ],
+      [
+       "semalam",
+       "gestern",
+       "yesterday"
+      ],
+      [
+       "Isnin",
+       "Montag",
+       "Monday"
+      ],
+      [
+       "Selasa",
+       "Dienstag",
+       "Tuesday"
+      ],
+      [
+       "Rabu",
+       "Mittwoch",
+       "Wednesday"
+      ],
+      [
+       "Khamis",
+       "Donnerstag",
+       "Thursday"
+      ],
+      [
+       "Jumaat",
+       "Freitag",
+       "Friday"
+      ],
+      [
+       "Sabtu",
+       "Samstag",
+       "Saturday"
+      ],
+      [
+       "Ahad",
+       "Sonntag",
+       "Sunday"
+      ],
+      [
+       "hari",
+       "der Tag",
+       "the day"
+      ],
+      [
+       "minggu",
+       "die Woche",
+       "the week"
+      ]
+     ]
+    },
+    {
+     "id": "v14",
+     "type": "vocab",
+     "title": {
+      "de": "Sich vorstellen",
+      "en": "Introducing yourself"
+     },
+     "words": [
+      [
+       "nama saya …",
+       "ich heiße …",
+       "my name is …"
+      ],
+      [
+       "siapa nama anda?",
+       "wie heißen Sie?",
+       "what's your name?"
+      ],
+      [
+       "selamat berkenalan",
+       "freut mich",
+       "nice to meet you"
+      ],
+      [
+       "nama",
+       "der Name",
+       "the name"
+      ],
+      [
+       "saya dari …",
+       "ich komme aus …",
+       "I'm from …"
+      ],
+      [
+       "anda dari mana?",
+       "woher kommen Sie?",
+       "where are you from?"
+      ],
+      [
+       "saya tinggal di …",
+       "ich wohne in …",
+       "I live in …"
+      ],
+      [
+       "saya boleh cakap sedikit bahasa Melayu",
+       "ich spreche ein bisschen Malaiisch",
+       "I speak a little Malay"
+      ],
+      [
+       "Jerman",
+       "Deutschland",
+       "Germany"
+      ],
+      [
+       "bahasa Jerman",
+       "Deutsch (die Sprache)",
+       "German (the language)"
+      ],
+      [
+       "bahasa Inggeris",
+       "Englisch (die Sprache)",
+       "English (the language)"
+      ],
+      [
+       "bahasa Melayu",
+       "Malaiisch (die Sprache)",
+       "Malay (the language)"
+      ]
+     ]
+    },
+    {
+     "id": "v15",
+     "type": "vocab",
+     "title": {
+      "de": "Im Café: bestellen",
+      "en": "At the café: ordering"
+     },
+     "words": [
+      [
+       "kopi",
+       "der Kaffee",
+       "the coffee"
+      ],
+      [
+       "teh",
+       "der Tee",
+       "the tea"
+      ],
+      [
+       "air",
+       "das Wasser",
+       "the water"
+      ],
+      [
+       "bir",
+       "das Bier",
+       "the beer"
+      ],
+      [
+       "anggur",
+       "der Wein",
+       "the wine"
+      ],
+      [
+       "jus",
+       "der Saft",
+       "the juice"
+      ],
+      [
+       "susu",
+       "die Milch",
+       "the milk"
+      ],
+      [
+       "gula",
+       "der Zucker",
+       "the sugar"
+      ],
+      [
+       "roti",
+       "das Brot",
+       "the bread"
+      ],
+      [
+       "satu lagi",
+       "noch eins, bitte",
+       "one more, please"
+      ],
+      [
+       "minta bil",
+       "die Rechnung, bitte",
+       "the bill, please"
+      ]
+     ]
+    },
+    {
+     "id": "v16",
+     "type": "vocab",
+     "title": {
+      "de": "Bezahlen: Was kostet das?",
+      "en": "Paying: how much is it?"
+     },
+     "words": [
+      [
+       "berapa harganya?",
+       "wie viel kostet das?",
+       "how much is it?"
+      ],
+      [
+       "wang",
+       "das Geld",
+       "the money"
+      ],
+      [
+       "ringgit",
+       "der Ringgit",
+       "the ringgit"
+      ],
+      [
+       "kad",
+       "die Karte (Bankkarte)",
+       "the (bank) card"
+      ],
+      [
+       "boleh bayar guna kad?",
+       "kann ich mit Karte zahlen?",
+       "can I pay by card?"
+      ],
+      [
+       "tunai",
+       "bar / das Bargeld",
+       "cash"
+      ],
+      [
+       "harga",
+       "der Preis",
+       "the price"
+      ],
+      [
+       "mahal",
+       "teuer",
+       "expensive"
+      ],
+      [
+       "murah",
+       "billig",
+       "cheap"
+      ],
+      [
+       "terlalu mahal",
+       "das ist zu teuer",
+       "that's too expensive"
+      ],
+      [
+       "beg plastik",
+       "die Tüte",
+       "the bag"
+      ],
+      [
+       "resit",
+       "die Quittung",
+       "the receipt"
+      ]
+     ]
+    },
+    {
+     "id": "v17",
+     "type": "vocab",
+     "title": {
+      "de": "Unterwegs: Fahrkarten & Verkehrsmittel",
+      "en": "Getting around: tickets & transport"
+     },
+     "words": [
+      [
+       "tiket",
+       "die Fahrkarte / das Ticket",
+       "the ticket"
+      ],
+      [
+       "tiket ke …",
+       "eine Fahrkarte nach …",
+       "a ticket to …"
+      ],
+      [
+       "… bertolak pukul berapa?",
+       "wann fährt … ab?",
+       "what time does … leave?"
+      ],
+      [
+       "bus",
+       "der Bus",
+       "the bus"
+      ],
+      [
+       "kereta api",
+       "der Zug",
+       "the train"
+      ],
+      [
+       "LRT",
+       "die U-Bahn",
+       "the underground / metro"
+      ],
+      [
+       "perhentian bas",
+       "die Haltestelle",
+       "the stop"
+      ],
+      [
+       "stesen",
+       "der Bahnhof",
+       "the station"
+      ],
+      [
+       "taksi",
+       "das Taxi",
+       "the taxi"
+      ],
+      [
+       "lapangan terbang",
+       "der Flughafen",
+       "the airport"
+      ],
+      [
+       "kereta",
+       "das Auto",
+       "the car"
+      ],
+      [
+       "kapal terbang",
+       "das Flugzeug",
+       "the plane"
+      ]
+     ]
+    },
+    {
+     "id": "v18",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Orte in der Stadt",
+      "en": "Important places in town"
+     },
+     "words": [
+      [
+       "farmasi",
+       "die Apotheke",
+       "the pharmacy"
+      ],
+      [
+       "pasar raya",
+       "der Supermarkt",
+       "the supermarket"
+      ],
+      [
+       "ATM",
+       "der Geldautomat",
+       "the cash machine / ATM"
+      ],
+      [
+       "restoran",
+       "das Restaurant",
+       "the restaurant"
+      ],
+      [
+       "bank",
+       "die Bank",
+       "the bank"
+      ],
+      [
+       "kedai",
+       "der Laden",
+       "the shop"
+      ],
+      [
+       "pasar",
+       "der Markt",
+       "the market"
+      ],
+      [
+       "hospital",
+       "das Krankenhaus",
+       "the hospital"
+      ],
+      [
+       "hotel",
+       "das Hotel",
+       "the hotel"
+      ],
+      [
+       "buka",
+       "geöffnet / offen",
+       "open"
+      ],
+      [
+       "tutup",
+       "geschlossen",
+       "closed"
+      ],
+      [
+       "jalan",
+       "die Straße",
+       "the street"
+      ],
+      [
+       "bandar",
+       "die Stadt",
+       "the city / town"
+      ]
+     ]
+    },
+    {
+     "id": "v19",
+     "type": "vocab",
+     "title": {
+      "de": "Im Restaurant",
+      "en": "At the restaurant"
+     },
+     "words": [
+      [
+       "meja untuk dua orang",
+       "einen Tisch für zwei, bitte",
+       "a table for two, please"
+      ],
+      [
+       "menu",
+       "die Speisekarte",
+       "the menu"
+      ],
+      [
+       "pelayan",
+       "der Kellner",
+       "the waiter"
+      ],
+      [
+       "makanan",
+       "das Essen",
+       "the food"
+      ],
+      [
+       "daging",
+       "das Fleisch",
+       "the meat"
+      ],
+      [
+       "ikan",
+       "der Fisch",
+       "the fish"
+      ],
+      [
+       "saya vegetarian",
+       "vegetarisch",
+       "vegetarian"
+      ],
+      [
+       "sedap",
+       "lecker",
+       "delicious"
+      ],
+      [
+       "bil",
+       "die Rechnung",
+       "the bill"
+      ],
+      [
+       "selamat menjamu selera",
+       "guten Appetit",
+       "enjoy your meal"
+      ],
+      [
+       "sorak!",
+       "Prost!",
+       "cheers!"
+      ],
+      [
+       "makan malam",
+       "das Abendessen",
+       "the dinner"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u4",
+   "title": {
+    "de": "Einfache Grammatik",
+    "en": "Simple grammar"
+   },
+   "lessons": [
+    {
+     "id": "g04",
+     "type": "grammar",
+     "title": {
+      "de": "Zeit ohne Zeitformen: sudah, sedang, akan",
+      "en": "Time without tenses: sudah, sedang, akan"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Da sich Verben nie ändern, zeigen kleine Wörter vor dem Verb die Zeit – oder einfach semalam, esok usw."
+       },
+       {
+        "table": [
+         [
+          "Wort",
+          "Bedeutung",
+          "Beispiel"
+         ],
+         [
+          "sudah",
+          "schon (vorbei)",
+          "Saya sudah makan."
+         ],
+         [
+          "sedang",
+          "gerade (dabei)",
+          "Dia sedang tidur."
+         ],
+         [
+          "akan",
+          "werden (Zukunft)",
+          "Kami akan pergi."
+         ],
+         [
+          "belum",
+          "noch nicht",
+          "Saya belum makan."
+         ]
+        ]
+       },
+       {
+        "tip": "Sudah makan? (Schon gegessen?) ist eine typische, freundliche Frage – fast wie „Wie geht's?“. Antwort: Sudah! oder Belum."
+       }
+      ],
+      "en": [
+       {
+        "p": "Since verbs never change, small words before the verb show the time – or simply semalam, esok and so on."
+       },
+       {
+        "table": [
+         [
+          "Word",
+          "Meaning",
+          "Example"
+         ],
+         [
+          "sudah",
+          "already (done)",
+          "Saya sudah makan."
+         ],
+         [
+          "sedang",
+          "right now (in progress)",
+          "Dia sedang tidur."
+         ],
+         [
+          "akan",
+          "will (future)",
+          "Kami akan pergi."
+         ],
+         [
+          "belum",
+          "not yet",
+          "Saya belum makan."
+         ]
+        ]
+       },
+       {
+        "tip": "Sudah makan? (Eaten yet?) is a typical friendly question – almost like “How are you?”. Answer: Sudah! or Belum."
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "Saya ___ makan.",
+       "sudah",
+       {
+        "de": "Ich habe schon gegessen.",
+        "en": "I've already eaten."
+       },
+       [
+        "sudah",
+        "sedang",
+        "akan"
+       ]
+      ],
+      [
+       "Dia ___ tidur.",
+       "sedang",
+       {
+        "de": "Er/Sie schläft gerade.",
+        "en": "He/She is sleeping right now."
+       },
+       [
+        "sudah",
+        "sedang",
+        "belum"
+       ]
+      ],
+      [
+       "Esok kami ___ pergi ke Langkawi.",
+       "akan",
+       {
+        "de": "Morgen fahren wir nach Langkawi.",
+        "en": "Tomorrow we'll go to Langkawi."
+       },
+       [
+        "akan",
+        "sudah",
+        "sedang"
+       ]
+      ],
+      [
+       "Saya ___ makan.",
+       "belum",
+       {
+        "de": "Ich habe noch nicht gegessen.",
+        "en": "I haven't eaten yet."
+       },
+       [
+        "belum",
+        "tidak",
+        "bukan"
+       ]
+      ],
+      [
+       "Kereta api ___ bertolak.",
+       "sudah",
+       {
+        "de": "Der Zug ist schon abgefahren.",
+        "en": "The train has already left."
+       },
+       [
+        "sudah",
+        "akan",
+        "belum"
+       ]
+      ],
+      [
+       "___ makan?",
+       "Sudah",
+       {
+        "de": "Schon gegessen?",
+        "en": "Eaten yet?"
+       },
+       null
+      ],
+      [
+       "Saya ___ datang esok.",
+       "akan",
+       {
+        "de": "Ich komme morgen.",
+        "en": "I'll come tomorrow."
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g05",
+     "type": "grammar",
+     "title": {
+      "de": "di, ke, dari – wo, wohin, woher",
+      "en": "di, ke, dari – where, where to, where from"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Drei kleine Wörter für Orte:"
+       },
+       {
+        "table": [
+         [
+          "Wort",
+          "Bedeutung",
+          "Frage",
+          "Beispiel"
+         ],
+         [
+          "di",
+          "in, an, bei (wo?)",
+          "di mana?",
+          "di hotel"
+         ],
+         [
+          "ke",
+          "nach, zu (wohin?)",
+          "ke mana?",
+          "ke pasar"
+         ],
+         [
+          "dari",
+          "aus, von (woher?)",
+          "dari mana?",
+          "dari Jerman"
+         ]
+        ]
+       },
+       {
+        "ex": [
+         [
+          "Saya tinggal di Berlin.",
+          "Ich wohne in Berlin."
+         ],
+         [
+          "Kami pergi ke pantai.",
+          "Wir gehen an den Strand."
+         ],
+         [
+          "Dia dari Jerman.",
+          "Er/Sie kommt aus Deutschland."
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "Three small words for places:"
+       },
+       {
+        "table": [
+         [
+          "Word",
+          "Meaning",
+          "Question",
+          "Example"
+         ],
+         [
+          "di",
+          "in, at (where?)",
+          "di mana?",
+          "di hotel"
+         ],
+         [
+          "ke",
+          "to (where to?)",
+          "ke mana?",
+          "ke pasar"
+         ],
+         [
+          "dari",
+          "from (where from?)",
+          "dari mana?",
+          "dari Jerman"
+         ]
+        ]
+       },
+       {
+        "ex": [
+         [
+          "Saya tinggal di Berlin.",
+          "I live in Berlin."
+         ],
+         [
+          "Kami pergi ke pantai.",
+          "We're going to the beach."
+         ],
+         [
+          "Dia dari Jerman.",
+          "He/She is from Germany."
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "Saya tinggal ___ Kuala Lumpur.",
+       "di",
+       {
+        "de": "Ich wohne in Kuala Lumpur.",
+        "en": "I live in Kuala Lumpur."
+       },
+       [
+        "di",
+        "ke",
+        "dari"
+       ]
+      ],
+      [
+       "Kami pergi ___ pasar.",
+       "ke",
+       {
+        "de": "Wir gehen zum Markt.",
+        "en": "We're going to the market."
+       },
+       [
+        "di",
+        "ke",
+        "dari"
+       ]
+      ],
+      [
+       "Saya ___ Jerman.",
+       "dari",
+       {
+        "de": "Ich komme aus Deutschland.",
+        "en": "I'm from Germany."
+       },
+       [
+        "di",
+        "ke",
+        "dari"
+       ]
+      ],
+      [
+       "anda mau ___ mana?",
+       "ke",
+       {
+        "de": "Wohin möchten Sie?",
+        "en": "Where would you like to go?"
+       },
+       [
+        "di",
+        "ke",
+        "dari"
+       ]
+      ],
+      [
+       "Tandas ___ mana?",
+       "di",
+       {
+        "de": "Wo ist die Toilette?",
+        "en": "Where is the toilet?"
+       },
+       [
+        "di",
+        "ke",
+        "dari"
+       ]
+      ],
+      [
+       "Dia datang ___ Penang.",
+       "dari",
+       {
+        "de": "Er/Sie kommt aus Penang.",
+        "en": "He/She comes from Penang."
+       },
+       null
+      ],
+      [
+       "Saya mahu ___ lapangan terbang.",
+       "ke",
+       {
+        "de": "Ich möchte zum Flughafen.",
+        "en": "I'd like to go to the airport."
+       },
+       null
+      ]
+     ]
+    }
+   ],
+   "subtitle": {
+    "de": "Zeit ohne Zeitformen, wo / wohin / woher",
+    "en": "time without tenses, where / where to / where from"
+   }
+  }
+ ]
+}

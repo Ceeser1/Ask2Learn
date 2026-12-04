@@ -1,0 +1,3829 @@
+{
+ "id": "th-TH",
+ "language": "th",
+ "tag": "TH",
+ "name": {
+  "de": "Thailändisch",
+  "en": "Thai"
+ },
+ "short": {
+  "de": "Thailändisch",
+  "en": "Thai"
+ },
+ "variant": {
+  "de": "Thailändisch in Thai-Schrift, mit Umschrift und Tonzeichen",
+  "en": "Thai in Thai script, with romanization and tone marks"
+ },
+ "level": "A1",
+ "coverage": {
+  "de": "A1 Teile 1–4 – wird erweitert",
+  "en": "A1 parts 1–4 – more coming"
+ },
+ "natives": [
+  "de",
+  "en"
+ ],
+ "romanization": {
+  "de": "Umschrift",
+  "en": "romanization"
+ },
+ "accents": "àáâǎèéêěìíîǐòóôǒùúûǔ",
+ "articles": [],
+ "equivalents": {},
+ "units": [
+  {
+   "id": "u0",
+   "title": {
+    "de": "Die Schrift: Thai & die Töne",
+    "en": "The script: Thai & the tones"
+   },
+   "subtitle": {
+    "de": "Konsonanten, Vokale rund um den Konsonanten, fünf Töne",
+    "en": "consonants, vowels around the consonant, five tones"
+   },
+   "lessons": [
+    {
+     "id": "s01",
+     "type": "grammar",
+     "title": {
+      "de": "So funktioniert die Thai-Schrift",
+      "en": "How Thai script works"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Thai hat 44 Konsonanten und viele Vokalzeichen. Geschrieben wird von links nach rechts – aber die Vokale können vor, nach, über oder unter dem Konsonanten stehen."
+       },
+       {
+        "table": [
+         [
+          "Vokal",
+          "Position",
+          "Beispiel"
+         ],
+         [
+          "า (aa)",
+          "danach",
+          [
+           "มา",
+           "maa"
+          ]
+         ],
+         [
+          "เ (ee)",
+          "davor",
+          [
+           "เท",
+           "thee"
+          ]
+         ],
+         [
+          "ิ (i)",
+          "darüber",
+          [
+           "มิ",
+           "mi"
+          ]
+         ],
+         [
+          "ู (uu)",
+          "darunter",
+          [
+           "ดู",
+           "duu"
+          ]
+         ]
+        ]
+       },
+       {
+        "p": "Zwischen Wörtern stehen keine Leerzeichen – nur zwischen Sätzen oder Satzteilen."
+       },
+       {
+        "tip": "In diesem Kurs steht die Umschrift immer dabei. Die Striche zeigen den Ton (siehe nächste Lektionen). Beim Tippen darfst du sie weglassen."
+       }
+      ],
+      "en": [
+       {
+        "p": "Thai has 44 consonants and many vowel signs. It's written left to right – but vowels can go before, after, above or below the consonant."
+       },
+       {
+        "table": [
+         [
+          "Vowel",
+          "Position",
+          "Example"
+         ],
+         [
+          "า (aa)",
+          "after",
+          [
+           "มา",
+           "maa"
+          ]
+         ],
+         [
+          "เ (ee)",
+          "before",
+          [
+           "เท",
+           "thee"
+          ]
+         ],
+         [
+          "ิ (i)",
+          "above",
+          [
+           "มิ",
+           "mi"
+          ]
+         ],
+         [
+          "ู (uu)",
+          "below",
+          [
+           "ดู",
+           "duu"
+          ]
+         ]
+        ]
+       },
+       {
+        "p": "There are no spaces between words – only between sentences or phrases."
+       },
+       {
+        "tip": "This course always shows the romanization. The marks show the tone (see the next lessons). You may leave them out when typing."
+       }
+      ]
+     },
+     "exercises": [
+      [
+       {
+        "de": "Wo kann ein Thai-Vokal stehen?",
+        "en": "Where can a Thai vowel go?"
+       },
+       {
+        "de": "vor, nach, über oder unter dem Konsonanten",
+        "en": "before, after, above or below the consonant"
+       },
+       "",
+       [
+        {
+         "de": "vor, nach, über oder unter dem Konsonanten",
+         "en": "before, after, above or below the consonant"
+        },
+        {
+         "de": "immer nach dem Konsonanten",
+         "en": "always after the consonant"
+        }
+       ]
+      ],
+      [
+       {
+        "de": "Gibt es Leerzeichen zwischen Thai-Wörtern?",
+        "en": "Are there spaces between Thai words?"
+       },
+       {
+        "de": "nein, nur zwischen Sätzen",
+        "en": "no, only between sentences"
+       },
+       "",
+       [
+        {
+         "de": "ja, wie im Deutschen",
+         "en": "yes, like in English"
+        },
+        {
+         "de": "nein, nur zwischen Sätzen",
+         "en": "no, only between sentences"
+        }
+       ]
+      ],
+      [
+       "มา",
+       "maa",
+       "",
+       [
+        "maa",
+        "mii",
+        "duu"
+       ],
+       {
+        "de": "Wie liest man das? (heißt: kommen)",
+        "en": "How do you read this? (means: to come)"
+       }
+      ],
+      [
+       "ดู",
+       "duu",
+       "",
+       [
+        "dii",
+        "duu",
+        "daa"
+       ],
+       {
+        "de": "Wie liest man das? (heißt: schauen)",
+        "en": "How do you read this? (means: to look)"
+       }
+      ],
+      [
+       "ไทย",
+       [
+        "ไทย",
+        "thai"
+       ],
+       "",
+       null,
+       {
+        "de": "Schreib es in Umschrift (heißt: Thai)",
+        "en": "Write it in romanization (means: Thai)"
+       }
+      ]
+     ]
+    },
+    {
+     "id": "s02",
+     "type": "vocab",
+     "letters": true,
+     "title": {
+      "de": "Wichtige Konsonanten",
+      "en": "Important consonants"
+     },
+     "notes": [
+      {
+       "de": "Am Silbenende klingen viele Konsonanten anders, z. B. ด, ต, ส am Ende alle wie „t“. อ ist am Silbenanfang stumm und trägt nur den Vokal.",
+       "en": "At the end of a syllable many consonants change sound, e.g. ด, ต, ส all sound like “t”. อ is silent at the start of a syllable and just carries the vowel."
+      }
+     ],
+     "words": [
+      [
+       [
+        "ก",
+        "k"
+       ],
+       "g / k (unbehaucht)",
+       "unaspirated k (like g)"
+      ],
+      [
+       [
+        "ข",
+        "kh"
+       ],
+       "k mit Hauch",
+       "k with a puff of air"
+      ],
+      [
+       [
+        "ค",
+        "kh"
+       ],
+       "k mit Hauch (andere Tonklasse)",
+       "k with a puff of air (different tone class)"
+      ],
+      [
+       [
+        "ง",
+        "ng"
+       ],
+       "ng (auch am Wortanfang!)",
+       "ng (also at the start of a word!)"
+      ],
+      [
+       [
+        "จ",
+        "j"
+       ],
+       "dsch / tsch (unbehaucht)",
+       "unaspirated ch / j"
+      ],
+      [
+       [
+        "ช",
+        "ch"
+       ],
+       "tsch mit Hauch",
+       "ch with a puff of air"
+      ],
+      [
+       [
+        "ด",
+        "d"
+       ],
+       "d",
+       "d"
+      ],
+      [
+       [
+        "ต",
+        "t"
+       ],
+       "t (unbehaucht)",
+       "unaspirated t"
+      ],
+      [
+       [
+        "ท",
+        "th"
+       ],
+       "t mit Hauch (kein englisches th!)",
+       "t with a puff of air (not English th!)"
+      ],
+      [
+       [
+        "น",
+        "n"
+       ],
+       "n",
+       "n"
+      ],
+      [
+       [
+        "บ",
+        "b"
+       ],
+       "b",
+       "b"
+      ],
+      [
+       [
+        "ป",
+        "p"
+       ],
+       "p (unbehaucht)",
+       "unaspirated p"
+      ],
+      [
+       [
+        "พ",
+        "ph"
+       ],
+       "p mit Hauch (kein f!)",
+       "p with a puff of air (not f!)"
+      ],
+      [
+       [
+        "ม",
+        "m"
+       ],
+       "m",
+       "m"
+      ],
+      [
+       [
+        "ย",
+        "y"
+       ],
+       "j",
+       "y"
+      ],
+      [
+       [
+        "ร",
+        "r"
+       ],
+       "gerolltes r (oft wie l)",
+       "rolled r (often said like l)"
+      ],
+      [
+       [
+        "ล",
+        "l"
+       ],
+       "l",
+       "l"
+      ],
+      [
+       [
+        "ว",
+        "w"
+       ],
+       "w (englisch)",
+       "w"
+      ],
+      [
+       [
+        "ส",
+        "s"
+       ],
+       "s",
+       "s"
+      ],
+      [
+       [
+        "ห",
+        "h"
+       ],
+       "h",
+       "h"
+      ],
+      [
+       [
+        "อ",
+        "–"
+       ],
+       "stummer Vokalträger",
+       "silent vowel carrier"
+      ]
+     ]
+    },
+    {
+     "id": "s03",
+     "type": "grammar",
+     "title": {
+      "de": "Die fünf Töne",
+      "en": "The five tones"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Thai hat fünf Töne. Derselbe Laut mit einem anderen Ton ist ein anderes Wort. Die Umschrift zeigt den Ton mit einem Zeichen über dem Vokal:"
+       },
+       {
+        "table": [
+         [
+          "Ton",
+          "Zeichen",
+          "Beispiel",
+          "heißt"
+         ],
+         [
+          "mittel",
+          "a",
+          [
+           "มา",
+           "maa"
+          ],
+          "kommen"
+         ],
+         [
+          "tief",
+          "à",
+          [
+           "ไก่",
+           "kài"
+          ],
+          "Huhn"
+         ],
+         [
+          "fallend",
+          "â",
+          [
+           "ไม่",
+           "mâi"
+          ],
+          "nicht"
+         ],
+         [
+          "hoch",
+          "á",
+          [
+           "ม้า",
+           "máa"
+          ],
+          "Pferd"
+         ],
+         [
+          "steigend",
+          "ǎ",
+          [
+           "หมา",
+           "mǎa"
+          ],
+          "Hund"
+         ]
+        ]
+       },
+       {
+        "tip": "Welcher Ton gilt, hängt in der Thai-Schrift von der Konsonantenklasse, der Vokallänge und Tonzeichen (่ ้ ๊ ๋) ab. Am Anfang reicht es, die Umschrift zu lesen."
+       }
+      ],
+      "en": [
+       {
+        "p": "Thai has five tones. The same sound with a different tone is a different word. The romanization shows the tone with a mark above the vowel:"
+       },
+       {
+        "table": [
+         [
+          "Tone",
+          "Mark",
+          "Example",
+          "means"
+         ],
+         [
+          "mid",
+          "a",
+          [
+           "มา",
+           "maa"
+          ],
+          "to come"
+         ],
+         [
+          "low",
+          "à",
+          [
+           "ไก่",
+           "kài"
+          ],
+          "chicken"
+         ],
+         [
+          "falling",
+          "â",
+          [
+           "ไม่",
+           "mâi"
+          ],
+          "not"
+         ],
+         [
+          "high",
+          "á",
+          [
+           "ม้า",
+           "máa"
+          ],
+          "horse"
+         ],
+         [
+          "rising",
+          "ǎ",
+          [
+           "หมา",
+           "mǎa"
+          ],
+          "dog"
+         ]
+        ]
+       },
+       {
+        "tip": "In Thai script the tone depends on the consonant class, vowel length and tone marks (่ ้ ๊ ๋). At the start it's enough to read the romanization."
+       }
+      ]
+     },
+     "exercises": [
+      [
+       {
+        "de": "Welches Wort heißt „Pferd“?",
+        "en": "Which word means “horse”?"
+       },
+       [
+        "ม้า",
+        "máa"
+       ],
+       "",
+       [
+        [
+         "มา",
+         "maa"
+        ],
+        [
+         "ม้า",
+         "máa"
+        ],
+        [
+         "หมา",
+         "mǎa"
+        ]
+       ]
+      ],
+      [
+       {
+        "de": "Welches Wort heißt „Hund“?",
+        "en": "Which word means “dog”?"
+       },
+       [
+        "หมา",
+        "mǎa"
+       ],
+       "",
+       [
+        [
+         "มา",
+         "maa"
+        ],
+        [
+         "ม้า",
+         "máa"
+        ],
+        [
+         "หมา",
+         "mǎa"
+        ]
+       ]
+      ],
+      [
+       {
+        "de": "Welcher Ton ist ǎ?",
+        "en": "Which tone is ǎ?"
+       },
+       {
+        "de": "steigend",
+        "en": "rising"
+       },
+       "",
+       [
+        {
+         "de": "steigend",
+         "en": "rising"
+        },
+        {
+         "de": "fallend",
+         "en": "falling"
+        },
+        {
+         "de": "tief",
+         "en": "low"
+        }
+       ]
+      ],
+      [
+       {
+        "de": "Welcher Ton ist â?",
+        "en": "Which tone is â?"
+       },
+       {
+        "de": "fallend",
+        "en": "falling"
+       },
+       "",
+       [
+        {
+         "de": "hoch",
+         "en": "high"
+        },
+        {
+         "de": "fallend",
+         "en": "falling"
+        },
+        {
+         "de": "mittel",
+         "en": "mid"
+        }
+       ]
+      ],
+      [
+       {
+        "de": "Wie viele Töne hat Thai?",
+        "en": "How many tones does Thai have?"
+       },
+       "5",
+       "",
+       [
+        "3",
+        "4",
+        "5"
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u1",
+   "title": {
+    "de": "Grundwortschatz",
+    "en": "Core words"
+   },
+   "subtitle": {
+    "de": "Die Wörter, die du überall brauchst",
+    "en": "The words you need everywhere"
+   },
+   "lessons": [
+    {
+     "id": "v01",
+     "type": "vocab",
+     "title": {
+      "de": "Begrüßen & Höflichkeit",
+      "en": "Greetings & politeness"
+     },
+     "notes": [
+      {
+       "de": "Fast jeder höfliche Satz endet mit ครับ (khráp, wenn ein Mann spricht) oder ค่ะ (khâ, wenn eine Frau spricht): สวัสดีครับ, ขอบคุณค่ะ. Zur Begrüßung legt man die Hände zusammen (wâi).",
+       "en": "Almost every polite sentence ends with ครับ (khráp, if a man is speaking) or ค่ะ (khâ, if a woman is speaking): สวัสดีครับ, ขอบคุณค่ะ. To greet, people press their palms together (wâi)."
+      }
+     ],
+     "words": [
+      [
+       [
+        "สวัสดี",
+        "sàwàtdii"
+       ],
+       "hallo",
+       "hello"
+      ],
+      [
+       [
+        "ขอบคุณ",
+        "khòopkhun"
+       ],
+       "danke",
+       "thank you"
+      ],
+      [
+       [
+        "กรุณา",
+        "karunaa"
+       ],
+       "bitte (förmlich, auf Schildern)",
+       "please (formal, on signs)"
+      ],
+      [
+       [
+        "ขอโทษ",
+        "khǒothôot"
+       ],
+       "Entschuldigung",
+       "sorry / excuse me"
+      ],
+      [
+       [
+        "ยินดี",
+        "yindii"
+       ],
+       "gern geschehen",
+       "you're welcome"
+      ],
+      [
+       [
+        "สบายดีไหม",
+        "sabaaidii mǎi?"
+       ],
+       "wie geht's?",
+       "how are you?"
+      ],
+      [
+       [
+        "สบายดี ขอบคุณ",
+        "sabaaidii khòopkhun"
+       ],
+       "gut, danke",
+       "fine, thanks"
+      ],
+      [
+       [
+        "ลาก่อน",
+        "laakòon"
+       ],
+       "tschüss / auf Wiedersehen",
+       "bye / goodbye"
+      ],
+      [
+       [
+        "แล้วเจอกัน",
+        "láeo joe kan"
+       ],
+       "bis später",
+       "see you later"
+      ],
+      [
+       [
+        "ครับ",
+        "khráp"
+       ],
+       "Höflichkeitswort am Satzende (Mann)",
+       "polite word at the end of a sentence (man)"
+      ],
+      [
+       [
+        "ค่ะ",
+        "khâ"
+       ],
+       "Höflichkeitswort am Satzende (Frau)",
+       "polite word at the end of a sentence (woman)"
+      ]
+     ]
+    },
+    {
+     "id": "v02",
+     "type": "vocab",
+     "title": {
+      "de": "Kleine Wörter",
+      "en": "Small words"
+     },
+     "words": [
+      [
+       [
+        "ใช่",
+        "châi"
+       ],
+       "ja (stimmt)",
+       "yes (that's right)"
+      ],
+      [
+       [
+        "ไม่ใช่",
+        "mâi châi"
+       ],
+       "nein (stimmt nicht)",
+       "no (that's not right)"
+      ],
+      [
+       [
+        "ไม่",
+        "mâi"
+       ],
+       "nicht",
+       "not"
+      ],
+      [
+       [
+        "และ",
+        "láe"
+       ],
+       "und",
+       "and"
+      ],
+      [
+       [
+        "แต่",
+        "tàe"
+       ],
+       "aber",
+       "but"
+      ],
+      [
+       [
+        "หรือ",
+        "rǔe"
+       ],
+       "oder",
+       "or"
+      ],
+      [
+       [
+        "กับ",
+        "kàp"
+       ],
+       "mit",
+       "with"
+      ],
+      [
+       [
+        "มาก",
+        "mâak"
+       ],
+       "sehr",
+       "very"
+      ],
+      [
+       [
+        "ที่นี่",
+        "thîinîi"
+       ],
+       "hier",
+       "here"
+      ],
+      [
+       [
+        "ที่นั่น",
+        "thîinân"
+       ],
+       "dort",
+       "there"
+      ],
+      [
+       [
+        "ด้วย",
+        "dûai"
+       ],
+       "auch (am Satzende)",
+       "also / too (at the end)"
+      ],
+      [
+       [
+        "อาจจะ",
+        "àatjà"
+       ],
+       "vielleicht",
+       "maybe"
+      ]
+     ]
+    },
+    {
+     "id": "v03",
+     "type": "vocab",
+     "title": {
+      "de": "Personen",
+      "en": "People"
+     },
+     "notes": [
+      {
+       "de": "„Ich“ hängt vom Geschlecht ab: ผม (phǒm) für Männer, ฉัน (chǎn) oder ดิฉัน (dichǎn) für Frauen. Oft lässt man das Pronomen ganz weg.",
+       "en": "“I” depends on gender: ผม (phǒm) for men, ฉัน (chǎn) or ดิฉัน (dichǎn) for women. Often the pronoun is dropped entirely."
+      }
+     ],
+     "words": [
+      [
+       [
+        "ผม",
+        "phǒm"
+       ],
+       "ich (Mann)",
+       "I (man)"
+      ],
+      [
+       [
+        "คุณ",
+        "khun"
+       ],
+       "du / Sie",
+       "you"
+      ],
+      [
+       [
+        "เขา",
+        "khǎo"
+       ],
+       "er / sie",
+       "he / she"
+      ],
+      [
+       [
+        "เรา",
+        "rao"
+       ],
+       "wir",
+       "we"
+      ],
+      [
+       [
+        "พวกเขา",
+        "phûakkhǎo"
+       ],
+       "sie (mehrere)",
+       "they"
+      ],
+      [
+       [
+        "คน",
+        "khon"
+       ],
+       "die Person",
+       "the person"
+      ],
+      [
+       [
+        "ผู้ชาย",
+        "phûuchaai"
+       ],
+       "der Mann",
+       "the man"
+      ],
+      [
+       [
+        "ผู้หญิง",
+        "phûuyǐng"
+       ],
+       "die Frau",
+       "the woman"
+      ],
+      [
+       [
+        "เพื่อน",
+        "phûean"
+       ],
+       "der Freund / die Freundin",
+       "the friend"
+      ],
+      [
+       [
+        "ฉัน",
+        "chǎn"
+       ],
+       "ich (Frau)",
+       "I (woman)"
+      ]
+     ]
+    },
+    {
+     "id": "v04",
+     "type": "vocab",
+     "title": {
+      "de": "Fragewörter",
+      "en": "Question words"
+     },
+     "words": [
+      [
+       [
+        "ที่ไหน",
+        "thîinǎi"
+       ],
+       "wo",
+       "where"
+      ],
+      [
+       [
+        "อะไร",
+        "arai"
+       ],
+       "was",
+       "what"
+      ],
+      [
+       [
+        "ใคร",
+        "khrai"
+       ],
+       "wer",
+       "who"
+      ],
+      [
+       [
+        "เมื่อไร",
+        "mûearai"
+       ],
+       "wann",
+       "when"
+      ],
+      [
+       [
+        "อย่างไร",
+        "yàangrai"
+       ],
+       "wie",
+       "how"
+      ],
+      [
+       [
+        "เท่าไร",
+        "thâorai"
+       ],
+       "wie viel",
+       "how much"
+      ],
+      [
+       [
+        "อันไหน",
+        "annǎi"
+       ],
+       "welche(r, s)",
+       "which"
+      ],
+      [
+       [
+        "ทำไม",
+        "thammai"
+       ],
+       "warum",
+       "why"
+      ],
+      [
+       [
+        "เพราะ",
+        "phró"
+       ],
+       "weil",
+       "because"
+      ],
+      [
+       [
+        "จากไหน",
+        "jàak nǎi"
+       ],
+       "woher",
+       "where from"
+      ],
+      [
+       [
+        "ไปไหน",
+        "pai nǎi"
+       ],
+       "wohin (gehst du)?",
+       "where (are you going)?"
+      ],
+      [
+       [
+        "กี่โมง",
+        "kìi moong"
+       ],
+       "um wie viel Uhr",
+       "at what time"
+      ]
+     ]
+    },
+    {
+     "id": "v05",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Verben 1",
+      "en": "Key verbs 1"
+     },
+     "words": [
+      [
+       [
+        "เป็น",
+        "pen"
+       ],
+       "sein (zwischen zwei Nomen)",
+       "to be (between two nouns)"
+      ],
+      [
+       [
+        "มี",
+        "mii"
+       ],
+       "haben / es gibt",
+       "to have / there is"
+      ],
+      [
+       [
+        "อยาก",
+        "yàak"
+       ],
+       "möchten (+ Verb)",
+       "to want (+ verb)"
+      ],
+      [
+       [
+        "ได้",
+        "dâi"
+       ],
+       "können (steht nach dem Verb)",
+       "can (goes after the verb)"
+      ],
+      [
+       [
+        "ไป",
+        "pai"
+       ],
+       "gehen",
+       "to go"
+      ],
+      [
+       [
+        "มา",
+        "maa"
+       ],
+       "kommen",
+       "to come"
+      ],
+      [
+       [
+        "พูด",
+        "phûut"
+       ],
+       "sprechen",
+       "to speak"
+      ],
+      [
+       [
+        "กิน",
+        "kin"
+       ],
+       "essen",
+       "to eat"
+      ],
+      [
+       [
+        "ดื่ม",
+        "dùem"
+       ],
+       "trinken",
+       "to drink"
+      ],
+      [
+       [
+        "ทำ",
+        "tham"
+       ],
+       "machen / tun",
+       "to do / to make"
+      ],
+      [
+       [
+        "อยู่",
+        "yùu"
+       ],
+       "wohnen / sich befinden",
+       "to live / to be located"
+      ],
+      [
+       [
+        "ให้",
+        "hâi"
+       ],
+       "geben",
+       "to give"
+      ],
+      [
+       [
+        "เอา",
+        "ao"
+       ],
+       "haben wollen (+ Ding)",
+       "to want (+ thing)"
+      ]
+     ]
+    },
+    {
+     "id": "v06",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Verben 2",
+      "en": "Key verbs 2"
+     },
+     "words": [
+      [
+       [
+        "เข้าใจ",
+        "khâojai"
+       ],
+       "verstehen",
+       "to understand"
+      ],
+      [
+       [
+        "รู้",
+        "rúu"
+       ],
+       "wissen",
+       "to know"
+      ],
+      [
+       [
+        "ต้องการ",
+        "tôngkaan"
+       ],
+       "brauchen",
+       "to need"
+      ],
+      [
+       [
+        "จ่าย",
+        "jàai"
+       ],
+       "bezahlen",
+       "to pay"
+      ],
+      [
+       [
+        "ซื้อ",
+        "súe"
+       ],
+       "kaufen",
+       "to buy"
+      ],
+      [
+       [
+        "ชอบ",
+        "chôop"
+       ],
+       "mögen",
+       "to like"
+      ],
+      [
+       [
+        "เห็น",
+        "hěn"
+       ],
+       "sehen",
+       "to see"
+      ],
+      [
+       [
+        "ทำงาน",
+        "thamngaan"
+       ],
+       "arbeiten",
+       "to work"
+      ],
+      [
+       [
+        "อ่าน",
+        "àan"
+       ],
+       "lesen",
+       "to read"
+      ],
+      [
+       [
+        "เขียน",
+        "khǐan"
+       ],
+       "schreiben",
+       "to write"
+      ],
+      [
+       [
+        "ได้ยิน",
+        "dâiyin"
+       ],
+       "hören",
+       "to hear"
+      ],
+      [
+       [
+        "นอน",
+        "noon"
+       ],
+       "schlafen",
+       "to sleep"
+      ]
+     ]
+    },
+    {
+     "id": "v07",
+     "type": "vocab",
+     "title": {
+      "de": "Zahlen 0–10",
+      "en": "Numbers 0–10"
+     },
+     "words": [
+      [
+       [
+        "ศูนย์",
+        "sǔun"
+       ],
+       "null",
+       "zero"
+      ],
+      [
+       [
+        "หนึ่ง",
+        "nùeng"
+       ],
+       "eins",
+       "one"
+      ],
+      [
+       [
+        "สอง",
+        "sǒong"
+       ],
+       "zwei",
+       "two"
+      ],
+      [
+       [
+        "สาม",
+        "sǎam"
+       ],
+       "drei",
+       "three"
+      ],
+      [
+       [
+        "สี่",
+        "sìi"
+       ],
+       "vier",
+       "four"
+      ],
+      [
+       [
+        "ห้า",
+        "hâa"
+       ],
+       "fünf",
+       "five"
+      ],
+      [
+       [
+        "หก",
+        "hòk"
+       ],
+       "sechs",
+       "six"
+      ],
+      [
+       [
+        "เจ็ด",
+        "jèt"
+       ],
+       "sieben",
+       "seven"
+      ],
+      [
+       [
+        "แปด",
+        "pàet"
+       ],
+       "acht",
+       "eight"
+      ],
+      [
+       [
+        "เก้า",
+        "kâo"
+       ],
+       "neun",
+       "nine"
+      ],
+      [
+       [
+        "สิบ",
+        "sìp"
+       ],
+       "zehn",
+       "ten"
+      ],
+      [
+       [
+        "หมายเลข",
+        "mǎailêek"
+       ],
+       "die Zahl / die Nummer",
+       "the number"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u2",
+   "title": {
+    "de": "Erste Grammatik",
+    "en": "First grammar"
+   },
+   "lessons": [
+    {
+     "id": "g01",
+     "type": "grammar",
+     "title": {
+      "de": "Höflich: ครับ & ค่ะ",
+      "en": "Polite: ครับ & ค่ะ"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Ans Satzende kommt ein Höflichkeitswort – es richtet sich nach dem, der spricht: ครับ (khráp) für Männer, ค่ะ (khâ) für Frauen (in Fragen: คะ khá)."
+       },
+       {
+        "ex": [
+         [
+          [
+           "สวัสดีครับ",
+           "sàwàtdii khráp"
+          ],
+          "Hallo (Mann spricht)"
+         ],
+         [
+          [
+           "ขอบคุณค่ะ",
+           "khòopkhun khâ"
+          ],
+          "Danke (Frau spricht)"
+         ],
+         [
+          [
+           "เท่าไรคะ",
+           "thâorai khá?"
+          ],
+          "Wie viel kostet das? (Frau fragt)"
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "A politeness word goes at the end of the sentence – it depends on who is speaking: ครับ (khráp) for men, ค่ะ (khâ) for women (in questions: คะ khá)."
+       },
+       {
+        "ex": [
+         [
+          [
+           "สวัสดีครับ",
+           "sàwàtdii khráp"
+          ],
+          "Hello (man speaking)"
+         ],
+         [
+          [
+           "ขอบคุณค่ะ",
+           "khòopkhun khâ"
+          ],
+          "Thank you (woman speaking)"
+         ],
+         [
+          [
+           "เท่าไรคะ",
+           "thâorai khá?"
+          ],
+          "How much? (woman asking)"
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       {
+        "de": "Danke (ein Mann sagt es)",
+        "en": "Thank you (said by a man)"
+       },
+       [
+        "ขอบคุณครับ",
+        "khòopkhun khráp"
+       ],
+       "",
+       [
+        [
+         "ขอบคุณครับ",
+         "khòopkhun khráp"
+        ],
+        [
+         "ขอบคุณค่ะ",
+         "khòopkhun khâ"
+        ]
+       ],
+       {
+        "de": "Wähle die passende Form",
+        "en": "Choose the right form"
+       }
+      ],
+      [
+       {
+        "de": "Hallo (eine Frau sagt es)",
+        "en": "Hello (said by a woman)"
+       },
+       [
+        "สวัสดีค่ะ",
+        "sàwàtdii khâ"
+       ],
+       "",
+       [
+        [
+         "สวัสดีครับ",
+         "sàwàtdii khráp"
+        ],
+        [
+         "สวัสดีค่ะ",
+         "sàwàtdii khâ"
+        ]
+       ],
+       {
+        "de": "Wähle die passende Form",
+        "en": "Choose the right form"
+       }
+      ],
+      [
+       [
+        "ขอโทษ___",
+        "khǒothôot ___"
+       ],
+       [
+        "ครับ",
+        "khráp"
+       ],
+       {
+        "de": "Entschuldigung. (ein Mann spricht)",
+        "en": "Sorry. (a man speaking)"
+       },
+       [
+        [
+         "ครับ",
+         "khráp"
+        ],
+        [
+         "ค่ะ",
+         "khâ"
+        ]
+       ]
+      ],
+      [
+       [
+        "ไม่เป็นไร___",
+        "mâi pen rai ___"
+       ],
+       [
+        "ค่ะ",
+        "khâ"
+       ],
+       {
+        "de": "Macht nichts. (eine Frau spricht)",
+        "en": "Never mind. (a woman speaking)"
+       },
+       [
+        [
+         "ครับ",
+         "khráp"
+        ],
+        [
+         "ค่ะ",
+         "khâ"
+        ]
+       ]
+      ],
+      [
+       {
+        "de": "Wer sagt ครับ?",
+        "en": "Who says ครับ?"
+       },
+       {
+        "de": "Männer",
+        "en": "men"
+       },
+       "",
+       [
+        {
+         "de": "Männer",
+         "en": "men"
+        },
+        {
+         "de": "Frauen",
+         "en": "women"
+        },
+        {
+         "de": "alle",
+         "en": "everyone"
+        }
+       ]
+      ]
+     ]
+    },
+    {
+     "id": "g02",
+     "type": "grammar",
+     "title": {
+      "de": "Verben ohne Endungen",
+      "en": "Verbs without endings"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Thai-Verben ändern sich nie. Vor Adjektiven steht kein „sein“. เป็น (pen) verbindet nur zwei Nomen, อยู่ (yùu) sagt, wo etwas ist."
+       },
+       {
+        "ex": [
+         [
+          [
+           "อาหารอร่อย",
+           "aahǎan aròi"
+          ],
+          "Das Essen (ist) lecker."
+         ],
+         [
+          [
+           "ผมเป็นคนเยอรมัน",
+           "phǒm pen khon yoeraman"
+          ],
+          "Ich bin Deutscher."
+         ],
+         [
+          [
+           "โรงแรมอยู่ที่ไหน",
+           "roongraem yùu thîinǎi?"
+          ],
+          "Wo ist das Hotel?"
+         ]
+        ]
+       },
+       {
+        "tip": "Adjektive stehen nach dem Nomen: รถใหญ่ (rót yài) = Auto groß = ein großes Auto."
+       }
+      ],
+      "en": [
+       {
+        "p": "Thai verbs never change. There's no “to be” before adjectives. เป็น (pen) only links two nouns, อยู่ (yùu) says where something is."
+       },
+       {
+        "ex": [
+         [
+          [
+           "อาหารอร่อย",
+           "aahǎan aròi"
+          ],
+          "The food (is) delicious."
+         ],
+         [
+          [
+           "ผมเป็นคนเยอรมัน",
+           "phǒm pen khon yoeraman"
+          ],
+          "I'm German."
+         ],
+         [
+          [
+           "โรงแรมอยู่ที่ไหน",
+           "roongraem yùu thîinǎi?"
+          ],
+          "Where is the hotel?"
+         ]
+        ]
+       },
+       {
+        "tip": "Adjectives come after the noun: รถใหญ่ (rót yài) = car big = a big car."
+       }
+      ]
+     },
+     "exercises": [
+      [
+       [
+        "ผม___คนเยอรมัน",
+        "phǒm ___ khon yoeraman"
+       ],
+       [
+        "เป็น",
+        "pen"
+       ],
+       {
+        "de": "Ich bin Deutscher.",
+        "en": "I'm German."
+       },
+       [
+        [
+         "เป็น",
+         "pen"
+        ],
+        [
+         "อยู่",
+         "yùu"
+        ],
+        [
+         "มี",
+         "mii"
+        ]
+       ]
+      ],
+      [
+       [
+        "โรงแรม___ที่ไหน",
+        "roongraem ___ thîinǎi?"
+       ],
+       [
+        "อยู่",
+        "yùu"
+       ],
+       {
+        "de": "Wo ist das Hotel?",
+        "en": "Where is the hotel?"
+       },
+       [
+        [
+         "เป็น",
+         "pen"
+        ],
+        [
+         "อยู่",
+         "yùu"
+        ]
+       ]
+      ],
+      [
+       {
+        "de": "Das Essen ist lecker.",
+        "en": "The food is delicious."
+       },
+       [
+        "อาหารอร่อย",
+        "aahǎan aròi"
+       ],
+       "",
+       [
+        [
+         "อาหารอร่อย",
+         "aahǎan aròi"
+        ],
+        [
+         "อาหารเป็นอร่อย",
+         "aahǎan pen aròi"
+        ]
+       ],
+       {
+        "de": "Wähle den richtigen Satz",
+        "en": "Choose the correct sentence"
+       }
+      ],
+      [
+       [
+        "ที่นี่___ห้องน้ำไหม",
+        "thîinîi ___ hôngnáam mǎi?"
+       ],
+       [
+        "มี",
+        "mii"
+       ],
+       {
+        "de": "Gibt es hier eine Toilette?",
+        "en": "Is there a toilet here?"
+       },
+       [
+        [
+         "มี",
+         "mii"
+        ],
+        [
+         "เป็น",
+         "pen"
+        ]
+       ]
+      ],
+      [
+       [
+        "ผม___กรุงเทพฯ",
+        "phǒm ___ krungthêep"
+       ],
+       [
+        "อยู่",
+        "yùu"
+       ],
+       {
+        "de": "Ich wohne in Bangkok.",
+        "en": "I live in Bangkok."
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g03",
+     "type": "grammar",
+     "title": {
+      "de": "Verneinung & Fragen: ไม่ & ไหม",
+      "en": "Negation & questions: ไม่ & ไหม"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "ไม่ (mâi) vor dem Verb verneint. ไหม (mǎi) am Satzende macht eine Ja/Nein-Frage. Man antwortet mit dem Verb: ได้ / ไม่ได้, มี / ไม่มี."
+       },
+       {
+        "ex": [
+         [
+          [
+           "ไม่เข้าใจ",
+           "mâi khâojai"
+          ],
+          "Ich verstehe nicht."
+         ],
+         [
+          [
+           "เผ็ดไหม",
+           "phèt mǎi?"
+          ],
+          "Ist es scharf?"
+         ],
+         [
+          [
+           "ไม่เผ็ด",
+           "mâi phèt"
+          ],
+          "Nicht scharf."
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "ไม่ (mâi) before the verb negates. ไหม (mǎi) at the end makes a yes/no question. You answer with the verb: ได้ / ไม่ได้, มี / ไม่มี."
+       },
+       {
+        "ex": [
+         [
+          [
+           "ไม่เข้าใจ",
+           "mâi khâojai"
+          ],
+          "I don't understand."
+         ],
+         [
+          [
+           "เผ็ดไหม",
+           "phèt mǎi?"
+          ],
+          "Is it spicy?"
+         ],
+         [
+          [
+           "ไม่เผ็ด",
+           "mâi phèt"
+          ],
+          "Not spicy."
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       [
+        "___เข้าใจ",
+        "___ khâojai"
+       ],
+       [
+        "ไม่",
+        "mâi"
+       ],
+       {
+        "de": "Ich verstehe nicht.",
+        "en": "I don't understand."
+       },
+       [
+        [
+         "ไม่",
+         "mâi"
+        ],
+        [
+         "ไหม",
+         "mǎi"
+        ]
+       ]
+      ],
+      [
+       [
+        "เผ็ด___",
+        "phèt ___?"
+       ],
+       [
+        "ไหม",
+        "mǎi"
+       ],
+       {
+        "de": "Ist es scharf?",
+        "en": "Is it spicy?"
+       },
+       [
+        [
+         "ไม่",
+         "mâi"
+        ],
+        [
+         "ไหม",
+         "mǎi"
+        ]
+       ]
+      ],
+      [
+       [
+        "ไกล___",
+        "klai ___?"
+       ],
+       [
+        "ไหม",
+        "mǎi"
+       ],
+       {
+        "de": "Ist es weit?",
+        "en": "Is it far?"
+       },
+       [
+        [
+         "ไหม",
+         "mǎi"
+        ],
+        [
+         "ไม่",
+         "mâi"
+        ]
+       ]
+      ],
+      [
+       [
+        "มีน้ำ___",
+        "mii náam ___?"
+       ],
+       [
+        "ไหม",
+        "mǎi"
+       ],
+       {
+        "de": "Gibt es Wasser?",
+        "en": "Is there water?"
+       },
+       [
+        [
+         "ไหม",
+         "mǎi"
+        ],
+        [
+         "ไม่",
+         "mâi"
+        ]
+       ]
+      ],
+      [
+       [
+        "___แพง",
+        "___ phaeng"
+       ],
+       [
+        "ไม่",
+        "mâi"
+       ],
+       {
+        "de": "Nicht teuer.",
+        "en": "Not expensive."
+       },
+       [
+        [
+         "ไม่",
+         "mâi"
+        ],
+        [
+         "ไหม",
+         "mǎi"
+        ]
+       ]
+      ],
+      [
+       [
+        "___รู้",
+        "___ rúu"
+       ],
+       [
+        "ไม่",
+        "mâi"
+       ],
+       {
+        "de": "Ich weiß nicht.",
+        "en": "I don't know."
+       },
+       null
+      ]
+     ]
+    }
+   ],
+   "subtitle": {
+    "de": "Höflich mit ครับ / ค่ะ, keine Konjugation, ไม่ & ไหม",
+    "en": "polite with ครับ / ค่ะ, no conjugation, ไม่ & ไหม"
+   }
+  },
+  {
+   "id": "u3",
+   "title": {
+    "de": "Einfache Bitten & Fragen",
+    "en": "Simple requests & questions"
+   },
+   "subtitle": {
+    "de": "Wo bin ich? Wo ist …? Können Sie bitte …? Uhrzeit, Datum, bestellen, bezahlen, Fahrkarten",
+    "en": "Where am I? Where is …? Can you please …? Time, date, ordering, paying, tickets"
+   },
+   "lessons": [
+    {
+     "id": "v08",
+     "type": "vocab",
+     "title": {
+      "de": "Wo bin ich? Wo ist …?",
+      "en": "Where am I? Where is …?"
+     },
+     "words": [
+      [
+       [
+        "ที่นี่ที่ไหน",
+        "thîinîi thîinǎi?"
+       ],
+       "wo bin ich hier? (wörtlich: hier ist wo?)",
+       "where am I? (literally: here is where?)"
+      ],
+      [
+       [
+        "ผมหลงทาง",
+        "phǒm lǒngthaang"
+       ],
+       "ich habe mich verlaufen",
+       "I'm lost"
+      ],
+      [
+       [
+        "ห้องน้ำอยู่ที่ไหน",
+        "hôngnáam yùu thîinǎi?"
+       ],
+       "wo ist die Toilette?",
+       "where is the toilet?"
+      ],
+      [
+       [
+        "ห้องน้ำ",
+        "hôngnáam"
+       ],
+       "die Toilette",
+       "the toilet"
+      ],
+      [
+       [
+        "… อยู่ที่ไหน",
+        "… yùu thîinǎi?"
+       ],
+       "wo ist …?",
+       "where is …?"
+      ],
+      [
+       [
+        "ไกลไหม",
+        "klai mǎi?"
+       ],
+       "ist es weit?",
+       "is it far?"
+      ],
+      [
+       [
+        "ซ้าย",
+        "sáai"
+       ],
+       "links",
+       "(on the) left"
+      ],
+      [
+       [
+        "ขวา",
+        "khwǎa"
+       ],
+       "rechts",
+       "(on the) right"
+      ],
+      [
+       [
+        "ตรงไป",
+        "trong pai"
+       ],
+       "geradeaus",
+       "straight ahead"
+      ],
+      [
+       [
+        "ใกล้",
+        "klâi"
+       ],
+       "nah / in der Nähe",
+       "near / close by"
+      ],
+      [
+       [
+        "ไกล",
+        "klai"
+       ],
+       "weit weg",
+       "far away"
+      ],
+      [
+       [
+        "แผนที่",
+        "phǎenthîi"
+       ],
+       "die Landkarte / der Stadtplan",
+       "the map"
+      ]
+     ]
+    },
+    {
+     "id": "v09",
+     "type": "vocab",
+     "title": {
+      "de": "Können Sie bitte …? Einfache Bitten",
+      "en": "Can you please …? Simple requests"
+     },
+     "words": [
+      [
+       [
+        "ช่วยผมหน่อย",
+        "chûai phǒm nòi"
+       ],
+       "helfen Sie mir bitte",
+       "please help me"
+      ],
+      [
+       [
+        "ช่วยด้วย",
+        "chûai dûai!"
+       ],
+       "Hilfe!",
+       "help!"
+      ],
+      [
+       [
+        "บอกผมหน่อย",
+        "bòok phǒm nòi"
+       ],
+       "sagen Sie es mir bitte",
+       "please tell me"
+      ],
+      [
+       [
+        "ขอดูหน่อย",
+        "khǒo duu nòi"
+       ],
+       "darf ich mal sehen?",
+       "may I have a look?"
+      ],
+      [
+       [
+        "เขียนให้หน่อย",
+        "khǐan hâi nòi"
+       ],
+       "schreiben Sie es mir bitte auf",
+       "please write it down for me"
+      ],
+      [
+       [
+        "ขอ … ได้ไหม",
+        "khǒo … dâi mǎi?"
+       ],
+       "darf ich …?",
+       "may I …?"
+      ],
+      [
+       [
+        "มี … ไหม",
+        "mii … mǎi?"
+       ],
+       "haben Sie …?",
+       "do you have …?"
+      ],
+      [
+       [
+        "ขอ …",
+        "khǒo …"
+       ],
+       "ich hätte gern …",
+       "I'd like …"
+      ],
+      [
+       [
+        "ผมต้องการ …",
+        "phǒm tôngkaan …"
+       ],
+       "ich brauche …",
+       "I need …"
+      ],
+      [
+       [
+        "รอสักครู่",
+        "roo sàk khrûu"
+       ],
+       "einen Moment, bitte",
+       "one moment, please"
+      ],
+      [
+       [
+        "ขอทางหน่อย",
+        "khǒo thaang nòi"
+       ],
+       "Entschuldigung, darf ich mal?",
+       "excuse me (may I get past?)"
+      ]
+     ]
+    },
+    {
+     "id": "v10",
+     "type": "vocab",
+     "title": {
+      "de": "Wenn du nicht verstehst",
+      "en": "When you don't understand"
+     },
+     "notes": [
+      {
+       "de": "ไม่เป็นไร (mâi pen rai) ist ein Lebensmotto in Thailand: „macht nichts, kein Problem, keine Ursache“.",
+       "en": "ไม่เป็นไร (mâi pen rai) is almost a motto in Thailand: “never mind, no problem, don't mention it”."
+      }
+     ],
+     "words": [
+      [
+       [
+        "ไม่เข้าใจ",
+        "mâi khâojai"
+       ],
+       "ich verstehe nicht",
+       "I don't understand"
+      ],
+      [
+       [
+        "พูดอีกทีได้ไหม",
+        "phûut ìik thii dâi mǎi?"
+       ],
+       "können Sie das wiederholen?",
+       "can you repeat that?"
+      ],
+      [
+       [
+        "พูดช้าๆ หน่อย",
+        "phûut cháa cháa nòi"
+       ],
+       "langsamer, bitte",
+       "slower, please"
+      ],
+      [
+       [
+        "พูดภาษาอังกฤษได้ไหม",
+        "phûut phaasǎa angkrìt dâi mǎi?"
+       ],
+       "sprechen Sie Englisch?",
+       "do you speak English?"
+      ],
+      [
+       [
+        "ไม่รู้",
+        "mâi rúu"
+       ],
+       "ich weiß nicht",
+       "I don't know"
+      ],
+      [
+       [
+        "… ภาษาไทยพูดว่าอะไร",
+        "… phaasǎa thai phûut wâa arai?"
+       ],
+       "wie sagt man … auf Thailändisch?",
+       "how do you say … in Thai?"
+      ],
+      [
+       [
+        "… แปลว่าอะไร",
+        "… plae wâa arai?"
+       ],
+       "was bedeutet …?",
+       "what does … mean?"
+      ],
+      [
+       [
+        "คำ",
+        "kham"
+       ],
+       "das Wort",
+       "the word"
+      ],
+      [
+       [
+        "โอเค",
+        "ookhee"
+       ],
+       "in Ordnung / okay",
+       "OK / all right"
+      ],
+      [
+       [
+        "แน่นอน",
+        "nâenoon"
+       ],
+       "klar / natürlich",
+       "sure / of course"
+      ],
+      [
+       [
+        "ไม่เป็นไร",
+        "mâi pen rai"
+       ],
+       "kein Problem / macht nichts",
+       "no problem / never mind"
+      ]
+     ]
+    },
+    {
+     "id": "v11",
+     "type": "vocab",
+     "title": {
+      "de": "Zahlen 11–30",
+      "en": "Numbers 11–30"
+     },
+     "words": [
+      [
+       [
+        "สิบเอ็ด",
+        "sìpèt"
+       ],
+       "elf",
+       "eleven"
+      ],
+      [
+       [
+        "สิบสอง",
+        "sìpsǒong"
+       ],
+       "zwölf",
+       "twelve"
+      ],
+      [
+       [
+        "สิบสาม",
+        "sìpsǎam"
+       ],
+       "dreizehn",
+       "thirteen"
+      ],
+      [
+       [
+        "สิบสี่",
+        "sìpsìi"
+       ],
+       "vierzehn",
+       "fourteen"
+      ],
+      [
+       [
+        "สิบห้า",
+        "sìphâa"
+       ],
+       "fünfzehn",
+       "fifteen"
+      ],
+      [
+       [
+        "สิบหก",
+        "sìphòk"
+       ],
+       "sechzehn",
+       "sixteen"
+      ],
+      [
+       [
+        "สิบเจ็ด",
+        "sìpjèt"
+       ],
+       "siebzehn",
+       "seventeen"
+      ],
+      [
+       [
+        "สิบแปด",
+        "sìppàet"
+       ],
+       "achtzehn",
+       "eighteen"
+      ],
+      [
+       [
+        "สิบเก้า",
+        "sìpkâo"
+       ],
+       "neunzehn",
+       "nineteen"
+      ],
+      [
+       [
+        "ยี่สิบ",
+        "yîisìp"
+       ],
+       "zwanzig",
+       "twenty"
+      ],
+      [
+       [
+        "ยี่สิบเอ็ด",
+        "yîisìpèt"
+       ],
+       "einundzwanzig",
+       "twenty-one"
+      ],
+      [
+       [
+        "สามสิบ",
+        "sǎamsìp"
+       ],
+       "dreißig",
+       "thirty"
+      ]
+     ]
+    },
+    {
+     "id": "v12",
+     "type": "vocab",
+     "title": {
+      "de": "Wie spät ist es?",
+      "en": "What time is it?"
+     },
+     "words": [
+      [
+       [
+        "กี่โมงแล้ว",
+        "kìi moong láeo?"
+       ],
+       "wie spät ist es?",
+       "what time is it?"
+      ],
+      [
+       [
+        "ชั่วโมง",
+        "chûamoong"
+       ],
+       "die Stunde / die Uhr",
+       "the hour / o'clock"
+      ],
+      [
+       [
+        "นาที",
+        "naathii"
+       ],
+       "die Minute",
+       "the minute"
+      ],
+      [
+       [
+        "ครึ่ง",
+        "khrûeng"
+       ],
+       "halb",
+       "half"
+      ],
+      [
+       [
+        "ตอนนี้",
+        "toonníi"
+       ],
+       "jetzt",
+       "now"
+      ],
+      [
+       [
+        "ทีหลัง",
+        "thiilǎng"
+       ],
+       "später",
+       "later"
+      ],
+      [
+       [
+        "ก่อน",
+        "kòon"
+       ],
+       "vorher",
+       "before"
+      ],
+      [
+       [
+        "เร็ว",
+        "reo"
+       ],
+       "früh / schnell",
+       "early / fast"
+      ],
+      [
+       [
+        "สาย",
+        "sǎai"
+       ],
+       "spät (am Tag) / zu spät",
+       "late (in the day) / too late"
+      ],
+      [
+       [
+        "ตอนเช้า",
+        "toon cháao"
+       ],
+       "der Morgen",
+       "the morning"
+      ],
+      [
+       [
+        "ตอนบ่าย",
+        "toon bàai"
+       ],
+       "der Nachmittag",
+       "the afternoon"
+      ],
+      [
+       [
+        "ตอนเย็น",
+        "toon yen"
+       ],
+       "der Abend",
+       "the evening"
+      ],
+      [
+       [
+        "กลางคืน",
+        "klaang khuen"
+       ],
+       "die Nacht",
+       "the night"
+      ]
+     ]
+    },
+    {
+     "id": "v13",
+     "type": "vocab",
+     "title": {
+      "de": "Welcher Tag ist heute?",
+      "en": "What day is it today?"
+     },
+     "words": [
+      [
+       [
+        "วันนี้วันอะไร",
+        "wanníi wan arai?"
+       ],
+       "welcher Tag ist heute?",
+       "what day is it today?"
+      ],
+      [
+       [
+        "วันนี้",
+        "wanníi"
+       ],
+       "heute",
+       "today"
+      ],
+      [
+       [
+        "พรุ่งนี้",
+        "phrûngníi"
+       ],
+       "morgen",
+       "tomorrow"
+      ],
+      [
+       [
+        "เมื่อวาน",
+        "mûeawaan"
+       ],
+       "gestern",
+       "yesterday"
+      ],
+      [
+       [
+        "วันจันทร์",
+        "wan jan"
+       ],
+       "Montag",
+       "Monday"
+      ],
+      [
+       [
+        "วันอังคาร",
+        "wan angkhaan"
+       ],
+       "Dienstag",
+       "Tuesday"
+      ],
+      [
+       [
+        "วันพุธ",
+        "wan phút"
+       ],
+       "Mittwoch",
+       "Wednesday"
+      ],
+      [
+       [
+        "วันพฤหัส",
+        "wan pharúehàt"
+       ],
+       "Donnerstag",
+       "Thursday"
+      ],
+      [
+       [
+        "วันศุกร์",
+        "wan sùk"
+       ],
+       "Freitag",
+       "Friday"
+      ],
+      [
+       [
+        "วันเสาร์",
+        "wan sǎo"
+       ],
+       "Samstag",
+       "Saturday"
+      ],
+      [
+       [
+        "วันอาทิตย์",
+        "wan aathít"
+       ],
+       "Sonntag",
+       "Sunday"
+      ],
+      [
+       [
+        "วัน",
+        "wan"
+       ],
+       "der Tag",
+       "the day"
+      ],
+      [
+       [
+        "สัปดาห์",
+        "sàpdaa"
+       ],
+       "die Woche",
+       "the week"
+      ]
+     ]
+    },
+    {
+     "id": "v14",
+     "type": "vocab",
+     "title": {
+      "de": "Sich vorstellen",
+      "en": "Introducing yourself"
+     },
+     "words": [
+      [
+       [
+        "ผมชื่อ …",
+        "phǒm chûe …"
+       ],
+       "ich heiße …",
+       "my name is …"
+      ],
+      [
+       [
+        "คุณชื่ออะไร",
+        "khun chûe arai?"
+       ],
+       "wie heißen Sie?",
+       "what's your name?"
+      ],
+      [
+       [
+        "ยินดีที่ได้รู้จัก",
+        "yindii thîi dâi rúujàk"
+       ],
+       "freut mich",
+       "nice to meet you"
+      ],
+      [
+       [
+        "ชื่อ",
+        "chûe"
+       ],
+       "der Name",
+       "the name"
+      ],
+      [
+       [
+        "ผมมาจาก …",
+        "phǒm maa jàak …"
+       ],
+       "ich komme aus …",
+       "I'm from …"
+      ],
+      [
+       [
+        "คุณมาจากไหน",
+        "khun maa jàak nǎi?"
+       ],
+       "woher kommen Sie?",
+       "where are you from?"
+      ],
+      [
+       [
+        "ผมอยู่ที่ …",
+        "phǒm yùu thîi …"
+       ],
+       "ich wohne in …",
+       "I live in …"
+      ],
+      [
+       [
+        "ผมพูดภาษาไทยได้นิดหน่อย",
+        "phǒm phûut phaasǎa thai dâi nítnòi"
+       ],
+       "ich spreche ein bisschen Thailändisch",
+       "I speak a little Thai"
+      ],
+      [
+       [
+        "เยอรมนี",
+        "yoeramanii"
+       ],
+       "Deutschland",
+       "Germany"
+      ],
+      [
+       [
+        "ภาษาเยอรมัน",
+        "phaasǎa yoeraman"
+       ],
+       "Deutsch (die Sprache)",
+       "German (the language)"
+      ],
+      [
+       [
+        "ภาษาอังกฤษ",
+        "phaasǎa angkrìt"
+       ],
+       "Englisch (die Sprache)",
+       "English (the language)"
+      ],
+      [
+       [
+        "ภาษาไทย",
+        "phaasǎa thai"
+       ],
+       "Thailändisch (die Sprache)",
+       "Thai (the language)"
+      ]
+     ]
+    },
+    {
+     "id": "v15",
+     "type": "vocab",
+     "title": {
+      "de": "Im Café: bestellen",
+      "en": "At the café: ordering"
+     },
+     "words": [
+      [
+       [
+        "กาแฟ",
+        "kaafae"
+       ],
+       "der Kaffee",
+       "the coffee"
+      ],
+      [
+       [
+        "ชา",
+        "chaa"
+       ],
+       "der Tee",
+       "the tea"
+      ],
+      [
+       [
+        "น้ำ",
+        "náam"
+       ],
+       "das Wasser",
+       "the water"
+      ],
+      [
+       [
+        "เบียร์",
+        "bia"
+       ],
+       "das Bier",
+       "the beer"
+      ],
+      [
+       [
+        "ไวน์",
+        "wai"
+       ],
+       "der Wein",
+       "the wine"
+      ],
+      [
+       [
+        "น้ำผลไม้",
+        "náam phǒnlamáai"
+       ],
+       "der Saft",
+       "the juice"
+      ],
+      [
+       [
+        "นม",
+        "nom"
+       ],
+       "die Milch",
+       "the milk"
+      ],
+      [
+       [
+        "น้ำตาล",
+        "námtaan"
+       ],
+       "der Zucker",
+       "the sugar"
+      ],
+      [
+       [
+        "ขนมปัง",
+        "khanǒmpang"
+       ],
+       "das Brot",
+       "the bread"
+      ],
+      [
+       [
+        "ขออีกหนึ่ง",
+        "khǒo ìik nùeng"
+       ],
+       "noch eins, bitte",
+       "one more, please"
+      ],
+      [
+       [
+        "เช็คบิลด้วย",
+        "chék bin dûai"
+       ],
+       "die Rechnung, bitte",
+       "the bill, please"
+      ]
+     ]
+    },
+    {
+     "id": "v16",
+     "type": "vocab",
+     "title": {
+      "de": "Bezahlen: Was kostet das?",
+      "en": "Paying: how much is it?"
+     },
+     "words": [
+      [
+       [
+        "เท่าไรครับ",
+        "thâorai khráp?"
+       ],
+       "wie viel kostet das?",
+       "how much is it?"
+      ],
+      [
+       [
+        "เงิน",
+        "ngoen"
+       ],
+       "das Geld",
+       "the money"
+      ],
+      [
+       [
+        "บาท",
+        "bàat"
+       ],
+       "der Baht",
+       "the baht"
+      ],
+      [
+       [
+        "บัตร",
+        "bàt"
+       ],
+       "die Karte (Bankkarte)",
+       "the (bank) card"
+      ],
+      [
+       [
+        "จ่ายด้วยบัตรได้ไหม",
+        "jàai dûai bàt dâi mǎi?"
+       ],
+       "kann ich mit Karte zahlen?",
+       "can I pay by card?"
+      ],
+      [
+       [
+        "เงินสด",
+        "ngoensòt"
+       ],
+       "bar / das Bargeld",
+       "cash"
+      ],
+      [
+       [
+        "ราคา",
+        "raakhaa"
+       ],
+       "der Preis",
+       "the price"
+      ],
+      [
+       [
+        "แพง",
+        "phaeng"
+       ],
+       "teuer",
+       "expensive"
+      ],
+      [
+       [
+        "ถูก",
+        "thùuk"
+       ],
+       "billig",
+       "cheap"
+      ],
+      [
+       [
+        "แพงไป",
+        "phaeng pai"
+       ],
+       "das ist zu teuer",
+       "that's too expensive"
+      ],
+      [
+       [
+        "ถุง",
+        "thǔng"
+       ],
+       "die Tüte",
+       "the bag"
+      ],
+      [
+       [
+        "ใบเสร็จ",
+        "baisèt"
+       ],
+       "die Quittung",
+       "the receipt"
+      ]
+     ]
+    },
+    {
+     "id": "v17",
+     "type": "vocab",
+     "title": {
+      "de": "Unterwegs: Fahrkarten & Verkehrsmittel",
+      "en": "Getting around: tickets & transport"
+     },
+     "words": [
+      [
+       [
+        "ตั๋ว",
+        "tǔa"
+       ],
+       "die Fahrkarte / das Ticket",
+       "the ticket"
+      ],
+      [
+       [
+        "ตั๋วไป …",
+        "tǔa pai …"
+       ],
+       "eine Fahrkarte nach …",
+       "a ticket to …"
+      ],
+      [
+       [
+        "… ออกกี่โมง",
+        "… òok kìi moong?"
+       ],
+       "wann fährt … ab?",
+       "what time does … leave?"
+      ],
+      [
+       [
+        "รถเมล์",
+        "rótmee"
+       ],
+       "der Bus",
+       "the bus"
+      ],
+      [
+       [
+        "รถไฟ",
+        "rótfai"
+       ],
+       "der Zug",
+       "the train"
+      ],
+      [
+       [
+        "รถไฟใต้ดิน",
+        "rótfai tâidin"
+       ],
+       "die U-Bahn",
+       "the underground / metro"
+      ],
+      [
+       [
+        "ป้ายรถเมล์",
+        "pâai rótmee"
+       ],
+       "die Haltestelle",
+       "the stop"
+      ],
+      [
+       [
+        "สถานี",
+        "sathǎanii"
+       ],
+       "der Bahnhof",
+       "the station"
+      ],
+      [
+       [
+        "แท็กซี่",
+        "tháeksîi"
+       ],
+       "das Taxi",
+       "the taxi"
+      ],
+      [
+       [
+        "สนามบิน",
+        "sanǎambin"
+       ],
+       "der Flughafen",
+       "the airport"
+      ],
+      [
+       [
+        "รถ",
+        "rót"
+       ],
+       "das Auto",
+       "the car"
+      ],
+      [
+       [
+        "เครื่องบิน",
+        "khrûeangbin"
+       ],
+       "das Flugzeug",
+       "the plane"
+      ]
+     ]
+    },
+    {
+     "id": "v18",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Orte in der Stadt",
+      "en": "Important places in town"
+     },
+     "words": [
+      [
+       [
+        "ร้านขายยา",
+        "ráan khǎai yaa"
+       ],
+       "die Apotheke",
+       "the pharmacy"
+      ],
+      [
+       [
+        "ซูเปอร์มาร์เก็ต",
+        "suupoermaakèt"
+       ],
+       "der Supermarkt",
+       "the supermarket"
+      ],
+      [
+       [
+        "ตู้เอทีเอ็ม",
+        "tûu eethiiem"
+       ],
+       "der Geldautomat",
+       "the cash machine / ATM"
+      ],
+      [
+       [
+        "ร้านอาหาร",
+        "ráan aahǎan"
+       ],
+       "das Restaurant",
+       "the restaurant"
+      ],
+      [
+       [
+        "ธนาคาร",
+        "thanaakhaan"
+       ],
+       "die Bank",
+       "the bank"
+      ],
+      [
+       [
+        "ร้าน",
+        "ráan"
+       ],
+       "der Laden",
+       "the shop"
+      ],
+      [
+       [
+        "ตลาด",
+        "talàat"
+       ],
+       "der Markt",
+       "the market"
+      ],
+      [
+       [
+        "โรงพยาบาล",
+        "roongphayaabaan"
+       ],
+       "das Krankenhaus",
+       "the hospital"
+      ],
+      [
+       [
+        "โรงแรม",
+        "roongraem"
+       ],
+       "das Hotel",
+       "the hotel"
+      ],
+      [
+       [
+        "เปิด",
+        "pòet"
+       ],
+       "geöffnet / offen",
+       "open"
+      ],
+      [
+       [
+        "ปิด",
+        "pìt"
+       ],
+       "geschlossen",
+       "closed"
+      ],
+      [
+       [
+        "ถนน",
+        "thanǒn"
+       ],
+       "die Straße",
+       "the street"
+      ],
+      [
+       [
+        "เมือง",
+        "mueang"
+       ],
+       "die Stadt",
+       "the city / town"
+      ]
+     ]
+    },
+    {
+     "id": "v19",
+     "type": "vocab",
+     "title": {
+      "de": "Im Restaurant",
+      "en": "At the restaurant"
+     },
+     "words": [
+      [
+       [
+        "โต๊ะสำหรับสองคน",
+        "tó sǎmràp sǒong khon"
+       ],
+       "einen Tisch für zwei, bitte",
+       "a table for two, please"
+      ],
+      [
+       [
+        "เมนู",
+        "meenuu"
+       ],
+       "die Speisekarte",
+       "the menu"
+      ],
+      [
+       [
+        "พนักงาน",
+        "phanákngaan"
+       ],
+       "die Bedienung / das Personal",
+       "the staff / the waiter"
+      ],
+      [
+       [
+        "อาหาร",
+        "aahǎan"
+       ],
+       "das Essen",
+       "the food"
+      ],
+      [
+       [
+        "เนื้อ",
+        "núea"
+       ],
+       "das Fleisch",
+       "the meat"
+      ],
+      [
+       [
+        "ปลา",
+        "plaa"
+       ],
+       "der Fisch",
+       "the fish"
+      ],
+      [
+       [
+        "ผมกินเจ",
+        "phǒm kin jee"
+       ],
+       "ich esse vegetarisch (Mann)",
+       "I'm vegetarian (man)"
+      ],
+      [
+       [
+        "อร่อย",
+        "aròi"
+       ],
+       "lecker",
+       "delicious"
+      ],
+      [
+       [
+        "บิล",
+        "bin"
+       ],
+       "die Rechnung",
+       "the bill"
+      ],
+      [
+       [
+        "ทานให้อร่อยนะ",
+        "thaan hâi aròi ná"
+       ],
+       "guten Appetit",
+       "enjoy your meal"
+      ],
+      [
+       [
+        "ชนแก้ว",
+        "chon kâeo!"
+       ],
+       "Prost!",
+       "cheers!"
+      ],
+      [
+       [
+        "อาหารเย็น",
+        "aahǎan yen"
+       ],
+       "das Abendessen",
+       "the dinner"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u4",
+   "title": {
+    "de": "Einfache Grammatik",
+    "en": "Simple grammar"
+   },
+   "lessons": [
+    {
+     "id": "g04",
+     "type": "grammar",
+     "title": {
+      "de": "Zeit: แล้ว, กำลัง, จะ",
+      "en": "Time: แล้ว, กำลัง, จะ"
+     },
+     "explanation": {
+      "de": [
+       {
+        "table": [
+         [
+          "Wort",
+          "Bedeutung",
+          "Beispiel"
+         ],
+         [
+          [
+           "แล้ว",
+           "láeo"
+          ],
+          "schon (nach dem Verb)",
+          [
+           "กินแล้ว",
+           "kin láeo"
+          ]
+         ],
+         [
+          [
+           "กำลัง",
+           "kamlang"
+          ],
+          "gerade (vor dem Verb)",
+          [
+           "กำลังกิน",
+           "kamlang kin"
+          ]
+         ],
+         [
+          [
+           "จะ",
+           "jà"
+          ],
+          "werden (vor dem Verb)",
+          [
+           "จะกิน",
+           "jà kin"
+          ]
+         ],
+         [
+          [
+           "ยัง",
+           "yang"
+          ],
+          "noch (nicht)",
+          [
+           "ยังไม่กิน",
+           "yang mâi kin"
+          ]
+         ]
+        ]
+       },
+       {
+        "tip": "กินข้าวหรือยัง? (Schon gegessen?) ist eine typische, freundliche Begrüßung."
+       }
+      ],
+      "en": [
+       {
+        "table": [
+         [
+          "Word",
+          "Meaning",
+          "Example"
+         ],
+         [
+          [
+           "แล้ว",
+           "láeo"
+          ],
+          "already (after the verb)",
+          [
+           "กินแล้ว",
+           "kin láeo"
+          ]
+         ],
+         [
+          [
+           "กำลัง",
+           "kamlang"
+          ],
+          "right now (before the verb)",
+          [
+           "กำลังกิน",
+           "kamlang kin"
+          ]
+         ],
+         [
+          [
+           "จะ",
+           "jà"
+          ],
+          "will (before the verb)",
+          [
+           "จะกิน",
+           "jà kin"
+          ]
+         ],
+         [
+          [
+           "ยัง",
+           "yang"
+          ],
+          "(not) yet",
+          [
+           "ยังไม่กิน",
+           "yang mâi kin"
+          ]
+         ]
+        ]
+       },
+       {
+        "tip": "กินข้าวหรือยัง? (Eaten yet?) is a typical friendly greeting."
+       }
+      ]
+     },
+     "exercises": [
+      [
+       [
+        "กิน___",
+        "kin ___"
+       ],
+       [
+        "แล้ว",
+        "láeo"
+       ],
+       {
+        "de": "(Ich habe) schon gegessen.",
+        "en": "(I've) already eaten."
+       },
+       [
+        [
+         "แล้ว",
+         "láeo"
+        ],
+        [
+         "จะ",
+         "jà"
+        ]
+       ]
+      ],
+      [
+       [
+        "___ไปเชียงใหม่",
+        "___ pai chiangmài"
+       ],
+       [
+        "จะ",
+        "jà"
+       ],
+       {
+        "de": "Ich werde nach Chiang Mai fahren.",
+        "en": "I'll go to Chiang Mai."
+       },
+       [
+        [
+         "จะ",
+         "jà"
+        ],
+        [
+         "แล้ว",
+         "láeo"
+        ]
+       ]
+      ],
+      [
+       [
+        "___กิน",
+        "___ kin"
+       ],
+       [
+        "กำลัง",
+        "kamlang"
+       ],
+       {
+        "de": "Ich esse gerade.",
+        "en": "I'm eating right now."
+       },
+       [
+        [
+         "กำลัง",
+         "kamlang"
+        ],
+        [
+         "แล้ว",
+         "láeo"
+        ]
+       ]
+      ],
+      [
+       [
+        "___ไม่กิน",
+        "___ mâi kin"
+       ],
+       [
+        "ยัง",
+        "yang"
+       ],
+       {
+        "de": "Ich habe noch nicht gegessen.",
+        "en": "I haven't eaten yet."
+       },
+       [
+        [
+         "ยัง",
+         "yang"
+        ],
+        [
+         "จะ",
+         "jà"
+        ]
+       ]
+      ],
+      [
+       [
+        "รถไฟออก___",
+        "rótfai òok ___"
+       ],
+       [
+        "แล้ว",
+        "láeo"
+       ],
+       {
+        "de": "Der Zug ist schon abgefahren.",
+        "en": "The train has already left."
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g05",
+     "type": "grammar",
+     "title": {
+      "de": "Zählwörter",
+      "en": "Classifiers"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Wie im Chinesischen braucht man beim Zählen ein Zählwort. Reihenfolge: Ding + Zahl + Zählwort."
+       },
+       {
+        "table": [
+         [
+          "Zählwort",
+          "für",
+          "Beispiel"
+         ],
+         [
+          [
+           "คน",
+           "khon"
+          ],
+          "Menschen",
+          [
+           "สองคน",
+           "sǒong khon"
+          ]
+         ],
+         [
+          [
+           "อัน",
+           "an"
+          ],
+          "kleine Dinge (allgemein)",
+          [
+           "อันนี้",
+           "an níi"
+          ]
+         ],
+         [
+          [
+           "ขวด",
+           "khùat"
+          ],
+          "Flaschen",
+          [
+           "เบียร์สองขวด",
+           "bia sǒong khùat"
+          ]
+         ],
+         [
+          [
+           "แก้ว",
+           "kâeo"
+          ],
+          "Gläser",
+          [
+           "น้ำหนึ่งแก้ว",
+           "náam nùeng kâeo"
+          ]
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "As in Chinese, counting needs a classifier. Order: thing + number + classifier."
+       },
+       {
+        "table": [
+         [
+          "Classifier",
+          "for",
+          "Example"
+         ],
+         [
+          [
+           "คน",
+           "khon"
+          ],
+          "people",
+          [
+           "สองคน",
+           "sǒong khon"
+          ]
+         ],
+         [
+          [
+           "อัน",
+           "an"
+          ],
+          "small things (general)",
+          [
+           "อันนี้",
+           "an níi"
+          ]
+         ],
+         [
+          [
+           "ขวด",
+           "khùat"
+          ],
+          "bottles",
+          [
+           "เบียร์สองขวด",
+           "bia sǒong khùat"
+          ]
+         ],
+         [
+          [
+           "แก้ว",
+           "kâeo"
+          ],
+          "glasses",
+          [
+           "น้ำหนึ่งแก้ว",
+           "náam nùeng kâeo"
+          ]
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       [
+        "เบียร์สอง___",
+        "bia sǒong ___"
+       ],
+       [
+        "ขวด",
+        "khùat"
+       ],
+       {
+        "de": "zwei Flaschen Bier",
+        "en": "two bottles of beer"
+       },
+       [
+        [
+         "ขวด",
+         "khùat"
+        ],
+        [
+         "คน",
+         "khon"
+        ],
+        [
+         "อัน",
+         "an"
+        ]
+       ]
+      ],
+      [
+       [
+        "โต๊ะสำหรับสาม___",
+        "tó sǎmràp sǎam ___"
+       ],
+       [
+        "คน",
+        "khon"
+       ],
+       {
+        "de": "ein Tisch für drei Personen",
+        "en": "a table for three people"
+       },
+       [
+        [
+         "คน",
+         "khon"
+        ],
+        [
+         "แก้ว",
+         "kâeo"
+        ]
+       ]
+      ],
+      [
+       [
+        "ขอ___นี้",
+        "khǒo ___ níi"
+       ],
+       [
+        "อัน",
+        "an"
+       ],
+       {
+        "de": "Ich hätte gern das hier.",
+        "en": "I'd like this one."
+       },
+       [
+        [
+         "อัน",
+         "an"
+        ],
+        [
+         "คน",
+         "khon"
+        ]
+       ]
+      ],
+      [
+       [
+        "น้ำหนึ่ง___",
+        "náam nùeng ___"
+       ],
+       [
+        "แก้ว",
+        "kâeo"
+       ],
+       {
+        "de": "ein Glas Wasser",
+        "en": "a glass of water"
+       },
+       [
+        [
+         "แก้ว",
+         "kâeo"
+        ],
+        [
+         "ขวด",
+         "khùat"
+        ]
+       ]
+      ],
+      [
+       [
+        "กาแฟสอง___",
+        "kaafae sǒong ___"
+       ],
+       [
+        "แก้ว",
+        "kâeo"
+       ],
+       {
+        "de": "zwei Kaffee",
+        "en": "two coffees"
+       },
+       null
+      ]
+     ]
+    }
+   ],
+   "subtitle": {
+    "de": "Zeit mit แล้ว / กำลัง / จะ, Zählwörter",
+    "en": "time with แล้ว / กำลัง / จะ, classifiers"
+   }
+  }
+ ]
+}

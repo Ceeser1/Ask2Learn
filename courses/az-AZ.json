@@ -1,0 +1,2233 @@
+{
+ "id": "az-AZ",
+ "language": "az",
+ "tag": "AZ",
+ "name": {
+  "de": "Aserbaidschanisch",
+  "en": "Azerbaijani"
+ },
+ "short": {
+  "de": "Aserbaidschanisch",
+  "en": "Azerbaijani"
+ },
+ "variant": {
+  "de": "Aserbaidschanisch (Aserbaidschan, lateinische Schrift)",
+  "en": "Azerbaijani (Azerbaijan, Latin script)"
+ },
+ "level": "A1",
+ "coverage": {
+  "de": "A1 Teile 1–4 – wird erweitert",
+  "en": "A1 parts 1–4 – more coming"
+ },
+ "natives": [
+  "de",
+  "en"
+ ],
+ "accents": "əçğıöşü",
+ "articles": [],
+ "equivalents": {},
+ "units": [
+  {
+   "id": "u1",
+   "title": {
+    "de": "Grundwortschatz",
+    "en": "Core words"
+   },
+   "subtitle": {
+    "de": "Die Wörter, die du überall brauchst",
+    "en": "The words you need everywhere"
+   },
+   "lessons": [
+    {
+     "id": "v01",
+     "type": "vocab",
+     "title": {
+      "de": "Begrüßen & Höflichkeit",
+      "en": "Greetings & politeness"
+     },
+     "notes": [
+      {
+       "de": "Aserbaidschanisch ist eng mit dem Türkischen verwandt – wer Türkisch kann, versteht vieles. zəhmət olmasa heißt wörtlich „wenn es keine Mühe macht“ und ist ein höfliches „bitte“.",
+       "en": "Azerbaijani is closely related to Turkish – if you know Turkish, you'll understand a lot. zəhmət olmasa literally means “if it's no trouble” and is a polite “please”."
+      }
+     ],
+     "words": [
+      [
+       "salam",
+       "hallo",
+       "hello"
+      ],
+      [
+       "sağ ol",
+       "danke (wörtlich: bleib gesund)",
+       "thanks (literally: stay healthy)"
+      ],
+      [
+       "xahiş edirəm",
+       "bitte / gern geschehen",
+       "please / you're welcome"
+      ],
+      [
+       "bağışlayın",
+       "Entschuldigung",
+       "sorry / excuse me"
+      ],
+      [
+       "dəyməz",
+       "keine Ursache",
+       "don't mention it"
+      ],
+      [
+       "sabahınız xeyir",
+       "guten Morgen",
+       "good morning"
+      ],
+      [
+       "günortanız xeyir",
+       "guten Tag",
+       "good afternoon / good day"
+      ],
+      [
+       "axşamınız xeyir",
+       "guten Abend",
+       "good evening"
+      ],
+      [
+       "necəsiniz?",
+       "wie geht's?",
+       "how are you?"
+      ],
+      [
+       "yaxşıyam, sağ olun",
+       "gut, danke",
+       "fine, thanks"
+      ],
+      [
+       "hələlik",
+       "tschüss / bis dann",
+       "bye / see you"
+      ],
+      [
+       "görüşənədək",
+       "auf Wiedersehen / bis bald",
+       "goodbye / until we meet"
+      ],
+      [
+       "təşəkkür edirəm",
+       "ich danke Ihnen (förmlich)",
+       "thank you (formal)"
+      ]
+     ]
+    },
+    {
+     "id": "v02",
+     "type": "vocab",
+     "title": {
+      "de": "Kleine Wörter",
+      "en": "Small words"
+     },
+     "words": [
+      [
+       "bəli",
+       "ja",
+       "yes"
+      ],
+      [
+       "xeyr",
+       "nein",
+       "no"
+      ],
+      [
+       "deyil",
+       "nicht (bei Nomen und Adjektiven)",
+       "not (with nouns and adjectives)"
+      ],
+      [
+       "və",
+       "und",
+       "and"
+      ],
+      [
+       "amma",
+       "aber",
+       "but"
+      ],
+      [
+       "və ya",
+       "oder",
+       "or"
+      ],
+      [
+       "ilə",
+       "mit",
+       "with"
+      ],
+      [
+       "çox",
+       "sehr",
+       "very"
+      ],
+      [
+       "burada",
+       "hier",
+       "here"
+      ],
+      [
+       "orada",
+       "dort",
+       "there"
+      ],
+      [
+       "də / da",
+       "auch (nach dem Wort)",
+       "also / too (after the word)"
+      ],
+      [
+       "bəlkə",
+       "vielleicht",
+       "maybe"
+      ]
+     ]
+    },
+    {
+     "id": "v03",
+     "type": "vocab",
+     "title": {
+      "de": "Personen",
+      "en": "People"
+     },
+     "notes": [
+      {
+       "de": "o heißt er, sie und es. siz ist die höfliche Form (Sie) und zugleich „ihr“.",
+       "en": "o means he, she and it. siz is the polite “you” and also the plural."
+      }
+     ],
+     "words": [
+      [
+       "mən",
+       "ich",
+       "I"
+      ],
+      [
+       "sən",
+       "du",
+       "you (informal)"
+      ],
+      [
+       "siz",
+       "Sie (höflich) / ihr",
+       "you (polite or plural)"
+      ],
+      [
+       "o",
+       "er / sie / es",
+       "he / she / it"
+      ],
+      [
+       "biz",
+       "wir",
+       "we"
+      ],
+      [
+       "onlar",
+       "sie (mehrere)",
+       "they"
+      ],
+      [
+       "adam",
+       "die Person",
+       "the person"
+      ],
+      [
+       "kişi",
+       "der Mann",
+       "the man"
+      ],
+      [
+       "qadın",
+       "die Frau",
+       "the woman"
+      ],
+      [
+       "dost",
+       "der Freund / die Freundin",
+       "the friend"
+      ]
+     ]
+    },
+    {
+     "id": "v04",
+     "type": "vocab",
+     "title": {
+      "de": "Fragewörter",
+      "en": "Question words"
+     },
+     "words": [
+      [
+       "harada",
+       "wo",
+       "where"
+      ],
+      [
+       "nə",
+       "was",
+       "what"
+      ],
+      [
+       "kim",
+       "wer",
+       "who"
+      ],
+      [
+       "nə vaxt",
+       "wann",
+       "when"
+      ],
+      [
+       "necə",
+       "wie",
+       "how"
+      ],
+      [
+       "nə qədər",
+       "wie viel",
+       "how much"
+      ],
+      [
+       "hansı",
+       "welche(r, s)",
+       "which"
+      ],
+      [
+       "niyə",
+       "warum",
+       "why"
+      ],
+      [
+       "çünki",
+       "weil",
+       "because"
+      ],
+      [
+       "haradan",
+       "woher",
+       "where from"
+      ],
+      [
+       "haraya",
+       "wohin",
+       "where to"
+      ],
+      [
+       "saat neçədə",
+       "um wie viel Uhr",
+       "at what time"
+      ]
+     ]
+    },
+    {
+     "id": "v05",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Verben 1",
+      "en": "Key verbs 1"
+     },
+     "words": [
+      [
+       "olmaq",
+       "sein",
+       "to be"
+      ],
+      [
+       "var",
+       "es gibt / vorhanden (… var = ich habe …)",
+       "there is / exists (… var = I have …)"
+      ],
+      [
+       "istəmək",
+       "wollen",
+       "to want"
+      ],
+      [
+       "bacarmaq",
+       "können",
+       "can / to be able to"
+      ],
+      [
+       "getmək",
+       "gehen",
+       "to go"
+      ],
+      [
+       "gəlmək",
+       "kommen",
+       "to come"
+      ],
+      [
+       "danışmaq",
+       "sprechen",
+       "to speak"
+      ],
+      [
+       "yemək",
+       "essen / das Essen",
+       "to eat / food"
+      ],
+      [
+       "içmək",
+       "trinken",
+       "to drink"
+      ],
+      [
+       "etmək",
+       "machen / tun",
+       "to do / to make"
+      ],
+      [
+       "yaşamaq",
+       "wohnen",
+       "to live (reside)"
+      ],
+      [
+       "vermək",
+       "geben",
+       "to give"
+      ]
+     ]
+    },
+    {
+     "id": "v06",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Verben 2",
+      "en": "Key verbs 2"
+     },
+     "words": [
+      [
+       "başa düşmək",
+       "verstehen",
+       "to understand"
+      ],
+      [
+       "bilmək",
+       "wissen",
+       "to know"
+      ],
+      [
+       "lazım",
+       "nötig (… lazımdır = ich brauche …)",
+       "needed (… lazımdır = I need …)"
+      ],
+      [
+       "ödəmək",
+       "bezahlen",
+       "to pay"
+      ],
+      [
+       "almaq",
+       "kaufen",
+       "to buy"
+      ],
+      [
+       "xoşlamaq",
+       "mögen",
+       "to like"
+      ],
+      [
+       "görmək",
+       "sehen",
+       "to see"
+      ],
+      [
+       "işləmək",
+       "arbeiten",
+       "to work"
+      ],
+      [
+       "oxumaq",
+       "lesen",
+       "to read"
+      ],
+      [
+       "yazmaq",
+       "schreiben",
+       "to write"
+      ],
+      [
+       "eşitmək",
+       "hören",
+       "to hear"
+      ],
+      [
+       "yatmaq",
+       "schlafen",
+       "to sleep"
+      ]
+     ]
+    },
+    {
+     "id": "v07",
+     "type": "vocab",
+     "title": {
+      "de": "Zahlen 0–10",
+      "en": "Numbers 0–10"
+     },
+     "notes": [
+      {
+       "de": "Aussprache: ə wie ä in „Bär“, ı ein dumpfes i, x wie ch in „Bach“, q wie g (am Wortende wie k), c = dsch, ç = tsch, ş = sch.",
+       "en": "Pronunciation: ə like a in “cat”, ı a dull “uh”, x like ch in “loch”, q like g (at the end of a word like k), c = j, ç = ch, ş = sh."
+      }
+     ],
+     "words": [
+      [
+       "sıfır",
+       "null",
+       "zero"
+      ],
+      [
+       "bir",
+       "eins",
+       "one"
+      ],
+      [
+       "iki",
+       "zwei",
+       "two"
+      ],
+      [
+       "üç",
+       "drei",
+       "three"
+      ],
+      [
+       "dörd",
+       "vier",
+       "four"
+      ],
+      [
+       "beş",
+       "fünf",
+       "five"
+      ],
+      [
+       "altı",
+       "sechs",
+       "six"
+      ],
+      [
+       "yeddi",
+       "sieben",
+       "seven"
+      ],
+      [
+       "səkkiz",
+       "acht",
+       "eight"
+      ],
+      [
+       "doqquz",
+       "neun",
+       "nine"
+      ],
+      [
+       "on",
+       "zehn",
+       "ten"
+      ],
+      [
+       "nömrə",
+       "die Zahl / die Nummer",
+       "the number"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u2",
+   "title": {
+    "de": "Erste Grammatik",
+    "en": "First grammar"
+   },
+   "lessons": [
+    {
+     "id": "g01",
+     "type": "grammar",
+     "title": {
+      "de": "Vokalharmonie & Mehrzahl",
+      "en": "Vowel harmony & plural"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Endungen passen ihren Vokal dem letzten Vokal des Wortes an: nach e, ə, i, ö, ü kommt -lər, nach a, ı, o, u kommt -lar."
+       },
+       {
+        "table": [
+         [
+          "Wort",
+          "Mehrzahl",
+          "Bedeutung"
+         ],
+         [
+          "bilet",
+          "biletlər",
+          "Fahrkarten"
+         ],
+         [
+          "şəhər",
+          "şəhərlər",
+          "Städte"
+         ],
+         [
+          "maşın",
+          "maşınlar",
+          "Autos"
+         ],
+         [
+          "dost",
+          "dostlar",
+          "Freunde"
+         ]
+        ]
+       },
+       {
+        "tip": "Nach Zahlen bleibt die Einzahl: iki bilet (zwei Fahrkarten)."
+       }
+      ],
+      "en": [
+       {
+        "p": "Endings match their vowel to the word's last vowel: after e, ə, i, ö, ü comes -lər, after a, ı, o, u comes -lar."
+       },
+       {
+        "table": [
+         [
+          "Word",
+          "Plural",
+          "Meaning"
+         ],
+         [
+          "bilet",
+          "biletlər",
+          "tickets"
+         ],
+         [
+          "şəhər",
+          "şəhərlər",
+          "cities"
+         ],
+         [
+          "maşın",
+          "maşınlar",
+          "cars"
+         ],
+         [
+          "dost",
+          "dostlar",
+          "friends"
+         ]
+        ]
+       },
+       {
+        "tip": "After numbers the noun stays singular: iki bilet (two tickets)."
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "bilet___",
+       "lər",
+       {
+        "de": "Fahrkarten",
+        "en": "tickets"
+       },
+       [
+        "lər",
+        "lar"
+       ]
+      ],
+      [
+       "maşın___",
+       "lar",
+       {
+        "de": "Autos",
+        "en": "cars"
+       },
+       [
+        "lər",
+        "lar"
+       ]
+      ],
+      [
+       "şəhər___",
+       "lər",
+       {
+        "de": "Städte",
+        "en": "cities"
+       },
+       [
+        "lər",
+        "lar"
+       ]
+      ],
+      [
+       "dost___",
+       "lar",
+       {
+        "de": "Freunde",
+        "en": "friends"
+       },
+       [
+        "lər",
+        "lar"
+       ]
+      ],
+      [
+       "iki ___",
+       "bilet",
+       {
+        "de": "zwei Fahrkarten",
+        "en": "two tickets"
+       },
+       [
+        "bilet",
+        "biletlər"
+       ]
+      ],
+      [
+       "ev___",
+       "lər",
+       {
+        "de": "Häuser",
+        "en": "houses"
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g02",
+     "type": "grammar",
+     "title": {
+      "de": "Ich bin …: Endungen statt „sein“",
+      "en": "I am …: endings instead of “to be”"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "„Sein“ ist eine Endung am Wort, auch hier mit Vokalharmonie:"
+       },
+       {
+        "table": [
+         [
+          "Person",
+          "Endung",
+          "Beispiel"
+         ],
+         [
+          "mən",
+          "-am / -əm / -yam / -yəm",
+          "müəlliməm"
+         ],
+         [
+          "sən",
+          "-san / -sən",
+          "müəllimsən"
+         ],
+         [
+          "o",
+          "-dır / -dir …",
+          "müəllimdir"
+         ],
+         [
+          "biz",
+          "-ıq / -ik …",
+          "müəllimik"
+         ],
+         [
+          "siz",
+          "-sınız / -siniz …",
+          "müəllimsiniz"
+         ],
+         [
+          "onlar",
+          "-dırlar / -dirlər …",
+          "müəllimdirlər"
+         ]
+        ]
+       },
+       {
+        "ex": [
+         [
+          "Mən almanam.",
+          "Ich bin Deutsche(r)."
+         ],
+         [
+          "Yorğunam.",
+          "Ich bin müde."
+         ],
+         [
+          "Uzaqdır?",
+          "Ist es weit?"
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "“To be” is an ending on the word, again with vowel harmony:"
+       },
+       {
+        "table": [
+         [
+          "Person",
+          "Ending",
+          "Example"
+         ],
+         [
+          "mən",
+          "-am / -əm / -yam / -yəm",
+          "müəlliməm"
+         ],
+         [
+          "sən",
+          "-san / -sən",
+          "müəllimsən"
+         ],
+         [
+          "o",
+          "-dır / -dir …",
+          "müəllimdir"
+         ],
+         [
+          "biz",
+          "-ıq / -ik …",
+          "müəllimik"
+         ],
+         [
+          "siz",
+          "-sınız / -siniz …",
+          "müəllimsiniz"
+         ],
+         [
+          "onlar",
+          "-dırlar / -dirlər …",
+          "müəllimdirlər"
+         ]
+        ]
+       },
+       {
+        "ex": [
+         [
+          "Mən almanam.",
+          "I'm German."
+         ],
+         [
+          "Yorğunam.",
+          "I'm tired."
+         ],
+         [
+          "Uzaqdır?",
+          "Is it far?"
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "Mən alman___.",
+       "am",
+       {
+        "de": "Ich bin Deutsche(r).",
+        "en": "I'm German."
+       },
+       [
+        "am",
+        "əm",
+        "san"
+       ]
+      ],
+      [
+       "Mən müəllim___.",
+       "əm",
+       {
+        "de": "Ich bin Lehrer(in).",
+        "en": "I'm a teacher."
+       },
+       [
+        "am",
+        "əm"
+       ]
+      ],
+      [
+       "Uzaq___?",
+       "dır",
+       {
+        "de": "Ist es weit?",
+        "en": "Is it far?"
+       },
+       [
+        "dır",
+        "dir",
+        "am"
+       ]
+      ],
+      [
+       "Biz turist___.",
+       "ik",
+       {
+        "de": "Wir sind Touristen.",
+        "en": "We're tourists."
+       },
+       [
+        "ik",
+        "ıq",
+        "əm"
+       ]
+      ],
+      [
+       "Siz haralı___?",
+       "sınız",
+       {
+        "de": "Woher kommen Sie?",
+        "en": "Where are you from?"
+       },
+       [
+        "sınız",
+        "siniz",
+        "san"
+       ]
+      ],
+      [
+       "Yorğun___.",
+       "am",
+       {
+        "de": "Ich bin müde.",
+        "en": "I'm tired."
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g03",
+     "type": "grammar",
+     "title": {
+      "de": "Verneinung & Fragen: deyil & mı",
+      "en": "Negation & questions: deyil & mı"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "deyil heißt „nicht“ bei Nomen und Adjektiven. Ja/Nein-Fragen macht mı / mi / mu / mü nach dem erfragten Wort – oft reicht aber die Stimme."
+       },
+       {
+        "ex": [
+         [
+          "Bahalı deyil.",
+          "Es ist nicht teuer."
+         ],
+         [
+          "Mən türk deyiləm.",
+          "Ich bin kein Türke."
+         ],
+         [
+          "Açıqdır mı?",
+          "Ist es geöffnet?"
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "deyil means “not” with nouns and adjectives. Yes/no questions use mı / mi / mu / mü after the word being asked about – but intonation is often enough."
+       },
+       {
+        "ex": [
+         [
+          "Bahalı deyil.",
+          "It isn't expensive."
+         ],
+         [
+          "Mən türk deyiləm.",
+          "I'm not Turkish."
+         ],
+         [
+          "Açıqdır mı?",
+          "Is it open?"
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "Bahalı ___.",
+       "deyil",
+       {
+        "de": "Es ist nicht teuer.",
+        "en": "It isn't expensive."
+       },
+       [
+        "deyil",
+        "yox",
+        "mı"
+       ]
+      ],
+      [
+       "Mən türk ___.",
+       "deyiləm",
+       {
+        "de": "Ich bin kein Türke.",
+        "en": "I'm not Turkish."
+       },
+       [
+        "deyiləm",
+        "deyil",
+        "yoxam"
+       ]
+      ],
+      [
+       "Problem ___.",
+       "yoxdur",
+       {
+        "de": "Kein Problem.",
+        "en": "No problem."
+       },
+       [
+        "yoxdur",
+        "deyil"
+       ]
+      ],
+      [
+       "Bu sizin çantanız ___?",
+       "mı",
+       {
+        "de": "Ist das Ihre Tasche?",
+        "en": "Is this your bag?"
+       },
+       [
+        "mı",
+        "mi",
+        "mu"
+       ]
+      ],
+      [
+       "Uzaq ___.",
+       "deyil",
+       {
+        "de": "Es ist nicht weit.",
+        "en": "It isn't far."
+       },
+       null
+      ],
+      [
+       "Bu mənim çantam ___.",
+       "deyil",
+       {
+        "de": "Das ist nicht meine Tasche.",
+        "en": "That's not my bag."
+       },
+       null
+      ]
+     ]
+    }
+   ],
+   "subtitle": {
+    "de": "Vokalharmonie & Mehrzahl, Endungen statt „sein“, deyil & mı",
+    "en": "vowel harmony & plural, endings instead of “to be”, deyil & mı"
+   }
+  },
+  {
+   "id": "u3",
+   "title": {
+    "de": "Einfache Bitten & Fragen",
+    "en": "Simple requests & questions"
+   },
+   "subtitle": {
+    "de": "Wo bin ich? Wo ist …? Können Sie bitte …? Uhrzeit, Datum, bestellen, bezahlen, Fahrkarten",
+    "en": "Where am I? Where is …? Can you please …? Time, date, ordering, paying, tickets"
+   },
+   "lessons": [
+    {
+     "id": "v08",
+     "type": "vocab",
+     "title": {
+      "de": "Wo bin ich? Wo ist …?",
+      "en": "Where am I? Where is …?"
+     },
+     "words": [
+      [
+       "mən haradayam?",
+       "wo bin ich?",
+       "where am I?"
+      ],
+      [
+       "azmışam",
+       "ich habe mich verlaufen",
+       "I'm lost"
+      ],
+      [
+       "tualet haradadır?",
+       "wo ist die Toilette?",
+       "where is the toilet?"
+      ],
+      [
+       "tualet",
+       "die Toilette",
+       "the toilet"
+      ],
+      [
+       "… haradadır?",
+       "wo ist …?",
+       "where is …?"
+      ],
+      [
+       "uzaqdır?",
+       "ist es weit?",
+       "is it far?"
+      ],
+      [
+       "sol",
+       "links",
+       "(on the) left"
+      ],
+      [
+       "sağ",
+       "rechts",
+       "(on the) right"
+      ],
+      [
+       "düz",
+       "geradeaus",
+       "straight ahead"
+      ],
+      [
+       "yaxın",
+       "nah / in der Nähe",
+       "near / close by"
+      ],
+      [
+       "uzaq",
+       "weit weg",
+       "far away"
+      ],
+      [
+       "xəritə",
+       "die Landkarte / der Stadtplan",
+       "the map"
+      ]
+     ]
+    },
+    {
+     "id": "v09",
+     "type": "vocab",
+     "title": {
+      "de": "Können Sie bitte …? Einfache Bitten",
+      "en": "Can you please …? Simple requests"
+     },
+     "words": [
+      [
+       "mənə kömək edə bilərsiniz?",
+       "können Sie mir helfen?",
+       "can you help me?"
+      ],
+      [
+       "kömək edin!",
+       "Hilfe!",
+       "help!"
+      ],
+      [
+       "deyə bilərsiniz …?",
+       "können Sie mir sagen …?",
+       "can you tell me …?"
+      ],
+      [
+       "göstərə bilərsiniz?",
+       "können Sie es mir zeigen?",
+       "can you show me?"
+      ],
+      [
+       "yaza bilərsiniz?",
+       "können Sie das aufschreiben?",
+       "can you write it down?"
+      ],
+      [
+       "… ala bilərəm?",
+       "kann ich … haben?",
+       "may I have …?"
+      ],
+      [
+       "… var?",
+       "haben Sie …?",
+       "do you have …?"
+      ],
+      [
+       "… istəyirəm",
+       "ich hätte gern …",
+       "I'd like …"
+      ],
+      [
+       "… lazımdır",
+       "ich brauche …",
+       "I need …"
+      ],
+      [
+       "bir dəqiqə",
+       "einen Moment, bitte",
+       "one moment, please"
+      ],
+      [
+       "icazə verin",
+       "Entschuldigung, darf ich mal?",
+       "excuse me (may I get past?)"
+      ]
+     ]
+    },
+    {
+     "id": "v10",
+     "type": "vocab",
+     "title": {
+      "de": "Wenn du nicht verstehst",
+      "en": "When you don't understand"
+     },
+     "words": [
+      [
+       "başa düşmürəm",
+       "ich verstehe nicht",
+       "I don't understand"
+      ],
+      [
+       "təkrar edin, zəhmət olmasa",
+       "können Sie das wiederholen?",
+       "can you repeat that?"
+      ],
+      [
+       "yavaş danışın, zəhmət olmasa",
+       "langsamer, bitte",
+       "slower, please"
+      ],
+      [
+       "ingiliscə bilirsiniz?",
+       "sprechen Sie Englisch?",
+       "do you speak English?"
+      ],
+      [
+       "bilmirəm",
+       "ich weiß nicht",
+       "I don't know"
+      ],
+      [
+       "… azərbaycanca necə deyilir?",
+       "wie sagt man … auf Aserbaidschanisch?",
+       "how do you say … in Azerbaijani?"
+      ],
+      [
+       "… nə deməkdir?",
+       "was bedeutet …?",
+       "what does … mean?"
+      ],
+      [
+       "söz",
+       "das Wort",
+       "the word"
+      ],
+      [
+       "oldu",
+       "in Ordnung / okay",
+       "OK / all right"
+      ],
+      [
+       "əlbəttə",
+       "klar / natürlich",
+       "sure / of course"
+      ],
+      [
+       "problem yoxdur",
+       "kein Problem",
+       "no problem"
+      ]
+     ]
+    },
+    {
+     "id": "v11",
+     "type": "vocab",
+     "title": {
+      "de": "Zahlen 11–30",
+      "en": "Numbers 11–30"
+     },
+     "words": [
+      [
+       "on bir",
+       "elf",
+       "eleven"
+      ],
+      [
+       "on iki",
+       "zwölf",
+       "twelve"
+      ],
+      [
+       "on üç",
+       "dreizehn",
+       "thirteen"
+      ],
+      [
+       "on dörd",
+       "vierzehn",
+       "fourteen"
+      ],
+      [
+       "on beş",
+       "fünfzehn",
+       "fifteen"
+      ],
+      [
+       "on altı",
+       "sechzehn",
+       "sixteen"
+      ],
+      [
+       "on yeddi",
+       "siebzehn",
+       "seventeen"
+      ],
+      [
+       "on səkkiz",
+       "achtzehn",
+       "eighteen"
+      ],
+      [
+       "on doqquz",
+       "neunzehn",
+       "nineteen"
+      ],
+      [
+       "iyirmi",
+       "zwanzig",
+       "twenty"
+      ],
+      [
+       "iyirmi bir",
+       "einundzwanzig",
+       "twenty-one"
+      ],
+      [
+       "otuz",
+       "dreißig",
+       "thirty"
+      ]
+     ]
+    },
+    {
+     "id": "v12",
+     "type": "vocab",
+     "title": {
+      "de": "Wie spät ist es?",
+      "en": "What time is it?"
+     },
+     "words": [
+      [
+       "saat neçədir?",
+       "wie spät ist es?",
+       "what time is it?"
+      ],
+      [
+       "saat",
+       "die Uhr / die Stunde",
+       "the clock / the hour"
+      ],
+      [
+       "dəqiqə",
+       "die Minute",
+       "the minute"
+      ],
+      [
+       "yarım",
+       "halb",
+       "half"
+      ],
+      [
+       "indi",
+       "jetzt",
+       "now"
+      ],
+      [
+       "sonra",
+       "später",
+       "later"
+      ],
+      [
+       "əvvəl",
+       "vorher",
+       "before"
+      ],
+      [
+       "tez",
+       "früh",
+       "early"
+      ],
+      [
+       "gec",
+       "spät",
+       "late"
+      ],
+      [
+       "səhər",
+       "der Morgen",
+       "the morning"
+      ],
+      [
+       "günorta",
+       "der Mittag / Nachmittag",
+       "midday / afternoon"
+      ],
+      [
+       "axşam",
+       "der Abend",
+       "the evening"
+      ],
+      [
+       "gecə",
+       "die Nacht",
+       "the night"
+      ]
+     ]
+    },
+    {
+     "id": "v13",
+     "type": "vocab",
+     "title": {
+      "de": "Welcher Tag ist heute?",
+      "en": "What day is it today?"
+     },
+     "words": [
+      [
+       "bu gün həftənin hansı günüdür?",
+       "welcher Tag ist heute?",
+       "what day is it today?"
+      ],
+      [
+       "bu gün",
+       "heute",
+       "today"
+      ],
+      [
+       "sabah",
+       "morgen",
+       "tomorrow"
+      ],
+      [
+       "dünən",
+       "gestern",
+       "yesterday"
+      ],
+      [
+       "bazar ertəsi",
+       "Montag",
+       "Monday"
+      ],
+      [
+       "çərşənbə axşamı",
+       "Dienstag",
+       "Tuesday"
+      ],
+      [
+       "çərşənbə",
+       "Mittwoch",
+       "Wednesday"
+      ],
+      [
+       "cümə axşamı",
+       "Donnerstag",
+       "Thursday"
+      ],
+      [
+       "cümə",
+       "Freitag",
+       "Friday"
+      ],
+      [
+       "şənbə",
+       "Samstag",
+       "Saturday"
+      ],
+      [
+       "bazar günü",
+       "Sonntag",
+       "Sunday"
+      ],
+      [
+       "gün",
+       "der Tag",
+       "the day"
+      ],
+      [
+       "həftə",
+       "die Woche",
+       "the week"
+      ]
+     ]
+    },
+    {
+     "id": "v14",
+     "type": "vocab",
+     "title": {
+      "de": "Sich vorstellen",
+      "en": "Introducing yourself"
+     },
+     "words": [
+      [
+       "mənim adım …",
+       "ich heiße …",
+       "my name is …"
+      ],
+      [
+       "adınız nədir?",
+       "wie heißen Sie?",
+       "what's your name?"
+      ],
+      [
+       "tanış olmağıma şadam",
+       "freut mich",
+       "nice to meet you"
+      ],
+      [
+       "ad",
+       "der Name",
+       "the name"
+      ],
+      [
+       "mən …danam",
+       "ich komme aus …",
+       "I'm from …"
+      ],
+      [
+       "haralısınız?",
+       "woher kommen Sie?",
+       "where are you from?"
+      ],
+      [
+       "mən …da yaşayıram",
+       "ich wohne in …",
+       "I live in …"
+      ],
+      [
+       "bir az azərbaycanca danışıram",
+       "ich spreche ein bisschen Aserbaidschanisch",
+       "I speak a little Azerbaijani"
+      ],
+      [
+       "Almaniya",
+       "Deutschland",
+       "Germany"
+      ],
+      [
+       "alman dili",
+       "Deutsch (die Sprache)",
+       "German (the language)"
+      ],
+      [
+       "ingilis dili",
+       "Englisch (die Sprache)",
+       "English (the language)"
+      ],
+      [
+       "Azərbaycan dili",
+       "Aserbaidschanisch (die Sprache)",
+       "Azerbaijani (the language)"
+      ]
+     ]
+    },
+    {
+     "id": "v15",
+     "type": "vocab",
+     "title": {
+      "de": "Im Café: bestellen",
+      "en": "At the café: ordering"
+     },
+     "words": [
+      [
+       "qəhvə",
+       "der Kaffee",
+       "the coffee"
+      ],
+      [
+       "çay",
+       "der Tee",
+       "the tea"
+      ],
+      [
+       "su",
+       "das Wasser",
+       "the water"
+      ],
+      [
+       "pivə",
+       "das Bier",
+       "the beer"
+      ],
+      [
+       "şərab",
+       "der Wein",
+       "the wine"
+      ],
+      [
+       "şirə",
+       "der Saft",
+       "the juice"
+      ],
+      [
+       "süd",
+       "die Milch",
+       "the milk"
+      ],
+      [
+       "şəkər",
+       "der Zucker",
+       "the sugar"
+      ],
+      [
+       "çörək",
+       "das Brot",
+       "the bread"
+      ],
+      [
+       "birini də",
+       "noch eins, bitte",
+       "one more, please"
+      ],
+      [
+       "hesab, zəhmət olmasa",
+       "die Rechnung, bitte",
+       "the bill, please"
+      ]
+     ]
+    },
+    {
+     "id": "v16",
+     "type": "vocab",
+     "title": {
+      "de": "Bezahlen: Was kostet das?",
+      "en": "Paying: how much is it?"
+     },
+     "words": [
+      [
+       "bu neçəyədir?",
+       "wie viel kostet das?",
+       "how much is it?"
+      ],
+      [
+       "pul",
+       "das Geld",
+       "the money"
+      ],
+      [
+       "manat",
+       "der Manat",
+       "the manat"
+      ],
+      [
+       "kart",
+       "die Karte (Bankkarte)",
+       "the (bank) card"
+      ],
+      [
+       "kartla ödəyə bilərəm?",
+       "kann ich mit Karte zahlen?",
+       "can I pay by card?"
+      ],
+      [
+       "nağd",
+       "bar / das Bargeld",
+       "cash"
+      ],
+      [
+       "qiymət",
+       "der Preis",
+       "the price"
+      ],
+      [
+       "bahalı",
+       "teuer",
+       "expensive"
+      ],
+      [
+       "ucuz",
+       "billig",
+       "cheap"
+      ],
+      [
+       "çox bahadır",
+       "das ist zu teuer",
+       "that's too expensive"
+      ],
+      [
+       "paket",
+       "die Tüte",
+       "the bag"
+      ],
+      [
+       "çek",
+       "die Quittung",
+       "the receipt"
+      ]
+     ]
+    },
+    {
+     "id": "v17",
+     "type": "vocab",
+     "title": {
+      "de": "Unterwegs: Fahrkarten & Verkehrsmittel",
+      "en": "Getting around: tickets & transport"
+     },
+     "words": [
+      [
+       "bilet",
+       "die Fahrkarte / das Ticket",
+       "the ticket"
+      ],
+      [
+       "…ya bir bilet",
+       "eine Fahrkarte nach …",
+       "a ticket to …"
+      ],
+      [
+       "… saat neçədə yola düşür?",
+       "wann fährt … ab?",
+       "what time does … leave?"
+      ],
+      [
+       "avtobus",
+       "der Bus",
+       "the bus"
+      ],
+      [
+       "qatar",
+       "der Zug",
+       "the train"
+      ],
+      [
+       "metro",
+       "die U-Bahn",
+       "the underground / metro"
+      ],
+      [
+       "dayanacaq",
+       "die Haltestelle",
+       "the stop"
+      ],
+      [
+       "vağzal",
+       "der Bahnhof",
+       "the station"
+      ],
+      [
+       "taksi",
+       "das Taxi",
+       "the taxi"
+      ],
+      [
+       "hava limanı",
+       "der Flughafen",
+       "the airport"
+      ],
+      [
+       "maşın",
+       "das Auto",
+       "the car"
+      ],
+      [
+       "təyyarə",
+       "das Flugzeug",
+       "the plane"
+      ]
+     ]
+    },
+    {
+     "id": "v18",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Orte in der Stadt",
+      "en": "Important places in town"
+     },
+     "notes": [
+      {
+       "de": "bazar heißt „Markt“ und ist auch der Sonntag (bazar günü) – früher war Sonntag Markttag.",
+       "en": "bazar means “market” and is also Sunday (bazar günü) – Sunday used to be market day."
+      }
+     ],
+     "words": [
+      [
+       "aptek",
+       "die Apotheke",
+       "the pharmacy"
+      ],
+      [
+       "supermarket",
+       "der Supermarkt",
+       "the supermarket"
+      ],
+      [
+       "bankomat",
+       "der Geldautomat",
+       "the cash machine / ATM"
+      ],
+      [
+       "restoran",
+       "das Restaurant",
+       "the restaurant"
+      ],
+      [
+       "bank",
+       "die Bank",
+       "the bank"
+      ],
+      [
+       "mağaza",
+       "der Laden",
+       "the shop"
+      ],
+      [
+       "bazar",
+       "der Markt",
+       "the market"
+      ],
+      [
+       "xəstəxana",
+       "das Krankenhaus",
+       "the hospital"
+      ],
+      [
+       "mehmanxana",
+       "das Hotel",
+       "the hotel"
+      ],
+      [
+       "açıqdır",
+       "geöffnet / offen",
+       "open"
+      ],
+      [
+       "bağlıdır",
+       "geschlossen",
+       "closed"
+      ],
+      [
+       "küçə",
+       "die Straße",
+       "the street"
+      ],
+      [
+       "şəhər",
+       "die Stadt",
+       "the city / town"
+      ]
+     ]
+    },
+    {
+     "id": "v19",
+     "type": "vocab",
+     "title": {
+      "de": "Im Restaurant",
+      "en": "At the restaurant"
+     },
+     "words": [
+      [
+       "iki nəfərlik masa",
+       "einen Tisch für zwei, bitte",
+       "a table for two, please"
+      ],
+      [
+       "menyu",
+       "die Speisekarte",
+       "the menu"
+      ],
+      [
+       "ofisiant",
+       "der Kellner",
+       "the waiter"
+      ],
+      [
+       "ət",
+       "das Fleisch",
+       "the meat"
+      ],
+      [
+       "balıq",
+       "der Fisch",
+       "the fish"
+      ],
+      [
+       "mən vegetarianam",
+       "vegetarisch",
+       "vegetarian"
+      ],
+      [
+       "dadlı",
+       "lecker",
+       "delicious"
+      ],
+      [
+       "hesab",
+       "die Rechnung",
+       "the bill"
+      ],
+      [
+       "nuş olsun",
+       "guten Appetit",
+       "enjoy your meal"
+      ],
+      [
+       "sağlığınıza!",
+       "Prost!",
+       "cheers!"
+      ],
+      [
+       "şam yeməyi",
+       "das Abendessen",
+       "the dinner"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u4",
+   "title": {
+    "de": "Einfache Grammatik",
+    "en": "Simple grammar"
+   },
+   "lessons": [
+    {
+     "id": "g04",
+     "type": "grammar",
+     "title": {
+      "de": "Das Präsens: -ır / -ir",
+      "en": "The present tense: -ır / -ir"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Stamm (Grundform ohne -maq / -mək) + -ır / -ir / -ur / -ür + Personenendung:"
+       },
+       {
+        "table": [
+         [
+          "Person",
+          "gəlmək",
+          "danışmaq"
+         ],
+         [
+          "mən",
+          "gəlirəm",
+          "danışıram"
+         ],
+         [
+          "sən",
+          "gəlirsən",
+          "danışırsan"
+         ],
+         [
+          "o",
+          "gəlir",
+          "danışır"
+         ],
+         [
+          "biz",
+          "gəlirik",
+          "danışırıq"
+         ],
+         [
+          "siz",
+          "gəlirsiniz",
+          "danışırsınız"
+         ],
+         [
+          "onlar",
+          "gəlirlər",
+          "danışırlar"
+         ]
+        ]
+       },
+       {
+        "tip": "Verneint kommt -mı / -mi davor: başa düşmürəm (ich verstehe nicht), bilmirəm (ich weiß nicht)."
+       }
+      ],
+      "en": [
+       {
+        "p": "Stem (infinitive without -maq / -mək) + -ır / -ir / -ur / -ür + person ending:"
+       },
+       {
+        "table": [
+         [
+          "Person",
+          "gəlmək",
+          "danışmaq"
+         ],
+         [
+          "mən",
+          "gəlirəm",
+          "danışıram"
+         ],
+         [
+          "sən",
+          "gəlirsən",
+          "danışırsan"
+         ],
+         [
+          "o",
+          "gəlir",
+          "danışır"
+         ],
+         [
+          "biz",
+          "gəlirik",
+          "danışırıq"
+         ],
+         [
+          "siz",
+          "gəlirsiniz",
+          "danışırsınız"
+         ],
+         [
+          "onlar",
+          "gəlirlər",
+          "danışırlar"
+         ]
+        ]
+       },
+       {
+        "tip": "Negative: -mı / -mi goes in front: başa düşmürəm (I don't understand), bilmirəm (I don't know)."
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "Bir az azərbaycanca danış___.",
+       "ıram",
+       {
+        "de": "Ich spreche ein bisschen Aserbaidschanisch.",
+        "en": "I speak a little Azerbaijani."
+       },
+       [
+        "ıram",
+        "ır",
+        "ırıq"
+       ]
+      ],
+      [
+       "Nə vaxt gəl___?",
+       "irsən",
+       {
+        "de": "Wann kommst du?",
+        "en": "When are you coming?"
+       },
+       [
+        "irəm",
+        "irsən",
+        "ir"
+       ]
+      ],
+      [
+       "Bil___.",
+       "mirəm",
+       {
+        "de": "Ich weiß nicht.",
+        "en": "I don't know."
+       },
+       [
+        "mirəm",
+        "irəm"
+       ]
+      ],
+      [
+       "Avtobus gəl___.",
+       "ir",
+       {
+        "de": "Der Bus kommt.",
+        "en": "The bus is coming."
+       },
+       [
+        "ir",
+        "irəm",
+        "irik"
+       ]
+      ],
+      [
+       "Biz Bakıya ged___.",
+       "irik",
+       {
+        "de": "Wir fahren nach Baku.",
+        "en": "We're going to Baku."
+       },
+       [
+        "irəm",
+        "irik",
+        "ir"
+       ]
+      ],
+      [
+       "Başa düş___.",
+       "mürəm",
+       {
+        "de": "Ich verstehe nicht.",
+        "en": "I don't understand."
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g05",
+     "type": "grammar",
+     "title": {
+      "de": "Wo, wohin, woher: -da, -a, -dan",
+      "en": "Where, to, from: -da, -a, -dan"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Statt Präpositionen hängt man Endungen an den Ort:"
+       },
+       {
+        "table": [
+         [
+          "Endung",
+          "Frage",
+          "Beispiel"
+         ],
+         [
+          "-da / -də",
+          "wo? (harada)",
+          "Bakıda – in Baku"
+         ],
+         [
+          "-a / -ə",
+          "wohin? (haraya)",
+          "Bakıya – nach Baku"
+         ],
+         [
+          "-dan / -dən",
+          "woher? (haradan)",
+          "Almaniyadan – aus Deutschland"
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "Instead of prepositions, endings go on the place:"
+       },
+       {
+        "table": [
+         [
+          "Ending",
+          "Question",
+          "Example"
+         ],
+         [
+          "-da / -də",
+          "where? (harada)",
+          "Bakıda – in Baku"
+         ],
+         [
+          "-a / -ə",
+          "where to? (haraya)",
+          "Bakıya – to Baku"
+         ],
+         [
+          "-dan / -dən",
+          "where from? (haradan)",
+          "Almaniyadan – from Germany"
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "Mən mehmanxana___yam.",
+       "da",
+       {
+        "de": "Ich bin im Hotel.",
+        "en": "I'm at the hotel."
+       },
+       [
+        "da",
+        "ya",
+        "dan"
+       ]
+      ],
+      [
+       "Bakı___ gedirəm.",
+       "ya",
+       {
+        "de": "Ich fahre nach Baku.",
+        "en": "I'm going to Baku."
+       },
+       [
+        "da",
+        "ya",
+        "dan"
+       ]
+      ],
+      [
+       "Almaniya___ gəlirəm.",
+       "dan",
+       {
+        "de": "Ich komme aus Deutschland.",
+        "en": "I'm from Germany."
+       },
+       [
+        "da",
+        "ya",
+        "dan"
+       ]
+      ],
+      [
+       "Mən Berlin___ yaşayıram.",
+       "də",
+       {
+        "de": "Ich wohne in Berlin.",
+        "en": "I live in Berlin."
+       },
+       [
+        "də",
+        "ə",
+        "dən"
+       ]
+      ],
+      [
+       "Hava limanı___ getmək istəyirəm.",
+       "na",
+       {
+        "de": "Ich möchte zum Flughafen.",
+        "en": "I'd like to go to the airport."
+       },
+       [
+        "na",
+        "nda",
+        "ndan"
+       ]
+      ],
+      [
+       "Hara___ gəlirsiniz?",
+       "dan",
+       {
+        "de": "Woher kommen Sie?",
+        "en": "Where are you coming from?"
+       },
+       null
+      ]
+     ]
+    }
+   ],
+   "subtitle": {
+    "de": "Das Präsens, wo / wohin / woher",
+    "en": "the present tense, where / to / from"
+   }
+  }
+ ]
+}

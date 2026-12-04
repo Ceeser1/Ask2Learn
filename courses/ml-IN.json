@@ -1,0 +1,3457 @@
+{
+ "id": "ml-IN",
+ "language": "ml",
+ "tag": "ML",
+ "name": {
+  "de": "Malayalam",
+  "en": "Malayalam"
+ },
+ "short": {
+  "de": "Malayalam",
+  "en": "Malayalam"
+ },
+ "variant": {
+  "de": "Malayalam (Kerala) in Malayalam-Schrift, mit Umschrift",
+  "en": "Malayalam (Kerala) in Malayalam script, with transliteration"
+ },
+ "level": "A1",
+ "coverage": {
+  "de": "A1 Teile 1–4 – wird erweitert",
+  "en": "A1 parts 1–4 – more coming"
+ },
+ "natives": [
+  "de",
+  "en"
+ ],
+ "romanization": {
+  "de": "Umschrift",
+  "en": "transliteration"
+ },
+ "accents": "āīūēōṭḍṇḷśṣṅñṟ",
+ "articles": [],
+ "equivalents": {},
+ "units": [
+  {
+   "id": "u0",
+   "title": {
+    "de": "Die Schrift: Malayalam",
+    "en": "The script: Malayalam"
+   },
+   "subtitle": {
+    "de": "Runde, verschlungene Buchstaben",
+    "en": "Round, looping letters"
+   },
+   "lessons": [
+    {
+     "id": "s01",
+     "type": "grammar",
+     "title": {
+      "de": "So funktioniert die Malayalam-Schrift",
+      "en": "How Malayalam script works"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Malayalam schreibt man von links nach rechts in runden, verschlungenen Buchstaben. Jeder Konsonant enthält ein kurzes „a“: ക = ka. Ein kleiner Strich oben (്) nimmt das „a“ weg."
+       },
+       {
+        "p": "Vokalzeichen stehen rechts, links oder auf beiden Seiten: കാ (kā), കി (ki), കു (ku), കെ (ke), കൊ (ko). Am Wortende stehen oft besondere „Chillu“-Buchstaben: ൻ (n), ൽ (l), ർ (r), ൾ (ḷ)."
+       },
+       {
+        "ex": [
+         [
+          [
+           "മലയാളം",
+           "malayāḷam"
+          ],
+          "Malayalam"
+         ],
+         [
+          [
+           "നന്ദി",
+           "nanni"
+          ],
+          "danke"
+         ],
+         [
+          [
+           "ചായ",
+           "cāya"
+          ],
+          "Tee"
+         ]
+        ]
+       },
+       {
+        "tip": "Der Name Malayalam ist ein Palindrom – von hinten gelesen gleich."
+       }
+      ],
+      "en": [
+       {
+        "p": "Malayalam is written from left to right in round, looping letters. Every consonant contains a short “a”: ക = ka. A small mark on top (്) removes the “a”."
+       },
+       {
+        "p": "Vowel signs go right, left or on both sides: കാ (kā), കി (ki), കു (ku), കെ (ke), കൊ (ko). At the end of a word you often see special “chillu” letters: ൻ (n), ൽ (l), ർ (r), ൾ (ḷ)."
+       },
+       {
+        "ex": [
+         [
+          [
+           "മലയാളം",
+           "malayāḷam"
+          ],
+          "Malayalam"
+         ],
+         [
+          [
+           "നന്ദി",
+           "nanni"
+          ],
+          "thank you"
+         ],
+         [
+          [
+           "ചായ",
+           "cāya"
+          ],
+          "tea"
+         ]
+        ]
+       },
+       {
+        "tip": "The name Malayalam is a palindrome – it reads the same backwards."
+       }
+      ]
+     },
+     "exercises": [
+      [
+       {
+        "de": "Wie spricht man ക allein?",
+        "en": "How do you say ക on its own?"
+       },
+       "ka",
+       "",
+       [
+        "k",
+        "ka",
+        "kā"
+       ]
+      ],
+      [
+       "കാ",
+       "kā",
+       "",
+       [
+        "ka",
+        "kā",
+        "ki"
+       ],
+       {
+        "de": "Wie spricht man das aus?",
+        "en": "How is this pronounced?"
+       }
+      ],
+      [
+       "കി",
+       "ki",
+       "",
+       [
+        "ka",
+        "ki",
+        "ku"
+       ],
+       {
+        "de": "Wie spricht man das aus?",
+        "en": "How is this pronounced?"
+       }
+      ],
+      [
+       {
+        "de": "Wo stehen Chillu-Buchstaben meistens?",
+        "en": "Where do chillu letters usually appear?"
+       },
+       {
+        "de": "am Wortende",
+        "en": "at the end of a word"
+       },
+       "",
+       [
+        {
+         "de": "am Wortende",
+         "en": "at the end of a word"
+        },
+        {
+         "de": "am Wortanfang",
+         "en": "at the start of a word"
+        }
+       ]
+      ],
+      [
+       "ചായ",
+       [
+        "ചായ",
+        "cāya"
+       ],
+       "",
+       null,
+       {
+        "de": "Schreib es in Umschrift (heißt: Tee)",
+        "en": "Write it in transliteration (means: tea)"
+       }
+      ]
+     ]
+    },
+    {
+     "id": "s02",
+     "type": "vocab",
+     "letters": true,
+     "title": {
+      "de": "Vokale",
+      "en": "Vowels"
+     },
+     "words": [
+      [
+       [
+        "അ",
+        "a"
+       ],
+       "kurzes a",
+       "short a"
+      ],
+      [
+       [
+        "ആ",
+        "ā"
+       ],
+       "langes a",
+       "long a"
+      ],
+      [
+       [
+        "ഇ",
+        "i"
+       ],
+       "kurzes i",
+       "short i"
+      ],
+      [
+       [
+        "ഈ",
+        "ī"
+       ],
+       "langes i",
+       "long ee"
+      ],
+      [
+       [
+        "ഉ",
+        "u"
+       ],
+       "kurzes u",
+       "short u"
+      ],
+      [
+       [
+        "ഊ",
+        "ū"
+       ],
+       "langes u",
+       "long oo"
+      ],
+      [
+       [
+        "എ",
+        "e"
+       ],
+       "kurzes e",
+       "short e"
+      ],
+      [
+       [
+        "ഏ",
+        "ē"
+       ],
+       "langes e",
+       "long e"
+      ],
+      [
+       [
+        "ഐ",
+        "ai"
+       ],
+       "ai",
+       "ai"
+      ],
+      [
+       [
+        "ഒ",
+        "o"
+       ],
+       "kurzes o",
+       "short o"
+      ],
+      [
+       [
+        "ഓ",
+        "ō"
+       ],
+       "langes o",
+       "long o"
+      ],
+      [
+       [
+        "ഔ",
+        "au"
+       ],
+       "au",
+       "au"
+      ]
+     ]
+    },
+    {
+     "id": "s03",
+     "type": "vocab",
+     "letters": true,
+     "title": {
+      "de": "Wichtige Konsonanten",
+      "en": "Important consonants"
+     },
+     "words": [
+      [
+       [
+        "ക",
+        "ka"
+       ],
+       "k",
+       "k"
+      ],
+      [
+       [
+        "ഗ",
+        "ga"
+       ],
+       "g",
+       "g"
+      ],
+      [
+       [
+        "ച",
+        "ca"
+       ],
+       "tsch",
+       "ch"
+      ],
+      [
+       [
+        "ജ",
+        "ja"
+       ],
+       "dsch",
+       "j"
+      ],
+      [
+       [
+        "ട",
+        "ṭa"
+       ],
+       "t (Zunge zurückgebogen)",
+       "t (tongue curled back)"
+      ],
+      [
+       [
+        "ത",
+        "ta"
+       ],
+       "t (an den Zähnen)",
+       "t (on the teeth)"
+      ],
+      [
+       [
+        "ന",
+        "na"
+       ],
+       "n",
+       "n"
+      ],
+      [
+       [
+        "പ",
+        "pa"
+       ],
+       "p",
+       "p"
+      ],
+      [
+       [
+        "ബ",
+        "ba"
+       ],
+       "b",
+       "b"
+      ],
+      [
+       [
+        "മ",
+        "ma"
+       ],
+       "m",
+       "m"
+      ],
+      [
+       [
+        "യ",
+        "ya"
+       ],
+       "j",
+       "y"
+      ],
+      [
+       [
+        "ര",
+        "ra"
+       ],
+       "r",
+       "r"
+      ],
+      [
+       [
+        "ല",
+        "la"
+       ],
+       "l",
+       "l"
+      ],
+      [
+       [
+        "വ",
+        "va"
+       ],
+       "w / v",
+       "v / w"
+      ],
+      [
+       [
+        "ള",
+        "ḷa"
+       ],
+       "l (Zunge zurückgebogen)",
+       "l (tongue curled back)"
+      ],
+      [
+       [
+        "ഴ",
+        "zha"
+       ],
+       "besonderes r/l, Zunge weit zurück",
+       "special r/l, tongue far back"
+      ],
+      [
+       [
+        "സ",
+        "sa"
+       ],
+       "s",
+       "s"
+      ],
+      [
+       [
+        "ഹ",
+        "ha"
+       ],
+       "h",
+       "h"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u1",
+   "title": {
+    "de": "Grundwortschatz",
+    "en": "Core words"
+   },
+   "subtitle": {
+    "de": "Die Wörter, die du überall brauchst",
+    "en": "The words you need everywhere"
+   },
+   "lessons": [
+    {
+     "id": "v01",
+     "type": "vocab",
+     "title": {
+      "de": "Begrüßen & Höflichkeit",
+      "en": "Greetings & politeness"
+     },
+     "notes": [
+      {
+       "de": "നമസ്കാരം passt immer, mit zusammengelegten Händen. Malayalam spricht man in Kerala im Südwesten Indiens.",
+       "en": "നമസ്കാരം always works, with palms pressed together. Malayalam is spoken in Kerala, in south-west India."
+      }
+     ],
+     "words": [
+      [
+       [
+        "നമസ്കാരം",
+        "namaskāram"
+       ],
+       "hallo",
+       "hello"
+      ],
+      [
+       [
+        "നന്ദി",
+        "nanni"
+       ],
+       "danke",
+       "thank you"
+      ],
+      [
+       [
+        "ദയവായി",
+        "dayavāyi"
+       ],
+       "bitte",
+       "please"
+      ],
+      [
+       [
+        "ക്ഷമിക്കണം",
+        "kṣamikkaṇam"
+       ],
+       "Entschuldigung",
+       "sorry / excuse me"
+      ],
+      [
+       [
+        "സാരമില്ല",
+        "sāramilla"
+       ],
+       "macht nichts / keine Ursache",
+       "never mind / you're welcome"
+      ],
+      [
+       [
+        "സുപ്രഭാതം",
+        "suprabhātam"
+       ],
+       "guten Morgen (förmlich)",
+       "good morning (formal)"
+      ],
+      [
+       [
+        "സുഖമാണോ?",
+        "sukhamāṇō?"
+       ],
+       "wie geht's? (wörtlich: geht es gut?)",
+       "how are you? (literally: are you well?)"
+      ],
+      [
+       [
+        "സുഖമാണ്, നന്ദി",
+        "sukhamāṇ, nanni"
+       ],
+       "gut, danke",
+       "fine, thanks"
+      ],
+      [
+       [
+        "പോയി വരാം",
+        "pōyi varām"
+       ],
+       "tschüss (wörtlich: ich gehe und komme wieder)",
+       "bye (literally: I'll go and come back)"
+      ],
+      [
+       [
+        "പിന്നെ കാണാം",
+        "pinne kāṇām"
+       ],
+       "bis später",
+       "see you later"
+      ]
+     ]
+    },
+    {
+     "id": "v02",
+     "type": "vocab",
+     "title": {
+      "de": "Kleine Wörter",
+      "en": "Small words"
+     },
+     "notes": [
+      {
+       "de": "„und“ ist meist kein eigenes Wort: Man hängt -ഉം (-um) an beide Wörter: ചായയും കാപ്പിയും (Tee und Kaffee). Dasselbe -ഉം heißt nach einem Wort auch „auch“.",
+       "en": "“and” is usually not a separate word: you attach -ഉം (-um) to both words: ചായയും കാപ്പിയും (tea and coffee). The same -ഉം after a word also means “also”."
+      }
+     ],
+     "words": [
+      [
+       [
+        "അതെ",
+        "ate"
+       ],
+       "ja",
+       "yes"
+      ],
+      [
+       [
+        "ഇല്ല",
+        "illa"
+       ],
+       "nein / nicht / gibt es nicht",
+       "no / not / there isn't"
+      ],
+      [
+       [
+        "അല്ല",
+        "alla"
+       ],
+       "ist nicht (so)",
+       "isn't (so)"
+      ],
+      [
+       [
+        "പക്ഷേ",
+        "pakṣē"
+       ],
+       "aber",
+       "but"
+      ],
+      [
+       [
+        "അല്ലെങ്കിൽ",
+        "allenkil"
+       ],
+       "oder",
+       "or"
+      ],
+      [
+       [
+        "കൂടെ",
+        "kūṭe"
+       ],
+       "mit",
+       "with"
+      ],
+      [
+       [
+        "വളരെ",
+        "vaḷare"
+       ],
+       "sehr",
+       "very"
+      ],
+      [
+       [
+        "ഇവിടെ",
+        "iviṭe"
+       ],
+       "hier",
+       "here"
+      ],
+      [
+       [
+        "അവിടെ",
+        "aviṭe"
+       ],
+       "dort",
+       "there"
+      ],
+      [
+       [
+        "ഒരുപക്ഷേ",
+        "orupakṣē"
+       ],
+       "vielleicht",
+       "maybe"
+      ]
+     ]
+    },
+    {
+     "id": "v03",
+     "type": "vocab",
+     "title": {
+      "de": "Personen",
+      "en": "People"
+     },
+     "notes": [
+      {
+       "de": "നിങ്ങൾ ist die höfliche Form (Sie), നീ die vertraute. Malayalam unterscheidet „er“ (അവൻ) und „sie“ (അവൾ).",
+       "en": "നിങ്ങൾ is the polite “you”, നീ the familiar one. Malayalam distinguishes “he” (അവൻ) and “she” (അവൾ)."
+      }
+     ],
+     "words": [
+      [
+       [
+        "ഞാൻ",
+        "ñān"
+       ],
+       "ich",
+       "I"
+      ],
+      [
+       [
+        "നീ",
+        "nī"
+       ],
+       "du",
+       "you (informal)"
+      ],
+      [
+       [
+        "നിങ്ങൾ",
+        "niṅṅaḷ"
+       ],
+       "Sie (höflich)",
+       "you (polite)"
+      ],
+      [
+       [
+        "അവൻ",
+        "avan"
+       ],
+       "er",
+       "he"
+      ],
+      [
+       [
+        "അവൾ",
+        "avaḷ"
+       ],
+       "sie (eine Person)",
+       "she"
+      ],
+      [
+       [
+        "ഞങ്ങൾ",
+        "ñaṅṅaḷ"
+       ],
+       "wir",
+       "we"
+      ],
+      [
+       [
+        "അവർ",
+        "avar"
+       ],
+       "sie (mehrere)",
+       "they"
+      ],
+      [
+       [
+        "ആൾ",
+        "āḷ"
+       ],
+       "die Person",
+       "the person"
+      ],
+      [
+       [
+        "ആണ്",
+        "āṇ"
+       ],
+       "der Mann",
+       "the man"
+      ],
+      [
+       [
+        "പെണ്ണ്",
+        "peṇṇ"
+       ],
+       "die Frau",
+       "the woman"
+      ],
+      [
+       [
+        "സുഹൃത്ത്",
+        "suhruttu"
+       ],
+       "der Freund / die Freundin",
+       "the friend"
+      ]
+     ]
+    },
+    {
+     "id": "v04",
+     "type": "vocab",
+     "title": {
+      "de": "Fragewörter",
+      "en": "Question words"
+     },
+     "words": [
+      [
+       [
+        "എവിടെ",
+        "eviṭe"
+       ],
+       "wo",
+       "where"
+      ],
+      [
+       [
+        "എന്ത്",
+        "ent"
+       ],
+       "was",
+       "what"
+      ],
+      [
+       [
+        "ആര്",
+        "ār"
+       ],
+       "wer",
+       "who"
+      ],
+      [
+       [
+        "എപ്പോൾ",
+        "eppōḷ"
+       ],
+       "wann",
+       "when"
+      ],
+      [
+       [
+        "എങ്ങനെ",
+        "eṅṅane"
+       ],
+       "wie",
+       "how"
+      ],
+      [
+       [
+        "എത്ര",
+        "etra"
+       ],
+       "wie viel",
+       "how much"
+      ],
+      [
+       [
+        "ഏത്",
+        "ēt"
+       ],
+       "welche(r, s)",
+       "which"
+      ],
+      [
+       [
+        "എന്തിന്",
+        "entin"
+       ],
+       "warum",
+       "why"
+      ],
+      [
+       [
+        "കാരണം",
+        "kāraṇam"
+       ],
+       "weil",
+       "because"
+      ],
+      [
+       [
+        "എവിടെ നിന്ന്",
+        "eviṭe ninn"
+       ],
+       "woher",
+       "where from"
+      ],
+      [
+       [
+        "എങ്ങോട്ട്",
+        "eṅṅōṭṭ"
+       ],
+       "wohin",
+       "where to"
+      ],
+      [
+       [
+        "എത്ര മണിക്ക്",
+        "etra maṇikk"
+       ],
+       "um wie viel Uhr",
+       "at what time"
+      ]
+     ]
+    },
+    {
+     "id": "v05",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Verben 1",
+      "en": "Key verbs 1"
+     },
+     "words": [
+      [
+       [
+        "ആകുക",
+        "ākuka"
+       ],
+       "sein",
+       "to be"
+      ],
+      [
+       [
+        "വേണം",
+        "vēṇam"
+       ],
+       "gewünscht / nötig (എനിക്ക് … വേണം = ich möchte …)",
+       "wanted / needed (എനിക്ക് … വേണം = I'd like …)"
+      ],
+      [
+       [
+        "കഴിയും",
+        "kazhiyum"
+       ],
+       "es ist möglich / kann",
+       "it's possible / can"
+      ],
+      [
+       [
+        "പോകുക",
+        "pōkuka"
+       ],
+       "gehen",
+       "to go"
+      ],
+      [
+       [
+        "വരുക",
+        "varuka"
+       ],
+       "kommen",
+       "to come"
+      ],
+      [
+       [
+        "സംസാരിക്കുക",
+        "samsārikkuka"
+       ],
+       "sprechen",
+       "to speak"
+      ],
+      [
+       [
+        "കഴിക്കുക",
+        "kazhikkuka"
+       ],
+       "essen",
+       "to eat"
+      ],
+      [
+       [
+        "കുടിക്കുക",
+        "kuṭikkuka"
+       ],
+       "trinken",
+       "to drink"
+      ],
+      [
+       [
+        "ചെയ്യുക",
+        "ceyyuka"
+       ],
+       "machen / tun",
+       "to do / to make"
+      ],
+      [
+       [
+        "താമസിക്കുക",
+        "tāmasikkuka"
+       ],
+       "wohnen",
+       "to live (reside)"
+      ],
+      [
+       [
+        "കൊടുക്കുക",
+        "koṭukkuka"
+       ],
+       "geben",
+       "to give"
+      ]
+     ]
+    },
+    {
+     "id": "v06",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Verben 2",
+      "en": "Key verbs 2"
+     },
+     "words": [
+      [
+       [
+        "മനസ്സിലാകുക",
+        "manassilākuka"
+       ],
+       "verstanden werden (എനിക്ക് മനസ്സിലായി = ich habe verstanden)",
+       "to be understood (എനിക്ക് മനസ്സിലായി = I've understood)"
+      ],
+      [
+       [
+        "അറിയുക",
+        "ariyuka"
+       ],
+       "wissen",
+       "to know"
+      ],
+      [
+       [
+        "ആവശ്യം",
+        "āvaśyam"
+       ],
+       "der Bedarf / nötig",
+       "need / necessary"
+      ],
+      [
+       [
+        "പണം കൊടുക്കുക",
+        "paṇam koṭukkuka"
+       ],
+       "bezahlen",
+       "to pay"
+      ],
+      [
+       [
+        "വാങ്ങുക",
+        "vāṅṅuka"
+       ],
+       "kaufen",
+       "to buy"
+      ],
+      [
+       [
+        "ഇഷ്ടം",
+        "iṣṭam"
+       ],
+       "die Vorliebe (എനിക്ക് ഇഷ്ടമാണ് = ich mag es)",
+       "liking (എനിക്ക് ഇഷ്ടമാണ് = I like it)"
+      ],
+      [
+       [
+        "കാണുക",
+        "kāṇuka"
+       ],
+       "sehen",
+       "to see"
+      ],
+      [
+       [
+        "ജോലി ചെയ്യുക",
+        "jōli ceyyuka"
+       ],
+       "arbeiten",
+       "to work"
+      ],
+      [
+       [
+        "വായിക്കുക",
+        "vāyikkuka"
+       ],
+       "lesen",
+       "to read"
+      ],
+      [
+       [
+        "എഴുതുക",
+        "ezhutuka"
+       ],
+       "schreiben",
+       "to write"
+      ],
+      [
+       [
+        "കേൾക്കുക",
+        "kēḷkkuka"
+       ],
+       "hören",
+       "to hear"
+      ],
+      [
+       [
+        "ഉറങ്ങുക",
+        "uraṅṅuka"
+       ],
+       "schlafen",
+       "to sleep"
+      ]
+     ]
+    },
+    {
+     "id": "v07",
+     "type": "vocab",
+     "title": {
+      "de": "Zahlen 0–10",
+      "en": "Numbers 0–10"
+     },
+     "words": [
+      [
+       [
+        "പൂജ്യം",
+        "pūjyam"
+       ],
+       "null",
+       "zero"
+      ],
+      [
+       [
+        "ഒന്ന്",
+        "onn"
+       ],
+       "eins",
+       "one"
+      ],
+      [
+       [
+        "രണ്ട്",
+        "raṇṭ"
+       ],
+       "zwei",
+       "two"
+      ],
+      [
+       [
+        "മൂന്ന്",
+        "mūnn"
+       ],
+       "drei",
+       "three"
+      ],
+      [
+       [
+        "നാല്",
+        "nāl"
+       ],
+       "vier",
+       "four"
+      ],
+      [
+       [
+        "അഞ്ച്",
+        "añc"
+       ],
+       "fünf",
+       "five"
+      ],
+      [
+       [
+        "ആറ്",
+        "āṟ"
+       ],
+       "sechs",
+       "six"
+      ],
+      [
+       [
+        "ഏഴ്",
+        "ēzh"
+       ],
+       "sieben",
+       "seven"
+      ],
+      [
+       [
+        "എട്ട്",
+        "eṭṭ"
+       ],
+       "acht",
+       "eight"
+      ],
+      [
+       [
+        "ഒൻപത്",
+        "onpat"
+       ],
+       "neun",
+       "nine"
+      ],
+      [
+       [
+        "പത്ത്",
+        "patt"
+       ],
+       "zehn",
+       "ten"
+      ],
+      [
+       [
+        "നമ്പർ",
+        "nampar"
+       ],
+       "die Zahl / die Nummer",
+       "the number"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u2",
+   "title": {
+    "de": "Erste Grammatik",
+    "en": "First grammar"
+   },
+   "lessons": [
+    {
+     "id": "g01",
+     "type": "grammar",
+     "title": {
+      "de": "Ich bin …: ആണ്",
+      "en": "I am …: ആണ്"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "ആണ് (āṇ) heißt „ist / bin / sind“ – für alle Personen gleich. Es steht am Satzende."
+       },
+       {
+        "ex": [
+         [
+          [
+           "ഞാൻ ജർമ്മൻകാരനാണ്.",
+           "ñān jarmmankāranāṇ."
+          ],
+          "Ich bin Deutscher."
+         ],
+         [
+          [
+           "ഇത് എന്റെ സുഹൃത്താണ്.",
+           "it ente suhruttāṇ."
+          ],
+          "Das ist mein Freund."
+         ],
+         [
+          [
+           "അവൾ ഡോക്ടറാണ്.",
+           "avaḷ ḍōkṭarāṇ."
+          ],
+          "Sie ist Ärztin."
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "ആണ് (āṇ) means “am / is / are” – the same for every person. It comes at the end of the sentence."
+       },
+       {
+        "ex": [
+         [
+          [
+           "ഞാൻ ജർമ്മൻകാരനാണ്.",
+           "ñān jarmmankāranāṇ."
+          ],
+          "I'm German. (man)"
+         ],
+         [
+          [
+           "ഇത് എന്റെ സുഹൃത്താണ്.",
+           "it ente suhruttāṇ."
+          ],
+          "This is my friend."
+         ],
+         [
+          [
+           "അവൾ ഡോക്ടറാണ്.",
+           "avaḷ ḍōkṭarāṇ."
+          ],
+          "She's a doctor."
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       [
+        "അവൾ ഡോക്ടർ___.",
+        "avaḷ ḍōkṭar___."
+       ],
+       [
+        "ആണ്",
+        "āṇ"
+       ],
+       {
+        "de": "Sie ist Ärztin.",
+        "en": "She's a doctor."
+       },
+       [
+        [
+         "ആണ്",
+         "āṇ"
+        ],
+        [
+         "ഇല്ല",
+         "illa"
+        ]
+       ]
+      ],
+      [
+       [
+        "___ എന്റെ സുഹൃത്താണ്.",
+        "___ ente suhruttāṇ."
+       ],
+       [
+        "ഇത്",
+        "it"
+       ],
+       {
+        "de": "Das ist mein Freund.",
+        "en": "This is my friend."
+       },
+       [
+        [
+         "ഇത്",
+         "it"
+        ],
+        [
+         "ഏത്",
+         "ēt"
+        ]
+       ]
+      ],
+      [
+       [
+        "ഇത് ___?",
+        "it ___?"
+       ],
+       [
+        "എന്താണ്",
+        "entāṇ"
+       ],
+       {
+        "de": "Was ist das?",
+        "en": "What is this?"
+       },
+       [
+        [
+         "എന്താണ്",
+         "entāṇ"
+        ],
+        [
+         "എവിടെയാണ്",
+         "eviṭeyāṇ"
+        ]
+       ]
+      ],
+      [
+       [
+        "എന്റെ ___ രവി.",
+        "ente ___ ravi."
+       ],
+       [
+        "പേര്",
+        "pēr"
+       ],
+       {
+        "de": "Ich heiße Ravi.",
+        "en": "My name is Ravi."
+       },
+       [
+        [
+         "പേര്",
+         "pēr"
+        ],
+        [
+         "ഞാൻ",
+         "ñān"
+        ]
+       ]
+      ],
+      [
+       [
+        "ഞാൻ സുഖമായി___.",
+        "ñān sukhamāyi___."
+       ],
+       [
+        "രിക്കുന്നു",
+        "rikkunnu"
+       ],
+       {
+        "de": "Mir geht es gut.",
+        "en": "I'm fine."
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g02",
+     "type": "grammar",
+     "title": {
+      "de": "Endungen für Orte",
+      "en": "Place endings"
+     },
+     "explanation": {
+      "de": [
+       {
+        "table": [
+         [
+          "Endung",
+          "Bedeutung",
+          "Beispiel"
+         ],
+         [
+          [
+           "-ൽ / -ിൽ",
+           "-l / -il"
+          ],
+          "in",
+          [
+           "കൊച്ചിയിൽ",
+           "kocciyil"
+          ]
+         ],
+         [
+          [
+           "-ിൽ നിന്ന്",
+           "-il ninn"
+          ],
+          "aus, von",
+          [
+           "ജർമ്മനിയിൽ നിന്ന്",
+           "jarmmaniyil ninn"
+          ]
+         ],
+         [
+          [
+           "-ലേക്ക്",
+           "-lēkk"
+          ],
+          "nach, zu",
+          [
+           "തിരുവനന്തപുരത്തേക്ക്",
+           "tiruvanantapurattēkk"
+          ]
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "table": [
+         [
+          "Ending",
+          "Meaning",
+          "Example"
+         ],
+         [
+          [
+           "-ൽ / -ിൽ",
+           "-l / -il"
+          ],
+          "in",
+          [
+           "കൊച്ചിയിൽ",
+           "kocciyil"
+          ]
+         ],
+         [
+          [
+           "-ിൽ നിന്ന്",
+           "-il ninn"
+          ],
+          "from",
+          [
+           "ജർമ്മനിയിൽ നിന്ന്",
+           "jarmmaniyil ninn"
+          ]
+         ],
+         [
+          [
+           "-ലേക്ക്",
+           "-lēkk"
+          ],
+          "to",
+          [
+           "തിരുവനന്തപുരത്തേക്ക്",
+           "tiruvanantapurattēkk"
+          ]
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       [
+        "ഞാൻ കൊച്ചി___ താമസിക്കുന്നു.",
+        "ñān kocci___ tāmasikkunnu."
+       ],
+       [
+        "യിൽ",
+        "yil"
+       ],
+       {
+        "de": "Ich wohne in Kochi.",
+        "en": "I live in Kochi."
+       },
+       [
+        [
+         "യിൽ",
+         "yil"
+        ],
+        [
+         "യിലേക്ക്",
+         "yilēkk"
+        ]
+       ]
+      ],
+      [
+       [
+        "ഞാൻ ജർമ്മനിയിൽ ___ ആണ്.",
+        "ñān jarmmaniyil ___ āṇ."
+       ],
+       [
+        "നിന്ന്",
+        "ninn"
+       ],
+       {
+        "de": "Ich komme aus Deutschland.",
+        "en": "I'm from Germany."
+       },
+       [
+        [
+         "നിന്ന്",
+         "ninn"
+        ],
+        [
+         "ലേക്ക്",
+         "lēkk"
+        ]
+       ]
+      ],
+      [
+       [
+        "ഞാൻ കൊച്ചി___ പോകുന്നു.",
+        "ñān kocci___ pōkunnu."
+       ],
+       [
+        "യിലേക്ക്",
+        "yilēkk"
+       ],
+       {
+        "de": "Ich fahre nach Kochi.",
+        "en": "I'm going to Kochi."
+       },
+       [
+        [
+         "യിൽ",
+         "yil"
+        ],
+        [
+         "യിലേക്ക്",
+         "yilēkk"
+        ]
+       ]
+      ],
+      [
+       {
+        "de": "Ich trinke Tee.",
+        "en": "I drink tea."
+       },
+       [
+        "ഞാൻ ചായ കുടിക്കുന്നു.",
+        "ñān cāya kuṭikkunnu."
+       ],
+       "",
+       [
+        [
+         "ഞാൻ ചായ കുടിക്കുന്നു.",
+         "ñān cāya kuṭikkunnu."
+        ],
+        [
+         "ഞാൻ കുടിക്കുന്നു ചായ.",
+         "ñān kuṭikkunnu cāya."
+        ]
+       ],
+       {
+        "de": "Wähle den richtigen Satz",
+        "en": "Choose the correct sentence"
+       }
+      ],
+      [
+       [
+        "നിങ്ങൾ എവിടെ ___?",
+        "niṅṅaḷ eviṭe ___?"
+       ],
+       [
+        "നിന്നാണ്",
+        "ninnāṇ"
+       ],
+       {
+        "de": "Woher kommen Sie?",
+        "en": "Where are you from?"
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g03",
+     "type": "grammar",
+     "title": {
+      "de": "Verneinung & Fragen",
+      "en": "Negation & questions"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "അല്ല verneint „etwas sein“, ഇല്ല verneint „da sein / es gibt“ und Verben. Ein -ഓ (-ō) am Ende macht eine Ja/Nein-Frage."
+       },
+       {
+        "ex": [
+         [
+          [
+           "അത് എന്റെ ബാഗ് അല്ല.",
+           "at ente bāg alla."
+          ],
+          "Das ist nicht meine Tasche."
+         ],
+         [
+          [
+           "കുഴപ്പമില്ല.",
+           "kuzhappamilla."
+          ],
+          "Kein Problem."
+         ],
+         [
+          [
+           "ദൂരമുണ്ടോ?",
+           "dūramuṇṭō?"
+          ],
+          "Ist es weit?"
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "അല്ല negates “being something”, ഇല്ല negates “being there / there is” and verbs. An -ഓ (-ō) at the end makes a yes/no question."
+       },
+       {
+        "ex": [
+         [
+          [
+           "അത് എന്റെ ബാഗ് അല്ല.",
+           "at ente bāg alla."
+          ],
+          "That's not my bag."
+         ],
+         [
+          [
+           "കുഴപ്പമില്ല.",
+           "kuzhappamilla."
+          ],
+          "No problem."
+         ],
+         [
+          [
+           "ദൂരമുണ്ടോ?",
+           "dūramuṇṭō?"
+          ],
+          "Is it far?"
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       [
+        "കുഴപ്പ___.",
+        "kuzhappa___."
+       ],
+       [
+        "മില്ല",
+        "milla"
+       ],
+       {
+        "de": "Kein Problem.",
+        "en": "No problem."
+       },
+       [
+        [
+         "മില്ല",
+         "milla"
+        ],
+        [
+         "മാണ്",
+         "māṇ"
+        ]
+       ]
+      ],
+      [
+       [
+        "അത് എന്റെ ബാഗ് ___.",
+        "at ente bāg ___."
+       ],
+       [
+        "അല്ല",
+        "alla"
+       ],
+       {
+        "de": "Das ist nicht meine Tasche.",
+        "en": "That's not my bag."
+       },
+       [
+        [
+         "അല്ല",
+         "alla"
+        ],
+        [
+         "ഇല്ല",
+         "illa"
+        ]
+       ]
+      ],
+      [
+       [
+        "ദൂരമുണ്ട___?",
+        "dūramuṇṭ___?"
+       ],
+       [
+        "ോ",
+        "ō"
+       ],
+       {
+        "de": "Ist es weit?",
+        "en": "Is it far?"
+       },
+       [
+        [
+         "ോ",
+         "ō"
+        ],
+        [
+         "്",
+         "u"
+        ]
+       ]
+      ],
+      [
+       [
+        "ടോയ്‌ലറ്റ് ___?",
+        "ṭōylet ___?"
+       ],
+       [
+        "എവിടെയാണ്",
+        "eviṭeyāṇ"
+       ],
+       {
+        "de": "Wo ist die Toilette?",
+        "en": "Where is the toilet?"
+       },
+       [
+        [
+         "എവിടെയാണ്",
+         "eviṭeyāṇ"
+        ],
+        [
+         "എന്താണ്",
+         "entāṇ"
+        ]
+       ]
+      ],
+      [
+       [
+        "എനിക്കറിയി___.",
+        "enikkariyi___."
+       ],
+       [
+        "ല്ല",
+        "lla"
+       ],
+       {
+        "de": "Ich weiß nicht.",
+        "en": "I don't know."
+       },
+       null
+      ]
+     ]
+    }
+   ],
+   "subtitle": {
+    "de": "ആണ് (sein), Endungen für Orte, ഇല്ല / അല്ല & -ഓ",
+    "en": "ആണ് (to be), endings for places, ഇല്ല / അല്ല & -ഓ"
+   }
+  },
+  {
+   "id": "u3",
+   "title": {
+    "de": "Einfache Bitten & Fragen",
+    "en": "Simple requests & questions"
+   },
+   "subtitle": {
+    "de": "Wo bin ich? Wo ist …? Können Sie bitte …? Uhrzeit, Datum, bestellen, bezahlen, Fahrkarten",
+    "en": "Where am I? Where is …? Can you please …? Time, date, ordering, paying, tickets"
+   },
+   "lessons": [
+    {
+     "id": "v08",
+     "type": "vocab",
+     "title": {
+      "de": "Wo bin ich? Wo ist …?",
+      "en": "Where am I? Where is …?"
+     },
+     "words": [
+      [
+       [
+        "ഞാൻ എവിടെയാണ്?",
+        "ñān eviṭeyāṇ?"
+       ],
+       "wo bin ich?",
+       "where am I?"
+      ],
+      [
+       [
+        "എനിക്ക് വഴി തെറ്റി",
+        "enikk vazhi teṟṟi"
+       ],
+       "ich habe mich verlaufen",
+       "I'm lost"
+      ],
+      [
+       [
+        "ടോയ്‌ലറ്റ് എവിടെയാണ്?",
+        "ṭōylet eviṭeyāṇ?"
+       ],
+       "wo ist die Toilette?",
+       "where is the toilet?"
+      ],
+      [
+       [
+        "ടോയ്‌ലറ്റ്",
+        "ṭōylet"
+       ],
+       "die Toilette",
+       "the toilet"
+      ],
+      [
+       [
+        "… എവിടെയാണ്?",
+        "… eviṭeyāṇ?"
+       ],
+       "wo ist …?",
+       "where is …?"
+      ],
+      [
+       [
+        "ദൂരമുണ്ടോ?",
+        "dūramuṇṭō?"
+       ],
+       "ist es weit?",
+       "is it far?"
+      ],
+      [
+       [
+        "ഇടത്",
+        "iṭat"
+       ],
+       "links",
+       "(on the) left"
+      ],
+      [
+       [
+        "വലത്",
+        "valat"
+       ],
+       "rechts",
+       "(on the) right"
+      ],
+      [
+       [
+        "നേരെ",
+        "nēre"
+       ],
+       "geradeaus",
+       "straight ahead"
+      ],
+      [
+       [
+        "അടുത്ത്",
+        "aṭutt"
+       ],
+       "nah / in der Nähe",
+       "near / close by"
+      ],
+      [
+       [
+        "ദൂരെ",
+        "dūre"
+       ],
+       "weit weg",
+       "far away"
+      ],
+      [
+       [
+        "ഭൂപടം",
+        "bhūpaṭam"
+       ],
+       "die Landkarte / der Stadtplan",
+       "the map"
+      ]
+     ]
+    },
+    {
+     "id": "v09",
+     "type": "vocab",
+     "title": {
+      "de": "Können Sie bitte …? Einfache Bitten",
+      "en": "Can you please …? Simple requests"
+     },
+     "words": [
+      [
+       [
+        "എന്നെ സഹായിക്കാമോ?",
+        "enne sahāyikkāmō?"
+       ],
+       "können Sie mir helfen?",
+       "can you help me?"
+      ],
+      [
+       [
+        "സഹായം!",
+        "sahāyam!"
+       ],
+       "Hilfe!",
+       "help!"
+      ],
+      [
+       [
+        "പറയൂ …",
+        "parayū …"
+       ],
+       "sagen Sie (mir) …",
+       "please tell (me) …"
+      ],
+      [
+       [
+        "കാണിക്കൂ",
+        "kāṇikkū"
+       ],
+       "zeigen Sie es (mir)",
+       "please show (me)"
+      ],
+      [
+       [
+        "എഴുതിത്തരൂ",
+        "ezhutittarū"
+       ],
+       "schreiben Sie es mir auf",
+       "please write it down for me"
+      ],
+      [
+       [
+        "ഞാൻ … ചെയ്തോട്ടെ?",
+        "ñān … ceytōṭṭe?"
+       ],
+       "darf ich …?",
+       "may I …?"
+      ],
+      [
+       [
+        "നിങ്ങളുടെ കയ്യിൽ … ഉണ്ടോ?",
+        "niṅṅaḷuṭe kayyil … uṇṭō?"
+       ],
+       "haben Sie …?",
+       "do you have …?"
+      ],
+      [
+       [
+        "എനിക്ക് … വേണം",
+        "enikk … vēṇam"
+       ],
+       "ich hätte gern …",
+       "I'd like …"
+      ],
+      [
+       [
+        "എനിക്ക് … ആവശ്യമുണ്ട്",
+        "enikk … āvaśyamuṇṭ"
+       ],
+       "ich brauche …",
+       "I need …"
+      ],
+      [
+       [
+        "ഒരു മിനിറ്റ്",
+        "oru miniṭṭ"
+       ],
+       "einen Moment, bitte",
+       "one moment, please"
+      ],
+      [
+       [
+        "കുറച്ച് വഴി തരൂ",
+        "kuracc vazhi tarū"
+       ],
+       "Entschuldigung, darf ich mal?",
+       "excuse me (may I get past?)"
+      ]
+     ]
+    },
+    {
+     "id": "v10",
+     "type": "vocab",
+     "title": {
+      "de": "Wenn du nicht verstehst",
+      "en": "When you don't understand"
+     },
+     "words": [
+      [
+       [
+        "എനിക്ക് മനസ്സിലായില്ല",
+        "enikk manassilāyilla"
+       ],
+       "ich verstehe nicht",
+       "I don't understand"
+      ],
+      [
+       [
+        "ഒന്നുകൂടി പറയൂ",
+        "onnukūṭi parayū"
+       ],
+       "bitte noch einmal sagen",
+       "please say it again"
+      ],
+      [
+       [
+        "പതുക്കെ പറയൂ",
+        "patukke parayū"
+       ],
+       "bitte langsam sprechen",
+       "please speak slowly"
+      ],
+      [
+       [
+        "നിങ്ങൾ ഇംഗ്ലീഷ് സംസാരിക്കുമോ?",
+        "niṅṅaḷ iṅglīṣ samsārikkumō?"
+       ],
+       "sprechen Sie Englisch?",
+       "do you speak English?"
+      ],
+      [
+       [
+        "എനിക്കറിയില്ല",
+        "enikkariyilla"
+       ],
+       "ich weiß nicht",
+       "I don't know"
+      ],
+      [
+       [
+        "… മലയാളത്തിൽ എങ്ങനെ പറയും?",
+        "… malayāḷattil eṅṅane parayum?"
+       ],
+       "wie sagt man … auf Malayalam?",
+       "how do you say … in Malayalam?"
+      ],
+      [
+       [
+        "… എന്നാൽ എന്താണ്?",
+        "… ennāl entāṇ?"
+       ],
+       "was bedeutet …?",
+       "what does … mean?"
+      ],
+      [
+       [
+        "വാക്ക്",
+        "vākk"
+       ],
+       "das Wort",
+       "the word"
+      ],
+      [
+       [
+        "ശരി",
+        "śari"
+       ],
+       "in Ordnung / okay",
+       "OK / all right"
+      ],
+      [
+       [
+        "തീർച്ചയായും",
+        "tīrccayāyum"
+       ],
+       "klar / natürlich",
+       "sure / of course"
+      ],
+      [
+       [
+        "കുഴപ്പമില്ല",
+        "kuzhappamilla"
+       ],
+       "kein Problem",
+       "no problem"
+      ]
+     ]
+    },
+    {
+     "id": "v11",
+     "type": "vocab",
+     "title": {
+      "de": "Zahlen 11–30",
+      "en": "Numbers 11–30"
+     },
+     "words": [
+      [
+       [
+        "പതിനൊന്ന്",
+        "patinonn"
+       ],
+       "elf",
+       "eleven"
+      ],
+      [
+       [
+        "പന്ത്രണ്ട്",
+        "pantraṇṭ"
+       ],
+       "zwölf",
+       "twelve"
+      ],
+      [
+       [
+        "പതിമൂന്ന്",
+        "patimūnn"
+       ],
+       "dreizehn",
+       "thirteen"
+      ],
+      [
+       [
+        "പതിനാല്",
+        "patināl"
+       ],
+       "vierzehn",
+       "fourteen"
+      ],
+      [
+       [
+        "പതിനഞ്ച്",
+        "patinañc"
+       ],
+       "fünfzehn",
+       "fifteen"
+      ],
+      [
+       [
+        "പതിനാറ്",
+        "patināṟ"
+       ],
+       "sechzehn",
+       "sixteen"
+      ],
+      [
+       [
+        "പതിനേഴ്",
+        "patinēzh"
+       ],
+       "siebzehn",
+       "seventeen"
+      ],
+      [
+       [
+        "പതിനെട്ട്",
+        "patineṭṭ"
+       ],
+       "achtzehn",
+       "eighteen"
+      ],
+      [
+       [
+        "പത്തൊൻപത്",
+        "pattonpat"
+       ],
+       "neunzehn",
+       "nineteen"
+      ],
+      [
+       [
+        "ഇരുപത്",
+        "irupat"
+       ],
+       "zwanzig",
+       "twenty"
+      ],
+      [
+       [
+        "ഇരുപത്തിയൊന്ന്",
+        "irupattiyonn"
+       ],
+       "einundzwanzig",
+       "twenty-one"
+      ],
+      [
+       [
+        "മുപ്പത്",
+        "muppat"
+       ],
+       "dreißig",
+       "thirty"
+      ]
+     ]
+    },
+    {
+     "id": "v12",
+     "type": "vocab",
+     "title": {
+      "de": "Wie spät ist es?",
+      "en": "What time is it?"
+     },
+     "words": [
+      [
+       [
+        "സമയം എത്രയായി?",
+        "samayam etrayāyi?"
+       ],
+       "wie spät ist es?",
+       "what time is it?"
+      ],
+      [
+       [
+        "മണിക്കൂർ",
+        "maṇikkūr"
+       ],
+       "die Stunde / die Uhr",
+       "the hour / o'clock"
+      ],
+      [
+       [
+        "മിനിറ്റ്",
+        "miniṭṭ"
+       ],
+       "die Minute",
+       "the minute"
+      ],
+      [
+       [
+        "അര",
+        "ara"
+       ],
+       "halb",
+       "half"
+      ],
+      [
+       [
+        "ഇപ്പോൾ",
+        "ippōḷ"
+       ],
+       "jetzt",
+       "now"
+      ],
+      [
+       [
+        "പിന്നീട്",
+        "pinnīṭ"
+       ],
+       "später",
+       "later"
+      ],
+      [
+       [
+        "മുമ്പ്",
+        "mump"
+       ],
+       "vorher",
+       "before"
+      ],
+      [
+       [
+        "നേരത്തെ",
+        "nēratte"
+       ],
+       "früh",
+       "early"
+      ],
+      [
+       [
+        "വൈകി",
+        "vaiki"
+       ],
+       "spät",
+       "late"
+      ],
+      [
+       [
+        "രാവിലെ",
+        "rāvile"
+       ],
+       "der Morgen",
+       "the morning"
+      ],
+      [
+       [
+        "ഉച്ചയ്ക്ക്",
+        "uccaykk"
+       ],
+       "der Nachmittag",
+       "the afternoon"
+      ],
+      [
+       [
+        "വൈകുന്നേരം",
+        "vaikunnēram"
+       ],
+       "der Abend",
+       "the evening"
+      ],
+      [
+       [
+        "രാത്രി",
+        "rātri"
+       ],
+       "die Nacht",
+       "the night"
+      ]
+     ]
+    },
+    {
+     "id": "v13",
+     "type": "vocab",
+     "title": {
+      "de": "Welcher Tag ist heute?",
+      "en": "What day is it today?"
+     },
+     "words": [
+      [
+       [
+        "ഇന്ന് ഏത് ദിവസമാണ്?",
+        "inn ēt divasamāṇ?"
+       ],
+       "welcher Tag ist heute?",
+       "what day is it today?"
+      ],
+      [
+       [
+        "ഇന്ന്",
+        "inn"
+       ],
+       "heute",
+       "today"
+      ],
+      [
+       [
+        "നാളെ",
+        "nāḷe"
+       ],
+       "morgen",
+       "tomorrow"
+      ],
+      [
+       [
+        "ഇന്നലെ",
+        "innale"
+       ],
+       "gestern",
+       "yesterday"
+      ],
+      [
+       [
+        "തിങ്കൾ",
+        "tiṅkaḷ"
+       ],
+       "Montag",
+       "Monday"
+      ],
+      [
+       [
+        "ചൊവ്വ",
+        "covva"
+       ],
+       "Dienstag",
+       "Tuesday"
+      ],
+      [
+       [
+        "ബുധൻ",
+        "budhan"
+       ],
+       "Mittwoch",
+       "Wednesday"
+      ],
+      [
+       [
+        "വ്യാഴം",
+        "vyāzham"
+       ],
+       "Donnerstag",
+       "Thursday"
+      ],
+      [
+       [
+        "വെള്ളി",
+        "veḷḷi"
+       ],
+       "Freitag",
+       "Friday"
+      ],
+      [
+       [
+        "ശനി",
+        "śani"
+       ],
+       "Samstag",
+       "Saturday"
+      ],
+      [
+       [
+        "ഞായർ",
+        "ñāyar"
+       ],
+       "Sonntag",
+       "Sunday"
+      ],
+      [
+       [
+        "ദിവസം",
+        "divasam"
+       ],
+       "der Tag",
+       "the day"
+      ],
+      [
+       [
+        "ആഴ്ച",
+        "āzhca"
+       ],
+       "die Woche",
+       "the week"
+      ]
+     ]
+    },
+    {
+     "id": "v14",
+     "type": "vocab",
+     "title": {
+      "de": "Sich vorstellen",
+      "en": "Introducing yourself"
+     },
+     "words": [
+      [
+       [
+        "എന്റെ പേര് …",
+        "ente pēr …"
+       ],
+       "ich heiße …",
+       "my name is …"
+      ],
+      [
+       [
+        "നിങ്ങളുടെ പേരെന്താണ്?",
+        "niṅṅaḷuṭe pērentāṇ?"
+       ],
+       "wie heißen Sie?",
+       "what's your name?"
+      ],
+      [
+       [
+        "കണ്ടതിൽ സന്തോഷം",
+        "kaṇṭatil santōṣam"
+       ],
+       "freut mich",
+       "nice to meet you"
+      ],
+      [
+       [
+        "പേര്",
+        "pēr"
+       ],
+       "der Name",
+       "the name"
+      ],
+      [
+       [
+        "ഞാൻ … നിന്നാണ്",
+        "ñān … ninnāṇ"
+       ],
+       "ich komme aus …",
+       "I'm from …"
+      ],
+      [
+       [
+        "നിങ്ങൾ എവിടെ നിന്നാണ്?",
+        "niṅṅaḷ eviṭe ninnāṇ?"
+       ],
+       "woher kommen Sie?",
+       "where are you from?"
+      ],
+      [
+       [
+        "ഞാൻ … ൽ താമസിക്കുന്നു",
+        "ñān … l tāmasikkunnu"
+       ],
+       "ich wohne in …",
+       "I live in …"
+      ],
+      [
+       [
+        "എനിക്ക് കുറച്ച് മലയാളം അറിയാം",
+        "enikk kuracc malayāḷam ariyām"
+       ],
+       "ich spreche ein bisschen Malayalam",
+       "I speak a little Malayalam"
+      ],
+      [
+       [
+        "ജർമ്മനി",
+        "jarmmani"
+       ],
+       "Deutschland",
+       "Germany"
+      ],
+      [
+       [
+        "ജർമ്മൻ",
+        "jarmman"
+       ],
+       "Deutsch (die Sprache)",
+       "German (the language)"
+      ],
+      [
+       [
+        "ഇംഗ്ലീഷ്",
+        "iṅglīṣ"
+       ],
+       "Englisch (die Sprache)",
+       "English (the language)"
+      ],
+      [
+       [
+        "മലയാളം",
+        "malayāḷam"
+       ],
+       "Malayalam (die Sprache)",
+       "Malayalam (the language)"
+      ]
+     ]
+    },
+    {
+     "id": "v15",
+     "type": "vocab",
+     "title": {
+      "de": "Im Café: bestellen",
+      "en": "At the café: ordering"
+     },
+     "words": [
+      [
+       [
+        "കാപ്പി",
+        "kāppi"
+       ],
+       "der Kaffee",
+       "the coffee"
+      ],
+      [
+       [
+        "ചായ",
+        "cāya"
+       ],
+       "der Tee",
+       "the tea"
+      ],
+      [
+       [
+        "വെള്ളം",
+        "veḷḷam"
+       ],
+       "das Wasser",
+       "the water"
+      ],
+      [
+       [
+        "ബിയർ",
+        "biyar"
+       ],
+       "das Bier",
+       "the beer"
+      ],
+      [
+       [
+        "വൈൻ",
+        "vain"
+       ],
+       "der Wein",
+       "the wine"
+      ],
+      [
+       [
+        "ജ്യൂസ്",
+        "jyūs"
+       ],
+       "der Saft",
+       "the juice"
+      ],
+      [
+       [
+        "പാൽ",
+        "pāl"
+       ],
+       "die Milch",
+       "the milk"
+      ],
+      [
+       [
+        "പഞ്ചസാര",
+        "pañcasāra"
+       ],
+       "der Zucker",
+       "the sugar"
+      ],
+      [
+       [
+        "റൊട്ടി",
+        "roṭṭi"
+       ],
+       "das Brot",
+       "the bread"
+      ],
+      [
+       [
+        "ഒന്നുകൂടി തരൂ",
+        "onnukūṭi tarū"
+       ],
+       "noch eins, bitte",
+       "one more, please"
+      ],
+      [
+       [
+        "ബിൽ തരൂ",
+        "bil tarū"
+       ],
+       "die Rechnung, bitte",
+       "the bill, please"
+      ]
+     ]
+    },
+    {
+     "id": "v16",
+     "type": "vocab",
+     "title": {
+      "de": "Bezahlen: Was kostet das?",
+      "en": "Paying: how much is it?"
+     },
+     "words": [
+      [
+       [
+        "ഇതിന് എത്രയാണ്?",
+        "itin etrayāṇ?"
+       ],
+       "wie viel kostet das?",
+       "how much is it?"
+      ],
+      [
+       [
+        "പണം",
+        "paṇam"
+       ],
+       "das Geld",
+       "the money"
+      ],
+      [
+       [
+        "രൂപ",
+        "rūpa"
+       ],
+       "die Rupie",
+       "the rupee"
+      ],
+      [
+       [
+        "കാർഡ്",
+        "kārḍ"
+       ],
+       "die Karte (Bankkarte)",
+       "the (bank) card"
+      ],
+      [
+       [
+        "കാർഡിൽ അടയ്ക്കാമോ?",
+        "kārḍil aṭaykkāmō?"
+       ],
+       "kann ich mit Karte zahlen?",
+       "can I pay by card?"
+      ],
+      [
+       [
+        "പണമായി",
+        "paṇamāyi"
+       ],
+       "bar",
+       "in cash"
+      ],
+      [
+       [
+        "വില",
+        "vila"
+       ],
+       "der Preis",
+       "the price"
+      ],
+      [
+       [
+        "വിലകൂടിയ",
+        "vilakūṭiya"
+       ],
+       "teuer",
+       "expensive"
+      ],
+      [
+       [
+        "വിലകുറഞ്ഞ",
+        "vilakuraññ"
+       ],
+       "billig",
+       "cheap"
+      ],
+      [
+       [
+        "വളരെ വിലയാണ്",
+        "vaḷare vilayāṇ"
+       ],
+       "das ist zu teuer",
+       "that's too expensive"
+      ],
+      [
+       [
+        "സഞ്ചി",
+        "sañci"
+       ],
+       "die Tüte",
+       "the bag"
+      ],
+      [
+       [
+        "രസീത്",
+        "rasīt"
+       ],
+       "die Quittung",
+       "the receipt"
+      ]
+     ]
+    },
+    {
+     "id": "v17",
+     "type": "vocab",
+     "title": {
+      "de": "Unterwegs: Fahrkarten & Verkehrsmittel",
+      "en": "Getting around: tickets & transport"
+     },
+     "words": [
+      [
+       [
+        "ടിക്കറ്റ്",
+        "ṭikkaṭṭ"
+       ],
+       "die Fahrkarte / das Ticket",
+       "the ticket"
+      ],
+      [
+       [
+        "… ലേക്ക് ഒരു ടിക്കറ്റ്",
+        "… lēkk oru ṭikkaṭṭ"
+       ],
+       "eine Fahrkarte nach …",
+       "a ticket to …"
+      ],
+      [
+       [
+        "… എപ്പോൾ പുറപ്പെടും?",
+        "… eppōḷ purappeṭum?"
+       ],
+       "wann fährt … ab?",
+       "what time does … leave?"
+      ],
+      [
+       [
+        "ബസ്",
+        "bas"
+       ],
+       "der Bus",
+       "the bus"
+      ],
+      [
+       [
+        "തീവണ്ടി",
+        "tīvaṇṭi"
+       ],
+       "der Zug",
+       "the train"
+      ],
+      [
+       [
+        "മെട്രോ",
+        "meṭrō"
+       ],
+       "die U-Bahn",
+       "the underground / metro"
+      ],
+      [
+       [
+        "ബസ് സ്റ്റോപ്പ്",
+        "bas sṭōpp"
+       ],
+       "die Haltestelle",
+       "the stop"
+      ],
+      [
+       [
+        "സ്റ്റേഷൻ",
+        "sṭēṣan"
+       ],
+       "der Bahnhof",
+       "the station"
+      ],
+      [
+       [
+        "ടാക്സി",
+        "ṭāksi"
+       ],
+       "das Taxi",
+       "the taxi"
+      ],
+      [
+       [
+        "വിമാനത്താവളം",
+        "vimānattāvaḷam"
+       ],
+       "der Flughafen",
+       "the airport"
+      ],
+      [
+       [
+        "കാർ",
+        "kār"
+       ],
+       "das Auto",
+       "the car"
+      ],
+      [
+       [
+        "വിമാനം",
+        "vimānam"
+       ],
+       "das Flugzeug",
+       "the plane"
+      ]
+     ]
+    },
+    {
+     "id": "v18",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Orte in der Stadt",
+      "en": "Important places in town"
+     },
+     "words": [
+      [
+       [
+        "മരുന്നുകട",
+        "marunnukaṭa"
+       ],
+       "die Apotheke",
+       "the pharmacy"
+      ],
+      [
+       [
+        "സൂപ്പർമാർക്കറ്റ്",
+        "sūpparmārkkaṭṭ"
+       ],
+       "der Supermarkt",
+       "the supermarket"
+      ],
+      [
+       [
+        "എടിഎം",
+        "eṭiem"
+       ],
+       "der Geldautomat",
+       "the cash machine / ATM"
+      ],
+      [
+       [
+        "ഹോട്ടൽ",
+        "hōṭṭal"
+       ],
+       "das Restaurant (in Indien oft „Hotel“ genannt)",
+       "the restaurant (often called “hotel” in India)"
+      ],
+      [
+       [
+        "ബാങ്ക്",
+        "bāṅk"
+       ],
+       "die Bank",
+       "the bank"
+      ],
+      [
+       [
+        "കട",
+        "kaṭa"
+       ],
+       "der Laden",
+       "the shop"
+      ],
+      [
+       [
+        "ചന്ത",
+        "canta"
+       ],
+       "der Markt",
+       "the market"
+      ],
+      [
+       [
+        "ആശുപത്രി",
+        "āśupatri"
+       ],
+       "das Krankenhaus",
+       "the hospital"
+      ],
+      [
+       [
+        "തുറന്നിരിക്കുന്നു",
+        "turannirikkunnu"
+       ],
+       "geöffnet / offen",
+       "open"
+      ],
+      [
+       [
+        "അടച്ചിരിക്കുന്നു",
+        "aṭaccirikkunnu"
+       ],
+       "geschlossen",
+       "closed"
+      ],
+      [
+       [
+        "തെരുവ്",
+        "teruv"
+       ],
+       "die Straße",
+       "the street"
+      ],
+      [
+       [
+        "നഗരം",
+        "nagaram"
+       ],
+       "die Stadt",
+       "the city / town"
+      ]
+     ]
+    },
+    {
+     "id": "v19",
+     "type": "vocab",
+     "title": {
+      "de": "Im Restaurant",
+      "en": "At the restaurant"
+     },
+     "words": [
+      [
+       [
+        "രണ്ടുപേർക്ക് ഒരു മേശ",
+        "raṇṭupērkk oru mēśa"
+       ],
+       "einen Tisch für zwei, bitte",
+       "a table for two, please"
+      ],
+      [
+       [
+        "മെനു",
+        "menu"
+       ],
+       "die Speisekarte",
+       "the menu"
+      ],
+      [
+       [
+        "വെയിറ്റർ",
+        "veyiṭṭar"
+       ],
+       "der Kellner",
+       "the waiter"
+      ],
+      [
+       [
+        "ഭക്ഷണം",
+        "bhakṣaṇam"
+       ],
+       "das Essen",
+       "the food"
+      ],
+      [
+       [
+        "ഇറച്ചി",
+        "iracci"
+       ],
+       "das Fleisch",
+       "the meat"
+      ],
+      [
+       [
+        "മീൻ",
+        "mīn"
+       ],
+       "der Fisch",
+       "the fish"
+      ],
+      [
+       [
+        "ഞാൻ സസ്യാഹാരിയാണ്",
+        "ñān sasyāhāriyāṇ"
+       ],
+       "ich bin Vegetarier(in)",
+       "I'm vegetarian"
+      ],
+      [
+       [
+        "രുചിയുണ്ട്",
+        "ruciyuṇṭ"
+       ],
+       "lecker",
+       "delicious"
+      ],
+      [
+       [
+        "ബിൽ",
+        "bil"
+       ],
+       "die Rechnung",
+       "the bill"
+      ],
+      [
+       [
+        "അത്താഴം",
+        "attāzham"
+       ],
+       "das Abendessen",
+       "the dinner"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u4",
+   "title": {
+    "de": "Einfache Grammatik",
+    "en": "Simple grammar"
+   },
+   "lessons": [
+    {
+     "id": "g04",
+     "type": "grammar",
+     "title": {
+      "de": "Das Präsens: -ുന്നു",
+      "en": "The present: -ുന്നു"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Gute Nachricht: Malayalam-Verben ändern sich nicht nach der Person. Präsens = Stamm + -ുന്നു (-unnu) – für alle gleich."
+       },
+       {
+        "table": [
+         [
+          "Person",
+          "sprechen"
+         ],
+         [
+          [
+           "ഞാൻ",
+           "ñān"
+          ],
+          [
+           "സംസാരിക്കുന്നു",
+           "samsārikkunnu"
+          ]
+         ],
+         [
+          [
+           "നിങ്ങൾ",
+           "niṅṅaḷ"
+          ],
+          [
+           "സംസാരിക്കുന്നു",
+           "samsārikkunnu"
+          ]
+         ],
+         [
+          [
+           "അവൻ / അവൾ",
+           "avan / avaḷ"
+          ],
+          [
+           "സംസാരിക്കുന്നു",
+           "samsārikkunnu"
+          ]
+         ],
+         [
+          [
+           "ഞങ്ങൾ",
+           "ñaṅṅaḷ"
+          ],
+          [
+           "സംസാരിക്കുന്നു",
+           "samsārikkunnu"
+          ]
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "Good news: Malayalam verbs don't change for the person. Present = stem + -ുന്നു (-unnu) – the same for everyone."
+       },
+       {
+        "table": [
+         [
+          "Person",
+          "to speak"
+         ],
+         [
+          [
+           "ഞാൻ",
+           "ñān"
+          ],
+          [
+           "സംസാരിക്കുന്നു",
+           "samsārikkunnu"
+          ]
+         ],
+         [
+          [
+           "നിങ്ങൾ",
+           "niṅṅaḷ"
+          ],
+          [
+           "സംസാരിക്കുന്നു",
+           "samsārikkunnu"
+          ]
+         ],
+         [
+          [
+           "അവൻ / അവൾ",
+           "avan / avaḷ"
+          ],
+          [
+           "സംസാരിക്കുന്നു",
+           "samsārikkunnu"
+          ]
+         ],
+         [
+          [
+           "ഞങ്ങൾ",
+           "ñaṅṅaḷ"
+          ],
+          [
+           "സംസാരിക്കുന്നു",
+           "samsārikkunnu"
+          ]
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       [
+        "ഞാൻ മലയാളം ___.",
+        "ñān malayāḷam ___."
+       ],
+       [
+        "സംസാരിക്കുന്നു",
+        "samsārikkunnu"
+       ],
+       {
+        "de": "Ich spreche Malayalam.",
+        "en": "I speak Malayalam."
+       },
+       [
+        [
+         "സംസാരിക്കുന്നു",
+         "samsārikkunnu"
+        ],
+        [
+         "സംസാരിക്കുക",
+         "samsārikkuka"
+        ]
+       ]
+      ],
+      [
+       [
+        "അവൾ കാപ്പി ___.",
+        "avaḷ kāppi ___."
+       ],
+       [
+        "കുടിക്കുന്നു",
+        "kuṭikkunnu"
+       ],
+       {
+        "de": "Sie trinkt Kaffee.",
+        "en": "She drinks coffee."
+       },
+       [
+        [
+         "കുടിക്കുന്നു",
+         "kuṭikkunnu"
+        ],
+        [
+         "കുടിക്കുക",
+         "kuṭikkuka"
+        ]
+       ]
+      ],
+      [
+       [
+        "ഞങ്ങൾ നാളെ ___.",
+        "ñaṅṅaḷ nāḷe ___."
+       ],
+       [
+        "പോകുന്നു",
+        "pōkunnu"
+       ],
+       {
+        "de": "Wir fahren morgen.",
+        "en": "We're leaving tomorrow."
+       },
+       [
+        [
+         "പോകുന്നു",
+         "pōkunnu"
+        ],
+        [
+         "പോകുക",
+         "pōkuka"
+        ]
+       ]
+      ],
+      [
+       [
+        "നിങ്ങൾ എവിടെ ___?",
+        "niṅṅaḷ eviṭe ___?"
+       ],
+       [
+        "താമസിക്കുന്നു",
+        "tāmasikkunnu"
+       ],
+       {
+        "de": "Wo wohnen Sie?",
+        "en": "Where do you live?"
+       },
+       [
+        [
+         "താമസിക്കുന്നു",
+         "tāmasikkunnu"
+        ],
+        [
+         "താമസിക്കുക",
+         "tāmasikkuka"
+        ]
+       ]
+      ],
+      [
+       [
+        "ഞാൻ ജോലി ___.",
+        "ñān jōli ___."
+       ],
+       [
+        "ചെയ്യുന്നു",
+        "ceyyunnu"
+       ],
+       {
+        "de": "Ich arbeite.",
+        "en": "I work."
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g05",
+     "type": "grammar",
+     "title": {
+      "de": "എനിക്ക് … വേണം – ich hätte gern",
+      "en": "എനിക്ക് … വേണം – I'd like"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "„Ich möchte / brauche“: എനിക്ക് (mir) + Ding + വേണം. Genauso: എനിക്കറിയാം (ich weiß), എനിക്ക് ഇഷ്ടമാണ് (ich mag)."
+       },
+       {
+        "ex": [
+         [
+          [
+           "എനിക്ക് വെള്ളം വേണം.",
+           "enikk veḷḷam vēṇam."
+          ],
+          "Ich hätte gern Wasser."
+         ],
+         [
+          [
+           "നിങ്ങൾക്ക് എന്ത് വേണം?",
+           "niṅṅaḷkk ent vēṇam?"
+          ],
+          "Was möchten Sie?"
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "“I'd like / need”: എനിക്ക് (to me) + thing + വേണം. The same way: എനിക്കറിയാം (I know), എനിക്ക് ഇഷ്ടമാണ് (I like)."
+       },
+       {
+        "ex": [
+         [
+          [
+           "എനിക്ക് വെള്ളം വേണം.",
+           "enikk veḷḷam vēṇam."
+          ],
+          "I'd like water."
+         ],
+         [
+          [
+           "നിങ്ങൾക്ക് എന്ത് വേണം?",
+           "niṅṅaḷkk ent vēṇam?"
+          ],
+          "What would you like?"
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       [
+        "___ വെള്ളം വേണം.",
+        "___ veḷḷam vēṇam."
+       ],
+       [
+        "എനിക്ക്",
+        "enikk"
+       ],
+       {
+        "de": "Ich hätte gern Wasser.",
+        "en": "I'd like water."
+       },
+       [
+        [
+         "എനിക്ക്",
+         "enikk"
+        ],
+        [
+         "ഞാൻ",
+         "ñān"
+        ]
+       ]
+      ],
+      [
+       [
+        "എനിക്ക് രണ്ട് ടിക്കറ്റ് ___.",
+        "enikk raṇṭ ṭikkaṭṭ ___."
+       ],
+       [
+        "വേണം",
+        "vēṇam"
+       ],
+       {
+        "de": "Ich möchte zwei Fahrkarten.",
+        "en": "I'd like two tickets."
+       },
+       [
+        [
+         "വേണം",
+         "vēṇam"
+        ],
+        [
+         "ഇല്ല",
+         "illa"
+        ]
+       ]
+      ],
+      [
+       [
+        "___ എന്ത് വേണം?",
+        "___ ent vēṇam?"
+       ],
+       [
+        "നിങ്ങൾക്ക്",
+        "niṅṅaḷkk"
+       ],
+       {
+        "de": "Was möchten Sie?",
+        "en": "What would you like?"
+       },
+       [
+        [
+         "നിങ്ങൾക്ക്",
+         "niṅṅaḷkk"
+        ],
+        [
+         "നിങ്ങൾ",
+         "niṅṅaḷ"
+        ]
+       ]
+      ],
+      [
+       [
+        "എനിക്ക് കേരളം ___.",
+        "enikk kēraḷam ___."
+       ],
+       [
+        "ഇഷ്ടമാണ്",
+        "iṣṭamāṇ"
+       ],
+       {
+        "de": "Ich mag Kerala.",
+        "en": "I like Kerala."
+       },
+       [
+        [
+         "ഇഷ്ടമാണ്",
+         "iṣṭamāṇ"
+        ],
+        [
+         "വേണം",
+         "vēṇam"
+        ]
+       ]
+      ],
+      [
+       [
+        "എനിക്ക് ഒരു ചായ ___.",
+        "enikk oru cāya ___."
+       ],
+       [
+        "വേണം",
+        "vēṇam"
+       ],
+       {
+        "de": "Ich hätte gern einen Tee.",
+        "en": "I'd like a tea."
+       },
+       null
+      ]
+     ]
+    }
+   ],
+   "subtitle": {
+    "de": "Das Präsens, എനിക്ക് … വേണം",
+    "en": "the present tense, എനിക്ക് … വേണം"
+   }
+  }
+ ]
+}

@@ -1,0 +1,652 @@
+{
+ "title": {
+  "de": "Die Schrift: Devanagari",
+  "en": "The script: Devanagari"
+ },
+ "subtitle": {
+  "de": "Wie {lang_de} geschrieben wird – Vokale, Konsonanten, Vokalzeichen",
+  "en": "How {lang_en} is written – vowels, consonants, vowel signs"
+ },
+ "lessons": [
+  {
+   "title": {
+    "de": "So funktioniert Devanagari",
+    "en": "How Devanagari works"
+   },
+   "blocks": [
+    {
+     "p": {
+      "de": "{lang_de} wird in Devanagari geschrieben, von links nach rechts. Die Buchstaben hängen an einer gemeinsamen Linie oben: नमस्ते (namaste).",
+      "en": "{lang_en} is written in Devanagari, from left to right. The letters hang from a shared line at the top: नमस्ते (namaste)."
+     }
+    },
+    {
+     "p": {
+      "de": "Jeder Konsonant enthält automatisch ein kurzes „a“: क ist nicht „k“, sondern „ka“. Andere Vokale werden als kleine Zeichen an den Konsonanten gehängt: का (kā), कि (ki), की (kī), कु (ku), के (ke), को (ko).",
+      "en": "Every consonant automatically contains a short “a”: क isn't “k” but “ka”. Other vowels are small signs attached to the consonant: का (kā), कि (ki), की (kī), कु (ku), के (ke), को (ko)."
+     }
+    },
+    {
+     "ex": [
+      [
+       [
+        "क + ा = का",
+        "ka + ā = kā"
+       ],
+       {
+        "de": "Konsonant + Vokalzeichen",
+        "en": "consonant + vowel sign"
+       }
+      ],
+      [
+       [
+        "न + म + स् + त + े = नमस्ते",
+        "namaste"
+       ],
+       {
+        "de": "hallo",
+        "en": "hello"
+       }
+      ],
+      [
+       [
+        "{self}",
+        "{self_rom}"
+       ],
+       {
+        "de": "{lang_de}",
+        "en": "{lang_en}"
+       }
+      ]
+     ]
+    },
+    {
+     "tip": {
+      "de": "Die Umschrift in diesem Kurs: ein Strich verlängert den Vokal (ā = langes a), ein Punkt darunter (ṭ, ḍ) bedeutet: Zunge nach hinten gebogen. ṁ macht den Vokal davor nasal. Beim Tippen darfst du Striche und Punkte weglassen – das zählt als „fast richtig“.",
+      "en": "The transliteration in this course: a bar makes the vowel long (ā = long a), a dot below (ṭ, ḍ) means: tongue curled back. ṁ makes the vowel before it nasal. When typing you may leave out bars and dots – that counts as “almost correct”."
+     }
+    }
+   ],
+   "ex": [
+    [
+     {
+      "de": "In welche Richtung schreibt man Devanagari?",
+      "en": "Which way is Devanagari written?"
+     },
+     {
+      "de": "von links nach rechts",
+      "en": "left to right"
+     },
+     "",
+     [
+      {
+       "de": "von links nach rechts",
+       "en": "left to right"
+      },
+      {
+       "de": "von rechts nach links",
+       "en": "right to left"
+      },
+      {
+       "de": "von oben nach unten",
+       "en": "top to bottom"
+      }
+     ]
+    ],
+    [
+     {
+      "de": "Wie spricht man क allein aus?",
+      "en": "How do you say क on its own?"
+     },
+     "ka",
+     "",
+     [
+      "k",
+      "ka",
+      "kā"
+     ]
+    ],
+    [
+     "का",
+     "kā",
+     "",
+     [
+      "ka",
+      "kā",
+      "ki"
+     ],
+     {
+      "de": "Wie spricht man das aus?",
+      "en": "How is this pronounced?"
+     }
+    ],
+    [
+     "की",
+     "kī",
+     "",
+     [
+      "ki",
+      "kī",
+      "ke"
+     ],
+     {
+      "de": "Wie spricht man das aus?",
+      "en": "How is this pronounced?"
+     }
+    ],
+    [
+     "को",
+     "ko",
+     "",
+     [
+      "ku",
+      "ke",
+      "ko"
+     ],
+     {
+      "de": "Wie spricht man das aus?",
+      "en": "How is this pronounced?"
+     }
+    ],
+    [
+     "नमस्ते",
+     [
+      "नमस्ते",
+      "namaste"
+     ],
+     "",
+     null,
+     {
+      "de": "Schreib es in Umschrift",
+      "en": "Write it in transliteration"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "vocab",
+   "title": {
+    "de": "Vokale",
+    "en": "Vowels"
+   },
+   "notes": [
+    {
+     "de": "So sehen Vokale am Wortanfang aus. In der Wortmitte werden sie zu Vokalzeichen (nächste Lektionen).",
+     "en": "This is what vowels look like at the start of a word. Inside a word they become vowel signs (later lessons)."
+    }
+   ],
+   "words": [
+    [
+     [
+      "अ",
+      "a"
+     ],
+     "kurzes a, fast wie „ö“ ohne Lippen",
+     "short a, like “u” in “but”"
+    ],
+    [
+     [
+      "आ",
+      "ā"
+     ],
+     "langes a wie in „Vater“",
+     "long a as in “father”"
+    ],
+    [
+     [
+      "इ",
+      "i"
+     ],
+     "kurzes i wie in „mit“",
+     "short i as in “sit”"
+    ],
+    [
+     [
+      "ई",
+      "ī"
+     ],
+     "langes i wie in „Lied“",
+     "long ee as in “see”"
+    ],
+    [
+     [
+      "उ",
+      "u"
+     ],
+     "kurzes u wie in „Mutter“",
+     "short u as in “put”"
+    ],
+    [
+     [
+      "ऊ",
+      "ū"
+     ],
+     "langes u wie in „gut“",
+     "long oo as in “food”"
+    ],
+    [
+     [
+      "ए",
+      "e"
+     ],
+     "langes e wie in „See“",
+     "long e as in “they”"
+    ],
+    [
+     [
+      "ऐ",
+      "ai"
+     ],
+     "offenes ä wie in „Bär“",
+     "open a as in “bad”"
+    ],
+    [
+     [
+      "ओ",
+      "o"
+     ],
+     "langes o wie in „so“",
+     "long o as in “go”"
+    ],
+    [
+     [
+      "औ",
+      "au"
+     ],
+     "offenes o wie in „Sonne“",
+     "open o as in “saw”"
+    ]
+   ]
+  },
+  {
+   "type": "vocab",
+   "title": {
+    "de": "Wichtige Konsonanten",
+    "en": "Important consonants"
+   },
+   "notes": [
+    {
+     "de": "{lang_de} unterscheidet behauchte Laute (kh, gh, th …) – mit einem hörbaren Hauch danach – von unbehauchten. „th“ ist also ein t mit Hauch, nie wie im Englischen.",
+     "en": "{lang_en} distinguishes aspirated sounds (kh, gh, th …) – with an audible puff of air – from unaspirated ones. So “th” is a t with a puff of air, never as in English “the”."
+    }
+   ],
+   "words": [
+    [
+     [
+      "क",
+      "ka"
+     ],
+     "k",
+     "k"
+    ],
+    [
+     [
+      "ख",
+      "kha"
+     ],
+     "k mit Hauch",
+     "k with a puff of air"
+    ],
+    [
+     [
+      "ग",
+      "ga"
+     ],
+     "g",
+     "g"
+    ],
+    [
+     [
+      "च",
+      "ca"
+     ],
+     "tsch wie in „Matsch“",
+     "ch as in “church”"
+    ],
+    [
+     [
+      "ज",
+      "ja"
+     ],
+     "dsch wie in „Dschungel“",
+     "j as in “jam”"
+    ],
+    [
+     [
+      "ट",
+      "ṭa"
+     ],
+     "t mit zurückgebogener Zunge",
+     "t with the tongue curled back"
+    ],
+    [
+     [
+      "त",
+      "ta"
+     ],
+     "t mit der Zunge an den Zähnen",
+     "t with the tongue on the teeth"
+    ],
+    [
+     [
+      "द",
+      "da"
+     ],
+     "d mit der Zunge an den Zähnen",
+     "d with the tongue on the teeth"
+    ],
+    [
+     [
+      "न",
+      "na"
+     ],
+     "n",
+     "n"
+    ],
+    [
+     [
+      "प",
+      "pa"
+     ],
+     "p",
+     "p"
+    ],
+    [
+     [
+      "ब",
+      "ba"
+     ],
+     "b",
+     "b"
+    ],
+    [
+     [
+      "म",
+      "ma"
+     ],
+     "m",
+     "m"
+    ],
+    [
+     [
+      "य",
+      "ya"
+     ],
+     "j wie in „ja“",
+     "y as in “yes”"
+    ],
+    [
+     [
+      "र",
+      "ra"
+     ],
+     "gerolltes r",
+     "rolled r"
+    ],
+    [
+     [
+      "ल",
+      "la"
+     ],
+     "l",
+     "l"
+    ],
+    [
+     [
+      "व",
+      "va"
+     ],
+     "zwischen w und v",
+     "between w and v"
+    ],
+    [
+     [
+      "स",
+      "sa"
+     ],
+     "scharfes s wie in „Haus“",
+     "s as in “sun”"
+    ],
+    [
+     [
+      "ह",
+      "ha"
+     ],
+     "h",
+     "h"
+    ]
+   ]
+  },
+  {
+   "title": {
+    "de": "Vokalzeichen (Matras)",
+    "en": "Vowel signs (matras)"
+   },
+   "blocks": [
+    {
+     "p": {
+      "de": "Nach einem Konsonanten schreibt man nicht den ganzen Vokal, sondern nur sein Zeichen. Manche stehen rechts, eins links, manche oben oder unten:",
+      "en": "After a consonant you don't write the full vowel, only its sign. Some go on the right, one on the left, some above or below:"
+     }
+    },
+    {
+     "table": [
+      [
+       {
+        "de": "Vokal",
+        "en": "Vowel"
+       },
+       {
+        "de": "Zeichen",
+        "en": "Sign"
+       },
+       {
+        "de": "mit क",
+        "en": "with क"
+       },
+       {
+        "de": "Position",
+        "en": "Position"
+       }
+      ],
+      [
+       [
+        "आ",
+        "ā"
+       ],
+       "ा",
+       [
+        "का",
+        "kā"
+       ],
+       {
+        "de": "rechts",
+        "en": "right"
+       }
+      ],
+      [
+       [
+        "इ",
+        "i"
+       ],
+       "ि",
+       [
+        "कि",
+        "ki"
+       ],
+       {
+        "de": "links (wird aber danach gesprochen!)",
+        "en": "left (but said after it!)"
+       }
+      ],
+      [
+       [
+        "ई",
+        "ī"
+       ],
+       "ी",
+       [
+        "की",
+        "kī"
+       ],
+       {
+        "de": "rechts",
+        "en": "right"
+       }
+      ],
+      [
+       [
+        "उ",
+        "u"
+       ],
+       "ु",
+       [
+        "कु",
+        "ku"
+       ],
+       {
+        "de": "unten",
+        "en": "below"
+       }
+      ],
+      [
+       [
+        "ऊ",
+        "ū"
+       ],
+       "ू",
+       [
+        "कू",
+        "kū"
+       ],
+       {
+        "de": "unten",
+        "en": "below"
+       }
+      ],
+      [
+       [
+        "ए",
+        "e"
+       ],
+       "े",
+       [
+        "के",
+        "ke"
+       ],
+       {
+        "de": "oben",
+        "en": "above"
+       }
+      ],
+      [
+       [
+        "ओ",
+        "o"
+       ],
+       "ो",
+       [
+        "को",
+        "ko"
+       ],
+       {
+        "de": "rechts + oben",
+        "en": "right + above"
+       }
+      ]
+     ]
+    },
+    {
+     "p": {
+      "de": "Ein Punkt oben (ं) oder ein Mondbogen (ँ) macht den Vokal nasal: हाँ (hāṁ, ja), मैं (maiṁ, ich).",
+      "en": "A dot on top (ं) or a moon sign (ँ) makes the vowel nasal: हाँ (hāṁ, yes), मैं (maiṁ, I)."
+     }
+    }
+   ],
+   "ex": [
+    [
+     "कि",
+     "ki",
+     "",
+     [
+      "ka",
+      "ki",
+      "kī"
+     ],
+     {
+      "de": "Wie spricht man das aus?",
+      "en": "How is this pronounced?"
+     }
+    ],
+    [
+     "के",
+     "ke",
+     "",
+     [
+      "ke",
+      "ko",
+      "kai"
+     ],
+     {
+      "de": "Wie spricht man das aus?",
+      "en": "How is this pronounced?"
+     }
+    ],
+    [
+     "नाम",
+     "nām",
+     "",
+     [
+      "nam",
+      "nām",
+      "nīm"
+     ],
+     {
+      "de": "Wie spricht man das aus? (heißt: Name)",
+      "en": "How is this pronounced? (means: name)"
+     }
+    ],
+    [
+     "दो",
+     "do",
+     "",
+     [
+      "da",
+      "du",
+      "do"
+     ],
+     {
+      "de": "Wie spricht man das aus? (heißt: zwei)",
+      "en": "How is this pronounced? (means: two)"
+     }
+    ],
+    [
+     "पानी",
+     [
+      "पानी",
+      "pānī"
+     ],
+     "",
+     null,
+     {
+      "de": "Schreib es in Umschrift (heißt: Wasser)",
+      "en": "Write it in transliteration (means: water)"
+     }
+    ],
+    [
+     "काम",
+     [
+      "काम",
+      "kām"
+     ],
+     "",
+     null,
+     {
+      "de": "Schreib es in Umschrift (heißt: Arbeit)",
+      "en": "Write it in transliteration (means: work)"
+     }
+    ]
+   ]
+  }
+ ]
+}

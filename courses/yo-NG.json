@@ -1,0 +1,2130 @@
+{
+ "id": "yo-NG",
+ "language": "yo",
+ "tag": "YO",
+ "name": {
+  "de": "Yoruba",
+  "en": "Yoruba"
+ },
+ "short": {
+  "de": "Yoruba",
+  "en": "Yoruba"
+ },
+ "variant": {
+  "de": "Yoruba (Nigeria), mit Tonzeichen",
+  "en": "Yoruba (Nigeria), with tone marks"
+ },
+ "level": "A1",
+ "coverage": {
+  "de": "A1 Teile 1–4 – wird erweitert",
+  "en": "A1 parts 1–4 – more coming"
+ },
+ "natives": [
+  "de",
+  "en"
+ ],
+ "accents": "àáèéẹìíòóọùúṣń",
+ "articles": [],
+ "equivalents": {},
+ "units": [
+  {
+   "id": "u1",
+   "title": {
+    "de": "Grundwortschatz",
+    "en": "Core words"
+   },
+   "subtitle": {
+    "de": "Die Wörter, die du überall brauchst",
+    "en": "The words you need everywhere"
+   },
+   "lessons": [
+    {
+     "id": "v01",
+     "type": "vocab",
+     "title": {
+      "de": "Begrüßen & Höflichkeit",
+      "en": "Greetings & politeness"
+     },
+     "notes": [
+      {
+       "de": "Respekt vor Älteren ist zentral: Mit ẹ (statt o) grüßt man höflich. Junge Männer verbeugen sich oft, junge Frauen knicksen bei der Begrüßung.",
+       "en": "Respect for elders is central: greeting with ẹ (instead of o) is polite. Young men often bow, young women curtsy when greeting."
+      }
+     ],
+     "words": [
+      [
+       "báwo ni?",
+       "hallo / wie geht's?",
+       "hello / how are you?"
+      ],
+      [
+       "ẹ ṣé",
+       "danke (höflich)",
+       "thank you (polite)"
+      ],
+      [
+       "ẹ jọ̀ọ́",
+       "bitte",
+       "please"
+      ],
+      [
+       "ẹ má bínú",
+       "Entschuldigung",
+       "sorry / excuse me"
+      ],
+      [
+       "kò tọ́pẹ́",
+       "keine Ursache",
+       "don't mention it"
+      ],
+      [
+       "ẹ káàárọ̀",
+       "guten Morgen",
+       "good morning"
+      ],
+      [
+       "ẹ káàsán",
+       "guten Tag (nachmittags)",
+       "good afternoon"
+      ],
+      [
+       "ẹ kúùrọ̀lẹ́",
+       "guten Abend",
+       "good evening"
+      ],
+      [
+       "ṣé àlàáfíà ni?",
+       "geht es dir gut?",
+       "are you well?"
+      ],
+      [
+       "dáadáa ni, ẹ ṣé",
+       "gut, danke",
+       "fine, thanks"
+      ],
+      [
+       "ó dàbọ̀",
+       "tschüss / auf Wiedersehen",
+       "bye / goodbye"
+      ],
+      [
+       "ó dìgbà",
+       "bis später",
+       "see you later"
+      ],
+      [
+       "ẹ n lẹ́",
+       "hallo (höflich, zu Älteren)",
+       "hello (polite, to elders)"
+      ]
+     ]
+    },
+    {
+     "id": "v02",
+     "type": "vocab",
+     "title": {
+      "de": "Kleine Wörter",
+      "en": "Small words"
+     },
+     "words": [
+      [
+       "bẹ́ẹ̀ni",
+       "ja",
+       "yes"
+      ],
+      [
+       "rárá",
+       "nein",
+       "no"
+      ],
+      [
+       "kò",
+       "nicht (vor dem Verb)",
+       "not (before the verb)"
+      ],
+      [
+       "àti",
+       "und",
+       "and"
+      ],
+      [
+       "ṣùgbọ́n",
+       "aber",
+       "but"
+      ],
+      [
+       "tàbí",
+       "oder",
+       "or"
+      ],
+      [
+       "pẹ̀lú",
+       "mit",
+       "with"
+      ],
+      [
+       "gan",
+       "sehr / wirklich",
+       "very / really"
+      ],
+      [
+       "ibí",
+       "hier",
+       "here"
+      ],
+      [
+       "ibẹ̀",
+       "dort",
+       "there"
+      ],
+      [
+       "náà",
+       "auch (nach dem Wort)",
+       "also / too (after the word)"
+      ],
+      [
+       "bóyá",
+       "vielleicht",
+       "maybe"
+      ]
+     ]
+    },
+    {
+     "id": "v03",
+     "type": "vocab",
+     "title": {
+      "de": "Personen",
+      "en": "People"
+     },
+     "notes": [
+      {
+       "de": "ẹ̀yin / ẹ ist die höfliche Form (Sie) und zugleich die Mehrzahl. òun heißt „er“ und „sie“.",
+       "en": "ẹ̀yin / ẹ is the polite “you” and also the plural. òun means “he” and “she”."
+      }
+     ],
+     "words": [
+      [
+       "èmi",
+       "ich",
+       "I"
+      ],
+      [
+       "ìwọ",
+       "du",
+       "you (informal)"
+      ],
+      [
+       "ẹ̀yin",
+       "Sie (höflich) / ihr",
+       "you (polite or plural)"
+      ],
+      [
+       "òun",
+       "er / sie",
+       "he / she"
+      ],
+      [
+       "àwa",
+       "wir",
+       "we"
+      ],
+      [
+       "àwọn",
+       "sie (mehrere)",
+       "they"
+      ],
+      [
+       "ènìyàn",
+       "die Person",
+       "the person"
+      ],
+      [
+       "ọkùnrin",
+       "der Mann",
+       "the man"
+      ],
+      [
+       "obìnrin",
+       "die Frau",
+       "the woman"
+      ],
+      [
+       "ọ̀rẹ́",
+       "der Freund / die Freundin",
+       "the friend"
+      ]
+     ]
+    },
+    {
+     "id": "v04",
+     "type": "vocab",
+     "title": {
+      "de": "Fragewörter",
+      "en": "Question words"
+     },
+     "words": [
+      [
+       "ibo",
+       "wo",
+       "where"
+      ],
+      [
+       "kí ni",
+       "was",
+       "what"
+      ],
+      [
+       "ta ni",
+       "wer",
+       "who"
+      ],
+      [
+       "ìgbà wo",
+       "wann",
+       "when"
+      ],
+      [
+       "báwo",
+       "wie",
+       "how"
+      ],
+      [
+       "èló",
+       "wie viel (Preis)",
+       "how much (price)"
+      ],
+      [
+       "èwo",
+       "welche(r, s)",
+       "which"
+      ],
+      [
+       "kí ló dé",
+       "warum",
+       "why"
+      ],
+      [
+       "nítorí",
+       "weil",
+       "because"
+      ],
+      [
+       "láti ibo",
+       "woher",
+       "where from"
+      ],
+      [
+       "aago mélòó",
+       "um wie viel Uhr",
+       "at what time"
+      ]
+     ]
+    },
+    {
+     "id": "v05",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Verben 1",
+      "en": "Key verbs 1"
+     },
+     "words": [
+      [
+       "jẹ́",
+       "sein",
+       "to be"
+      ],
+      [
+       "ní",
+       "haben",
+       "to have"
+      ],
+      [
+       "fẹ́",
+       "wollen / mögen",
+       "to want / like"
+      ],
+      [
+       "lè",
+       "können",
+       "can / to be able to"
+      ],
+      [
+       "lọ",
+       "gehen",
+       "to go"
+      ],
+      [
+       "wá",
+       "kommen",
+       "to come"
+      ],
+      [
+       "sọ̀rọ̀",
+       "sprechen",
+       "to speak"
+      ],
+      [
+       "jẹun",
+       "essen",
+       "to eat"
+      ],
+      [
+       "mu",
+       "trinken",
+       "to drink"
+      ],
+      [
+       "ṣe",
+       "machen / tun",
+       "to do / to make"
+      ],
+      [
+       "gbé",
+       "wohnen",
+       "to live (reside)"
+      ],
+      [
+       "fún",
+       "geben",
+       "to give"
+      ]
+     ]
+    },
+    {
+     "id": "v06",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Verben 2",
+      "en": "Key verbs 2"
+     },
+     "words": [
+      [
+       "yé",
+       "verständlich sein (ó yé mi = ich verstehe)",
+       "to be clear (ó yé mi = I understand)"
+      ],
+      [
+       "mọ̀",
+       "wissen",
+       "to know"
+      ],
+      [
+       "nílò",
+       "brauchen",
+       "to need"
+      ],
+      [
+       "sanwó",
+       "bezahlen",
+       "to pay"
+      ],
+      [
+       "rà",
+       "kaufen",
+       "to buy"
+      ],
+      [
+       "rí",
+       "sehen",
+       "to see"
+      ],
+      [
+       "ṣiṣẹ́",
+       "arbeiten",
+       "to work"
+      ],
+      [
+       "kà",
+       "lesen",
+       "to read"
+      ],
+      [
+       "kọ",
+       "schreiben",
+       "to write"
+      ],
+      [
+       "gbọ́",
+       "hören",
+       "to hear"
+      ],
+      [
+       "sùn",
+       "schlafen",
+       "to sleep"
+      ]
+     ]
+    },
+    {
+     "id": "v07",
+     "type": "vocab",
+     "title": {
+      "de": "Zahlen 0–10",
+      "en": "Numbers 0–10"
+     },
+     "notes": [
+      {
+       "de": "Yoruba hat drei Töne: hoch (á), mittel (a), tief (à). ẹ und ọ sind offene e- und o-Laute, ṣ ist sch. Beim Tippen darfst du die Zeichen weglassen – das zählt als „fast richtig“.",
+       "en": "Yoruba has three tones: high (á), mid (a), low (à). ẹ and ọ are open e and o sounds, ṣ is sh. When typing you may leave the marks out – that counts as “almost correct”."
+      }
+     ],
+     "words": [
+      [
+       "òdo",
+       "null",
+       "zero"
+      ],
+      [
+       "ọ̀kan",
+       "eins",
+       "one"
+      ],
+      [
+       "èjì",
+       "zwei",
+       "two"
+      ],
+      [
+       "ẹ̀ta",
+       "drei",
+       "three"
+      ],
+      [
+       "ẹ̀rin",
+       "vier",
+       "four"
+      ],
+      [
+       "àrún",
+       "fünf",
+       "five"
+      ],
+      [
+       "ẹ̀fà",
+       "sechs",
+       "six"
+      ],
+      [
+       "èje",
+       "sieben",
+       "seven"
+      ],
+      [
+       "ẹ̀jọ",
+       "acht",
+       "eight"
+      ],
+      [
+       "ẹ̀sán",
+       "neun",
+       "nine"
+      ],
+      [
+       "ẹ̀wá",
+       "zehn",
+       "ten"
+      ],
+      [
+       "nọ́mbà",
+       "die Zahl / die Nummer",
+       "the number"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u2",
+   "title": {
+    "de": "Erste Grammatik",
+    "en": "First grammar"
+   },
+   "lessons": [
+    {
+     "id": "g01",
+     "type": "grammar",
+     "title": {
+      "de": "Die drei Töne",
+      "en": "The three tones"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Yoruba ist eine Tonsprache: Die Tonhöhe ändert die Bedeutung. Die Zeichen auf den Vokalen zeigen den Ton."
+       },
+       {
+        "table": [
+         [
+          "Zeichen",
+          "Ton",
+          "Beispiel"
+         ],
+         [
+          "á",
+          "hoch",
+          "ọkọ́ – Hacke"
+         ],
+         [
+          "a",
+          "mittel",
+          "ọkọ – Ehemann"
+         ],
+         [
+          "à",
+          "tief",
+          "ọkọ̀ – Fahrzeug"
+         ]
+        ]
+       },
+       {
+        "tip": "ẹ (offenes e wie in „Bett“), ọ (offenes o wie in „Sonne“) und ṣ (sch) sind eigene Buchstaben. p spricht man „kp“ – beide Lippen und hinten zugleich."
+       }
+      ],
+      "en": [
+       {
+        "p": "Yoruba is a tonal language: pitch changes the meaning. The marks on the vowels show the tone."
+       },
+       {
+        "table": [
+         [
+          "Mark",
+          "Tone",
+          "Example"
+         ],
+         [
+          "á",
+          "high",
+          "ọkọ́ – hoe"
+         ],
+         [
+          "a",
+          "mid",
+          "ọkọ – husband"
+         ],
+         [
+          "à",
+          "low",
+          "ọkọ̀ – vehicle"
+         ]
+        ]
+       },
+       {
+        "tip": "ẹ (open e as in “bet”), ọ (open o as in “law”) and ṣ (sh) are separate letters. p is said “kp” – lips and back of the mouth at once."
+       }
+      ]
+     },
+     "exercises": [
+      [
+       {
+        "de": "Welches Wort heißt „Fahrzeug“?",
+        "en": "Which word means “vehicle”?"
+       },
+       "ọkọ̀",
+       "",
+       [
+        "ọkọ́",
+        "ọkọ",
+        "ọkọ̀"
+       ]
+      ],
+      [
+       {
+        "de": "Welches Wort heißt „Ehemann“?",
+        "en": "Which word means “husband”?"
+       },
+       "ọkọ",
+       "",
+       [
+        "ọkọ́",
+        "ọkọ",
+        "ọkọ̀"
+       ]
+      ],
+      [
+       {
+        "de": "Welcher Ton ist á?",
+        "en": "Which tone is á?"
+       },
+       {
+        "de": "hoch",
+        "en": "high"
+       },
+       "",
+       [
+        {
+         "de": "hoch",
+         "en": "high"
+        },
+        {
+         "de": "mittel",
+         "en": "mid"
+        },
+        {
+         "de": "tief",
+         "en": "low"
+        }
+       ]
+      ],
+      [
+       {
+        "de": "Welcher Ton ist à?",
+        "en": "Which tone is à?"
+       },
+       {
+        "de": "tief",
+        "en": "low"
+       },
+       "",
+       [
+        {
+         "de": "hoch",
+         "en": "high"
+        },
+        {
+         "de": "mittel",
+         "en": "mid"
+        },
+        {
+         "de": "tief",
+         "en": "low"
+        }
+       ]
+      ],
+      [
+       {
+        "de": "Wie spricht man ṣ?",
+        "en": "How is ṣ pronounced?"
+       },
+       {
+        "de": "wie „sch“",
+        "en": "like “sh”"
+       },
+       "",
+       [
+        {
+         "de": "wie „sch“",
+         "en": "like “sh”"
+        },
+        {
+         "de": "wie „s“",
+         "en": "like “s”"
+        },
+        {
+         "de": "wie „z“",
+         "en": "like “z”"
+        }
+       ]
+      ]
+     ]
+    },
+    {
+     "id": "g02",
+     "type": "grammar",
+     "title": {
+      "de": "Personen & „sein“",
+      "en": "Persons & “to be”"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Vor dem Verb stehen kurze Personenwörter: mo (ich), o (du), ó (er/sie), a (wir), ẹ (Sie/ihr), wọ́n (sie). „Ich bin …“ heißt mo jẹ́ … oder … ni mí."
+       },
+       {
+        "ex": [
+         [
+          "Mo fẹ́ omi.",
+          "Ich möchte Wasser."
+         ],
+         [
+          "Ó wà níbí.",
+          "Er/Sie ist hier."
+         ],
+         [
+          "Olùkọ́ ni mí.",
+          "Ich bin Lehrer(in)."
+         ],
+         [
+          "Wọ́n ń bọ̀.",
+          "Sie kommen."
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "Short person words go before the verb: mo (I), o (you), ó (he/she), a (we), ẹ (you, polite/plural), wọ́n (they). “I am …” is mo jẹ́ … or … ni mí."
+       },
+       {
+        "ex": [
+         [
+          "Mo fẹ́ omi.",
+          "I'd like water."
+         ],
+         [
+          "Ó wà níbí.",
+          "He/She is here."
+         ],
+         [
+          "Olùkọ́ ni mí.",
+          "I'm a teacher."
+         ],
+         [
+          "Wọ́n ń bọ̀.",
+          "They're coming."
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "___ fẹ́ omi.",
+       "Mo",
+       {
+        "de": "Ich möchte Wasser.",
+        "en": "I'd like water."
+       },
+       [
+        "Mo",
+        "Ó",
+        "Wọ́n"
+       ]
+      ],
+      [
+       "___ wà níbí.",
+       "Ó",
+       {
+        "de": "Er/Sie ist hier.",
+        "en": "He/She is here."
+       },
+       [
+        "Ó",
+        "Mo",
+        "A"
+       ]
+      ],
+      [
+       "___ ń bọ̀.",
+       "Wọ́n",
+       {
+        "de": "Sie kommen.",
+        "en": "They're coming."
+       },
+       [
+        "Wọ́n",
+        "Mo",
+        "O"
+       ]
+      ],
+      [
+       "Olùkọ́ ni ___.",
+       "mí",
+       {
+        "de": "Ich bin Lehrer(in).",
+        "en": "I'm a teacher."
+       },
+       [
+        "mí",
+        "ó",
+        "wọ́n"
+       ]
+      ],
+      [
+       "___ ń lọ sí ọjà.",
+       "A",
+       {
+        "de": "Wir gehen zum Markt.",
+        "en": "We're going to the market."
+       },
+       [
+        "A",
+        "Mo",
+        "Ó"
+       ]
+      ],
+      [
+       "___ fẹ́ tíì.",
+       "Mo",
+       {
+        "de": "Ich möchte Tee.",
+        "en": "I'd like tea."
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g03",
+     "type": "grammar",
+     "title": {
+      "de": "Verneinung & Fragen: kò & ṣé",
+      "en": "Negation & questions: kò & ṣé"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "kò (kurz: ò) steht vor dem Verb und verneint. Ja/Nein-Fragen beginnen mit ṣé."
+       },
+       {
+        "ex": [
+         [
+          "Mi ò mọ̀.",
+          "Ich weiß nicht."
+         ],
+         [
+          "Kò yé mi.",
+          "Ich verstehe nicht."
+         ],
+         [
+          "Ṣé ó jìnnà?",
+          "Ist es weit?"
+         ],
+         [
+          "Ṣé ẹ ń sọ Gẹ̀ẹ́sì?",
+          "Sprechen Sie Englisch?"
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "kò (short: ò) goes before the verb and negates. Yes/no questions start with ṣé."
+       },
+       {
+        "ex": [
+         [
+          "Mi ò mọ̀.",
+          "I don't know."
+         ],
+         [
+          "Kò yé mi.",
+          "I don't understand."
+         ],
+         [
+          "Ṣé ó jìnnà?",
+          "Is it far?"
+         ],
+         [
+          "Ṣé ẹ ń sọ Gẹ̀ẹ́sì?",
+          "Do you speak English?"
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "Mi ___ mọ̀.",
+       "ò",
+       {
+        "de": "Ich weiß nicht.",
+        "en": "I don't know."
+       },
+       [
+        "ò",
+        "ṣé",
+        "ni"
+       ]
+      ],
+      [
+       "___ yé mi.",
+       "Kò",
+       {
+        "de": "Ich verstehe nicht.",
+        "en": "I don't understand."
+       },
+       [
+        "Kò",
+        "Ṣé",
+        "Mo"
+       ]
+      ],
+      [
+       "___ ó jìnnà?",
+       "Ṣé",
+       {
+        "de": "Ist es weit?",
+        "en": "Is it far?"
+       },
+       [
+        "Ṣé",
+        "Kò",
+        "Mo"
+       ]
+      ],
+      [
+       "___ ẹ ní omi?",
+       "Ṣé",
+       {
+        "de": "Haben Sie Wasser?",
+        "en": "Do you have water?"
+       },
+       [
+        "Ṣé",
+        "Kò"
+       ]
+      ],
+      [
+       "Kò sí ___.",
+       "wàhálà",
+       {
+        "de": "Kein Problem.",
+        "en": "No problem."
+       },
+       [
+        "wàhálà",
+        "omi"
+       ]
+      ],
+      [
+       "Mi ò jẹ ___.",
+       "ẹran",
+       {
+        "de": "Ich esse kein Fleisch.",
+        "en": "I don't eat meat."
+       },
+       null
+      ]
+     ]
+    }
+   ],
+   "subtitle": {
+    "de": "Die drei Töne, Personen & „sein“, kò & ṣé",
+    "en": "the three tones, persons & “to be”, kò & ṣé"
+   }
+  },
+  {
+   "id": "u3",
+   "title": {
+    "de": "Einfache Bitten & Fragen",
+    "en": "Simple requests & questions"
+   },
+   "subtitle": {
+    "de": "Wo bin ich? Wo ist …? Können Sie bitte …? Uhrzeit, Datum, bestellen, bezahlen, Fahrkarten",
+    "en": "Where am I? Where is …? Can you please …? Time, date, ordering, paying, tickets"
+   },
+   "lessons": [
+    {
+     "id": "v08",
+     "type": "vocab",
+     "title": {
+      "de": "Wo bin ich? Wo ist …?",
+      "en": "Where am I? Where is …?"
+     },
+     "words": [
+      [
+       "níbo ni mo wà?",
+       "wo bin ich?",
+       "where am I?"
+      ],
+      [
+       "mo ti sọnù",
+       "ich habe mich verlaufen",
+       "I'm lost"
+      ],
+      [
+       "níbo ni ilé ìgbọ̀nsẹ̀ wà?",
+       "wo ist die Toilette?",
+       "where is the toilet?"
+      ],
+      [
+       "ilé ìgbọ̀nsẹ̀",
+       "die Toilette",
+       "the toilet"
+      ],
+      [
+       "níbo ni … wà?",
+       "wo ist …?",
+       "where is …?"
+      ],
+      [
+       "ṣé ó jìnnà?",
+       "ist es weit?",
+       "is it far?"
+      ],
+      [
+       "òsì",
+       "links",
+       "(on the) left"
+      ],
+      [
+       "ọ̀tún",
+       "rechts",
+       "(on the) right"
+      ],
+      [
+       "tààrà",
+       "geradeaus",
+       "straight ahead"
+      ],
+      [
+       "nítòsí",
+       "nah / in der Nähe",
+       "near / close by"
+      ],
+      [
+       "jìnnà",
+       "weit weg",
+       "far away"
+      ],
+      [
+       "máàpù",
+       "die Landkarte / der Stadtplan",
+       "the map"
+      ]
+     ]
+    },
+    {
+     "id": "v09",
+     "type": "vocab",
+     "title": {
+      "de": "Können Sie bitte …? Einfache Bitten",
+      "en": "Can you please …? Simple requests"
+     },
+     "words": [
+      [
+       "ẹ jọ̀ọ́, ẹ ràn mí lọ́wọ́",
+       "können Sie mir helfen?",
+       "can you help me?"
+      ],
+      [
+       "ẹ gbà mí o!",
+       "Hilfe!",
+       "help!"
+      ],
+      [
+       "ẹ sọ fún mi …",
+       "sagen Sie mir …",
+       "tell me …"
+      ],
+      [
+       "ẹ fi hàn mí",
+       "zeigen Sie es mir",
+       "show me"
+      ],
+      [
+       "ẹ kọ ọ́ sílẹ̀",
+       "schreiben Sie es auf",
+       "write it down"
+      ],
+      [
+       "ṣé mo lè …?",
+       "darf ich …?",
+       "may I …?"
+      ],
+      [
+       "ṣé ẹ ní …?",
+       "haben Sie …?",
+       "do you have …?"
+      ],
+      [
+       "mo fẹ́ …",
+       "ich hätte gern …",
+       "I'd like …"
+      ],
+      [
+       "mo nílò …",
+       "ich brauche …",
+       "I need …"
+      ],
+      [
+       "ẹ dúró díẹ̀",
+       "einen Moment, bitte",
+       "one moment, please"
+      ],
+      [
+       "ẹ jọ̀ọ́, ẹ yà fún mi",
+       "Entschuldigung, darf ich mal?",
+       "excuse me (may I get past?)"
+      ]
+     ]
+    },
+    {
+     "id": "v10",
+     "type": "vocab",
+     "title": {
+      "de": "Wenn du nicht verstehst",
+      "en": "When you don't understand"
+     },
+     "words": [
+      [
+       "kò yé mi",
+       "ich verstehe nicht",
+       "I don't understand"
+      ],
+      [
+       "ẹ tún sọ",
+       "sagen Sie es noch einmal",
+       "say it again"
+      ],
+      [
+       "ẹ sọ ọ́ díẹ̀díẹ̀",
+       "sprechen Sie langsam",
+       "say it slowly"
+      ],
+      [
+       "ṣé ẹ ń sọ Gẹ̀ẹ́sì?",
+       "sprechen Sie Englisch?",
+       "do you speak English?"
+      ],
+      [
+       "mi ò mọ̀",
+       "ich weiß nicht",
+       "I don't know"
+      ],
+      [
+       "báwo ni a ṣe ń sọ … ní Yorùbá?",
+       "wie sagt man … auf Yoruba?",
+       "how do you say … in Yoruba?"
+      ],
+      [
+       "kí ni … túmọ̀ sí?",
+       "was bedeutet …?",
+       "what does … mean?"
+      ],
+      [
+       "ọ̀rọ̀",
+       "das Wort",
+       "the word"
+      ],
+      [
+       "ó dáa",
+       "in Ordnung / okay",
+       "OK / all right"
+      ],
+      [
+       "dájúdájú",
+       "klar / natürlich",
+       "sure / of course"
+      ],
+      [
+       "kò sí wàhálà",
+       "kein Problem",
+       "no problem"
+      ]
+     ]
+    },
+    {
+     "id": "v11",
+     "type": "vocab",
+     "title": {
+      "de": "Zahlen 11–30",
+      "en": "Numbers 11–30"
+     },
+     "words": [
+      [
+       "ọ̀kanlá",
+       "elf",
+       "eleven"
+      ],
+      [
+       "èjìlá",
+       "zwölf",
+       "twelve"
+      ],
+      [
+       "ẹ̀tàlá",
+       "dreizehn",
+       "thirteen"
+      ],
+      [
+       "ẹ̀rìnlá",
+       "vierzehn",
+       "fourteen"
+      ],
+      [
+       "ẹ̀ẹ́dógún",
+       "fünfzehn",
+       "fifteen"
+      ],
+      [
+       "ẹ̀rìndínlógún",
+       "sechzehn",
+       "sixteen"
+      ],
+      [
+       "ẹ̀tàdínlógún",
+       "siebzehn",
+       "seventeen"
+      ],
+      [
+       "èjìdínlógún",
+       "achtzehn",
+       "eighteen"
+      ],
+      [
+       "ọ̀kàndínlógún",
+       "neunzehn",
+       "nineteen"
+      ],
+      [
+       "ogún",
+       "zwanzig",
+       "twenty"
+      ],
+      [
+       "ọ̀kànlélógún",
+       "einundzwanzig",
+       "twenty-one"
+      ],
+      [
+       "ọgbọ̀n",
+       "dreißig",
+       "thirty"
+      ]
+     ]
+    },
+    {
+     "id": "v12",
+     "type": "vocab",
+     "title": {
+      "de": "Wie spät ist es?",
+      "en": "What time is it?"
+     },
+     "words": [
+      [
+       "aago mélòó ló lù?",
+       "wie spät ist es?",
+       "what time is it?"
+      ],
+      [
+       "wákàtí",
+       "die Stunde / die Uhr",
+       "the hour / o'clock"
+      ],
+      [
+       "ìṣẹ́jú",
+       "die Minute",
+       "the minute"
+      ],
+      [
+       "ààbọ̀",
+       "halb",
+       "half"
+      ],
+      [
+       "nísinsìnyí",
+       "jetzt",
+       "now"
+      ],
+      [
+       "lẹ́yìn náà",
+       "später",
+       "later"
+      ],
+      [
+       "ṣáájú",
+       "vorher",
+       "before"
+      ],
+      [
+       "ní kùtùkùtù",
+       "früh",
+       "early"
+      ],
+      [
+       "pẹ́",
+       "spät sein / sich verspäten",
+       "to be late"
+      ],
+      [
+       "àárọ̀",
+       "der Morgen",
+       "the morning"
+      ],
+      [
+       "ọ̀sán",
+       "der Nachmittag",
+       "the afternoon"
+      ],
+      [
+       "ìrọ̀lẹ́",
+       "der Abend",
+       "the evening"
+      ],
+      [
+       "alẹ́",
+       "die Nacht",
+       "the night"
+      ]
+     ]
+    },
+    {
+     "id": "v13",
+     "type": "vocab",
+     "title": {
+      "de": "Welcher Tag ist heute?",
+      "en": "What day is it today?"
+     },
+     "words": [
+      [
+       "ọjọ́ wo ni òní?",
+       "welcher Tag ist heute?",
+       "what day is it today?"
+      ],
+      [
+       "òní",
+       "heute",
+       "today"
+      ],
+      [
+       "ọ̀la",
+       "morgen",
+       "tomorrow"
+      ],
+      [
+       "àná",
+       "gestern",
+       "yesterday"
+      ],
+      [
+       "Ọjọ́ Ajé",
+       "Montag",
+       "Monday"
+      ],
+      [
+       "Ọjọ́ Ìṣẹ́gun",
+       "Dienstag",
+       "Tuesday"
+      ],
+      [
+       "Ọjọ́rú",
+       "Mittwoch",
+       "Wednesday"
+      ],
+      [
+       "Ọjọ́bọ̀",
+       "Donnerstag",
+       "Thursday"
+      ],
+      [
+       "Ọjọ́ Ẹtì",
+       "Freitag",
+       "Friday"
+      ],
+      [
+       "Ọjọ́ Àbámẹ́ta",
+       "Samstag",
+       "Saturday"
+      ],
+      [
+       "Ọjọ́ Àìkú",
+       "Sonntag",
+       "Sunday"
+      ],
+      [
+       "ọjọ́",
+       "der Tag",
+       "the day"
+      ],
+      [
+       "ọ̀sẹ̀",
+       "die Woche",
+       "the week"
+      ]
+     ]
+    },
+    {
+     "id": "v14",
+     "type": "vocab",
+     "title": {
+      "de": "Sich vorstellen",
+      "en": "Introducing yourself"
+     },
+     "words": [
+      [
+       "orúkọ mi ni …",
+       "ich heiße …",
+       "my name is …"
+      ],
+      [
+       "kí ni orúkọ yín?",
+       "wie heißen Sie?",
+       "what's your name?"
+      ],
+      [
+       "inú mi dùn láti pàdé yín",
+       "freut mich",
+       "nice to meet you"
+      ],
+      [
+       "orúkọ",
+       "der Name",
+       "the name"
+      ],
+      [
+       "láti … ni mo ti wá",
+       "ich komme aus …",
+       "I'm from …"
+      ],
+      [
+       "ibo ni ẹ ti wá?",
+       "woher kommen Sie?",
+       "where are you from?"
+      ],
+      [
+       "mo ń gbé ní …",
+       "ich wohne in …",
+       "I live in …"
+      ],
+      [
+       "mo ń sọ Yorùbá díẹ̀",
+       "ich spreche ein bisschen Yoruba",
+       "I speak a little Yoruba"
+      ],
+      [
+       "Jámánì",
+       "Deutschland",
+       "Germany"
+      ],
+      [
+       "èdè Jámánì",
+       "Deutsch (die Sprache)",
+       "German (the language)"
+      ],
+      [
+       "èdè Gẹ̀ẹ́sì",
+       "Englisch (die Sprache)",
+       "English (the language)"
+      ],
+      [
+       "èdè Yorùbá",
+       "Yoruba (die Sprache)",
+       "Yoruba (the language)"
+      ]
+     ]
+    },
+    {
+     "id": "v15",
+     "type": "vocab",
+     "title": {
+      "de": "Im Café: bestellen",
+      "en": "At the café: ordering"
+     },
+     "words": [
+      [
+       "kọfí",
+       "der Kaffee",
+       "the coffee"
+      ],
+      [
+       "tíì",
+       "der Tee",
+       "the tea"
+      ],
+      [
+       "omi",
+       "das Wasser",
+       "the water"
+      ],
+      [
+       "ọtí bíà",
+       "das Bier",
+       "the beer"
+      ],
+      [
+       "wáìnì",
+       "der Wein",
+       "the wine"
+      ],
+      [
+       "omi èso",
+       "der Saft",
+       "the juice"
+      ],
+      [
+       "wàrà",
+       "die Milch",
+       "the milk"
+      ],
+      [
+       "ṣúgà",
+       "der Zucker",
+       "the sugar"
+      ],
+      [
+       "búrẹ́dì",
+       "das Brot",
+       "the bread"
+      ],
+      [
+       "ẹ fi òmíràn kún un",
+       "noch eins, bitte",
+       "one more, please"
+      ],
+      [
+       "ẹ mú ìwé owó wá",
+       "die Rechnung, bitte",
+       "the bill, please"
+      ]
+     ]
+    },
+    {
+     "id": "v16",
+     "type": "vocab",
+     "title": {
+      "de": "Bezahlen: Was kostet das?",
+      "en": "Paying: how much is it?"
+     },
+     "words": [
+      [
+       "èló ni?",
+       "wie viel kostet das?",
+       "how much is it?"
+      ],
+      [
+       "owó",
+       "das Geld",
+       "the money"
+      ],
+      [
+       "náírà",
+       "die Naira",
+       "the naira"
+      ],
+      [
+       "káàdì",
+       "die Karte (Bankkarte)",
+       "the (bank) card"
+      ],
+      [
+       "ṣé mo lè fi káàdì sanwó?",
+       "kann ich mit Karte zahlen?",
+       "can I pay by card?"
+      ],
+      [
+       "owó lọ́wọ́",
+       "bar / das Bargeld",
+       "cash"
+      ],
+      [
+       "iye owó",
+       "der Preis",
+       "the price"
+      ],
+      [
+       "wọ́n",
+       "teuer",
+       "expensive"
+      ],
+      [
+       "pọ̀",
+       "billig",
+       "cheap"
+      ],
+      [
+       "ó wọ́n jù",
+       "das ist zu teuer",
+       "that's too expensive"
+      ],
+      [
+       "àpò",
+       "die Tüte",
+       "the bag"
+      ],
+      [
+       "ìwé ẹ̀rí owó",
+       "die Quittung",
+       "the receipt"
+      ]
+     ]
+    },
+    {
+     "id": "v17",
+     "type": "vocab",
+     "title": {
+      "de": "Unterwegs: Fahrkarten & Verkehrsmittel",
+      "en": "Getting around: tickets & transport"
+     },
+     "words": [
+      [
+       "tíkẹ́ẹ̀tì",
+       "die Fahrkarte / das Ticket",
+       "the ticket"
+      ],
+      [
+       "tíkẹ́ẹ̀tì sí …",
+       "eine Fahrkarte nach …",
+       "a ticket to …"
+      ],
+      [
+       "ìgbà wo ni … máa kúrò?",
+       "wann fährt … ab?",
+       "what time does … leave?"
+      ],
+      [
+       "bọ́ọ̀sì",
+       "der Bus",
+       "the bus"
+      ],
+      [
+       "ọkọ̀ ojú irin",
+       "der Zug",
+       "the train"
+      ],
+      [
+       "ibùdókọ̀",
+       "die Haltestelle",
+       "the stop"
+      ],
+      [
+       "ibùdó ọkọ̀ ojú irin",
+       "der Bahnhof",
+       "the station"
+      ],
+      [
+       "takisí",
+       "das Taxi",
+       "the taxi"
+      ],
+      [
+       "pápákọ̀ òfurufú",
+       "der Flughafen",
+       "the airport"
+      ],
+      [
+       "ọkọ̀ ayọ́kẹ́lẹ́",
+       "das Auto",
+       "the car"
+      ],
+      [
+       "ọkọ̀ òfurufú",
+       "das Flugzeug",
+       "the plane"
+      ]
+     ]
+    },
+    {
+     "id": "v18",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Orte in der Stadt",
+      "en": "Important places in town"
+     },
+     "words": [
+      [
+       "ilé oògùn",
+       "die Apotheke",
+       "the pharmacy"
+      ],
+      [
+       "ilé ìtajà ńlá",
+       "der Supermarkt",
+       "the supermarket"
+      ],
+      [
+       "ATM",
+       "der Geldautomat",
+       "the cash machine / ATM"
+      ],
+      [
+       "ilé oúnjẹ",
+       "das Restaurant",
+       "the restaurant"
+      ],
+      [
+       "ilé ìfowópamọ́",
+       "die Bank",
+       "the bank"
+      ],
+      [
+       "ṣọ́ọ̀bù",
+       "der Laden",
+       "the shop"
+      ],
+      [
+       "ọjà",
+       "der Markt",
+       "the market"
+      ],
+      [
+       "ilé ìwòsàn",
+       "das Krankenhaus",
+       "the hospital"
+      ],
+      [
+       "ilé ìtura",
+       "das Hotel",
+       "the hotel"
+      ],
+      [
+       "ó ṣí",
+       "geöffnet / offen",
+       "open"
+      ],
+      [
+       "ó ti",
+       "geschlossen",
+       "closed"
+      ],
+      [
+       "òpópónà",
+       "die Straße",
+       "the street"
+      ],
+      [
+       "ìlú",
+       "die Stadt",
+       "the city / town"
+      ]
+     ]
+    },
+    {
+     "id": "v19",
+     "type": "vocab",
+     "title": {
+      "de": "Im Restaurant",
+      "en": "At the restaurant"
+     },
+     "words": [
+      [
+       "tábìlì fún ènìyàn méjì",
+       "einen Tisch für zwei, bitte",
+       "a table for two, please"
+      ],
+      [
+       "àtòjọ oúnjẹ",
+       "die Speisekarte",
+       "the menu"
+      ],
+      [
+       "òṣìṣẹ́ ilé oúnjẹ",
+       "der Kellner",
+       "the waiter"
+      ],
+      [
+       "oúnjẹ",
+       "das Essen",
+       "the food"
+      ],
+      [
+       "ẹran",
+       "das Fleisch",
+       "the meat"
+      ],
+      [
+       "ẹja",
+       "der Fisch",
+       "the fish"
+      ],
+      [
+       "mi ò jẹ ẹran",
+       "ich esse kein Fleisch",
+       "I don't eat meat"
+      ],
+      [
+       "ó dùn",
+       "lecker",
+       "delicious"
+      ],
+      [
+       "ìwé owó",
+       "die Rechnung",
+       "the bill"
+      ],
+      [
+       "ẹ gbádùn oúnjẹ yín",
+       "guten Appetit",
+       "enjoy your meal"
+      ],
+      [
+       "oúnjẹ alẹ́",
+       "das Abendessen",
+       "the dinner"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u4",
+   "title": {
+    "de": "Einfache Grammatik",
+    "en": "Simple grammar"
+   },
+   "lessons": [
+    {
+     "id": "g04",
+     "type": "grammar",
+     "title": {
+      "de": "Zeit: ń, ti, máa",
+      "en": "Time: ń, ti, máa"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Verben ändern sich nicht. Kleine Wörter vor dem Verb zeigen die Zeit:"
+       },
+       {
+        "table": [
+         [
+          "Wort",
+          "Bedeutung",
+          "Beispiel"
+         ],
+         [
+          "ń",
+          "gerade / gewöhnlich",
+          "Mo ń jẹun."
+         ],
+         [
+          "ti",
+          "schon (vorbei)",
+          "Mo ti jẹun."
+         ],
+         [
+          "máa",
+          "werden (Zukunft)",
+          "Mo máa jẹun."
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "Verbs don't change. Small words before the verb show the time:"
+       },
+       {
+        "table": [
+         [
+          "Word",
+          "Meaning",
+          "Example"
+         ],
+         [
+          "ń",
+          "now / usually",
+          "Mo ń jẹun."
+         ],
+         [
+          "ti",
+          "already (done)",
+          "Mo ti jẹun."
+         ],
+         [
+          "máa",
+          "will (future)",
+          "Mo máa jẹun."
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "Mo ___ jẹun.",
+       "ń",
+       {
+        "de": "Ich esse gerade.",
+        "en": "I'm eating."
+       },
+       [
+        "ń",
+        "ti",
+        "máa"
+       ]
+      ],
+      [
+       "Mo ___ jẹun.",
+       "ti",
+       {
+        "de": "Ich habe schon gegessen.",
+        "en": "I've already eaten."
+       },
+       [
+        "ń",
+        "ti",
+        "máa"
+       ]
+      ],
+      [
+       "Mo ___ wá ní ọ̀la.",
+       "máa",
+       {
+        "de": "Ich komme morgen.",
+        "en": "I'll come tomorrow."
+       },
+       [
+        "ń",
+        "ti",
+        "máa"
+       ]
+      ],
+      [
+       "Mo ___ sọnù.",
+       "ti",
+       {
+        "de": "Ich habe mich verlaufen.",
+        "en": "I'm lost."
+       },
+       [
+        "ń",
+        "ti"
+       ]
+      ],
+      [
+       "Mo ___ gbé ní Lagos.",
+       "ń",
+       {
+        "de": "Ich wohne in Lagos.",
+        "en": "I live in Lagos."
+       },
+       [
+        "ń",
+        "máa"
+       ]
+      ],
+      [
+       "Ọkọ̀ ___ dé.",
+       "ti",
+       {
+        "de": "Das Auto ist angekommen.",
+        "en": "The car has arrived."
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g05",
+     "type": "grammar",
+     "title": {
+      "de": "Höflich mit ẹ",
+      "en": "Polite with ẹ"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Zu Älteren und Fremden sagt man ẹ statt o – in Grüßen, Bitten und Fragen. Das ist sehr wichtig."
+       },
+       {
+        "table": [
+         [
+          "vertraut",
+          "höflich",
+          "Bedeutung"
+         ],
+         [
+          "ẹ káàárọ̀ / káàárọ̀",
+          "ẹ káàárọ̀",
+          "guten Morgen"
+         ],
+         [
+          "o ṣé",
+          "ẹ ṣé",
+          "danke"
+         ],
+         [
+          "jọ̀ọ́",
+          "ẹ jọ̀ọ́",
+          "bitte"
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "With elders and strangers you say ẹ instead of o – in greetings, requests and questions. This matters a lot."
+       },
+       {
+        "table": [
+         [
+          "familiar",
+          "polite",
+          "Meaning"
+         ],
+         [
+          "ẹ káàárọ̀ / káàárọ̀",
+          "ẹ káàárọ̀",
+          "good morning"
+         ],
+         [
+          "o ṣé",
+          "ẹ ṣé",
+          "thank you"
+         ],
+         [
+          "jọ̀ọ́",
+          "ẹ jọ̀ọ́",
+          "please"
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       {
+        "de": "Danke (zu einer älteren Person)",
+        "en": "Thank you (to an older person)"
+       },
+       "ẹ ṣé",
+       "",
+       [
+        "ẹ ṣé",
+        "o ṣé"
+       ],
+       {
+        "de": "Wähle die höfliche Form",
+        "en": "Choose the polite form"
+       }
+      ],
+      [
+       {
+        "de": "Guten Morgen (zu einer älteren Person)",
+        "en": "Good morning (to an older person)"
+       },
+       "ẹ káàárọ̀",
+       "",
+       [
+        "ẹ káàárọ̀",
+        "káàárọ̀"
+       ],
+       {
+        "de": "Wähle die höfliche Form",
+        "en": "Choose the polite form"
+       }
+      ],
+      [
+       "___ jọ̀ọ́, níbo ni ọjà wà?",
+       "Ẹ",
+       {
+        "de": "Bitte, wo ist der Markt?",
+        "en": "Please, where is the market?"
+       },
+       [
+        "Ẹ",
+        "O"
+       ]
+      ],
+      [
+       "Ṣé ___ ń sọ Gẹ̀ẹ́sì?",
+       "ẹ",
+       {
+        "de": "Sprechen Sie Englisch?",
+        "en": "Do you speak English?"
+       },
+       [
+        "ẹ",
+        "o"
+       ]
+      ],
+      [
+       "___ má bínú.",
+       "Ẹ",
+       {
+        "de": "Entschuldigung.",
+        "en": "Sorry."
+       },
+       null
+      ]
+     ]
+    }
+   ],
+   "subtitle": {
+    "de": "Zeit mit ń / ti / máa, höflich mit ẹ",
+    "en": "time with ń / ti / máa, polite with ẹ"
+   }
+  }
+ ]
+}

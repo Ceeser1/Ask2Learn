@@ -1,0 +1,4795 @@
+{
+ "id": "hi-IN",
+ "language": "hi",
+ "tag": "HI",
+ "name": {
+  "de": "Hindi (Indien)",
+  "en": "Hindi (India)"
+ },
+ "short": {
+  "de": "Hindi",
+  "en": "Hindi"
+ },
+ "variant": {
+  "de": "Hindi in Devanagari-Schrift, mit Umschrift",
+  "en": "Hindi in Devanagari script, with transliteration"
+ },
+ "level": "A1",
+ "coverage": {
+  "de": "A1 Teile 1–4 – wird erweitert",
+  "en": "A1 parts 1–4 – more coming"
+ },
+ "natives": [
+  "de",
+  "en"
+ ],
+ "romanization": {
+  "de": "Umschrift",
+  "en": "transliteration"
+ },
+ "accents": "āīūṛṭḍṇśṣṅṁ",
+ "articles": [],
+ "equivalents": {},
+ "units": [
+  {
+   "id": "u0",
+   "title": {
+    "de": "Die Schrift: Devanagari",
+    "en": "The script: Devanagari"
+   },
+   "subtitle": {
+    "de": "Wie Hindi geschrieben wird – Vokale, Konsonanten, Vokalzeichen",
+    "en": "How Hindi is written – vowels, consonants, vowel signs"
+   },
+   "lessons": [
+    {
+     "id": "s01",
+     "type": "grammar",
+     "title": {
+      "de": "So funktioniert Devanagari",
+      "en": "How Devanagari works"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Hindi wird in Devanagari geschrieben, von links nach rechts. Die Buchstaben hängen an einer gemeinsamen Linie oben: नमस्ते (namaste)."
+       },
+       {
+        "p": "Jeder Konsonant enthält automatisch ein kurzes „a“: क ist nicht „k“, sondern „ka“. Andere Vokale werden als kleine Zeichen an den Konsonanten gehängt: का (kā), कि (ki), की (kī), कु (ku), के (ke), को (ko)."
+       },
+       {
+        "ex": [
+         [
+          [
+           "क + ा = का",
+           "ka + ā = kā"
+          ],
+          "Konsonant + Vokalzeichen"
+         ],
+         [
+          [
+           "न + म + स् + त + े = नमस्ते",
+           "namaste"
+          ],
+          "hallo"
+         ],
+         [
+          [
+           "हिंदी",
+           "hindī"
+          ],
+          "Hindi"
+         ]
+        ]
+       },
+       {
+        "tip": "Die Umschrift in diesem Kurs: ein Strich verlängert den Vokal (ā = langes a), ein Punkt darunter (ṭ, ḍ) bedeutet: Zunge nach hinten gebogen. ṁ macht den Vokal davor nasal. Beim Tippen darfst du Striche und Punkte weglassen – das zählt als „fast richtig“."
+       }
+      ],
+      "en": [
+       {
+        "p": "Hindi is written in Devanagari, from left to right. The letters hang from a shared line at the top: नमस्ते (namaste)."
+       },
+       {
+        "p": "Every consonant automatically contains a short “a”: क isn't “k” but “ka”. Other vowels are small signs attached to the consonant: का (kā), कि (ki), की (kī), कु (ku), के (ke), को (ko)."
+       },
+       {
+        "ex": [
+         [
+          [
+           "क + ा = का",
+           "ka + ā = kā"
+          ],
+          "consonant + vowel sign"
+         ],
+         [
+          [
+           "न + म + स् + त + े = नमस्ते",
+           "namaste"
+          ],
+          "hello"
+         ],
+         [
+          [
+           "हिंदी",
+           "hindī"
+          ],
+          "Hindi"
+         ]
+        ]
+       },
+       {
+        "tip": "The transliteration in this course: a bar makes the vowel long (ā = long a), a dot below (ṭ, ḍ) means: tongue curled back. ṁ makes the vowel before it nasal. When typing you may leave out bars and dots – that counts as “almost correct”."
+       }
+      ]
+     },
+     "exercises": [
+      [
+       {
+        "de": "In welche Richtung schreibt man Devanagari?",
+        "en": "Which way is Devanagari written?"
+       },
+       {
+        "de": "von links nach rechts",
+        "en": "left to right"
+       },
+       "",
+       [
+        {
+         "de": "von links nach rechts",
+         "en": "left to right"
+        },
+        {
+         "de": "von rechts nach links",
+         "en": "right to left"
+        },
+        {
+         "de": "von oben nach unten",
+         "en": "top to bottom"
+        }
+       ]
+      ],
+      [
+       {
+        "de": "Wie spricht man क allein aus?",
+        "en": "How do you say क on its own?"
+       },
+       "ka",
+       "",
+       [
+        "k",
+        "ka",
+        "kā"
+       ]
+      ],
+      [
+       "का",
+       "kā",
+       "",
+       [
+        "ka",
+        "kā",
+        "ki"
+       ],
+       {
+        "de": "Wie spricht man das aus?",
+        "en": "How is this pronounced?"
+       }
+      ],
+      [
+       "की",
+       "kī",
+       "",
+       [
+        "ki",
+        "kī",
+        "ke"
+       ],
+       {
+        "de": "Wie spricht man das aus?",
+        "en": "How is this pronounced?"
+       }
+      ],
+      [
+       "को",
+       "ko",
+       "",
+       [
+        "ku",
+        "ke",
+        "ko"
+       ],
+       {
+        "de": "Wie spricht man das aus?",
+        "en": "How is this pronounced?"
+       }
+      ],
+      [
+       "नमस्ते",
+       [
+        "नमस्ते",
+        "namaste"
+       ],
+       "",
+       null,
+       {
+        "de": "Schreib es in Umschrift",
+        "en": "Write it in transliteration"
+       }
+      ]
+     ]
+    },
+    {
+     "id": "s02",
+     "type": "vocab",
+     "letters": true,
+     "title": {
+      "de": "Vokale",
+      "en": "Vowels"
+     },
+     "notes": [
+      {
+       "de": "So sehen Vokale am Wortanfang aus. In der Wortmitte werden sie zu Vokalzeichen (nächste Lektionen).",
+       "en": "This is what vowels look like at the start of a word. Inside a word they become vowel signs (later lessons)."
+      }
+     ],
+     "words": [
+      [
+       [
+        "अ",
+        "a"
+       ],
+       "kurzes a, fast wie „ö“ ohne Lippen",
+       "short a, like “u” in “but”"
+      ],
+      [
+       [
+        "आ",
+        "ā"
+       ],
+       "langes a wie in „Vater“",
+       "long a as in “father”"
+      ],
+      [
+       [
+        "इ",
+        "i"
+       ],
+       "kurzes i wie in „mit“",
+       "short i as in “sit”"
+      ],
+      [
+       [
+        "ई",
+        "ī"
+       ],
+       "langes i wie in „Lied“",
+       "long ee as in “see”"
+      ],
+      [
+       [
+        "उ",
+        "u"
+       ],
+       "kurzes u wie in „Mutter“",
+       "short u as in “put”"
+      ],
+      [
+       [
+        "ऊ",
+        "ū"
+       ],
+       "langes u wie in „gut“",
+       "long oo as in “food”"
+      ],
+      [
+       [
+        "ए",
+        "e"
+       ],
+       "langes e wie in „See“",
+       "long e as in “they”"
+      ],
+      [
+       [
+        "ऐ",
+        "ai"
+       ],
+       "offenes ä wie in „Bär“",
+       "open a as in “bad”"
+      ],
+      [
+       [
+        "ओ",
+        "o"
+       ],
+       "langes o wie in „so“",
+       "long o as in “go”"
+      ],
+      [
+       [
+        "औ",
+        "au"
+       ],
+       "offenes o wie in „Sonne“",
+       "open o as in “saw”"
+      ]
+     ]
+    },
+    {
+     "id": "s03",
+     "type": "vocab",
+     "letters": true,
+     "title": {
+      "de": "Wichtige Konsonanten",
+      "en": "Important consonants"
+     },
+     "notes": [
+      {
+       "de": "Hindi unterscheidet behauchte Laute (kh, gh, th …) – mit einem hörbaren Hauch danach – von unbehauchten. „th“ ist also ein t mit Hauch, nie wie im Englischen.",
+       "en": "Hindi distinguishes aspirated sounds (kh, gh, th …) – with an audible puff of air – from unaspirated ones. So “th” is a t with a puff of air, never as in English “the”."
+      }
+     ],
+     "words": [
+      [
+       [
+        "क",
+        "ka"
+       ],
+       "k",
+       "k"
+      ],
+      [
+       [
+        "ख",
+        "kha"
+       ],
+       "k mit Hauch",
+       "k with a puff of air"
+      ],
+      [
+       [
+        "ग",
+        "ga"
+       ],
+       "g",
+       "g"
+      ],
+      [
+       [
+        "च",
+        "ca"
+       ],
+       "tsch wie in „Matsch“",
+       "ch as in “church”"
+      ],
+      [
+       [
+        "ज",
+        "ja"
+       ],
+       "dsch wie in „Dschungel“",
+       "j as in “jam”"
+      ],
+      [
+       [
+        "ट",
+        "ṭa"
+       ],
+       "t mit zurückgebogener Zunge",
+       "t with the tongue curled back"
+      ],
+      [
+       [
+        "त",
+        "ta"
+       ],
+       "t mit der Zunge an den Zähnen",
+       "t with the tongue on the teeth"
+      ],
+      [
+       [
+        "द",
+        "da"
+       ],
+       "d mit der Zunge an den Zähnen",
+       "d with the tongue on the teeth"
+      ],
+      [
+       [
+        "न",
+        "na"
+       ],
+       "n",
+       "n"
+      ],
+      [
+       [
+        "प",
+        "pa"
+       ],
+       "p",
+       "p"
+      ],
+      [
+       [
+        "ब",
+        "ba"
+       ],
+       "b",
+       "b"
+      ],
+      [
+       [
+        "म",
+        "ma"
+       ],
+       "m",
+       "m"
+      ],
+      [
+       [
+        "य",
+        "ya"
+       ],
+       "j wie in „ja“",
+       "y as in “yes”"
+      ],
+      [
+       [
+        "र",
+        "ra"
+       ],
+       "gerolltes r",
+       "rolled r"
+      ],
+      [
+       [
+        "ल",
+        "la"
+       ],
+       "l",
+       "l"
+      ],
+      [
+       [
+        "व",
+        "va"
+       ],
+       "zwischen w und v",
+       "between w and v"
+      ],
+      [
+       [
+        "स",
+        "sa"
+       ],
+       "scharfes s wie in „Haus“",
+       "s as in “sun”"
+      ],
+      [
+       [
+        "ह",
+        "ha"
+       ],
+       "h",
+       "h"
+      ]
+     ]
+    },
+    {
+     "id": "s04",
+     "type": "grammar",
+     "title": {
+      "de": "Vokalzeichen (Matras)",
+      "en": "Vowel signs (matras)"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Nach einem Konsonanten schreibt man nicht den ganzen Vokal, sondern nur sein Zeichen. Manche stehen rechts, eins links, manche oben oder unten:"
+       },
+       {
+        "table": [
+         [
+          "Vokal",
+          "Zeichen",
+          "mit क",
+          "Position"
+         ],
+         [
+          [
+           "आ",
+           "ā"
+          ],
+          "ा",
+          [
+           "का",
+           "kā"
+          ],
+          "rechts"
+         ],
+         [
+          [
+           "इ",
+           "i"
+          ],
+          "ि",
+          [
+           "कि",
+           "ki"
+          ],
+          "links (wird aber danach gesprochen!)"
+         ],
+         [
+          [
+           "ई",
+           "ī"
+          ],
+          "ी",
+          [
+           "की",
+           "kī"
+          ],
+          "rechts"
+         ],
+         [
+          [
+           "उ",
+           "u"
+          ],
+          "ु",
+          [
+           "कु",
+           "ku"
+          ],
+          "unten"
+         ],
+         [
+          [
+           "ऊ",
+           "ū"
+          ],
+          "ू",
+          [
+           "कू",
+           "kū"
+          ],
+          "unten"
+         ],
+         [
+          [
+           "ए",
+           "e"
+          ],
+          "े",
+          [
+           "के",
+           "ke"
+          ],
+          "oben"
+         ],
+         [
+          [
+           "ओ",
+           "o"
+          ],
+          "ो",
+          [
+           "को",
+           "ko"
+          ],
+          "rechts + oben"
+         ]
+        ]
+       },
+       {
+        "p": "Ein Punkt oben (ं) oder ein Mondbogen (ँ) macht den Vokal nasal: हाँ (hāṁ, ja), मैं (maiṁ, ich)."
+       }
+      ],
+      "en": [
+       {
+        "p": "After a consonant you don't write the full vowel, only its sign. Some go on the right, one on the left, some above or below:"
+       },
+       {
+        "table": [
+         [
+          "Vowel",
+          "Sign",
+          "with क",
+          "Position"
+         ],
+         [
+          [
+           "आ",
+           "ā"
+          ],
+          "ा",
+          [
+           "का",
+           "kā"
+          ],
+          "right"
+         ],
+         [
+          [
+           "इ",
+           "i"
+          ],
+          "ि",
+          [
+           "कि",
+           "ki"
+          ],
+          "left (but said after it!)"
+         ],
+         [
+          [
+           "ई",
+           "ī"
+          ],
+          "ी",
+          [
+           "की",
+           "kī"
+          ],
+          "right"
+         ],
+         [
+          [
+           "उ",
+           "u"
+          ],
+          "ु",
+          [
+           "कु",
+           "ku"
+          ],
+          "below"
+         ],
+         [
+          [
+           "ऊ",
+           "ū"
+          ],
+          "ू",
+          [
+           "कू",
+           "kū"
+          ],
+          "below"
+         ],
+         [
+          [
+           "ए",
+           "e"
+          ],
+          "े",
+          [
+           "के",
+           "ke"
+          ],
+          "above"
+         ],
+         [
+          [
+           "ओ",
+           "o"
+          ],
+          "ो",
+          [
+           "को",
+           "ko"
+          ],
+          "right + above"
+         ]
+        ]
+       },
+       {
+        "p": "A dot on top (ं) or a moon sign (ँ) makes the vowel nasal: हाँ (hāṁ, yes), मैं (maiṁ, I)."
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "कि",
+       "ki",
+       "",
+       [
+        "ka",
+        "ki",
+        "kī"
+       ],
+       {
+        "de": "Wie spricht man das aus?",
+        "en": "How is this pronounced?"
+       }
+      ],
+      [
+       "के",
+       "ke",
+       "",
+       [
+        "ke",
+        "ko",
+        "kai"
+       ],
+       {
+        "de": "Wie spricht man das aus?",
+        "en": "How is this pronounced?"
+       }
+      ],
+      [
+       "नाम",
+       "nām",
+       "",
+       [
+        "nam",
+        "nām",
+        "nīm"
+       ],
+       {
+        "de": "Wie spricht man das aus? (heißt: Name)",
+        "en": "How is this pronounced? (means: name)"
+       }
+      ],
+      [
+       "दो",
+       "do",
+       "",
+       [
+        "da",
+        "du",
+        "do"
+       ],
+       {
+        "de": "Wie spricht man das aus? (heißt: zwei)",
+        "en": "How is this pronounced? (means: two)"
+       }
+      ],
+      [
+       "पानी",
+       [
+        "पानी",
+        "pānī"
+       ],
+       "",
+       null,
+       {
+        "de": "Schreib es in Umschrift (heißt: Wasser)",
+        "en": "Write it in transliteration (means: water)"
+       }
+      ],
+      [
+       "काम",
+       [
+        "काम",
+        "kām"
+       ],
+       "",
+       null,
+       {
+        "de": "Schreib es in Umschrift (heißt: Arbeit)",
+        "en": "Write it in transliteration (means: work)"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u1",
+   "title": {
+    "de": "Grundwortschatz",
+    "en": "Core words"
+   },
+   "subtitle": {
+    "de": "Die Wörter, die du überall brauchst",
+    "en": "The words you need everywhere"
+   },
+   "lessons": [
+    {
+     "id": "v01",
+     "type": "vocab",
+     "title": {
+      "de": "Begrüßen & Höflichkeit",
+      "en": "Greetings & politeness"
+     },
+     "notes": [
+      {
+       "de": "नमस्ते passt zu jeder Tageszeit, zur Begrüßung und zum Abschied. Dabei legt man oft die Handflächen vor der Brust zusammen.",
+       "en": "नमस्ते works at any time of day, to say hello and goodbye. People often press their palms together in front of the chest."
+      }
+     ],
+     "words": [
+      [
+       [
+        "नमस्ते",
+        "namaste"
+       ],
+       "hallo",
+       "hello"
+      ],
+      [
+       [
+        "धन्यवाद",
+        "dhanyavād"
+       ],
+       "danke",
+       "thank you"
+      ],
+      [
+       [
+        "कृपया",
+        "kṛpayā"
+       ],
+       "bitte",
+       "please"
+      ],
+      [
+       [
+        "माफ़ कीजिए",
+        "māf kījie"
+       ],
+       "Entschuldigung",
+       "sorry / excuse me"
+      ],
+      [
+       [
+        "कोई बात नहीं",
+        "koī bāt nahīṁ"
+       ],
+       "keine Ursache / macht nichts",
+       "you're welcome / never mind"
+      ],
+      [
+       [
+        "सुप्रभात",
+        "suprabhāt"
+       ],
+       "guten Morgen (förmlich)",
+       "good morning (formal)"
+      ],
+      [
+       [
+        "आप कैसे हैं?",
+        "āp kaise haiṁ?"
+       ],
+       "wie geht's?",
+       "how are you?"
+      ],
+      [
+       [
+        "मैं ठीक हूँ, धन्यवाद",
+        "maiṁ ṭhīk hūṁ, dhanyavād"
+       ],
+       "gut, danke",
+       "fine, thanks"
+      ],
+      [
+       [
+        "अलविदा",
+        "alvidā"
+       ],
+       "tschüss / auf Wiedersehen",
+       "bye / goodbye"
+      ],
+      [
+       [
+        "फिर मिलेंगे",
+        "phir mileṁge"
+       ],
+       "bis bald (wörtlich: wir treffen uns wieder)",
+       "see you (literally: we'll meet again)"
+      ],
+      [
+       [
+        "शुक्रिया",
+        "śukriyā"
+       ],
+       "danke (umgangssprachlich)",
+       "thanks (casual)"
+      ]
+     ]
+    },
+    {
+     "id": "v02",
+     "type": "vocab",
+     "title": {
+      "de": "Kleine Wörter",
+      "en": "Small words"
+     },
+     "words": [
+      [
+       [
+        "हाँ",
+        "hāṁ"
+       ],
+       "ja",
+       "yes"
+      ],
+      [
+       [
+        "नहीं",
+        "nahīṁ"
+       ],
+       "nein / nicht",
+       "no / not"
+      ],
+      [
+       [
+        "और",
+        "aur"
+       ],
+       "und",
+       "and"
+      ],
+      [
+       [
+        "लेकिन",
+        "lekin"
+       ],
+       "aber",
+       "but"
+      ],
+      [
+       [
+        "या",
+        "yā"
+       ],
+       "oder",
+       "or"
+      ],
+      [
+       [
+        "के साथ",
+        "ke sāth"
+       ],
+       "mit",
+       "with"
+      ],
+      [
+       [
+        "बहुत",
+        "bahut"
+       ],
+       "sehr",
+       "very"
+      ],
+      [
+       [
+        "यहाँ",
+        "yahāṁ"
+       ],
+       "hier",
+       "here"
+      ],
+      [
+       [
+        "वहाँ",
+        "vahāṁ"
+       ],
+       "dort",
+       "there"
+      ],
+      [
+       [
+        "भी",
+        "bhī"
+       ],
+       "auch",
+       "also / too"
+      ],
+      [
+       [
+        "शायद",
+        "śāyad"
+       ],
+       "vielleicht",
+       "maybe"
+      ]
+     ]
+    },
+    {
+     "id": "v03",
+     "type": "vocab",
+     "title": {
+      "de": "Personen",
+      "en": "People"
+     },
+     "notes": [
+      {
+       "de": "आप ist die höfliche Form und auch für Fremde, Ältere und im Laden richtig. Mit तुम sprichst du Freunde an. वह heißt „er“ und „sie“.",
+       "en": "आप is the polite form and right for strangers, older people and in shops. तुम is for friends. वह means both “he” and “she”."
+      }
+     ],
+     "words": [
+      [
+       [
+        "मैं",
+        "maiṁ"
+       ],
+       "ich",
+       "I"
+      ],
+      [
+       [
+        "तुम",
+        "tum"
+       ],
+       "du",
+       "you (informal)"
+      ],
+      [
+       [
+        "आप",
+        "āp"
+       ],
+       "Sie (höflich)",
+       "you (polite)"
+      ],
+      [
+       [
+        "वह",
+        "vah"
+       ],
+       "er / sie (eine Person)",
+       "he / she"
+      ],
+      [
+       [
+        "हम",
+        "ham"
+       ],
+       "wir",
+       "we"
+      ],
+      [
+       [
+        "तुम लोग",
+        "tum log"
+       ],
+       "ihr",
+       "you (plural)"
+      ],
+      [
+       [
+        "वे",
+        "ve"
+       ],
+       "sie (mehrere)",
+       "they"
+      ],
+      [
+       [
+        "व्यक्ति",
+        "vyakti"
+       ],
+       "die Person",
+       "the person"
+      ],
+      [
+       [
+        "आदमी",
+        "ādmī"
+       ],
+       "der Mann",
+       "the man"
+      ],
+      [
+       [
+        "औरत",
+        "aurat"
+       ],
+       "die Frau",
+       "the woman"
+      ],
+      [
+       [
+        "दोस्त",
+        "dost"
+       ],
+       "der Freund / die Freundin",
+       "the friend"
+      ]
+     ]
+    },
+    {
+     "id": "v04",
+     "type": "vocab",
+     "title": {
+      "de": "Fragewörter",
+      "en": "Question words"
+     },
+     "words": [
+      [
+       [
+        "कहाँ",
+        "kahāṁ"
+       ],
+       "wo",
+       "where"
+      ],
+      [
+       [
+        "क्या",
+        "kyā"
+       ],
+       "was",
+       "what"
+      ],
+      [
+       [
+        "कौन",
+        "kaun"
+       ],
+       "wer",
+       "who"
+      ],
+      [
+       [
+        "कब",
+        "kab"
+       ],
+       "wann",
+       "when"
+      ],
+      [
+       [
+        "कैसे",
+        "kaise"
+       ],
+       "wie",
+       "how"
+      ],
+      [
+       [
+        "कितना",
+        "kitnā"
+       ],
+       "wie viel",
+       "how much"
+      ],
+      [
+       [
+        "कौन सा",
+        "kaun sā"
+       ],
+       "welche(r, s)",
+       "which"
+      ],
+      [
+       [
+        "क्यों",
+        "kyoṁ"
+       ],
+       "warum",
+       "why"
+      ],
+      [
+       [
+        "क्योंकि",
+        "kyoṁki"
+       ],
+       "weil",
+       "because"
+      ],
+      [
+       [
+        "कहाँ से",
+        "kahāṁ se"
+       ],
+       "woher",
+       "where from"
+      ],
+      [
+       [
+        "कितने बजे",
+        "kitne baje"
+       ],
+       "um wie viel Uhr",
+       "at what time"
+      ]
+     ]
+    },
+    {
+     "id": "v05",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Verben 1",
+      "en": "Key verbs 1"
+     },
+     "words": [
+      [
+       [
+        "होना",
+        "honā"
+       ],
+       "sein",
+       "to be"
+      ],
+      [
+       [
+        "के पास होना",
+        "ke pās honā"
+       ],
+       "haben (wörtlich: bei … sein)",
+       "to have (literally: to be with …)"
+      ],
+      [
+       [
+        "चाहना",
+        "cāhnā"
+       ],
+       "wollen",
+       "to want"
+      ],
+      [
+       [
+        "सकना",
+        "saknā"
+       ],
+       "können",
+       "can / to be able to"
+      ],
+      [
+       [
+        "जाना",
+        "jānā"
+       ],
+       "gehen",
+       "to go"
+      ],
+      [
+       [
+        "आना",
+        "ānā"
+       ],
+       "kommen",
+       "to come"
+      ],
+      [
+       [
+        "बोलना",
+        "bolnā"
+       ],
+       "sprechen",
+       "to speak"
+      ],
+      [
+       [
+        "खाना",
+        "khānā"
+       ],
+       "essen",
+       "to eat"
+      ],
+      [
+       [
+        "पीना",
+        "pīnā"
+       ],
+       "trinken",
+       "to drink"
+      ],
+      [
+       [
+        "करना",
+        "karnā"
+       ],
+       "machen / tun",
+       "to do / to make"
+      ],
+      [
+       [
+        "रहना",
+        "rahnā"
+       ],
+       "wohnen",
+       "to live (reside)"
+      ],
+      [
+       [
+        "देना",
+        "denā"
+       ],
+       "geben",
+       "to give"
+      ]
+     ]
+    },
+    {
+     "id": "v06",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Verben 2",
+      "en": "Key verbs 2"
+     },
+     "words": [
+      [
+       [
+        "समझना",
+        "samajhnā"
+       ],
+       "verstehen",
+       "to understand"
+      ],
+      [
+       [
+        "जानना",
+        "jānnā"
+       ],
+       "wissen",
+       "to know"
+      ],
+      [
+       [
+        "ज़रूरत होना",
+        "zarūrat honā"
+       ],
+       "brauchen (wörtlich: Bedarf sein)",
+       "to need (literally: to be a need)"
+      ],
+      [
+       [
+        "पैसे देना",
+        "paise denā"
+       ],
+       "bezahlen",
+       "to pay"
+      ],
+      [
+       [
+        "ख़रीदना",
+        "kharīdnā"
+       ],
+       "kaufen",
+       "to buy"
+      ],
+      [
+       [
+        "पसंद करना",
+        "pasand karnā"
+       ],
+       "mögen",
+       "to like"
+      ],
+      [
+       [
+        "देखना",
+        "dekhnā"
+       ],
+       "sehen",
+       "to see"
+      ],
+      [
+       [
+        "काम करना",
+        "kām karnā"
+       ],
+       "arbeiten",
+       "to work"
+      ],
+      [
+       [
+        "पढ़ना",
+        "paṛhnā"
+       ],
+       "lesen",
+       "to read"
+      ],
+      [
+       [
+        "लिखना",
+        "likhnā"
+       ],
+       "schreiben",
+       "to write"
+      ],
+      [
+       [
+        "सुनना",
+        "sunnā"
+       ],
+       "hören",
+       "to hear"
+      ],
+      [
+       [
+        "सोना",
+        "sonā"
+       ],
+       "schlafen",
+       "to sleep"
+      ]
+     ]
+    },
+    {
+     "id": "v07",
+     "type": "vocab",
+     "title": {
+      "de": "Zahlen 0–10",
+      "en": "Numbers 0–10"
+     },
+     "words": [
+      [
+       [
+        "शून्य",
+        "śūnya"
+       ],
+       "null",
+       "zero"
+      ],
+      [
+       [
+        "एक",
+        "ek"
+       ],
+       "eins",
+       "one"
+      ],
+      [
+       [
+        "दो",
+        "do"
+       ],
+       "zwei",
+       "two"
+      ],
+      [
+       [
+        "तीन",
+        "tīn"
+       ],
+       "drei",
+       "three"
+      ],
+      [
+       [
+        "चार",
+        "cār"
+       ],
+       "vier",
+       "four"
+      ],
+      [
+       [
+        "पाँच",
+        "pāṁc"
+       ],
+       "fünf",
+       "five"
+      ],
+      [
+       [
+        "छह",
+        "chah"
+       ],
+       "sechs",
+       "six"
+      ],
+      [
+       [
+        "सात",
+        "sāt"
+       ],
+       "sieben",
+       "seven"
+      ],
+      [
+       [
+        "आठ",
+        "āṭh"
+       ],
+       "acht",
+       "eight"
+      ],
+      [
+       [
+        "नौ",
+        "nau"
+       ],
+       "neun",
+       "nine"
+      ],
+      [
+       [
+        "दस",
+        "das"
+       ],
+       "zehn",
+       "ten"
+      ],
+      [
+       [
+        "संख्या",
+        "saṅkhyā"
+       ],
+       "die Zahl / die Nummer",
+       "the number"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u2",
+   "title": {
+    "de": "Erste Grammatik",
+    "en": "First grammar"
+   },
+   "lessons": [
+    {
+     "id": "g01",
+     "type": "grammar",
+     "title": {
+      "de": "Ich bin …: होना (sein)",
+      "en": "I am …: होना (to be)"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "„Sein“ im Präsens hat vier Formen. Sie stehen immer am Ende des Satzes."
+       },
+       {
+        "table": [
+         [
+          "Person",
+          "sein"
+         ],
+         [
+          [
+           "मैं",
+           "maiṁ"
+          ],
+          [
+           "हूँ",
+           "hūṁ"
+          ]
+         ],
+         [
+          [
+           "तुम",
+           "tum"
+          ],
+          [
+           "हो",
+           "ho"
+          ]
+         ],
+         [
+          [
+           "वह / यह",
+           "vah / yah"
+          ],
+          [
+           "है",
+           "hai"
+          ]
+         ],
+         [
+          [
+           "हम / आप / वे",
+           "ham / āp / ve"
+          ],
+          [
+           "हैं",
+           "haiṁ"
+          ]
+         ]
+        ]
+       },
+       {
+        "ex": [
+         [
+          [
+           "मैं जर्मन हूँ।",
+           "maiṁ jarman hūṁ."
+          ],
+          "Ich bin Deutsche(r)."
+         ],
+         [
+          [
+           "वह मेरा दोस्त है।",
+           "vah merā dost hai."
+          ],
+          "Er ist mein Freund."
+         ],
+         [
+          [
+           "आप कहाँ हैं?",
+           "āp kahāṁ haiṁ?"
+          ],
+          "Wo sind Sie?"
+         ]
+        ]
+       },
+       {
+        "tip": "Der Satz endet mit । (ein senkrechter Strich) – das ist der Punkt im Hindi."
+       }
+      ],
+      "en": [
+       {
+        "p": "“To be” in the present has four forms. They always come at the end of the sentence."
+       },
+       {
+        "table": [
+         [
+          "Person",
+          "to be"
+         ],
+         [
+          [
+           "मैं",
+           "maiṁ"
+          ],
+          [
+           "हूँ",
+           "hūṁ"
+          ]
+         ],
+         [
+          [
+           "तुम",
+           "tum"
+          ],
+          [
+           "हो",
+           "ho"
+          ]
+         ],
+         [
+          [
+           "वह / यह",
+           "vah / yah"
+          ],
+          [
+           "है",
+           "hai"
+          ]
+         ],
+         [
+          [
+           "हम / आप / वे",
+           "ham / āp / ve"
+          ],
+          [
+           "हैं",
+           "haiṁ"
+          ]
+         ]
+        ]
+       },
+       {
+        "ex": [
+         [
+          [
+           "मैं जर्मन हूँ।",
+           "maiṁ jarman hūṁ."
+          ],
+          "I am German."
+         ],
+         [
+          [
+           "वह मेरा दोस्त है।",
+           "vah merā dost hai."
+          ],
+          "He is my friend."
+         ],
+         [
+          [
+           "आप कहाँ हैं?",
+           "āp kahāṁ haiṁ?"
+          ],
+          "Where are you?"
+         ]
+        ]
+       },
+       {
+        "tip": "The sentence ends with । (a vertical bar) – that's the full stop in Hindi."
+       }
+      ]
+     },
+     "exercises": [
+      [
+       [
+        "मैं जर्मन ___।",
+        "maiṁ jarman ___."
+       ],
+       [
+        "हूँ",
+        "hūṁ"
+       ],
+       {
+        "de": "Ich bin Deutsche(r).",
+        "en": "I'm German."
+       },
+       [
+        [
+         "हूँ",
+         "hūṁ"
+        ],
+        [
+         "है",
+         "hai"
+        ],
+        [
+         "हैं",
+         "haiṁ"
+        ]
+       ]
+      ],
+      [
+       [
+        "वह डॉक्टर ___।",
+        "vah ḍôkṭar ___."
+       ],
+       [
+        "है",
+        "hai"
+       ],
+       {
+        "de": "Er/Sie ist Arzt/Ärztin.",
+        "en": "He/She is a doctor."
+       },
+       [
+        [
+         "हो",
+         "ho"
+        ],
+        [
+         "है",
+         "hai"
+        ],
+        [
+         "हूँ",
+         "hūṁ"
+        ]
+       ]
+      ],
+      [
+       [
+        "आप कैसे ___?",
+        "āp kaise ___?"
+       ],
+       [
+        "हैं",
+        "haiṁ"
+       ],
+       {
+        "de": "Wie geht es Ihnen?",
+        "en": "How are you?"
+       },
+       [
+        [
+         "है",
+         "hai"
+        ],
+        [
+         "हैं",
+         "haiṁ"
+        ],
+        [
+         "हो",
+         "ho"
+        ]
+       ]
+      ],
+      [
+       [
+        "तुम कहाँ ___?",
+        "tum kahāṁ ___?"
+       ],
+       [
+        "हो",
+        "ho"
+       ],
+       {
+        "de": "Wo bist du?",
+        "en": "Where are you?"
+       },
+       [
+        [
+         "हो",
+         "ho"
+        ],
+        [
+         "हूँ",
+         "hūṁ"
+        ],
+        [
+         "है",
+         "hai"
+        ]
+       ]
+      ],
+      [
+       [
+        "हम दोस्त ___।",
+        "ham dost ___."
+       ],
+       [
+        "हैं",
+        "haiṁ"
+       ],
+       {
+        "de": "Wir sind Freunde.",
+        "en": "We are friends."
+       },
+       [
+        [
+         "हैं",
+         "haiṁ"
+        ],
+        [
+         "है",
+         "hai"
+        ],
+        [
+         "हो",
+         "ho"
+        ]
+       ]
+      ],
+      [
+       [
+        "मैं ठीक ___।",
+        "maiṁ ṭhīk ___."
+       ],
+       [
+        "हूँ",
+        "hūṁ"
+       ],
+       {
+        "de": "Mir geht es gut.",
+        "en": "I'm fine."
+       },
+       null
+      ],
+      [
+       [
+        "यह मेरा नाम ___।",
+        "yah merā nām ___."
+       ],
+       [
+        "है",
+        "hai"
+       ],
+       {
+        "de": "Das ist mein Name.",
+        "en": "This is my name."
+       },
+       null
+      ],
+      [
+       [
+        "वे भारतीय ___।",
+        "ve bhāratīy ___."
+       ],
+       [
+        "हैं",
+        "haiṁ"
+       ],
+       {
+        "de": "Sie sind Inder.",
+        "en": "They are Indian."
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g02",
+     "type": "grammar",
+     "title": {
+      "de": "Satzbau: das Verb kommt zum Schluss",
+      "en": "Word order: the verb comes last"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Hindi stellt das Verb ans Ende: Subjekt – Objekt – Verb. „Ich trinke Tee“ heißt wörtlich „Ich Tee trinke“."
+       },
+       {
+        "ex": [
+         [
+          [
+           "मैं चाय पीता हूँ।",
+           "maiṁ cāy pītā hūṁ."
+          ],
+          "Ich trinke Tee. (wörtlich: ich Tee trinkend bin)"
+         ],
+         [
+          [
+           "वह हिंदी बोलती है।",
+           "vah hindī boltī hai."
+          ],
+          "Sie spricht Hindi."
+         ]
+        ]
+       },
+       {
+        "h": "Nachgestellte Präpositionen"
+       },
+       {
+        "p": "Wörter wie „in“, „aus“, „mit“ stehen nach dem Nomen, nicht davor:"
+       },
+       {
+        "table": [
+         [
+          "Hindi",
+          "Bedeutung",
+          "Beispiel"
+         ],
+         [
+          [
+           "में",
+           "meṁ"
+          ],
+          "in",
+          [
+           "दिल्ली में",
+           "dillī meṁ"
+          ]
+         ],
+         [
+          [
+           "से",
+           "se"
+          ],
+          "aus, von",
+          [
+           "जर्मनी से",
+           "jarmanī se"
+          ]
+         ],
+         [
+          [
+           "के साथ",
+           "ke sāth"
+          ],
+          "mit",
+          [
+           "दोस्त के साथ",
+           "dost ke sāth"
+          ]
+         ],
+         [
+          [
+           "के लिए",
+           "ke lie"
+          ],
+          "für",
+          [
+           "आपके लिए",
+           "āpke lie"
+          ]
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "Hindi puts the verb at the end: subject – object – verb. “I drink tea” is literally “I tea drink”."
+       },
+       {
+        "ex": [
+         [
+          [
+           "मैं चाय पीता हूँ।",
+           "maiṁ cāy pītā hūṁ."
+          ],
+          "I drink tea. (literally: I tea drinking am)"
+         ],
+         [
+          [
+           "वह हिंदी बोलती है।",
+           "vah hindī boltī hai."
+          ],
+          "She speaks Hindi."
+         ]
+        ]
+       },
+       {
+        "h": "Postpositions"
+       },
+       {
+        "p": "Words like “in”, “from”, “with” come after the noun, not before it:"
+       },
+       {
+        "table": [
+         [
+          "Hindi",
+          "Meaning",
+          "Example"
+         ],
+         [
+          [
+           "में",
+           "meṁ"
+          ],
+          "in",
+          [
+           "दिल्ली में",
+           "dillī meṁ"
+          ]
+         ],
+         [
+          [
+           "से",
+           "se"
+          ],
+          "from",
+          [
+           "जर्मनी से",
+           "jarmanī se"
+          ]
+         ],
+         [
+          [
+           "के साथ",
+           "ke sāth"
+          ],
+          "with",
+          [
+           "दोस्त के साथ",
+           "dost ke sāth"
+          ]
+         ],
+         [
+          [
+           "के लिए",
+           "ke lie"
+          ],
+          "for",
+          [
+           "आपके लिए",
+           "āpke lie"
+          ]
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       [
+        "मैं दिल्ली ___ रहता हूँ।",
+        "maiṁ dillī ___ rahtā hūṁ."
+       ],
+       [
+        "में",
+        "meṁ"
+       ],
+       {
+        "de": "Ich wohne in Delhi.",
+        "en": "I live in Delhi."
+       },
+       [
+        [
+         "में",
+         "meṁ"
+        ],
+        [
+         "से",
+         "se"
+        ],
+        [
+         "के लिए",
+         "ke lie"
+        ]
+       ]
+      ],
+      [
+       [
+        "मैं जर्मनी ___ हूँ।",
+        "maiṁ jarmanī ___ hūṁ."
+       ],
+       [
+        "से",
+        "se"
+       ],
+       {
+        "de": "Ich komme aus Deutschland.",
+        "en": "I'm from Germany."
+       },
+       [
+        [
+         "में",
+         "meṁ"
+        ],
+        [
+         "से",
+         "se"
+        ],
+        [
+         "के साथ",
+         "ke sāth"
+        ]
+       ]
+      ],
+      [
+       [
+        "यह आपके ___ है।",
+        "yah āpke ___ hai."
+       ],
+       [
+        "लिए",
+        "lie"
+       ],
+       {
+        "de": "Das ist für Sie.",
+        "en": "This is for you."
+       },
+       [
+        [
+         "लिए",
+         "lie"
+        ],
+        [
+         "साथ",
+         "sāth"
+        ],
+        [
+         "में",
+         "meṁ"
+        ]
+       ]
+      ],
+      [
+       {
+        "de": "Ich trinke Wasser.",
+        "en": "I drink water."
+       },
+       [
+        "मैं पानी पीता हूँ।",
+        "maiṁ pānī pītā hūṁ."
+       ],
+       "",
+       [
+        [
+         "मैं पानी पीता हूँ।",
+         "maiṁ pānī pītā hūṁ."
+        ],
+        [
+         "मैं पीता हूँ पानी।",
+         "maiṁ pītā hūṁ pānī."
+        ],
+        [
+         "पीता हूँ मैं पानी।",
+         "pītā hūṁ maiṁ pānī."
+        ]
+       ],
+       {
+        "de": "Wähle den richtigen Satz",
+        "en": "Choose the correct sentence"
+       }
+      ],
+      [
+       [
+        "मैं दोस्त के ___ हूँ।",
+        "maiṁ dost ke ___ hūṁ."
+       ],
+       [
+        "साथ",
+        "sāth"
+       ],
+       {
+        "de": "Ich bin mit einem Freund unterwegs.",
+        "en": "I'm with a friend."
+       },
+       [
+        [
+         "साथ",
+         "sāth"
+        ],
+        [
+         "से",
+         "se"
+        ],
+        [
+         "में",
+         "meṁ"
+        ]
+       ]
+      ],
+      [
+       [
+        "वह मुंबई ___ है।",
+        "vah mumbaī ___ hai."
+       ],
+       [
+        "में",
+        "meṁ"
+       ],
+       {
+        "de": "Er/Sie ist in Mumbai.",
+        "en": "He/She is in Mumbai."
+       },
+       null
+      ],
+      [
+       [
+        "आप कहाँ ___ हैं?",
+        "āp kahāṁ ___ haiṁ?"
+       ],
+       [
+        "से",
+        "se"
+       ],
+       {
+        "de": "Woher kommen Sie?",
+        "en": "Where are you from?"
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g03",
+     "type": "grammar",
+     "title": {
+      "de": "Verneinung & Fragen",
+      "en": "Negation & questions"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "नहीं (nahīṁ) steht vor dem Verb. Im Präsens fällt die Form von „sein“ danach oft weg."
+       },
+       {
+        "ex": [
+         [
+          [
+           "मैं डॉक्टर नहीं हूँ।",
+           "maiṁ ḍôkṭar nahīṁ hūṁ."
+          ],
+          "Ich bin kein Arzt."
+         ],
+         [
+          [
+           "मैं मांस नहीं खाता।",
+           "maiṁ māṁs nahīṁ khātā."
+          ],
+          "Ich esse kein Fleisch."
+         ]
+        ]
+       },
+       {
+        "h": "Ja/Nein-Fragen mit क्या"
+       },
+       {
+        "p": "Ein क्या (kyā) am Satzanfang macht aus der Aussage eine Ja/Nein-Frage. Die Wortstellung bleibt gleich."
+       },
+       {
+        "ex": [
+         [
+          [
+           "क्या आप हिंदी बोलते हैं?",
+           "kyā āp hindī bolte haiṁ?"
+          ],
+          "Sprechen Sie Hindi?"
+         ],
+         [
+          [
+           "क्या यह दूर है?",
+           "kyā yah dūr hai?"
+          ],
+          "Ist es weit?"
+         ]
+        ]
+       },
+       {
+        "tip": "क्या in der Satzmitte heißt „was“: आप क्या चाहते हैं? (Was möchten Sie?)"
+       }
+      ],
+      "en": [
+       {
+        "p": "नहीं (nahīṁ) goes before the verb. In the present the form of “to be” after it is often dropped."
+       },
+       {
+        "ex": [
+         [
+          [
+           "मैं डॉक्टर नहीं हूँ।",
+           "maiṁ ḍôkṭar nahīṁ hūṁ."
+          ],
+          "I'm not a doctor."
+         ],
+         [
+          [
+           "मैं मांस नहीं खाता।",
+           "maiṁ māṁs nahīṁ khātā."
+          ],
+          "I don't eat meat."
+         ]
+        ]
+       },
+       {
+        "h": "Yes/no questions with क्या"
+       },
+       {
+        "p": "A क्या (kyā) at the start turns the statement into a yes/no question. The word order stays the same."
+       },
+       {
+        "ex": [
+         [
+          [
+           "क्या आप हिंदी बोलते हैं?",
+           "kyā āp hindī bolte haiṁ?"
+          ],
+          "Do you speak Hindi?"
+         ],
+         [
+          [
+           "क्या यह दूर है?",
+           "kyā yah dūr hai?"
+          ],
+          "Is it far?"
+         ]
+        ]
+       },
+       {
+        "tip": "क्या in the middle of a sentence means “what”: आप क्या चाहते हैं? (What would you like?)"
+       }
+      ]
+     },
+     "exercises": [
+      [
+       [
+        "मैं जर्मन ___ हूँ।",
+        "maiṁ jarman ___ hūṁ."
+       ],
+       [
+        "नहीं",
+        "nahīṁ"
+       ],
+       {
+        "de": "Ich bin kein Deutscher.",
+        "en": "I'm not German."
+       },
+       [
+        [
+         "नहीं",
+         "nahīṁ"
+        ],
+        [
+         "क्या",
+         "kyā"
+        ],
+        [
+         "भी",
+         "bhī"
+        ]
+       ]
+      ],
+      [
+       [
+        "___ आप अंग्रेज़ी बोलते हैं?",
+        "___ āp aṅgrezī bolte haiṁ?"
+       ],
+       [
+        "क्या",
+        "kyā"
+       ],
+       {
+        "de": "Sprechen Sie Englisch?",
+        "en": "Do you speak English?"
+       },
+       [
+        [
+         "क्या",
+         "kyā"
+        ],
+        [
+         "कौन",
+         "kaun"
+        ],
+        [
+         "नहीं",
+         "nahīṁ"
+        ]
+       ]
+      ],
+      [
+       [
+        "यह महँगा ___ है।",
+        "yah mahaṁgā ___ hai."
+       ],
+       [
+        "नहीं",
+        "nahīṁ"
+       ],
+       {
+        "de": "Das ist nicht teuer.",
+        "en": "It isn't expensive."
+       },
+       [
+        [
+         "नहीं",
+         "nahīṁ"
+        ],
+        [
+         "क्या",
+         "kyā"
+        ],
+        [
+         "बहुत",
+         "bahut"
+        ]
+       ]
+      ],
+      [
+       [
+        "___ यहाँ टॉयलेट है?",
+        "___ yahāṁ ṭāyleṭ hai?"
+       ],
+       [
+        "क्या",
+        "kyā"
+       ],
+       {
+        "de": "Gibt es hier eine Toilette?",
+        "en": "Is there a toilet here?"
+       },
+       [
+        [
+         "क्या",
+         "kyā"
+        ],
+        [
+         "कहाँ",
+         "kahāṁ"
+        ],
+        [
+         "कब",
+         "kab"
+        ]
+       ]
+      ],
+      [
+       [
+        "आप ___ चाहते हैं?",
+        "āp ___ cāhte haiṁ?"
+       ],
+       [
+        "क्या",
+        "kyā"
+       ],
+       {
+        "de": "Was möchten Sie?",
+        "en": "What would you like?"
+       },
+       [
+        [
+         "क्या",
+         "kyā"
+        ],
+        [
+         "कौन",
+         "kaun"
+        ],
+        [
+         "नहीं",
+         "nahīṁ"
+        ]
+       ]
+      ],
+      [
+       [
+        "मुझे पता ___ ।",
+        "mujhe patā ___ ."
+       ],
+       [
+        "नहीं",
+        "nahīṁ"
+       ],
+       {
+        "de": "Ich weiß nicht.",
+        "en": "I don't know."
+       },
+       null
+      ],
+      [
+       [
+        "___ आप ठीक हैं?",
+        "___ āp ṭhīk haiṁ?"
+       ],
+       [
+        "क्या",
+        "kyā"
+       ],
+       {
+        "de": "Geht es Ihnen gut?",
+        "en": "Are you OK?"
+       },
+       null
+      ]
+     ]
+    }
+   ],
+   "subtitle": {
+    "de": "होना (sein), das Verb am Satzende, Verneinung & Fragen",
+    "en": "होना (to be), the verb at the end, negation & questions"
+   }
+  },
+  {
+   "id": "u3",
+   "title": {
+    "de": "Einfache Bitten & Fragen",
+    "en": "Simple requests & questions"
+   },
+   "subtitle": {
+    "de": "Wo bin ich? Wo ist …? Können Sie bitte …? Uhrzeit, Datum, bestellen, bezahlen, Fahrkarten",
+    "en": "Where am I? Where is …? Can you please …? Time, date, ordering, paying, tickets"
+   },
+   "lessons": [
+    {
+     "id": "v08",
+     "type": "vocab",
+     "title": {
+      "de": "Wo bin ich? Wo ist …?",
+      "en": "Where am I? Where is …?"
+     },
+     "words": [
+      [
+       [
+        "मैं कहाँ हूँ?",
+        "maiṁ kahāṁ hūṁ?"
+       ],
+       "wo bin ich?",
+       "where am I?"
+      ],
+      [
+       [
+        "मैं रास्ता भूल गया हूँ",
+        "maiṁ rāstā bhūl gayā hūṁ"
+       ],
+       "ich habe mich verlaufen (Mann; Frau: gayī)",
+       "I'm lost (man; woman: gayī)"
+      ],
+      [
+       [
+        "टॉयलेट कहाँ है?",
+        "ṭāyleṭ kahāṁ hai?"
+       ],
+       "wo ist die Toilette?",
+       "where is the toilet?"
+      ],
+      [
+       [
+        "टॉयलेट",
+        "ṭāyleṭ"
+       ],
+       "die Toilette",
+       "the toilet"
+      ],
+      [
+       [
+        "… कहाँ है?",
+        "… kahāṁ hai?"
+       ],
+       "wo ist …?",
+       "where is …?"
+      ],
+      [
+       [
+        "क्या यह दूर है?",
+        "kyā yah dūr hai?"
+       ],
+       "ist es weit?",
+       "is it far?"
+      ],
+      [
+       [
+        "बाएँ",
+        "bāeṁ"
+       ],
+       "links",
+       "(on the) left"
+      ],
+      [
+       [
+        "दाएँ",
+        "dāeṁ"
+       ],
+       "rechts",
+       "(on the) right"
+      ],
+      [
+       [
+        "सीधे",
+        "sīdhe"
+       ],
+       "geradeaus",
+       "straight ahead"
+      ],
+      [
+       [
+        "पास",
+        "pās"
+       ],
+       "nah / in der Nähe",
+       "near / close by"
+      ],
+      [
+       [
+        "दूर",
+        "dūr"
+       ],
+       "weit weg",
+       "far away"
+      ],
+      [
+       [
+        "नक्शा",
+        "nakśā"
+       ],
+       "die Landkarte / der Stadtplan",
+       "the map"
+      ]
+     ]
+    },
+    {
+     "id": "v09",
+     "type": "vocab",
+     "title": {
+      "de": "Können Sie bitte …? Einfache Bitten",
+      "en": "Can you please …? Simple requests"
+     },
+     "words": [
+      [
+       [
+        "क्या आप मेरी मदद कर सकते हैं?",
+        "kyā āp merī madad kar sakte haiṁ?"
+       ],
+       "können Sie mir helfen?",
+       "can you help me?"
+      ],
+      [
+       [
+        "बचाओ!",
+        "bacāo!"
+       ],
+       "Hilfe!",
+       "help!"
+      ],
+      [
+       [
+        "क्या आप मुझे बता सकते हैं …?",
+        "kyā āp mujhe batā sakte haiṁ …?"
+       ],
+       "können Sie mir sagen …?",
+       "can you tell me …?"
+      ],
+      [
+       [
+        "क्या आप मुझे दिखा सकते हैं?",
+        "kyā āp mujhe dikhā sakte haiṁ?"
+       ],
+       "können Sie es mir zeigen?",
+       "can you show me?"
+      ],
+      [
+       [
+        "क्या आप इसे लिख सकते हैं?",
+        "kyā āp ise likh sakte haiṁ?"
+       ],
+       "können Sie das aufschreiben?",
+       "can you write it down?"
+      ],
+      [
+       [
+        "क्या मैं … सकता हूँ?",
+        "kyā maiṁ … saktā hūṁ?"
+       ],
+       "kann ich …? / darf ich …? (Mann; Frau: saktī)",
+       "can I …? / may I …? (man; woman: saktī)"
+      ],
+      [
+       [
+        "क्या आपके पास … है?",
+        "kyā āpke pās … hai?"
+       ],
+       "haben Sie …?",
+       "do you have …?"
+      ],
+      [
+       [
+        "मुझे … चाहिए",
+        "mujhe … cāhie"
+       ],
+       "ich hätte gern … / ich brauche …",
+       "I'd like … / I need …"
+      ],
+      [
+       [
+        "मुझे … की ज़रूरत है",
+        "mujhe … kī zarūrat hai"
+       ],
+       "ich brauche …",
+       "I need …"
+      ],
+      [
+       [
+        "एक मिनट",
+        "ek minaṭ"
+       ],
+       "einen Moment, bitte",
+       "one moment, please"
+      ],
+      [
+       [
+        "ज़रा रास्ता दीजिए",
+        "zarā rāstā dījie"
+       ],
+       "Entschuldigung, darf ich mal?",
+       "excuse me (may I get past?)"
+      ]
+     ]
+    },
+    {
+     "id": "v10",
+     "type": "vocab",
+     "title": {
+      "de": "Wenn du nicht verstehst",
+      "en": "When you don't understand"
+     },
+     "words": [
+      [
+       [
+        "मुझे समझ नहीं आया",
+        "mujhe samajh nahīṁ āyā"
+       ],
+       "ich verstehe nicht",
+       "I don't understand"
+      ],
+      [
+       [
+        "फिर से कहिए",
+        "phir se kahie"
+       ],
+       "bitte noch einmal sagen",
+       "please say it again"
+      ],
+      [
+       [
+        "धीरे बोलिए",
+        "dhīre bolie"
+       ],
+       "bitte langsamer sprechen",
+       "please speak slowly"
+      ],
+      [
+       [
+        "क्या आप अंग्रेज़ी बोलते हैं?",
+        "kyā āp aṅgrezī bolte haiṁ?"
+       ],
+       "sprechen Sie Englisch?",
+       "do you speak English?"
+      ],
+      [
+       [
+        "मुझे नहीं पता",
+        "mujhe nahīṁ patā"
+       ],
+       "ich weiß nicht",
+       "I don't know"
+      ],
+      [
+       [
+        "… को हिंदी में क्या कहते हैं?",
+        "… ko hindī meṁ kyā kahte haiṁ?"
+       ],
+       "wie sagt man … auf Hindi?",
+       "how do you say … in Hindi?"
+      ],
+      [
+       [
+        "… का मतलब क्या है?",
+        "… kā matlab kyā hai?"
+       ],
+       "was bedeutet …?",
+       "what does … mean?"
+      ],
+      [
+       [
+        "शब्द",
+        "śabd"
+       ],
+       "das Wort",
+       "the word"
+      ],
+      [
+       [
+        "ठीक है",
+        "ṭhīk hai"
+       ],
+       "in Ordnung / okay",
+       "OK / all right"
+      ],
+      [
+       [
+        "ज़रूर",
+        "zarūr"
+       ],
+       "klar / natürlich",
+       "sure / of course"
+      ],
+      [
+       [
+        "कोई समस्या नहीं",
+        "koī samasyā nahīṁ"
+       ],
+       "kein Problem",
+       "no problem"
+      ]
+     ]
+    },
+    {
+     "id": "v11",
+     "type": "vocab",
+     "title": {
+      "de": "Zahlen 11–30",
+      "en": "Numbers 11–30"
+     },
+     "words": [
+      [
+       [
+        "ग्यारह",
+        "gyārah"
+       ],
+       "elf",
+       "eleven"
+      ],
+      [
+       [
+        "बारह",
+        "bārah"
+       ],
+       "zwölf",
+       "twelve"
+      ],
+      [
+       [
+        "तेरह",
+        "terah"
+       ],
+       "dreizehn",
+       "thirteen"
+      ],
+      [
+       [
+        "चौदह",
+        "caudah"
+       ],
+       "vierzehn",
+       "fourteen"
+      ],
+      [
+       [
+        "पंद्रह",
+        "pandrah"
+       ],
+       "fünfzehn",
+       "fifteen"
+      ],
+      [
+       [
+        "सोलह",
+        "solah"
+       ],
+       "sechzehn",
+       "sixteen"
+      ],
+      [
+       [
+        "सत्रह",
+        "satrah"
+       ],
+       "siebzehn",
+       "seventeen"
+      ],
+      [
+       [
+        "अठारह",
+        "aṭhārah"
+       ],
+       "achtzehn",
+       "eighteen"
+      ],
+      [
+       [
+        "उन्नीस",
+        "unnīs"
+       ],
+       "neunzehn",
+       "nineteen"
+      ],
+      [
+       [
+        "बीस",
+        "bīs"
+       ],
+       "zwanzig",
+       "twenty"
+      ],
+      [
+       [
+        "इक्कीस",
+        "ikkīs"
+       ],
+       "einundzwanzig",
+       "twenty-one"
+      ],
+      [
+       [
+        "तीस",
+        "tīs"
+       ],
+       "dreißig",
+       "thirty"
+      ]
+     ]
+    },
+    {
+     "id": "v12",
+     "type": "vocab",
+     "title": {
+      "de": "Wie spät ist es?",
+      "en": "What time is it?"
+     },
+     "words": [
+      [
+       [
+        "कितने बजे हैं?",
+        "kitne baje haiṁ?"
+       ],
+       "wie spät ist es?",
+       "what time is it?"
+      ],
+      [
+       [
+        "बजे",
+        "baje"
+       ],
+       "Uhr (bei Uhrzeiten)",
+       "o'clock"
+      ],
+      [
+       [
+        "मिनट",
+        "minaṭ"
+       ],
+       "die Minute",
+       "the minute"
+      ],
+      [
+       [
+        "आधा",
+        "ādhā"
+       ],
+       "halb",
+       "half"
+      ],
+      [
+       [
+        "अभी",
+        "abhī"
+       ],
+       "jetzt",
+       "now"
+      ],
+      [
+       [
+        "बाद में",
+        "bād meṁ"
+       ],
+       "später",
+       "later"
+      ],
+      [
+       [
+        "पहले",
+        "pahle"
+       ],
+       "vorher",
+       "before"
+      ],
+      [
+       [
+        "जल्दी",
+        "jaldī"
+       ],
+       "früh",
+       "early"
+      ],
+      [
+       [
+        "देर से",
+        "der se"
+       ],
+       "spät",
+       "late"
+      ],
+      [
+       [
+        "सुबह",
+        "subah"
+       ],
+       "der Morgen",
+       "the morning"
+      ],
+      [
+       [
+        "दोपहर",
+        "dopahar"
+       ],
+       "der Mittag / der frühe Nachmittag",
+       "midday / early afternoon"
+      ],
+      [
+       [
+        "शाम",
+        "śām"
+       ],
+       "der Abend",
+       "the evening"
+      ],
+      [
+       [
+        "रात",
+        "rāt"
+       ],
+       "die Nacht",
+       "the night"
+      ],
+      [
+       [
+        "घंटा",
+        "ghaṇṭā"
+       ],
+       "die Stunde (Dauer)",
+       "the hour (duration)"
+      ]
+     ]
+    },
+    {
+     "id": "v13",
+     "type": "vocab",
+     "title": {
+      "de": "Welcher Tag ist heute?",
+      "en": "What day is it today?"
+     },
+     "notes": [
+      {
+       "de": "कल heißt „morgen“ und „gestern“ – die Zeitform des Verbs zeigt, welches gemeint ist.",
+       "en": "कल means both “tomorrow” and “yesterday” – the tense of the verb shows which one."
+      }
+     ],
+     "words": [
+      [
+       [
+        "आज कौन सा दिन है?",
+        "āj kaun sā din hai?"
+       ],
+       "welcher Tag ist heute?",
+       "what day is it today?"
+      ],
+      [
+       [
+        "आज",
+        "āj"
+       ],
+       "heute",
+       "today"
+      ],
+      [
+       [
+        "कल",
+        "kal"
+       ],
+       "morgen / gestern (je nach Zeitform)",
+       "tomorrow / yesterday (depends on the tense)"
+      ],
+      [
+       [
+        "सोमवार",
+        "somvār"
+       ],
+       "Montag",
+       "Monday"
+      ],
+      [
+       [
+        "मंगलवार",
+        "maṅgalvār"
+       ],
+       "Dienstag",
+       "Tuesday"
+      ],
+      [
+       [
+        "बुधवार",
+        "budhvār"
+       ],
+       "Mittwoch",
+       "Wednesday"
+      ],
+      [
+       [
+        "गुरुवार",
+        "guruvār"
+       ],
+       "Donnerstag",
+       "Thursday"
+      ],
+      [
+       [
+        "शुक्रवार",
+        "śukravār"
+       ],
+       "Freitag",
+       "Friday"
+      ],
+      [
+       [
+        "शनिवार",
+        "śanivār"
+       ],
+       "Samstag",
+       "Saturday"
+      ],
+      [
+       [
+        "रविवार",
+        "ravivār"
+       ],
+       "Sonntag",
+       "Sunday"
+      ],
+      [
+       [
+        "दिन",
+        "din"
+       ],
+       "der Tag",
+       "the day"
+      ],
+      [
+       [
+        "हफ़्ता",
+        "haftā"
+       ],
+       "die Woche",
+       "the week"
+      ]
+     ]
+    },
+    {
+     "id": "v14",
+     "type": "vocab",
+     "title": {
+      "de": "Sich vorstellen",
+      "en": "Introducing yourself"
+     },
+     "words": [
+      [
+       [
+        "मेरा नाम … है",
+        "merā nām … hai"
+       ],
+       "ich heiße …",
+       "my name is …"
+      ],
+      [
+       [
+        "आपका नाम क्या है?",
+        "āpkā nām kyā hai?"
+       ],
+       "wie heißen Sie?",
+       "what's your name?"
+      ],
+      [
+       [
+        "आपसे मिलकर ख़ुशी हुई",
+        "āpse milkar khuśī huī"
+       ],
+       "freut mich",
+       "nice to meet you"
+      ],
+      [
+       [
+        "नाम",
+        "nām"
+       ],
+       "der Name",
+       "the name"
+      ],
+      [
+       [
+        "मैं … से हूँ",
+        "maiṁ … se hūṁ"
+       ],
+       "ich komme aus …",
+       "I'm from …"
+      ],
+      [
+       [
+        "आप कहाँ से हैं?",
+        "āp kahāṁ se haiṁ?"
+       ],
+       "woher kommen Sie?",
+       "where are you from?"
+      ],
+      [
+       [
+        "मैं … में रहता हूँ",
+        "maiṁ … meṁ rahtā hūṁ"
+       ],
+       "ich wohne in … (Mann; Frau: rahtī)",
+       "I live in … (man; woman: rahtī)"
+      ],
+      [
+       [
+        "मैं थोड़ी हिंदी बोलता हूँ",
+        "maiṁ thoṛī hindī boltā hūṁ"
+       ],
+       "ich spreche ein bisschen Hindi (Mann; Frau: boltī)",
+       "I speak a little Hindi (man; woman: boltī)"
+      ],
+      [
+       [
+        "जर्मनी",
+        "jarmanī"
+       ],
+       "Deutschland",
+       "Germany"
+      ],
+      [
+       [
+        "जर्मन",
+        "jarman"
+       ],
+       "Deutsch (die Sprache)",
+       "German (the language)"
+      ],
+      [
+       [
+        "अंग्रेज़ी",
+        "aṅgrezī"
+       ],
+       "Englisch (die Sprache)",
+       "English (the language)"
+      ],
+      [
+       [
+        "हिंदी",
+        "hindī"
+       ],
+       "Hindi (die Sprache)",
+       "Hindi (the language)"
+      ]
+     ]
+    },
+    {
+     "id": "v15",
+     "type": "vocab",
+     "title": {
+      "de": "Im Café: bestellen",
+      "en": "At the café: ordering"
+     },
+     "words": [
+      [
+       [
+        "कॉफ़ी",
+        "kôfī"
+       ],
+       "der Kaffee",
+       "the coffee"
+      ],
+      [
+       [
+        "चाय",
+        "cāy"
+       ],
+       "der Tee",
+       "the tea"
+      ],
+      [
+       [
+        "पानी",
+        "pānī"
+       ],
+       "das Wasser",
+       "the water"
+      ],
+      [
+       [
+        "बीयर",
+        "bīyar"
+       ],
+       "das Bier",
+       "the beer"
+      ],
+      [
+       [
+        "वाइन",
+        "vāin"
+       ],
+       "der Wein",
+       "the wine"
+      ],
+      [
+       [
+        "जूस",
+        "jūs"
+       ],
+       "der Saft",
+       "the juice"
+      ],
+      [
+       [
+        "दूध",
+        "dūdh"
+       ],
+       "die Milch",
+       "the milk"
+      ],
+      [
+       [
+        "चीनी",
+        "cīnī"
+       ],
+       "der Zucker",
+       "the sugar"
+      ],
+      [
+       [
+        "रोटी",
+        "roṭī"
+       ],
+       "das Fladenbrot (Roti)",
+       "the flatbread (roti)"
+      ],
+      [
+       [
+        "एक और",
+        "ek aur"
+       ],
+       "noch eins, bitte",
+       "one more, please"
+      ],
+      [
+       [
+        "बिल लाइए",
+        "bil lāie"
+       ],
+       "die Rechnung, bitte",
+       "the bill, please"
+      ]
+     ]
+    },
+    {
+     "id": "v16",
+     "type": "vocab",
+     "title": {
+      "de": "Bezahlen: Was kostet das?",
+      "en": "Paying: how much is it?"
+     },
+     "words": [
+      [
+       [
+        "कितने का है?",
+        "kitne kā hai?"
+       ],
+       "wie viel kostet das?",
+       "how much is it?"
+      ],
+      [
+       [
+        "पैसा",
+        "paisā"
+       ],
+       "das Geld",
+       "the money"
+      ],
+      [
+       [
+        "रुपया",
+        "rupayā"
+       ],
+       "die Rupie",
+       "the rupee"
+      ],
+      [
+       [
+        "कार्ड",
+        "kārḍ"
+       ],
+       "die Karte (Bankkarte)",
+       "the (bank) card"
+      ],
+      [
+       [
+        "क्या मैं कार्ड से पैसे दे सकता हूँ?",
+        "kyā maiṁ kārḍ se paise de saktā hūṁ?"
+       ],
+       "kann ich mit Karte zahlen? (Mann; Frau: saktī)",
+       "can I pay by card? (man; woman: saktī)"
+      ],
+      [
+       [
+        "नक़द",
+        "nakad"
+       ],
+       "bar / das Bargeld",
+       "cash"
+      ],
+      [
+       [
+        "दाम",
+        "dām"
+       ],
+       "der Preis",
+       "the price"
+      ],
+      [
+       [
+        "महँगा",
+        "mahaṁgā"
+       ],
+       "teuer",
+       "expensive"
+      ],
+      [
+       [
+        "सस्ता",
+        "sastā"
+       ],
+       "billig",
+       "cheap"
+      ],
+      [
+       [
+        "बहुत महँगा है",
+        "bahut mahaṁgā hai"
+       ],
+       "das ist zu teuer",
+       "that's too expensive"
+      ],
+      [
+       [
+        "थैला",
+        "thailā"
+       ],
+       "die Tüte",
+       "the bag"
+      ],
+      [
+       [
+        "रसीद",
+        "rasīd"
+       ],
+       "die Quittung",
+       "the receipt"
+      ]
+     ]
+    },
+    {
+     "id": "v17",
+     "type": "vocab",
+     "title": {
+      "de": "Unterwegs: Fahrkarten & Verkehrsmittel",
+      "en": "Getting around: tickets & transport"
+     },
+     "words": [
+      [
+       [
+        "टिकट",
+        "ṭikaṭ"
+       ],
+       "die Fahrkarte / das Ticket",
+       "the ticket"
+      ],
+      [
+       [
+        "… का एक टिकट",
+        "… kā ek ṭikaṭ"
+       ],
+       "eine Fahrkarte nach …",
+       "a ticket to …"
+      ],
+      [
+       [
+        "… कब निकलेगी?",
+        "… kab niklegī?"
+       ],
+       "wann fährt … ab?",
+       "what time does … leave?"
+      ],
+      [
+       [
+        "बस",
+        "bas"
+       ],
+       "der Bus",
+       "the bus"
+      ],
+      [
+       [
+        "ट्रेन",
+        "ṭren"
+       ],
+       "der Zug",
+       "the train"
+      ],
+      [
+       [
+        "मेट्रो",
+        "meṭro"
+       ],
+       "die U-Bahn",
+       "the underground / metro"
+      ],
+      [
+       [
+        "बस स्टॉप",
+        "bas sṭôp"
+       ],
+       "die Haltestelle",
+       "the stop"
+      ],
+      [
+       [
+        "स्टेशन",
+        "sṭeśan"
+       ],
+       "der Bahnhof",
+       "the station"
+      ],
+      [
+       [
+        "टैक्सी",
+        "ṭaiksī"
+       ],
+       "das Taxi",
+       "the taxi"
+      ],
+      [
+       [
+        "हवाई अड्डा",
+        "havāī aḍḍā"
+       ],
+       "der Flughafen",
+       "the airport"
+      ],
+      [
+       [
+        "गाड़ी",
+        "gāṛī"
+       ],
+       "das Auto",
+       "the car"
+      ],
+      [
+       [
+        "हवाई जहाज़",
+        "havāī jahāz"
+       ],
+       "das Flugzeug",
+       "the plane"
+      ]
+     ]
+    },
+    {
+     "id": "v18",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Orte in der Stadt",
+      "en": "Important places in town"
+     },
+     "words": [
+      [
+       [
+        "दवाई की दुकान",
+        "davāī kī dukān"
+       ],
+       "die Apotheke",
+       "the pharmacy"
+      ],
+      [
+       [
+        "सुपरमार्केट",
+        "suparmārkeṭ"
+       ],
+       "der Supermarkt",
+       "the supermarket"
+      ],
+      [
+       [
+        "एटीएम",
+        "eṭīem"
+       ],
+       "der Geldautomat",
+       "the cash machine / ATM"
+      ],
+      [
+       [
+        "रेस्टोरेंट",
+        "resṭoreṇṭ"
+       ],
+       "das Restaurant",
+       "the restaurant"
+      ],
+      [
+       [
+        "बैंक",
+        "baiṅk"
+       ],
+       "die Bank",
+       "the bank"
+      ],
+      [
+       [
+        "दुकान",
+        "dukān"
+       ],
+       "der Laden",
+       "the shop"
+      ],
+      [
+       [
+        "बाज़ार",
+        "bāzār"
+       ],
+       "der Markt",
+       "the market"
+      ],
+      [
+       [
+        "अस्पताल",
+        "aspatāl"
+       ],
+       "das Krankenhaus",
+       "the hospital"
+      ],
+      [
+       [
+        "होटल",
+        "hoṭal"
+       ],
+       "das Hotel",
+       "the hotel"
+      ],
+      [
+       [
+        "खुला",
+        "khulā"
+       ],
+       "geöffnet / offen",
+       "open"
+      ],
+      [
+       [
+        "बंद",
+        "band"
+       ],
+       "geschlossen",
+       "closed"
+      ],
+      [
+       [
+        "सड़क",
+        "saṛak"
+       ],
+       "die Straße",
+       "the street"
+      ],
+      [
+       [
+        "शहर",
+        "śahar"
+       ],
+       "die Stadt",
+       "the city / town"
+      ]
+     ]
+    },
+    {
+     "id": "v19",
+     "type": "vocab",
+     "title": {
+      "de": "Im Restaurant",
+      "en": "At the restaurant"
+     },
+     "notes": [
+      {
+       "de": "„Essen“ (das Gericht) und „essen“ (das Verb) sind beide खाना (khānā).",
+       "en": "“Food” and “to eat” are both खाना (khānā)."
+      }
+     ],
+     "words": [
+      [
+       [
+        "दो लोगों के लिए टेबल",
+        "do logoṁ ke lie ṭebal"
+       ],
+       "einen Tisch für zwei, bitte",
+       "a table for two, please"
+      ],
+      [
+       [
+        "मेन्यू",
+        "menyū"
+       ],
+       "die Speisekarte",
+       "the menu"
+      ],
+      [
+       [
+        "वेटर",
+        "veṭar"
+       ],
+       "der Kellner",
+       "the waiter"
+      ],
+      [
+       [
+        "मांस",
+        "māṁs"
+       ],
+       "das Fleisch",
+       "the meat"
+      ],
+      [
+       [
+        "मछली",
+        "machlī"
+       ],
+       "der Fisch",
+       "the fish"
+      ],
+      [
+       [
+        "मैं शाकाहारी हूँ",
+        "maiṁ śākāhārī hūṁ"
+       ],
+       "ich bin Vegetarier(in)",
+       "I'm vegetarian"
+      ],
+      [
+       [
+        "स्वादिष्ट",
+        "svādiṣṭ"
+       ],
+       "lecker",
+       "delicious"
+      ],
+      [
+       [
+        "बिल",
+        "bil"
+       ],
+       "die Rechnung",
+       "the bill"
+      ],
+      [
+       [
+        "रात का खाना",
+        "rāt kā khānā"
+       ],
+       "das Abendessen",
+       "the dinner"
+      ],
+      [
+       [
+        "शाकाहारी",
+        "śākāhārī"
+       ],
+       "vegetarisch",
+       "vegetarian"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u4",
+   "title": {
+    "de": "Einfache Grammatik",
+    "en": "Simple grammar"
+   },
+   "lessons": [
+    {
+     "id": "g04",
+     "type": "grammar",
+     "title": {
+      "de": "Männlich & weiblich: Wörter auf -ā und -ī",
+      "en": "Masculine & feminine: words in -ā and -ī"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Jedes Nomen ist männlich oder weiblich. Viele Adjektive enden auf -ā und passen sich an: -ā (männlich), -ī (weiblich), -e (männlich Mehrzahl und höflich)."
+       },
+       {
+        "table": [
+         [
+          "",
+          "männlich",
+          "weiblich",
+          "Mehrzahl / höflich"
+         ],
+         [
+          "gut",
+          [
+           "अच्छा",
+           "acchā"
+          ],
+          [
+           "अच्छी",
+           "acchī"
+          ],
+          [
+           "अच्छे",
+           "acche"
+          ]
+         ],
+         [
+          "groß",
+          [
+           "बड़ा",
+           "baṛā"
+          ],
+          [
+           "बड़ी",
+           "baṛī"
+          ],
+          [
+           "बड़े",
+           "baṛe"
+          ]
+         ],
+         [
+          "teuer",
+          [
+           "महँगा",
+           "mahaṁgā"
+          ],
+          [
+           "महँगी",
+           "mahaṁgī"
+          ],
+          [
+           "महँगे",
+           "mahaṁge"
+          ]
+         ]
+        ]
+       },
+       {
+        "ex": [
+         [
+          [
+           "अच्छा होटल",
+           "acchā hoṭal"
+          ],
+          "ein gutes Hotel"
+         ],
+         [
+          [
+           "अच्छी चाय",
+           "acchī cāy"
+          ],
+          "guter Tee (चाय ist weiblich)"
+         ]
+        ]
+       },
+       {
+        "tip": "Auch Verben passen sich an, wenn du über dich sprichst: Ein Mann sagt मैं बोलता हूँ, eine Frau मैं बोलती हूँ."
+       }
+      ],
+      "en": [
+       {
+        "p": "Every noun is masculine or feminine. Many adjectives end in -ā and change to match: -ā (masculine), -ī (feminine), -e (masculine plural and polite)."
+       },
+       {
+        "table": [
+         [
+          "",
+          "masculine",
+          "feminine",
+          "plural / polite"
+         ],
+         [
+          "good",
+          [
+           "अच्छा",
+           "acchā"
+          ],
+          [
+           "अच्छी",
+           "acchī"
+          ],
+          [
+           "अच्छे",
+           "acche"
+          ]
+         ],
+         [
+          "big",
+          [
+           "बड़ा",
+           "baṛā"
+          ],
+          [
+           "बड़ी",
+           "baṛī"
+          ],
+          [
+           "बड़े",
+           "baṛe"
+          ]
+         ],
+         [
+          "expensive",
+          [
+           "महँगा",
+           "mahaṁgā"
+          ],
+          [
+           "महँगी",
+           "mahaṁgī"
+          ],
+          [
+           "महँगे",
+           "mahaṁge"
+          ]
+         ]
+        ]
+       },
+       {
+        "ex": [
+         [
+          [
+           "अच्छा होटल",
+           "acchā hoṭal"
+          ],
+          "a good hotel"
+         ],
+         [
+          [
+           "अच्छी चाय",
+           "acchī cāy"
+          ],
+          "good tea (चाय is feminine)"
+         ]
+        ]
+       },
+       {
+        "tip": "Verbs also change when you talk about yourself: a man says मैं बोलता हूँ, a woman मैं बोलती हूँ."
+       }
+      ]
+     },
+     "exercises": [
+      [
+       [
+        "यह ___ होटल है।",
+        "yah ___ hoṭal hai."
+       ],
+       [
+        "अच्छा",
+        "acchā"
+       ],
+       {
+        "de": "Das ist ein gutes Hotel.",
+        "en": "This is a good hotel."
+       },
+       [
+        [
+         "अच्छा",
+         "acchā"
+        ],
+        [
+         "अच्छी",
+         "acchī"
+        ],
+        [
+         "अच्छे",
+         "acche"
+        ]
+       ]
+      ],
+      [
+       [
+        "चाय बहुत ___ है।",
+        "cāy bahut ___ hai."
+       ],
+       [
+        "अच्छी",
+        "acchī"
+       ],
+       {
+        "de": "Der Tee ist sehr gut.",
+        "en": "The tea is very good."
+       },
+       [
+        [
+         "अच्छा",
+         "acchā"
+        ],
+        [
+         "अच्छी",
+         "acchī"
+        ],
+        [
+         "अच्छे",
+         "acche"
+        ]
+       ]
+      ],
+      [
+       [
+        "यह गाड़ी ___ है।",
+        "yah gāṛī ___ hai."
+       ],
+       [
+        "महँगी",
+        "mahaṁgī"
+       ],
+       {
+        "de": "Dieses Auto ist teuer.",
+        "en": "This car is expensive."
+       },
+       [
+        [
+         "महँगा",
+         "mahaṁgā"
+        ],
+        [
+         "महँगी",
+         "mahaṁgī"
+        ],
+        [
+         "महँगे",
+         "mahaṁge"
+        ]
+       ]
+      ],
+      [
+       [
+        "ये कमरे ___ हैं।",
+        "ye kamre ___ haiṁ."
+       ],
+       [
+        "बड़े",
+        "baṛe"
+       ],
+       {
+        "de": "Diese Zimmer sind groß.",
+        "en": "These rooms are big."
+       },
+       [
+        [
+         "बड़ा",
+         "baṛā"
+        ],
+        [
+         "बड़ी",
+         "baṛī"
+        ],
+        [
+         "बड़े",
+         "baṛe"
+        ]
+       ]
+      ],
+      [
+       [
+        "शहर ___ है।",
+        "śahar ___ hai."
+       ],
+       [
+        "बड़ा",
+        "baṛā"
+       ],
+       {
+        "de": "Die Stadt ist groß.",
+        "en": "The city is big."
+       },
+       [
+        [
+         "बड़ा",
+         "baṛā"
+        ],
+        [
+         "बड़ी",
+         "baṛī"
+        ]
+       ]
+      ],
+      [
+       [
+        "खाना ___ है।",
+        "khānā ___ hai."
+       ],
+       [
+        "अच्छा",
+        "acchā"
+       ],
+       {
+        "de": "Das Essen ist gut.",
+        "en": "The food is good."
+       },
+       null
+      ],
+      [
+       [
+        "कॉफ़ी ___ है।",
+        "kôfī ___ hai."
+       ],
+       [
+        "अच्छी",
+        "acchī"
+       ],
+       {
+        "de": "Der Kaffee ist gut. (कॉफ़ी ist weiblich)",
+        "en": "The coffee is good. (कॉफ़ी is feminine)"
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g05",
+     "type": "grammar",
+     "title": {
+      "de": "Das Präsens: मैं बोलता हूँ",
+      "en": "The present tense: मैं बोलता हूँ"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Das Präsens baut man so: Verbstamm (Grundform ohne -nā) + -tā / -tī / -te + Form von „sein“."
+       },
+       {
+        "table": [
+         [
+          "Person",
+          "männlich",
+          "weiblich"
+         ],
+         [
+          [
+           "मैं",
+           "maiṁ"
+          ],
+          [
+           "बोलता हूँ",
+           "boltā hūṁ"
+          ],
+          [
+           "बोलती हूँ",
+           "boltī hūṁ"
+          ]
+         ],
+         [
+          [
+           "तुम",
+           "tum"
+          ],
+          [
+           "बोलते हो",
+           "bolte ho"
+          ],
+          [
+           "बोलती हो",
+           "boltī ho"
+          ]
+         ],
+         [
+          [
+           "वह",
+           "vah"
+          ],
+          [
+           "बोलता है",
+           "boltā hai"
+          ],
+          [
+           "बोलती है",
+           "boltī hai"
+          ]
+         ],
+         [
+          [
+           "हम / आप / वे",
+           "ham / āp / ve"
+          ],
+          [
+           "बोलते हैं",
+           "bolte haiṁ"
+          ],
+          [
+           "बोलती हैं",
+           "boltī haiṁ"
+          ]
+         ]
+        ]
+       },
+       {
+        "ex": [
+         [
+          [
+           "मैं हिंदी सीखता हूँ।",
+           "maiṁ hindī sīkhtā hūṁ."
+          ],
+          "Ich lerne Hindi. (Mann)"
+         ],
+         [
+          [
+           "वह बर्लिन में रहती है।",
+           "vah barlin meṁ rahtī hai."
+          ],
+          "Sie wohnt in Berlin."
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "The present is built like this: verb stem (dictionary form without -nā) + -tā / -tī / -te + form of “to be”."
+       },
+       {
+        "table": [
+         [
+          "Person",
+          "masculine",
+          "feminine"
+         ],
+         [
+          [
+           "मैं",
+           "maiṁ"
+          ],
+          [
+           "बोलता हूँ",
+           "boltā hūṁ"
+          ],
+          [
+           "बोलती हूँ",
+           "boltī hūṁ"
+          ]
+         ],
+         [
+          [
+           "तुम",
+           "tum"
+          ],
+          [
+           "बोलते हो",
+           "bolte ho"
+          ],
+          [
+           "बोलती हो",
+           "boltī ho"
+          ]
+         ],
+         [
+          [
+           "वह",
+           "vah"
+          ],
+          [
+           "बोलता है",
+           "boltā hai"
+          ],
+          [
+           "बोलती है",
+           "boltī hai"
+          ]
+         ],
+         [
+          [
+           "हम / आप / वे",
+           "ham / āp / ve"
+          ],
+          [
+           "बोलते हैं",
+           "bolte haiṁ"
+          ],
+          [
+           "बोलती हैं",
+           "boltī haiṁ"
+          ]
+         ]
+        ]
+       },
+       {
+        "ex": [
+         [
+          [
+           "मैं हिंदी सीखता हूँ।",
+           "maiṁ hindī sīkhtā hūṁ."
+          ],
+          "I learn Hindi. (man)"
+         ],
+         [
+          [
+           "वह बर्लिन में रहती है।",
+           "vah barlin meṁ rahtī hai."
+          ],
+          "She lives in Berlin."
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       [
+        "मैं चाय ___ हूँ।",
+        "maiṁ cāy ___ hūṁ."
+       ],
+       [
+        "पीता",
+        "pītā"
+       ],
+       {
+        "de": "Ich trinke Tee. (Mann)",
+        "en": "I drink tea. (man)"
+       },
+       [
+        [
+         "पीता",
+         "pītā"
+        ],
+        [
+         "पीना",
+         "pīnā"
+        ],
+        [
+         "पीते",
+         "pīte"
+        ]
+       ]
+      ],
+      [
+       [
+        "वह हिंदी ___ है।",
+        "vah hindī ___ hai."
+       ],
+       [
+        "बोलती",
+        "boltī"
+       ],
+       {
+        "de": "Sie spricht Hindi.",
+        "en": "She speaks Hindi."
+       },
+       [
+        [
+         "बोलता",
+         "boltā"
+        ],
+        [
+         "बोलती",
+         "boltī"
+        ],
+        [
+         "बोलना",
+         "bolnā"
+        ]
+       ]
+      ],
+      [
+       [
+        "आप कहाँ ___ हैं?",
+        "āp kahāṁ ___ haiṁ?"
+       ],
+       [
+        "रहते",
+        "rahte"
+       ],
+       {
+        "de": "Wo wohnen Sie?",
+        "en": "Where do you live?"
+       },
+       [
+        [
+         "रहता",
+         "rahtā"
+        ],
+        [
+         "रहते",
+         "rahte"
+        ],
+        [
+         "रहना",
+         "rahnā"
+        ]
+       ]
+      ],
+      [
+       [
+        "हम मांस नहीं ___ ।",
+        "ham māṁs nahīṁ ___ ."
+       ],
+       [
+        "खाते",
+        "khāte"
+       ],
+       {
+        "de": "Wir essen kein Fleisch.",
+        "en": "We don't eat meat."
+       },
+       [
+        [
+         "खाता",
+         "khātā"
+        ],
+        [
+         "खाते",
+         "khāte"
+        ],
+        [
+         "खाना",
+         "khānā"
+        ]
+       ]
+      ],
+      [
+       [
+        "मैं समझती ___ ।",
+        "maiṁ samajhtī ___ ."
+       ],
+       [
+        "हूँ",
+        "hūṁ"
+       ],
+       {
+        "de": "Ich verstehe. (Frau)",
+        "en": "I understand. (woman)"
+       },
+       [
+        [
+         "हूँ",
+         "hūṁ"
+        ],
+        [
+         "है",
+         "hai"
+        ],
+        [
+         "हैं",
+         "haiṁ"
+        ]
+       ]
+      ],
+      [
+       [
+        "वह काम ___ है।",
+        "vah kām ___ hai."
+       ],
+       [
+        "करता",
+        "kartā"
+       ],
+       {
+        "de": "Er arbeitet.",
+        "en": "He works."
+       },
+       null
+      ],
+      [
+       [
+        "आप क्या ___ हैं?",
+        "āp kyā ___ haiṁ?"
+       ],
+       [
+        "चाहते",
+        "cāhte"
+       ],
+       {
+        "de": "Was möchten Sie?",
+        "en": "What would you like?"
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g06",
+     "type": "grammar",
+     "title": {
+      "de": "मुझे … चाहिए – ich hätte gern …",
+      "en": "मुझे … चाहिए – I'd like …"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Für „ich brauche“, „ich mag“ und „ich weiß“ dreht Hindi den Satz um: „mir ist … nötig“. मुझे heißt „mir“."
+       },
+       {
+        "table": [
+         [
+          "Hindi",
+          "wörtlich",
+          "Bedeutung"
+         ],
+         [
+          [
+           "मुझे चाय चाहिए।",
+           "mujhe cāy cāhie."
+          ],
+          "mir Tee nötig",
+          "Ich hätte gern Tee."
+         ],
+         [
+          [
+           "मुझे भारत पसंद है।",
+           "mujhe bhārat pasand hai."
+          ],
+          "mir Indien gefällt",
+          "Ich mag Indien."
+         ],
+         [
+          [
+           "मुझे नहीं पता।",
+           "mujhe nahīṁ patā."
+          ],
+          "mir nicht bekannt",
+          "Ich weiß nicht."
+         ]
+        ]
+       },
+       {
+        "p": "Für andere Personen: आपको (Ihnen), उसे (ihm/ihr), हमें (uns)."
+       },
+       {
+        "ex": [
+         [
+          [
+           "आपको क्या चाहिए?",
+           "āpko kyā cāhie?"
+          ],
+          "Was hätten Sie gern?"
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "For “I need”, “I like” and “I know”, Hindi turns the sentence around: “to me … is needed”. मुझे means “to me”."
+       },
+       {
+        "table": [
+         [
+          "Hindi",
+          "literally",
+          "Meaning"
+         ],
+         [
+          [
+           "मुझे चाय चाहिए।",
+           "mujhe cāy cāhie."
+          ],
+          "to me tea needed",
+          "I'd like tea."
+         ],
+         [
+          [
+           "मुझे भारत पसंद है।",
+           "mujhe bhārat pasand hai."
+          ],
+          "to me India pleasing is",
+          "I like India."
+         ],
+         [
+          [
+           "मुझे नहीं पता।",
+           "mujhe nahīṁ patā."
+          ],
+          "to me not known",
+          "I don't know."
+         ]
+        ]
+       },
+       {
+        "p": "For other people: आपको (to you), उसे (to him/her), हमें (to us)."
+       },
+       {
+        "ex": [
+         [
+          [
+           "आपको क्या चाहिए?",
+           "āpko kyā cāhie?"
+          ],
+          "What would you like?"
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       [
+        "___ पानी चाहिए।",
+        "___ pānī cāhie."
+       ],
+       [
+        "मुझे",
+        "mujhe"
+       ],
+       {
+        "de": "Ich hätte gern Wasser.",
+        "en": "I'd like water."
+       },
+       [
+        [
+         "मैं",
+         "maiṁ"
+        ],
+        [
+         "मुझे",
+         "mujhe"
+        ],
+        [
+         "मेरा",
+         "merā"
+        ]
+       ]
+      ],
+      [
+       [
+        "मुझे दो टिकट ___ ।",
+        "mujhe do ṭikaṭ ___ ."
+       ],
+       [
+        "चाहिए",
+        "cāhie"
+       ],
+       {
+        "de": "Ich hätte gern zwei Fahrkarten.",
+        "en": "I'd like two tickets."
+       },
+       [
+        [
+         "चाहिए",
+         "cāhie"
+        ],
+        [
+         "चाहता",
+         "cāhtā"
+        ],
+        [
+         "है",
+         "hai"
+        ]
+       ]
+      ],
+      [
+       [
+        "___ क्या चाहिए?",
+        "___ kyā cāhie?"
+       ],
+       [
+        "आपको",
+        "āpko"
+       ],
+       {
+        "de": "Was hätten Sie gern?",
+        "en": "What would you like?"
+       },
+       [
+        [
+         "आप",
+         "āp"
+        ],
+        [
+         "आपको",
+         "āpko"
+        ],
+        [
+         "आपका",
+         "āpkā"
+        ]
+       ]
+      ],
+      [
+       [
+        "मुझे हिंदी ___ है।",
+        "mujhe hindī ___ hai."
+       ],
+       [
+        "पसंद",
+        "pasand"
+       ],
+       {
+        "de": "Ich mag Hindi.",
+        "en": "I like Hindi."
+       },
+       [
+        [
+         "पसंद",
+         "pasand"
+        ],
+        [
+         "चाहिए",
+         "cāhie"
+        ],
+        [
+         "पता",
+         "patā"
+        ]
+       ]
+      ],
+      [
+       [
+        "___ भारत पसंद है।",
+        "___ bhārat pasand hai."
+       ],
+       [
+        "हमें",
+        "hameṁ"
+       ],
+       {
+        "de": "Uns gefällt Indien.",
+        "en": "We like India."
+       },
+       [
+        [
+         "हम",
+         "ham"
+        ],
+        [
+         "हमें",
+         "hameṁ"
+        ],
+        [
+         "हमारा",
+         "hamārā"
+        ]
+       ]
+      ],
+      [
+       [
+        "मुझे एक कॉफ़ी ___ ।",
+        "mujhe ek kôfī ___ ."
+       ],
+       [
+        "चाहिए",
+        "cāhie"
+       ],
+       {
+        "de": "Ich hätte gern einen Kaffee.",
+        "en": "I'd like a coffee."
+       },
+       null
+      ],
+      [
+       [
+        "___ नहीं पता।",
+        "___ nahīṁ patā."
+       ],
+       [
+        "मुझे",
+        "mujhe"
+       ],
+       {
+        "de": "Ich weiß es nicht.",
+        "en": "I don't know."
+       },
+       null
+      ]
+     ]
+    }
+   ],
+   "subtitle": {
+    "de": "Männlich & weiblich, das Präsens, मुझे … चाहिए",
+    "en": "masculine & feminine, the present tense, मुझे … चाहिए"
+   }
+  }
+ ]
+}

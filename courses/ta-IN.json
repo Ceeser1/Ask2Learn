@@ -1,0 +1,3501 @@
+{
+ "id": "ta-IN",
+ "language": "ta",
+ "tag": "TA",
+ "name": {
+  "de": "Tamil",
+  "en": "Tamil"
+ },
+ "short": {
+  "de": "Tamil",
+  "en": "Tamil"
+ },
+ "variant": {
+  "de": "Tamil (Tamil Nadu, Sri Lanka) in tamilischer Schrift, mit Umschrift",
+  "en": "Tamil (Tamil Nadu, Sri Lanka) in Tamil script, with transliteration"
+ },
+ "level": "A1",
+ "coverage": {
+  "de": "A1 Teile 1–4 – wird erweitert",
+  "en": "A1 parts 1–4 – more coming"
+ },
+ "natives": [
+  "de",
+  "en"
+ ],
+ "romanization": {
+  "de": "Umschrift",
+  "en": "transliteration"
+ },
+ "accents": "āīūēōṭḍṇḷñṅ",
+ "articles": [],
+ "equivalents": {},
+ "units": [
+  {
+   "id": "u0",
+   "title": {
+    "de": "Die Schrift: Tamil",
+    "en": "The script: Tamil"
+   },
+   "subtitle": {
+    "de": "Rund geschwungene Buchstaben, Vokalzeichen und der Punkt",
+    "en": "Rounded letters, vowel signs and the dot"
+   },
+   "lessons": [
+    {
+     "id": "s01",
+     "type": "grammar",
+     "title": {
+      "de": "So funktioniert die Tamil-Schrift",
+      "en": "How Tamil script works"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Tamil schreibt man von links nach rechts in runden Buchstaben. Jeder Konsonant enthält ein kurzes „a“: க = ka. Ein Punkt darüber (புள்ளி) nimmt das „a“ weg: க் = k."
+       },
+       {
+        "p": "Andere Vokale hängt man als Zeichen an – auch links vom Konsonanten: கா (kā), கி (ki), கு (ku), கெ (ke), கோ (kō)."
+       },
+       {
+        "ex": [
+         [
+          [
+           "தமிழ்",
+           "tamizh"
+          ],
+          "Tamil"
+         ],
+         [
+          [
+           "வணக்கம்",
+           "vaṇakkam"
+          ],
+          "hallo"
+         ],
+         [
+          [
+           "பால்",
+           "pāl"
+          ],
+          "Milch"
+         ]
+        ]
+       },
+       {
+        "tip": "Tamil hat weniger Buchstaben als Hindi – k und g, t und d, p und b werden mit demselben Zeichen geschrieben. Wie man sie spricht, hängt von der Stellung im Wort ab. Gesprochenes Tamil weicht oft von der Schriftsprache ab."
+       }
+      ],
+      "en": [
+       {
+        "p": "Tamil is written from left to right in rounded letters. Every consonant contains a short “a”: க = ka. A dot on top (புள்ளி) removes the “a”: க் = k."
+       },
+       {
+        "p": "Other vowels are attached as signs – sometimes to the left of the consonant: கா (kā), கி (ki), கு (ku), கெ (ke), கோ (kō)."
+       },
+       {
+        "ex": [
+         [
+          [
+           "தமிழ்",
+           "tamizh"
+          ],
+          "Tamil"
+         ],
+         [
+          [
+           "வணக்கம்",
+           "vaṇakkam"
+          ],
+          "hello"
+         ],
+         [
+          [
+           "பால்",
+           "pāl"
+          ],
+          "milk"
+         ]
+        ]
+       },
+       {
+        "tip": "Tamil has fewer letters than Hindi – k and g, t and d, p and b share the same letter. How they sound depends on their position in the word. Spoken Tamil often differs from the written language."
+       }
+      ]
+     },
+     "exercises": [
+      [
+       {
+        "de": "Was macht der Punkt über einem Buchstaben?",
+        "en": "What does the dot above a letter do?"
+       },
+       {
+        "de": "nimmt das „a“ weg",
+        "en": "removes the “a”"
+       },
+       "",
+       [
+        {
+         "de": "nimmt das „a“ weg",
+         "en": "removes the “a”"
+        },
+        {
+         "de": "verdoppelt den Laut",
+         "en": "doubles the sound"
+        },
+        {
+         "de": "macht den Laut nasal",
+         "en": "makes it nasal"
+        }
+       ]
+      ],
+      [
+       "க",
+       "ka",
+       "",
+       [
+        "k",
+        "ka",
+        "kā"
+       ],
+       {
+        "de": "Wie spricht man das aus?",
+        "en": "How is this pronounced?"
+       }
+      ],
+      [
+       "க்",
+       "k",
+       "",
+       [
+        "k",
+        "ka",
+        "ki"
+       ],
+       {
+        "de": "Wie spricht man das aus?",
+        "en": "How is this pronounced?"
+       }
+      ],
+      [
+       "கா",
+       "kā",
+       "",
+       [
+        "ka",
+        "kā",
+        "kō"
+       ],
+       {
+        "de": "Wie spricht man das aus?",
+        "en": "How is this pronounced?"
+       }
+      ],
+      [
+       "பால்",
+       [
+        "பால்",
+        "pāl"
+       ],
+       "",
+       null,
+       {
+        "de": "Schreib es in Umschrift (heißt: Milch)",
+        "en": "Write it in transliteration (means: milk)"
+       }
+      ]
+     ]
+    },
+    {
+     "id": "s02",
+     "type": "vocab",
+     "letters": true,
+     "title": {
+      "de": "Vokale",
+      "en": "Vowels"
+     },
+     "words": [
+      [
+       [
+        "அ",
+        "a"
+       ],
+       "kurzes a",
+       "short a"
+      ],
+      [
+       [
+        "ஆ",
+        "ā"
+       ],
+       "langes a",
+       "long a"
+      ],
+      [
+       [
+        "இ",
+        "i"
+       ],
+       "kurzes i",
+       "short i"
+      ],
+      [
+       [
+        "ஈ",
+        "ī"
+       ],
+       "langes i",
+       "long ee"
+      ],
+      [
+       [
+        "உ",
+        "u"
+       ],
+       "kurzes u",
+       "short u"
+      ],
+      [
+       [
+        "ஊ",
+        "ū"
+       ],
+       "langes u",
+       "long oo"
+      ],
+      [
+       [
+        "எ",
+        "e"
+       ],
+       "kurzes e",
+       "short e"
+      ],
+      [
+       [
+        "ஏ",
+        "ē"
+       ],
+       "langes e",
+       "long e"
+      ],
+      [
+       [
+        "ஐ",
+        "ai"
+       ],
+       "ai",
+       "ai as in “aisle”"
+      ],
+      [
+       [
+        "ஒ",
+        "o"
+       ],
+       "kurzes o",
+       "short o"
+      ],
+      [
+       [
+        "ஓ",
+        "ō"
+       ],
+       "langes o",
+       "long o"
+      ],
+      [
+       [
+        "ஔ",
+        "au"
+       ],
+       "au",
+       "au as in “house”"
+      ]
+     ]
+    },
+    {
+     "id": "s03",
+     "type": "vocab",
+     "letters": true,
+     "title": {
+      "de": "Konsonanten",
+      "en": "Consonants"
+     },
+     "words": [
+      [
+       [
+        "க",
+        "ka"
+       ],
+       "k / g",
+       "k / g"
+      ],
+      [
+       [
+        "ங",
+        "ṅa"
+       ],
+       "ng",
+       "ng"
+      ],
+      [
+       [
+        "ச",
+        "ca"
+       ],
+       "tsch / s",
+       "ch / s"
+      ],
+      [
+       [
+        "ஞ",
+        "ña"
+       ],
+       "nj",
+       "ny"
+      ],
+      [
+       [
+        "ட",
+        "ṭa"
+       ],
+       "t / d (Zunge zurückgebogen)",
+       "t / d (tongue curled back)"
+      ],
+      [
+       [
+        "ண",
+        "ṇa"
+       ],
+       "n (Zunge zurückgebogen)",
+       "n (tongue curled back)"
+      ],
+      [
+       [
+        "த",
+        "ta"
+       ],
+       "t / d (an den Zähnen)",
+       "t / d (on the teeth)"
+      ],
+      [
+       [
+        "ந",
+        "na"
+       ],
+       "n",
+       "n"
+      ],
+      [
+       [
+        "ப",
+        "pa"
+       ],
+       "p / b",
+       "p / b"
+      ],
+      [
+       [
+        "ம",
+        "ma"
+       ],
+       "m",
+       "m"
+      ],
+      [
+       [
+        "ய",
+        "ya"
+       ],
+       "j",
+       "y"
+      ],
+      [
+       [
+        "ர",
+        "ra"
+       ],
+       "r",
+       "r"
+      ],
+      [
+       [
+        "ல",
+        "la"
+       ],
+       "l",
+       "l"
+      ],
+      [
+       [
+        "வ",
+        "va"
+       ],
+       "w / v",
+       "v / w"
+      ],
+      [
+       [
+        "ழ",
+        "zha"
+       ],
+       "besonderes r/l, Zunge weit zurück",
+       "special r/l, tongue curled far back"
+      ],
+      [
+       [
+        "ள",
+        "ḷa"
+       ],
+       "l (Zunge zurückgebogen)",
+       "l (tongue curled back)"
+      ],
+      [
+       [
+        "ற",
+        "ra"
+       ],
+       "kräftig gerolltes r",
+       "strongly rolled r"
+      ],
+      [
+       [
+        "ன",
+        "na"
+       ],
+       "n (am Silbenende)",
+       "n (at the end of a syllable)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u1",
+   "title": {
+    "de": "Grundwortschatz",
+    "en": "Core words"
+   },
+   "subtitle": {
+    "de": "Die Wörter, die du überall brauchst",
+    "en": "The words you need everywhere"
+   },
+   "lessons": [
+    {
+     "id": "v01",
+     "type": "vocab",
+     "title": {
+      "de": "Begrüßen & Höflichkeit",
+      "en": "Greetings & politeness"
+     },
+     "notes": [
+      {
+       "de": "வணக்கம் passt zu jeder Tageszeit, mit zusammengelegten Händen. Tamil ist eine der ältesten noch gesprochenen Sprachen der Welt.",
+       "en": "வணக்கம் works at any time of day, with palms pressed together. Tamil is one of the oldest languages still spoken today."
+      }
+     ],
+     "words": [
+      [
+       [
+        "வணக்கம்",
+        "vaṇakkam"
+       ],
+       "hallo",
+       "hello"
+      ],
+      [
+       [
+        "நன்றி",
+        "nanri"
+       ],
+       "danke",
+       "thank you"
+      ],
+      [
+       [
+        "தயவுசெய்து",
+        "tayavuseythu"
+       ],
+       "bitte",
+       "please"
+      ],
+      [
+       [
+        "மன்னிக்கவும்",
+        "mannikkavum"
+       ],
+       "Entschuldigung",
+       "sorry / excuse me"
+      ],
+      [
+       [
+        "பரவாயில்லை",
+        "paravāyillai"
+       ],
+       "macht nichts / keine Ursache",
+       "never mind / you're welcome"
+      ],
+      [
+       [
+        "காலை வணக்கம்",
+        "kālai vaṇakkam"
+       ],
+       "guten Morgen",
+       "good morning"
+      ],
+      [
+       [
+        "மாலை வணக்கம்",
+        "mālai vaṇakkam"
+       ],
+       "guten Abend",
+       "good evening"
+      ],
+      [
+       [
+        "எப்படி இருக்கீங்க?",
+        "eppaṭi irukkīṅga?"
+       ],
+       "wie geht's?",
+       "how are you?"
+      ],
+      [
+       [
+        "நல்லா இருக்கேன், நன்றி",
+        "nallā irukkēn, nanri"
+       ],
+       "gut, danke",
+       "fine, thanks"
+      ],
+      [
+       [
+        "போயிட்டு வரேன்",
+        "pōyiṭṭu varēn"
+       ],
+       "tschüss (wörtlich: ich gehe und komme wieder)",
+       "bye (literally: I'll go and come back)"
+      ],
+      [
+       [
+        "அப்புறம் பார்க்கலாம்",
+        "appuram pārkkalām"
+       ],
+       "bis später",
+       "see you later"
+      ]
+     ]
+    },
+    {
+     "id": "v02",
+     "type": "vocab",
+     "title": {
+      "de": "Kleine Wörter",
+      "en": "Small words"
+     },
+     "words": [
+      [
+       [
+        "ஆமா",
+        "āmā"
+       ],
+       "ja",
+       "yes"
+      ],
+      [
+       [
+        "இல்லை",
+        "illai"
+       ],
+       "nein / nicht / gibt es nicht",
+       "no / not / there isn't"
+      ],
+      [
+       [
+        "மற்றும்",
+        "matrum"
+       ],
+       "und",
+       "and"
+      ],
+      [
+       [
+        "ஆனால்",
+        "ānāl"
+       ],
+       "aber",
+       "but"
+      ],
+      [
+       [
+        "அல்லது",
+        "alladu"
+       ],
+       "oder",
+       "or"
+      ],
+      [
+       [
+        "கூட",
+        "kūṭa"
+       ],
+       "mit",
+       "with"
+      ],
+      [
+       [
+        "ரொம்ப",
+        "romba"
+       ],
+       "sehr",
+       "very"
+      ],
+      [
+       [
+        "இங்கே",
+        "iṅgē"
+       ],
+       "hier",
+       "here"
+      ],
+      [
+       [
+        "அங்கே",
+        "aṅgē"
+       ],
+       "dort",
+       "there"
+      ],
+      [
+       [
+        "ஒருவேளை",
+        "oruvēḷai"
+       ],
+       "vielleicht",
+       "maybe"
+      ]
+     ]
+    },
+    {
+     "id": "v03",
+     "type": "vocab",
+     "title": {
+      "de": "Personen",
+      "en": "People"
+     },
+     "notes": [
+      {
+       "de": "நீங்கள் ist die höfliche Form (Sie), நீ die vertraute. Tamil unterscheidet „er“ (அவன்) und „sie“ (அவள்); höflich sagt man für beide அவர்.",
+       "en": "நீங்கள் is the polite “you”, நீ the familiar one. Tamil distinguishes “he” (அவன்) and “she” (அவள்); politely you use அவர் for both."
+      }
+     ],
+     "words": [
+      [
+       [
+        "நான்",
+        "nān"
+       ],
+       "ich",
+       "I"
+      ],
+      [
+       [
+        "நீ",
+        "nī"
+       ],
+       "du",
+       "you (informal)"
+      ],
+      [
+       [
+        "நீங்கள்",
+        "nīṅgaḷ"
+       ],
+       "Sie (höflich)",
+       "you (polite)"
+      ],
+      [
+       [
+        "அவன்",
+        "avan"
+       ],
+       "er",
+       "he"
+      ],
+      [
+       [
+        "அவள்",
+        "avaḷ"
+       ],
+       "sie (eine Person)",
+       "she"
+      ],
+      [
+       [
+        "நாங்கள்",
+        "nāṅgaḷ"
+       ],
+       "wir",
+       "we"
+      ],
+      [
+       [
+        "அவர்கள்",
+        "avargaḷ"
+       ],
+       "sie (mehrere)",
+       "they"
+      ],
+      [
+       [
+        "ஆள்",
+        "āḷ"
+       ],
+       "die Person",
+       "the person"
+      ],
+      [
+       [
+        "ஆண்",
+        "āṇ"
+       ],
+       "der Mann",
+       "the man"
+      ],
+      [
+       [
+        "பெண்",
+        "peṇ"
+       ],
+       "die Frau",
+       "the woman"
+      ],
+      [
+       [
+        "நண்பன்",
+        "naṇban"
+       ],
+       "der Freund",
+       "the friend"
+      ]
+     ]
+    },
+    {
+     "id": "v04",
+     "type": "vocab",
+     "title": {
+      "de": "Fragewörter",
+      "en": "Question words"
+     },
+     "words": [
+      [
+       [
+        "எங்கே",
+        "eṅgē"
+       ],
+       "wo",
+       "where"
+      ],
+      [
+       [
+        "என்ன",
+        "enna"
+       ],
+       "was",
+       "what"
+      ],
+      [
+       [
+        "யார்",
+        "yār"
+       ],
+       "wer",
+       "who"
+      ],
+      [
+       [
+        "எப்போது",
+        "eppōdu"
+       ],
+       "wann",
+       "when"
+      ],
+      [
+       [
+        "எப்படி",
+        "eppaṭi"
+       ],
+       "wie",
+       "how"
+      ],
+      [
+       [
+        "எவ்வளவு",
+        "evvaḷavu"
+       ],
+       "wie viel",
+       "how much"
+      ],
+      [
+       [
+        "எது",
+        "edu"
+       ],
+       "welche(r, s)",
+       "which"
+      ],
+      [
+       [
+        "ஏன்",
+        "ēn"
+       ],
+       "warum",
+       "why"
+      ],
+      [
+       [
+        "ஏனென்றால்",
+        "ēnenrāl"
+       ],
+       "weil",
+       "because"
+      ],
+      [
+       [
+        "எங்கிருந்து",
+        "eṅgirundu"
+       ],
+       "woher",
+       "where from"
+      ],
+      [
+       [
+        "எத்தனை மணிக்கு",
+        "ettanai maṇikku"
+       ],
+       "um wie viel Uhr",
+       "at what time"
+      ]
+     ]
+    },
+    {
+     "id": "v05",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Verben 1",
+      "en": "Key verbs 1"
+     },
+     "notes": [
+      {
+       "de": "Die Verben stehen in der Grundform (Befehlsform), wie im Wörterbuch: போ (geh), வா (komm).",
+       "en": "The verbs are given in their basic (imperative) form, as in a dictionary: போ (go), வா (come)."
+      }
+     ],
+     "words": [
+      [
+       [
+        "இரு",
+        "iru"
+       ],
+       "sein / da sein",
+       "to be / to be there"
+      ],
+      [
+       [
+        "வேண்டும்",
+        "vēṇḍum"
+       ],
+       "gewünscht / nötig (எனக்கு … வேண்டும் = ich möchte …)",
+       "wanted / needed (எனக்கு … வேண்டும் = I'd like …)"
+      ],
+      [
+       [
+        "முடியும்",
+        "muḍiyum"
+       ],
+       "es ist möglich / kann",
+       "it's possible / can"
+      ],
+      [
+       [
+        "போ",
+        "pō"
+       ],
+       "gehen",
+       "to go"
+      ],
+      [
+       [
+        "வா",
+        "vā"
+       ],
+       "kommen",
+       "to come"
+      ],
+      [
+       [
+        "பேசு",
+        "pēsu"
+       ],
+       "sprechen",
+       "to speak"
+      ],
+      [
+       [
+        "சாப்பிடு",
+        "sāppiḍu"
+       ],
+       "essen",
+       "to eat"
+      ],
+      [
+       [
+        "குடி",
+        "kuḍi"
+       ],
+       "trinken",
+       "to drink"
+      ],
+      [
+       [
+        "செய்",
+        "sey"
+       ],
+       "machen / tun",
+       "to do / to make"
+      ],
+      [
+       [
+        "வசி",
+        "vasi"
+       ],
+       "wohnen",
+       "to live (reside)"
+      ],
+      [
+       [
+        "கொடு",
+        "koḍu"
+       ],
+       "geben",
+       "to give"
+      ]
+     ]
+    },
+    {
+     "id": "v06",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Verben 2",
+      "en": "Key verbs 2"
+     },
+     "words": [
+      [
+       [
+        "புரி",
+        "puri"
+       ],
+       "verstanden werden (எனக்குப் புரிகிறது = ich verstehe)",
+       "to be understood (எனக்குப் புரிகிறது = I understand)"
+      ],
+      [
+       [
+        "தெரி",
+        "teri"
+       ],
+       "wissen",
+       "to know"
+      ],
+      [
+       [
+        "தேவை",
+        "tēvai"
+       ],
+       "der Bedarf / nötig",
+       "need / necessary"
+      ],
+      [
+       [
+        "பணம் கொடு",
+        "paṇam koḍu"
+       ],
+       "bezahlen",
+       "to pay"
+      ],
+      [
+       [
+        "வாங்கு",
+        "vāṅgu"
+       ],
+       "kaufen",
+       "to buy"
+      ],
+      [
+       [
+        "பிடி",
+        "piḍi"
+       ],
+       "gefallen (எனக்குப் பிடிக்கும் = mir gefällt)",
+       "to be liked (எனக்குப் பிடிக்கும் = I like it)"
+      ],
+      [
+       [
+        "பார்",
+        "pār"
+       ],
+       "sehen",
+       "to see"
+      ],
+      [
+       [
+        "வேலை செய்",
+        "vēlai sey"
+       ],
+       "arbeiten",
+       "to work"
+      ],
+      [
+       [
+        "படி",
+        "paḍi"
+       ],
+       "lesen",
+       "to read"
+      ],
+      [
+       [
+        "எழுது",
+        "ezhudu"
+       ],
+       "schreiben",
+       "to write"
+      ],
+      [
+       [
+        "கேள்",
+        "kēḷ"
+       ],
+       "hören",
+       "to hear"
+      ],
+      [
+       [
+        "தூங்கு",
+        "tūṅgu"
+       ],
+       "schlafen",
+       "to sleep"
+      ]
+     ]
+    },
+    {
+     "id": "v07",
+     "type": "vocab",
+     "title": {
+      "de": "Zahlen 0–10",
+      "en": "Numbers 0–10"
+     },
+     "words": [
+      [
+       [
+        "பூஜ்ஜியம்",
+        "pūjjiyam"
+       ],
+       "null",
+       "zero"
+      ],
+      [
+       [
+        "ஒன்று",
+        "onru"
+       ],
+       "eins",
+       "one"
+      ],
+      [
+       [
+        "இரண்டு",
+        "iraṇḍu"
+       ],
+       "zwei",
+       "two"
+      ],
+      [
+       [
+        "மூன்று",
+        "mūnru"
+       ],
+       "drei",
+       "three"
+      ],
+      [
+       [
+        "நான்கு",
+        "nāngu"
+       ],
+       "vier",
+       "four"
+      ],
+      [
+       [
+        "ஐந்து",
+        "aindu"
+       ],
+       "fünf",
+       "five"
+      ],
+      [
+       [
+        "ஆறு",
+        "āru"
+       ],
+       "sechs",
+       "six"
+      ],
+      [
+       [
+        "ஏழு",
+        "ēzhu"
+       ],
+       "sieben",
+       "seven"
+      ],
+      [
+       [
+        "எட்டு",
+        "eṭṭu"
+       ],
+       "acht",
+       "eight"
+      ],
+      [
+       [
+        "ஒன்பது",
+        "onbadu"
+       ],
+       "neun",
+       "nine"
+      ],
+      [
+       [
+        "பத்து",
+        "pattu"
+       ],
+       "zehn",
+       "ten"
+      ],
+      [
+       [
+        "எண்",
+        "eṇ"
+       ],
+       "die Zahl / die Nummer",
+       "the number"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u2",
+   "title": {
+    "de": "Erste Grammatik",
+    "en": "First grammar"
+   },
+   "lessons": [
+    {
+     "id": "g01",
+     "type": "grammar",
+     "title": {
+      "de": "Ich bin …: ohne „sein“",
+      "en": "I am …: without “to be”"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Zwischen zwei Nomen braucht Tamil kein „sein“. Das Verb steht sonst immer am Satzende."
+       },
+       {
+        "ex": [
+         [
+          [
+           "நான் ஜெர்மன்.",
+           "nān jerman."
+          ],
+          "Ich (bin) Deutsche(r)."
+         ],
+         [
+          [
+           "இது என் நண்பன்.",
+           "idu en naṇban."
+          ],
+          "Das (ist) mein Freund."
+         ],
+         [
+          [
+           "அவள் ஆசிரியர்.",
+           "avaḷ āsiriyar."
+          ],
+          "Sie (ist) Lehrerin."
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "Between two nouns Tamil needs no “to be”. Otherwise the verb always comes last."
+       },
+       {
+        "ex": [
+         [
+          [
+           "நான் ஜெர்மன்.",
+           "nān jerman."
+          ],
+          "I (am) German."
+         ],
+         [
+          [
+           "இது என் நண்பன்.",
+           "idu en naṇban."
+          ],
+          "This (is) my friend."
+         ],
+         [
+          [
+           "அவள் ஆசிரியர்.",
+           "avaḷ āsiriyar."
+          ],
+          "She (is a) teacher."
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       {
+        "de": "Ich bin Deutsche(r).",
+        "en": "I'm German."
+       },
+       [
+        "நான் ஜெர்மன்.",
+        "nān jerman."
+       ],
+       "",
+       [
+        [
+         "நான் ஜெர்மன்.",
+         "nān jerman."
+        ],
+        [
+         "நான் இரு ஜெர்மன்.",
+         "nān iru jerman."
+        ]
+       ],
+       {
+        "de": "Wähle den richtigen Satz",
+        "en": "Choose the correct sentence"
+       }
+      ],
+      [
+       [
+        "___ என் நண்பன்.",
+        "___ en naṇban."
+       ],
+       [
+        "இது",
+        "idu"
+       ],
+       {
+        "de": "Das ist mein Freund.",
+        "en": "This is my friend."
+       },
+       [
+        [
+         "இது",
+         "idu"
+        ],
+        [
+         "எது",
+         "edu"
+        ]
+       ]
+      ],
+      [
+       [
+        "இது ___?",
+        "idu ___?"
+       ],
+       [
+        "என்ன",
+        "enna"
+       ],
+       {
+        "de": "Was ist das?",
+        "en": "What is this?"
+       },
+       [
+        [
+         "என்ன",
+         "enna"
+        ],
+        [
+         "எங்கே",
+         "eṅgē"
+        ]
+       ]
+      ],
+      [
+       [
+        "என் பெயர் ___.",
+        "en peyar ___."
+       ],
+       [
+        "ரவி",
+        "ravi"
+       ],
+       {
+        "de": "Ich heiße Ravi.",
+        "en": "My name is Ravi."
+       },
+       [
+        [
+         "ரவி",
+         "ravi"
+        ],
+        [
+         "நான்",
+         "nān"
+        ]
+       ]
+      ],
+      [
+       [
+        "___ ஆசிரியர்.",
+        "___ āsiriyar."
+       ],
+       [
+        "அவள்",
+        "avaḷ"
+       ],
+       {
+        "de": "Sie ist Lehrerin.",
+        "en": "She's a teacher."
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g02",
+     "type": "grammar",
+     "title": {
+      "de": "Endungen statt Präpositionen",
+      "en": "Endings instead of prepositions"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "„In, aus, zu“ hängt man ans Wort an:"
+       },
+       {
+        "table": [
+         [
+          "Endung",
+          "Bedeutung",
+          "Beispiel"
+         ],
+         [
+          [
+           "-இல்",
+           "-il"
+          ],
+          "in",
+          [
+           "சென்னையில்",
+           "sennaiyil"
+          ]
+         ],
+         [
+          [
+           "-இருந்து",
+           "-irundu"
+          ],
+          "aus, von",
+          [
+           "ஜெர்மனியிலிருந்து",
+           "jermaniyilirundu"
+          ]
+         ],
+         [
+          [
+           "-க்கு",
+           "-kku"
+          ],
+          "nach, zu, für",
+          [
+           "மதுரைக்கு",
+           "maduraikku"
+          ]
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "“In, from, to” are attached to the word:"
+       },
+       {
+        "table": [
+         [
+          "Ending",
+          "Meaning",
+          "Example"
+         ],
+         [
+          [
+           "-இல்",
+           "-il"
+          ],
+          "in",
+          [
+           "சென்னையில்",
+           "sennaiyil"
+          ]
+         ],
+         [
+          [
+           "-இருந்து",
+           "-irundu"
+          ],
+          "from",
+          [
+           "ஜெர்மனியிலிருந்து",
+           "jermaniyilirundu"
+          ]
+         ],
+         [
+          [
+           "-க்கு",
+           "-kku"
+          ],
+          "to, for",
+          [
+           "மதுரைக்கு",
+           "maduraikku"
+          ]
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       [
+        "நான் சென்னை___ வசிக்கிறேன்.",
+        "nān sennai___ vasikkirēn."
+       ],
+       [
+        "யில்",
+        "yil"
+       ],
+       {
+        "de": "Ich wohne in Chennai.",
+        "en": "I live in Chennai."
+       },
+       [
+        [
+         "யில்",
+         "yil"
+        ],
+        [
+         "க்கு",
+         "kku"
+        ]
+       ]
+      ],
+      [
+       [
+        "நான் மதுரை___ போகிறேன்.",
+        "nān madurai___ pōgirēn."
+       ],
+       [
+        "க்கு",
+        "kku"
+       ],
+       {
+        "de": "Ich fahre nach Madurai.",
+        "en": "I'm going to Madurai."
+       },
+       [
+        [
+         "யில்",
+         "yil"
+        ],
+        [
+         "க்கு",
+         "kku"
+        ]
+       ]
+      ],
+      [
+       [
+        "நான் ஜெர்மனியில்___ வருகிறேன்.",
+        "nān jermaniyil___ varugirēn."
+       ],
+       [
+        "இருந்து",
+        "irundu"
+       ],
+       {
+        "de": "Ich komme aus Deutschland.",
+        "en": "I'm from Germany."
+       },
+       [
+        [
+         "இருந்து",
+         "irundu"
+        ],
+        [
+         "க்கு",
+         "kku"
+        ]
+       ]
+      ],
+      [
+       [
+        "ஹோட்டல்___ இருக்கிறேன்.",
+        "hōṭṭal___ irukkirēn."
+       ],
+       [
+        "இல்",
+        "il"
+       ],
+       {
+        "de": "Ich bin im Hotel.",
+        "en": "I'm at the hotel."
+       },
+       [
+        [
+         "இல்",
+         "il"
+        ],
+        [
+         "க்கு",
+         "kku"
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "id": "g03",
+     "type": "grammar",
+     "title": {
+      "de": "Verneinung & Fragen",
+      "en": "Negation & questions"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "இல்லை (illai) verneint und heißt auch „gibt es nicht“. Ein -ஆ (-ā) am Ende macht eine Ja/Nein-Frage."
+       },
+       {
+        "ex": [
+         [
+          [
+           "எனக்குத் தெரியாது.",
+           "enakkut teriyādu."
+          ],
+          "Ich weiß nicht."
+         ],
+         [
+          [
+           "பிரச்சனை இல்லை.",
+           "piraccanai illai."
+          ],
+          "Kein Problem."
+         ],
+         [
+          [
+           "தூரமா?",
+           "tūramā?"
+          ],
+          "Ist es weit?"
+         ],
+         [
+          [
+           "நீங்கள் ஆங்கிலம் பேசுவீர்களா?",
+           "nīṅgaḷ āṅgilam pēsuvīrgaḷā?"
+          ],
+          "Sprechen Sie Englisch?"
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "இல்லை (illai) negates and also means “there isn't”. An -ஆ (-ā) at the end makes a yes/no question."
+       },
+       {
+        "ex": [
+         [
+          [
+           "எனக்குத் தெரியாது.",
+           "enakkut teriyādu."
+          ],
+          "I don't know."
+         ],
+         [
+          [
+           "பிரச்சனை இல்லை.",
+           "piraccanai illai."
+          ],
+          "No problem."
+         ],
+         [
+          [
+           "தூரமா?",
+           "tūramā?"
+          ],
+          "Is it far?"
+         ],
+         [
+          [
+           "நீங்கள் ஆங்கிலம் பேசுவீர்களா?",
+           "nīṅgaḷ āṅgilam pēsuvīrgaḷā?"
+          ],
+          "Do you speak English?"
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       [
+        "பிரச்சனை ___.",
+        "piraccanai ___."
+       ],
+       [
+        "இல்லை",
+        "illai"
+       ],
+       {
+        "de": "Kein Problem.",
+        "en": "No problem."
+       },
+       [
+        [
+         "இல்லை",
+         "illai"
+        ],
+        [
+         "என்ன",
+         "enna"
+        ]
+       ]
+      ],
+      [
+       [
+        "தூரம்___?",
+        "tūram___?"
+       ],
+       [
+        "ஆ",
+        "ā"
+       ],
+       {
+        "de": "Ist es weit?",
+        "en": "Is it far?"
+       },
+       [
+        [
+         "ஆ",
+         "ā"
+        ],
+        [
+         "இல்லை",
+         "illai"
+        ]
+       ]
+      ],
+      [
+       [
+        "எனக்குப் புரிய___.",
+        "enakkup puriya___."
+       ],
+       [
+        "வில்லை",
+        "villai"
+       ],
+       {
+        "de": "Ich verstehe nicht.",
+        "en": "I don't understand."
+       },
+       [
+        [
+         "வில்லை",
+         "villai"
+        ],
+        [
+         "ஆ",
+         "ā"
+        ]
+       ]
+      ],
+      [
+       [
+        "கழிவறை ___?",
+        "kazhivarai ___?"
+       ],
+       [
+        "எங்கே",
+        "eṅgē"
+       ],
+       {
+        "de": "Wo ist die Toilette?",
+        "en": "Where is the toilet?"
+       },
+       [
+        [
+         "எங்கே",
+         "eṅgē"
+        ],
+        [
+         "என்ன",
+         "enna"
+        ]
+       ]
+      ],
+      [
+       [
+        "உங்கள் பெயர் ___?",
+        "uṅgaḷ peyar ___?"
+       ],
+       [
+        "என்ன",
+        "enna"
+       ],
+       {
+        "de": "Wie heißen Sie?",
+        "en": "What's your name?"
+       },
+       null
+      ]
+     ]
+    }
+   ],
+   "subtitle": {
+    "de": "Ohne „sein“, Endungen statt Präpositionen, இல்லை & -ஆ",
+    "en": "without “to be”, endings instead of prepositions, இல்லை & -ஆ"
+   }
+  },
+  {
+   "id": "u3",
+   "title": {
+    "de": "Einfache Bitten & Fragen",
+    "en": "Simple requests & questions"
+   },
+   "subtitle": {
+    "de": "Wo bin ich? Wo ist …? Können Sie bitte …? Uhrzeit, Datum, bestellen, bezahlen, Fahrkarten",
+    "en": "Where am I? Where is …? Can you please …? Time, date, ordering, paying, tickets"
+   },
+   "lessons": [
+    {
+     "id": "v08",
+     "type": "vocab",
+     "title": {
+      "de": "Wo bin ich? Wo ist …?",
+      "en": "Where am I? Where is …?"
+     },
+     "words": [
+      [
+       [
+        "நான் எங்கே இருக்கிறேன்?",
+        "nān eṅgē irukkirēn?"
+       ],
+       "wo bin ich?",
+       "where am I?"
+      ],
+      [
+       [
+        "நான் வழி தவறிவிட்டேன்",
+        "nān vazhi tavarivittēn"
+       ],
+       "ich habe mich verlaufen",
+       "I'm lost"
+      ],
+      [
+       [
+        "கழிவறை எங்கே?",
+        "kazhivarai eṅgē?"
+       ],
+       "wo ist die Toilette?",
+       "where is the toilet?"
+      ],
+      [
+       [
+        "கழிவறை",
+        "kazhivarai"
+       ],
+       "die Toilette",
+       "the toilet"
+      ],
+      [
+       [
+        "… எங்கே?",
+        "… eṅgē?"
+       ],
+       "wo ist …?",
+       "where is …?"
+      ],
+      [
+       [
+        "தூரமா?",
+        "tūramā?"
+       ],
+       "ist es weit?",
+       "is it far?"
+      ],
+      [
+       [
+        "இடது",
+        "iḍadu"
+       ],
+       "links",
+       "(on the) left"
+      ],
+      [
+       [
+        "வலது",
+        "valadu"
+       ],
+       "rechts",
+       "(on the) right"
+      ],
+      [
+       [
+        "நேராக",
+        "nērāga"
+       ],
+       "geradeaus",
+       "straight ahead"
+      ],
+      [
+       [
+        "அருகில்",
+        "arugil"
+       ],
+       "nah / in der Nähe",
+       "near / close by"
+      ],
+      [
+       [
+        "தூரம்",
+        "tūram"
+       ],
+       "weit weg",
+       "far away"
+      ],
+      [
+       [
+        "வரைபடம்",
+        "varaipaḍam"
+       ],
+       "die Landkarte / der Stadtplan",
+       "the map"
+      ]
+     ]
+    },
+    {
+     "id": "v09",
+     "type": "vocab",
+     "title": {
+      "de": "Können Sie bitte …? Einfache Bitten",
+      "en": "Can you please …? Simple requests"
+     },
+     "words": [
+      [
+       [
+        "எனக்கு உதவி செய்ய முடியுமா?",
+        "enakku udavi seyya muḍiyumā?"
+       ],
+       "können Sie mir helfen?",
+       "can you help me?"
+      ],
+      [
+       [
+        "உதவி!",
+        "udavi!"
+       ],
+       "Hilfe!",
+       "help!"
+      ],
+      [
+       [
+        "சொல்லுங்கள் …",
+        "sollungaḷ …"
+       ],
+       "sagen Sie (mir) …",
+       "please tell (me) …"
+      ],
+      [
+       [
+        "காட்டுங்கள்",
+        "kāṭṭuṅgaḷ"
+       ],
+       "zeigen Sie es (mir)",
+       "please show (me)"
+      ],
+      [
+       [
+        "எழுதித் தாருங்கள்",
+        "ezhudit tāruṅgaḷ"
+       ],
+       "schreiben Sie es mir auf",
+       "please write it down for me"
+      ],
+      [
+       [
+        "நான் … செய்யலாமா?",
+        "nān … seyyalāmā?"
+       ],
+       "darf ich …?",
+       "may I …?"
+      ],
+      [
+       [
+        "உங்களிடம் … இருக்கிறதா?",
+        "uṅgaḷiḍam … irukkiradā?"
+       ],
+       "haben Sie …?",
+       "do you have …?"
+      ],
+      [
+       [
+        "எனக்கு … வேண்டும்",
+        "enakku … vēṇḍum"
+       ],
+       "ich hätte gern …",
+       "I'd like …"
+      ],
+      [
+       [
+        "எனக்கு … தேவை",
+        "enakku … tēvai"
+       ],
+       "ich brauche …",
+       "I need …"
+      ],
+      [
+       [
+        "ஒரு நிமிடம்",
+        "oru nimiḍam"
+       ],
+       "einen Moment, bitte",
+       "one moment, please"
+      ],
+      [
+       [
+        "கொஞ்சம் வழி விடுங்கள்",
+        "koñjam vazhi viḍuṅgaḷ"
+       ],
+       "Entschuldigung, darf ich mal?",
+       "excuse me (may I get past?)"
+      ]
+     ]
+    },
+    {
+     "id": "v10",
+     "type": "vocab",
+     "title": {
+      "de": "Wenn du nicht verstehst",
+      "en": "When you don't understand"
+     },
+     "words": [
+      [
+       [
+        "எனக்குப் புரியவில்லை",
+        "enakkup puriyavillai"
+       ],
+       "ich verstehe nicht",
+       "I don't understand"
+      ],
+      [
+       [
+        "மீண்டும் சொல்லுங்கள்",
+        "mīṇḍum sollungaḷ"
+       ],
+       "bitte noch einmal sagen",
+       "please say it again"
+      ],
+      [
+       [
+        "மெதுவாகப் பேசுங்கள்",
+        "meduvāgap pēsuṅgaḷ"
+       ],
+       "bitte langsam sprechen",
+       "please speak slowly"
+      ],
+      [
+       [
+        "நீங்கள் ஆங்கிலம் பேசுவீர்களா?",
+        "nīṅgaḷ āṅgilam pēsuvīrgaḷā?"
+       ],
+       "sprechen Sie Englisch?",
+       "do you speak English?"
+      ],
+      [
+       [
+        "எனக்குத் தெரியாது",
+        "enakkut teriyādu"
+       ],
+       "ich weiß nicht",
+       "I don't know"
+      ],
+      [
+       [
+        "… தமிழில் எப்படிச் சொல்வது?",
+        "… tamizhil eppaṭic solvadu?"
+       ],
+       "wie sagt man … auf Tamil?",
+       "how do you say … in Tamil?"
+      ],
+      [
+       [
+        "… என்றால் என்ன?",
+        "… enrāl enna?"
+       ],
+       "was bedeutet …?",
+       "what does … mean?"
+      ],
+      [
+       [
+        "சொல்",
+        "sol"
+       ],
+       "das Wort",
+       "the word"
+      ],
+      [
+       [
+        "சரி",
+        "sari"
+       ],
+       "in Ordnung / okay",
+       "OK / all right"
+      ],
+      [
+       [
+        "நிச்சயமாக",
+        "niccayamāga"
+       ],
+       "klar / natürlich",
+       "sure / of course"
+      ],
+      [
+       [
+        "பிரச்சனை இல்லை",
+        "piraccanai illai"
+       ],
+       "kein Problem",
+       "no problem"
+      ]
+     ]
+    },
+    {
+     "id": "v11",
+     "type": "vocab",
+     "title": {
+      "de": "Zahlen 11–30",
+      "en": "Numbers 11–30"
+     },
+     "words": [
+      [
+       [
+        "பதினொன்று",
+        "padinonru"
+       ],
+       "elf",
+       "eleven"
+      ],
+      [
+       [
+        "பன்னிரண்டு",
+        "panniraṇḍu"
+       ],
+       "zwölf",
+       "twelve"
+      ],
+      [
+       [
+        "பதிமூன்று",
+        "padimūnru"
+       ],
+       "dreizehn",
+       "thirteen"
+      ],
+      [
+       [
+        "பதினான்கு",
+        "padinānku"
+       ],
+       "vierzehn",
+       "fourteen"
+      ],
+      [
+       [
+        "பதினைந்து",
+        "padinaindu"
+       ],
+       "fünfzehn",
+       "fifteen"
+      ],
+      [
+       [
+        "பதினாறு",
+        "padināru"
+       ],
+       "sechzehn",
+       "sixteen"
+      ],
+      [
+       [
+        "பதினேழு",
+        "padinēzhu"
+       ],
+       "siebzehn",
+       "seventeen"
+      ],
+      [
+       [
+        "பதினெட்டு",
+        "padineṭṭu"
+       ],
+       "achtzehn",
+       "eighteen"
+      ],
+      [
+       [
+        "பத்தொன்பது",
+        "pattonbadu"
+       ],
+       "neunzehn",
+       "nineteen"
+      ],
+      [
+       [
+        "இருபது",
+        "irubadu"
+       ],
+       "zwanzig",
+       "twenty"
+      ],
+      [
+       [
+        "இருபத்தொன்று",
+        "irubattonru"
+       ],
+       "einundzwanzig",
+       "twenty-one"
+      ],
+      [
+       [
+        "முப்பது",
+        "muppadu"
+       ],
+       "dreißig",
+       "thirty"
+      ]
+     ]
+    },
+    {
+     "id": "v12",
+     "type": "vocab",
+     "title": {
+      "de": "Wie spät ist es?",
+      "en": "What time is it?"
+     },
+     "words": [
+      [
+       [
+        "மணி என்ன?",
+        "maṇi enna?"
+       ],
+       "wie spät ist es?",
+       "what time is it?"
+      ],
+      [
+       [
+        "மணி",
+        "maṇi"
+       ],
+       "die Stunde / die Uhr",
+       "the hour / o'clock"
+      ],
+      [
+       [
+        "நிமிடம்",
+        "nimiḍam"
+       ],
+       "die Minute",
+       "the minute"
+      ],
+      [
+       [
+        "அரை",
+        "arai"
+       ],
+       "halb",
+       "half"
+      ],
+      [
+       [
+        "இப்போது",
+        "ippōdu"
+       ],
+       "jetzt",
+       "now"
+      ],
+      [
+       [
+        "பிறகு",
+        "piragu"
+       ],
+       "später",
+       "later"
+      ],
+      [
+       [
+        "முன்பு",
+        "munbu"
+       ],
+       "vorher",
+       "before"
+      ],
+      [
+       [
+        "சீக்கிரம்",
+        "sīkkiram"
+       ],
+       "früh",
+       "early"
+      ],
+      [
+       [
+        "தாமதம்",
+        "tāmadam"
+       ],
+       "die Verspätung / spät",
+       "delay / late"
+      ],
+      [
+       [
+        "காலை",
+        "kālai"
+       ],
+       "der Morgen",
+       "the morning"
+      ],
+      [
+       [
+        "மதியம்",
+        "madiyam"
+       ],
+       "der Nachmittag",
+       "the afternoon"
+      ],
+      [
+       [
+        "மாலை",
+        "mālai"
+       ],
+       "der Abend",
+       "the evening"
+      ],
+      [
+       [
+        "இரவு",
+        "iravu"
+       ],
+       "die Nacht",
+       "the night"
+      ]
+     ]
+    },
+    {
+     "id": "v13",
+     "type": "vocab",
+     "title": {
+      "de": "Welcher Tag ist heute?",
+      "en": "What day is it today?"
+     },
+     "words": [
+      [
+       [
+        "இன்று என்ன கிழமை?",
+        "inru enna kizhamai?"
+       ],
+       "welcher Tag ist heute?",
+       "what day is it today?"
+      ],
+      [
+       [
+        "இன்று",
+        "inru"
+       ],
+       "heute",
+       "today"
+      ],
+      [
+       [
+        "நாளை",
+        "nāḷai"
+       ],
+       "morgen",
+       "tomorrow"
+      ],
+      [
+       [
+        "நேற்று",
+        "nētru"
+       ],
+       "gestern",
+       "yesterday"
+      ],
+      [
+       [
+        "திங்கள்",
+        "tiṅgaḷ"
+       ],
+       "Montag",
+       "Monday"
+      ],
+      [
+       [
+        "செவ்வாய்",
+        "sevvāy"
+       ],
+       "Dienstag",
+       "Tuesday"
+      ],
+      [
+       [
+        "புதன்",
+        "pudan"
+       ],
+       "Mittwoch",
+       "Wednesday"
+      ],
+      [
+       [
+        "வியாழன்",
+        "viyāzhan"
+       ],
+       "Donnerstag",
+       "Thursday"
+      ],
+      [
+       [
+        "வெள்ளி",
+        "veḷḷi"
+       ],
+       "Freitag",
+       "Friday"
+      ],
+      [
+       [
+        "சனி",
+        "sani"
+       ],
+       "Samstag",
+       "Saturday"
+      ],
+      [
+       [
+        "ஞாயிறு",
+        "ñāyiru"
+       ],
+       "Sonntag",
+       "Sunday"
+      ],
+      [
+       [
+        "நாள்",
+        "nāḷ"
+       ],
+       "der Tag",
+       "the day"
+      ],
+      [
+       [
+        "வாரம்",
+        "vāram"
+       ],
+       "die Woche",
+       "the week"
+      ]
+     ]
+    },
+    {
+     "id": "v14",
+     "type": "vocab",
+     "title": {
+      "de": "Sich vorstellen",
+      "en": "Introducing yourself"
+     },
+     "words": [
+      [
+       [
+        "என் பெயர் …",
+        "en peyar …"
+       ],
+       "ich heiße …",
+       "my name is …"
+      ],
+      [
+       [
+        "உங்கள் பெயர் என்ன?",
+        "uṅgaḷ peyar enna?"
+       ],
+       "wie heißen Sie?",
+       "what's your name?"
+      ],
+      [
+       [
+        "உங்களைச் சந்தித்ததில் மகிழ்ச்சி",
+        "uṅgaḷaic santittadil magizhcci"
+       ],
+       "freut mich",
+       "nice to meet you"
+      ],
+      [
+       [
+        "பெயர்",
+        "peyar"
+       ],
+       "der Name",
+       "the name"
+      ],
+      [
+       [
+        "நான் … இருந்து வருகிறேன்",
+        "nān … irundu varugirēn"
+       ],
+       "ich komme aus …",
+       "I'm from …"
+      ],
+      [
+       [
+        "நீங்கள் எங்கிருந்து வருகிறீர்கள்?",
+        "nīṅgaḷ eṅgirundu varugirīrgaḷ?"
+       ],
+       "woher kommen Sie?",
+       "where are you from?"
+      ],
+      [
+       [
+        "நான் … இல் வசிக்கிறேன்",
+        "nān … il vasikkirēn"
+       ],
+       "ich wohne in …",
+       "I live in …"
+      ],
+      [
+       [
+        "எனக்குக் கொஞ்சம் தமிழ் தெரியும்",
+        "enakkuk koñjam tamizh teriyum"
+       ],
+       "ich spreche ein bisschen Tamil",
+       "I speak a little Tamil"
+      ],
+      [
+       [
+        "ஜெர்மனி",
+        "jermani"
+       ],
+       "Deutschland",
+       "Germany"
+      ],
+      [
+       [
+        "ஜெர்மன்",
+        "jerman"
+       ],
+       "Deutsch (die Sprache)",
+       "German (the language)"
+      ],
+      [
+       [
+        "ஆங்கிலம்",
+        "āṅgilam"
+       ],
+       "Englisch (die Sprache)",
+       "English (the language)"
+      ],
+      [
+       [
+        "தமிழ்",
+        "tamizh"
+       ],
+       "Tamil (die Sprache)",
+       "Tamil (the language)"
+      ]
+     ]
+    },
+    {
+     "id": "v15",
+     "type": "vocab",
+     "title": {
+      "de": "Im Café: bestellen",
+      "en": "At the café: ordering"
+     },
+     "words": [
+      [
+       [
+        "காபி",
+        "kāpi"
+       ],
+       "der Kaffee",
+       "the coffee"
+      ],
+      [
+       [
+        "டீ",
+        "ṭī"
+       ],
+       "der Tee",
+       "the tea"
+      ],
+      [
+       [
+        "தண்ணீர்",
+        "taṇṇīr"
+       ],
+       "das Wasser",
+       "the water"
+      ],
+      [
+       [
+        "பீர்",
+        "pīr"
+       ],
+       "das Bier",
+       "the beer"
+      ],
+      [
+       [
+        "ஒயின்",
+        "oyin"
+       ],
+       "der Wein",
+       "the wine"
+      ],
+      [
+       [
+        "சாறு",
+        "sāru"
+       ],
+       "der Saft",
+       "the juice"
+      ],
+      [
+       [
+        "பால்",
+        "pāl"
+       ],
+       "die Milch",
+       "the milk"
+      ],
+      [
+       [
+        "சர்க்கரை",
+        "sarkkarai"
+       ],
+       "der Zucker",
+       "the sugar"
+      ],
+      [
+       [
+        "ரொட்டி",
+        "roṭṭi"
+       ],
+       "das Brot",
+       "the bread"
+      ],
+      [
+       [
+        "இன்னும் ஒன்று",
+        "innum onru"
+       ],
+       "noch eins, bitte",
+       "one more, please"
+      ],
+      [
+       [
+        "பில் கொடுங்கள்",
+        "bil koḍuṅgaḷ"
+       ],
+       "die Rechnung, bitte",
+       "the bill, please"
+      ]
+     ]
+    },
+    {
+     "id": "v16",
+     "type": "vocab",
+     "title": {
+      "de": "Bezahlen: Was kostet das?",
+      "en": "Paying: how much is it?"
+     },
+     "words": [
+      [
+       [
+        "இது என்ன விலை?",
+        "idu enna vilai?"
+       ],
+       "wie viel kostet das?",
+       "how much is it?"
+      ],
+      [
+       [
+        "பணம்",
+        "paṇam"
+       ],
+       "das Geld",
+       "the money"
+      ],
+      [
+       [
+        "ரூபாய்",
+        "rūpāy"
+       ],
+       "die Rupie",
+       "the rupee"
+      ],
+      [
+       [
+        "கார்டு",
+        "kārḍu"
+       ],
+       "die Karte (Bankkarte)",
+       "the (bank) card"
+      ],
+      [
+       [
+        "கார்டில் கட்டலாமா?",
+        "kārḍil kaṭṭalāmā?"
+       ],
+       "kann ich mit Karte zahlen?",
+       "can I pay by card?"
+      ],
+      [
+       [
+        "ரொக்கம்",
+        "rokkam"
+       ],
+       "bar / das Bargeld",
+       "cash"
+      ],
+      [
+       [
+        "விலை",
+        "vilai"
+       ],
+       "der Preis",
+       "the price"
+      ],
+      [
+       [
+        "விலை அதிகம்",
+        "vilai adigam"
+       ],
+       "teuer (wörtlich: Preis hoch)",
+       "expensive (literally: price high)"
+      ],
+      [
+       [
+        "மலிவு",
+        "malivu"
+       ],
+       "billig",
+       "cheap"
+      ],
+      [
+       [
+        "ரொம்ப விலை அதிகம்",
+        "romba vilai adigam"
+       ],
+       "das ist zu teuer",
+       "that's too expensive"
+      ],
+      [
+       [
+        "பை",
+        "pai"
+       ],
+       "die Tüte",
+       "the bag"
+      ],
+      [
+       [
+        "ரசீது",
+        "rasīdu"
+       ],
+       "die Quittung",
+       "the receipt"
+      ]
+     ]
+    },
+    {
+     "id": "v17",
+     "type": "vocab",
+     "title": {
+      "de": "Unterwegs: Fahrkarten & Verkehrsmittel",
+      "en": "Getting around: tickets & transport"
+     },
+     "words": [
+      [
+       [
+        "டிக்கெட்",
+        "ṭikkeṭ"
+       ],
+       "die Fahrkarte / das Ticket",
+       "the ticket"
+      ],
+      [
+       [
+        "… க்கு ஒரு டிக்கெட்",
+        "… kku oru ṭikkeṭ"
+       ],
+       "eine Fahrkarte nach …",
+       "a ticket to …"
+      ],
+      [
+       [
+        "… எப்போது புறப்படும்?",
+        "… eppōdu purappaḍum?"
+       ],
+       "wann fährt … ab?",
+       "what time does … leave?"
+      ],
+      [
+       [
+        "பேருந்து",
+        "pērundu"
+       ],
+       "der Bus",
+       "the bus"
+      ],
+      [
+       [
+        "ரயில்",
+        "rayil"
+       ],
+       "der Zug",
+       "the train"
+      ],
+      [
+       [
+        "மெட்ரோ",
+        "meṭro"
+       ],
+       "die U-Bahn",
+       "the underground / metro"
+      ],
+      [
+       [
+        "பேருந்து நிறுத்தம்",
+        "pērundu niruttam"
+       ],
+       "die Haltestelle",
+       "the stop"
+      ],
+      [
+       [
+        "நிலையம்",
+        "nilaiyam"
+       ],
+       "der Bahnhof",
+       "the station"
+      ],
+      [
+       [
+        "டாக்ஸி",
+        "ṭāksi"
+       ],
+       "das Taxi",
+       "the taxi"
+      ],
+      [
+       [
+        "விமான நிலையம்",
+        "vimāna nilaiyam"
+       ],
+       "der Flughafen",
+       "the airport"
+      ],
+      [
+       [
+        "கார்",
+        "kār"
+       ],
+       "das Auto",
+       "the car"
+      ],
+      [
+       [
+        "விமானம்",
+        "vimānam"
+       ],
+       "das Flugzeug",
+       "the plane"
+      ]
+     ]
+    },
+    {
+     "id": "v18",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Orte in der Stadt",
+      "en": "Important places in town"
+     },
+     "words": [
+      [
+       [
+        "மருந்தகம்",
+        "marundagam"
+       ],
+       "die Apotheke",
+       "the pharmacy"
+      ],
+      [
+       [
+        "சூப்பர் மார்க்கெட்",
+        "sūppar mārkkeṭ"
+       ],
+       "der Supermarkt",
+       "the supermarket"
+      ],
+      [
+       [
+        "ஏடிஎம்",
+        "ēṭiem"
+       ],
+       "der Geldautomat",
+       "the cash machine / ATM"
+      ],
+      [
+       [
+        "உணவகம்",
+        "uṇavagam"
+       ],
+       "das Restaurant",
+       "the restaurant"
+      ],
+      [
+       [
+        "வங்கி",
+        "vaṅgi"
+       ],
+       "die Bank",
+       "the bank"
+      ],
+      [
+       [
+        "கடை",
+        "kaḍai"
+       ],
+       "der Laden",
+       "the shop"
+      ],
+      [
+       [
+        "சந்தை",
+        "sandai"
+       ],
+       "der Markt",
+       "the market"
+      ],
+      [
+       [
+        "மருத்துவமனை",
+        "maruttuvamanai"
+       ],
+       "das Krankenhaus",
+       "the hospital"
+      ],
+      [
+       [
+        "ஹோட்டல்",
+        "hōṭṭal"
+       ],
+       "das Hotel / das Restaurant",
+       "the hotel / the restaurant"
+      ],
+      [
+       [
+        "திறந்திருக்கிறது",
+        "tirandirukkiradu"
+       ],
+       "geöffnet / offen",
+       "open"
+      ],
+      [
+       [
+        "மூடியிருக்கிறது",
+        "mūḍiyirukkiradu"
+       ],
+       "geschlossen",
+       "closed"
+      ],
+      [
+       [
+        "தெரு",
+        "teru"
+       ],
+       "die Straße",
+       "the street"
+      ],
+      [
+       [
+        "நகரம்",
+        "nagaram"
+       ],
+       "die Stadt",
+       "the city / town"
+      ]
+     ]
+    },
+    {
+     "id": "v19",
+     "type": "vocab",
+     "title": {
+      "de": "Im Restaurant",
+      "en": "At the restaurant"
+     },
+     "words": [
+      [
+       [
+        "இரண்டு பேருக்கு மேஜை",
+        "iraṇḍu pērukku mējai"
+       ],
+       "einen Tisch für zwei, bitte",
+       "a table for two, please"
+      ],
+      [
+       [
+        "மெனு",
+        "menu"
+       ],
+       "die Speisekarte",
+       "the menu"
+      ],
+      [
+       [
+        "பணியாளர்",
+        "paṇiyāḷar"
+       ],
+       "der Kellner",
+       "the waiter"
+      ],
+      [
+       [
+        "உணவு",
+        "uṇavu"
+       ],
+       "das Essen",
+       "the food"
+      ],
+      [
+       [
+        "இறைச்சி",
+        "iraicci"
+       ],
+       "das Fleisch",
+       "the meat"
+      ],
+      [
+       [
+        "மீன்",
+        "mīn"
+       ],
+       "der Fisch",
+       "the fish"
+      ],
+      [
+       [
+        "நான் சைவம்",
+        "nān saivam"
+       ],
+       "ich bin Vegetarier(in)",
+       "I'm vegetarian"
+      ],
+      [
+       [
+        "ருசியாக இருக்கிறது",
+        "rusiyāga irukkiradu"
+       ],
+       "lecker",
+       "delicious"
+      ],
+      [
+       [
+        "பில்",
+        "bil"
+       ],
+       "die Rechnung",
+       "the bill"
+      ],
+      [
+       [
+        "இரவு உணவு",
+        "iravu uṇavu"
+       ],
+       "das Abendessen",
+       "the dinner"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u4",
+   "title": {
+    "de": "Einfache Grammatik",
+    "en": "Simple grammar"
+   },
+   "lessons": [
+    {
+     "id": "g04",
+     "type": "grammar",
+     "title": {
+      "de": "Das Präsens: -கிறேன், -கிறீர்கள்",
+      "en": "The present: -கிறேன், -கிறீர்கள்"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Stamm + -கிற்- (Gegenwart) + Personenendung. Beispiel பேசு (sprechen):"
+       },
+       {
+        "table": [
+         [
+          "Person",
+          "Form"
+         ],
+         [
+          [
+           "நான்",
+           "nān"
+          ],
+          [
+           "பேசுகிறேன்",
+           "pēsugirēn"
+          ]
+         ],
+         [
+          [
+           "நீ",
+           "nī"
+          ],
+          [
+           "பேசுகிறாய்",
+           "pēsugirāy"
+          ]
+         ],
+         [
+          [
+           "நீங்கள்",
+           "nīṅgaḷ"
+          ],
+          [
+           "பேசுகிறீர்கள்",
+           "pēsugirīrgaḷ"
+          ]
+         ],
+         [
+          [
+           "அவன் / அவள்",
+           "avan / avaḷ"
+          ],
+          [
+           "பேசுகிறான் / பேசுகிறாள்",
+           "pēsugirān / pēsugirāḷ"
+          ]
+         ],
+         [
+          [
+           "நாங்கள்",
+           "nāṅgaḷ"
+          ],
+          [
+           "பேசுகிறோம்",
+           "pēsugirōm"
+          ]
+         ]
+        ]
+       },
+       {
+        "tip": "Im gesprochenen Tamil verkürzt man stark: பேசுகிறேன் klingt oft wie பேசறேன் (pēsarēn)."
+       }
+      ],
+      "en": [
+       {
+        "p": "Stem + -கிற்- (present) + person ending. Example பேசு (to speak):"
+       },
+       {
+        "table": [
+         [
+          "Person",
+          "Form"
+         ],
+         [
+          [
+           "நான்",
+           "nān"
+          ],
+          [
+           "பேசுகிறேன்",
+           "pēsugirēn"
+          ]
+         ],
+         [
+          [
+           "நீ",
+           "nī"
+          ],
+          [
+           "பேசுகிறாய்",
+           "pēsugirāy"
+          ]
+         ],
+         [
+          [
+           "நீங்கள்",
+           "nīṅgaḷ"
+          ],
+          [
+           "பேசுகிறீர்கள்",
+           "pēsugirīrgaḷ"
+          ]
+         ],
+         [
+          [
+           "அவன் / அவள்",
+           "avan / avaḷ"
+          ],
+          [
+           "பேசுகிறான் / பேசுகிறாள்",
+           "pēsugirān / pēsugirāḷ"
+          ]
+         ],
+         [
+          [
+           "நாங்கள்",
+           "nāṅgaḷ"
+          ],
+          [
+           "பேசுகிறோம்",
+           "pēsugirōm"
+          ]
+         ]
+        ]
+       },
+       {
+        "tip": "Spoken Tamil shortens a lot: பேசுகிறேன் often sounds like பேசறேன் (pēsarēn)."
+       }
+      ]
+     },
+     "exercises": [
+      [
+       [
+        "நான் தமிழ் ___.",
+        "nān tamizh ___."
+       ],
+       [
+        "பேசுகிறேன்",
+        "pēsugirēn"
+       ],
+       {
+        "de": "Ich spreche Tamil.",
+        "en": "I speak Tamil."
+       },
+       [
+        [
+         "பேசுகிறேன்",
+         "pēsugirēn"
+        ],
+        [
+         "பேசுகிறீர்கள்",
+         "pēsugirīrgaḷ"
+        ]
+       ]
+      ],
+      [
+       [
+        "நீங்கள் எங்கே ___?",
+        "nīṅgaḷ eṅgē ___?"
+       ],
+       [
+        "வசிக்கிறீர்கள்",
+        "vasikkirīrgaḷ"
+       ],
+       {
+        "de": "Wo wohnen Sie?",
+        "en": "Where do you live?"
+       },
+       [
+        [
+         "வசிக்கிறீர்கள்",
+         "vasikkirīrgaḷ"
+        ],
+        [
+         "வசிக்கிறேன்",
+         "vasikkirēn"
+        ]
+       ]
+      ],
+      [
+       [
+        "அவள் காபி ___.",
+        "avaḷ kāpi ___."
+       ],
+       [
+        "குடிக்கிறாள்",
+        "kuḍikkirāḷ"
+       ],
+       {
+        "de": "Sie trinkt Kaffee.",
+        "en": "She drinks coffee."
+       },
+       [
+        [
+         "குடிக்கிறான்",
+         "kuḍikkirān"
+        ],
+        [
+         "குடிக்கிறாள்",
+         "kuḍikkirāḷ"
+        ]
+       ]
+      ],
+      [
+       [
+        "நாங்கள் சாப்பிடு___.",
+        "nāṅgaḷ sāppiḍu___."
+       ],
+       [
+        "கிறோம்",
+        "girōm"
+       ],
+       {
+        "de": "Wir essen.",
+        "en": "We're eating."
+       },
+       [
+        [
+         "கிறோம்",
+         "girōm"
+        ],
+        [
+         "கிறேன்",
+         "girēn"
+        ]
+       ]
+      ],
+      [
+       [
+        "நான் வேலை ___.",
+        "nān vēlai ___."
+       ],
+       [
+        "செய்கிறேன்",
+        "seygirēn"
+       ],
+       {
+        "de": "Ich arbeite.",
+        "en": "I work."
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g05",
+     "type": "grammar",
+     "title": {
+      "de": "எனக்கு … வேண்டும் – ich hätte gern",
+      "en": "எனக்கு … வேண்டும் – I'd like"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "„Ich möchte / brauche“: எனக்கு (mir) + Ding + வேண்டும் (ist gewünscht). Auch „wissen“ und „verstehen“ gehen so: எனக்குத் தெரியும் (ich weiß)."
+       },
+       {
+        "ex": [
+         [
+          [
+           "எனக்குக் காபி வேண்டும்.",
+           "enakkuk kāpi vēṇḍum."
+          ],
+          "Ich hätte gern Kaffee."
+         ],
+         [
+          [
+           "உங்களுக்கு என்ன வேண்டும்?",
+           "uṅgaḷukku enna vēṇḍum?"
+          ],
+          "Was möchten Sie?"
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "“I'd like / need”: எனக்கு (to me) + thing + வேண்டும் (is wanted). “Know” and “understand” work the same way: எனக்குத் தெரியும் (I know)."
+       },
+       {
+        "ex": [
+         [
+          [
+           "எனக்குக் காபி வேண்டும்.",
+           "enakkuk kāpi vēṇḍum."
+          ],
+          "I'd like coffee."
+         ],
+         [
+          [
+           "உங்களுக்கு என்ன வேண்டும்?",
+           "uṅgaḷukku enna vēṇḍum?"
+          ],
+          "What would you like?"
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       [
+        "___ தண்ணீர் வேண்டும்.",
+        "___ taṇṇīr vēṇḍum."
+       ],
+       [
+        "எனக்கு",
+        "enakku"
+       ],
+       {
+        "de": "Ich hätte gern Wasser.",
+        "en": "I'd like water."
+       },
+       [
+        [
+         "எனக்கு",
+         "enakku"
+        ],
+        [
+         "நான்",
+         "nān"
+        ]
+       ]
+      ],
+      [
+       [
+        "எனக்கு இரண்டு டிக்கெட் ___.",
+        "enakku iraṇḍu ṭikkeṭ ___."
+       ],
+       [
+        "வேண்டும்",
+        "vēṇḍum"
+       ],
+       {
+        "de": "Ich möchte zwei Fahrkarten.",
+        "en": "I'd like two tickets."
+       },
+       [
+        [
+         "வேண்டும்",
+         "vēṇḍum"
+        ],
+        [
+         "இல்லை",
+         "illai"
+        ]
+       ]
+      ],
+      [
+       [
+        "___ என்ன வேண்டும்?",
+        "___ enna vēṇḍum?"
+       ],
+       [
+        "உங்களுக்கு",
+        "uṅgaḷukku"
+       ],
+       {
+        "de": "Was möchten Sie?",
+        "en": "What would you like?"
+       },
+       [
+        [
+         "உங்களுக்கு",
+         "uṅgaḷukku"
+        ],
+        [
+         "நீங்கள்",
+         "nīṅgaḷ"
+        ]
+       ]
+      ],
+      [
+       [
+        "எனக்குத் தமிழ் ___.",
+        "enakkut tamizh ___."
+       ],
+       [
+        "பிடிக்கும்",
+        "piḍikkum"
+       ],
+       {
+        "de": "Ich mag Tamil.",
+        "en": "I like Tamil."
+       },
+       [
+        [
+         "பிடிக்கும்",
+         "piḍikkum"
+        ],
+        [
+         "வேண்டும்",
+         "vēṇḍum"
+        ]
+       ]
+      ],
+      [
+       [
+        "எனக்கு ஒரு டீ ___.",
+        "enakku oru ṭī ___."
+       ],
+       [
+        "வேண்டும்",
+        "vēṇḍum"
+       ],
+       {
+        "de": "Ich hätte gern einen Tee.",
+        "en": "I'd like a tea."
+       },
+       null
+      ]
+     ]
+    }
+   ],
+   "subtitle": {
+    "de": "Das Präsens, எனக்கு … வேண்டும்",
+    "en": "the present tense, எனக்கு … வேண்டும்"
+   }
+  }
+ ]
+}

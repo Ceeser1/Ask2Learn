@@ -1,0 +1,4209 @@
+{
+ "id": "ar",
+ "language": "ar",
+ "tag": "AR",
+ "name": {
+  "de": "Arabisch (Hocharabisch)",
+  "en": "Arabic (Modern Standard)"
+ },
+ "short": {
+  "de": "Arabisch",
+  "en": "Arabic"
+ },
+ "variant": {
+  "de": "Hocharabisch (Fuṣḥā), das in allen arabischen Ländern verstanden wird, mit Umschrift",
+  "en": "Modern Standard Arabic (Fuṣḥā), understood in every Arab country, with transliteration"
+ },
+ "level": "A1",
+ "coverage": {
+  "de": "A1 Teile 1–4 – wird erweitert",
+  "en": "A1 parts 1–4 – more coming"
+ },
+ "natives": [
+  "de",
+  "en"
+ ],
+ "romanization": {
+  "de": "Umschrift",
+  "en": "transliteration"
+ },
+ "accents": "āīūʿʾḥṣḍṭẓ",
+ "articles": [
+  "al",
+  "as",
+  "ash",
+  "at",
+  "ath",
+  "ad",
+  "adh",
+  "an",
+  "ar",
+  "az",
+  "aṭ",
+  "aṣ",
+  "aḍ",
+  "aẓ"
+ ],
+ "equivalents": {},
+ "units": [
+  {
+   "id": "u0",
+   "title": {
+    "de": "Die Schrift: das arabische Alphabet",
+    "en": "The script: the Arabic alphabet"
+   },
+   "subtitle": {
+    "de": "Von rechts nach links, verbundene Buchstaben, kurze Vokale",
+    "en": "Right to left, joined letters, short vowels"
+   },
+   "lessons": [
+    {
+     "id": "s01",
+     "type": "grammar",
+     "title": {
+      "de": "So funktioniert die arabische Schrift",
+      "en": "How Arabic script works"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Arabisch schreibt man von rechts nach links. Das Alphabet hat 28 Buchstaben, alles Konsonanten oder lange Vokale. Großbuchstaben gibt es nicht."
+       },
+       {
+        "p": "Die Buchstaben eines Wortes werden verbunden und ändern dabei ihre Form – je nachdem, ob sie allein, am Anfang, in der Mitte oder am Ende stehen. Sechs Buchstaben (ا د ذ ر ز و) verbinden sich nie mit dem nächsten."
+       },
+       {
+        "table": [
+         [
+          "allein",
+          "Anfang",
+          "Mitte",
+          "Ende"
+         ],
+         [
+          "ب",
+          "بـ",
+          "ـبـ",
+          "ـب"
+         ],
+         [
+          "ع",
+          "عـ",
+          "ـعـ",
+          "ـع"
+         ],
+         [
+          "ه",
+          "هـ",
+          "ـهـ",
+          "ـه"
+         ]
+        ]
+       },
+       {
+        "h": "Kurze Vokale schreibt man meist nicht"
+       },
+       {
+        "p": "Lange Vokale sind Buchstaben: ا (ā), و (ū), ي (ī). Kurze Vokale (a, i, u) sind nur kleine Striche über oder unter dem Buchstaben – und die lässt man im Alltag fast immer weg. كتب kann also kataba (er schrieb) oder kutub (Bücher) sein."
+       },
+       {
+        "tip": "In der Umschrift: ʿ ist ein Kehllaut (ʿayn), ʾ ein kurzer Stopp wie in „be-achten“, Buchstaben mit Punkt darunter (ḥ, ṣ, ḍ, ṭ, ẓ) werden tief im Hals bzw. „dunkel“ gesprochen. Beim Tippen darfst du diese Zeichen weglassen."
+       }
+      ],
+      "en": [
+       {
+        "p": "Arabic is written from right to left. The alphabet has 28 letters, all consonants or long vowels. There are no capital letters."
+       },
+       {
+        "p": "The letters of a word are joined and change shape doing so – depending on whether they stand alone, at the start, in the middle or at the end. Six letters (ا د ذ ر ز و) never join to the next one."
+       },
+       {
+        "table": [
+         [
+          "alone",
+          "start",
+          "middle",
+          "end"
+         ],
+         [
+          "ب",
+          "بـ",
+          "ـبـ",
+          "ـب"
+         ],
+         [
+          "ع",
+          "عـ",
+          "ـعـ",
+          "ـع"
+         ],
+         [
+          "ه",
+          "هـ",
+          "ـهـ",
+          "ـه"
+         ]
+        ]
+       },
+       {
+        "h": "Short vowels are usually not written"
+       },
+       {
+        "p": "Long vowels are letters: ا (ā), و (ū), ي (ī). Short vowels (a, i, u) are only small marks above or below the letter – and in everyday writing they're almost always left out. So كتب can be kataba (he wrote) or kutub (books)."
+       },
+       {
+        "tip": "In the transliteration: ʿ is a throat sound (ʿayn), ʾ a short stop like in “uh-oh”, letters with a dot below (ḥ, ṣ, ḍ, ṭ, ẓ) are said deep in the throat or “dark”. You may leave these marks out when typing."
+       }
+      ]
+     },
+     "exercises": [
+      [
+       {
+        "de": "In welche Richtung schreibt man Arabisch?",
+        "en": "Which way is Arabic written?"
+       },
+       {
+        "de": "von rechts nach links",
+        "en": "right to left"
+       },
+       "",
+       [
+        {
+         "de": "von links nach rechts",
+         "en": "left to right"
+        },
+        {
+         "de": "von rechts nach links",
+         "en": "right to left"
+        },
+        {
+         "de": "von oben nach unten",
+         "en": "top to bottom"
+        }
+       ]
+      ],
+      [
+       {
+        "de": "Welche Vokale schreibt man im Alltag meist nicht?",
+        "en": "Which vowels are usually not written?"
+       },
+       {
+        "de": "die kurzen (a, i, u)",
+        "en": "the short ones (a, i, u)"
+       },
+       "",
+       [
+        {
+         "de": "die kurzen (a, i, u)",
+         "en": "the short ones (a, i, u)"
+        },
+        {
+         "de": "die langen (ā, ī, ū)",
+         "en": "the long ones (ā, ī, ū)"
+        },
+        {
+         "de": "gar keine",
+         "en": "none at all"
+        }
+       ]
+      ],
+      [
+       {
+        "de": "Welcher Buchstabe steht für langes ā?",
+        "en": "Which letter stands for long ā?"
+       },
+       "ا",
+       "",
+       [
+        "ا",
+        "و",
+        "ي"
+       ]
+      ],
+      [
+       {
+        "de": "Welcher Buchstabe steht für langes ū?",
+        "en": "Which letter stands for long ū?"
+       },
+       "و",
+       "",
+       [
+        "ا",
+        "و",
+        "ي"
+       ]
+      ],
+      [
+       {
+        "de": "Welcher Buchstabe steht für langes ī?",
+        "en": "Which letter stands for long ī?"
+       },
+       "ي",
+       "",
+       [
+        "ا",
+        "و",
+        "ي"
+       ]
+      ],
+      [
+       {
+        "de": "Gibt es im Arabischen Großbuchstaben?",
+        "en": "Does Arabic have capital letters?"
+       },
+       {
+        "de": "nein",
+        "en": "no"
+       },
+       "",
+       [
+        {
+         "de": "ja",
+         "en": "yes"
+        },
+        {
+         "de": "nein",
+         "en": "no"
+        }
+       ]
+      ]
+     ]
+    },
+    {
+     "id": "s02",
+     "type": "vocab",
+     "letters": true,
+     "title": {
+      "de": "Buchstaben 1: ا bis ص",
+      "en": "Letters 1: ا to ص"
+     },
+     "notes": [
+      {
+       "de": "Die Buchstaben stehen hier in ihrer Einzelform. Gleiche Grundform, andere Punkte = anderer Buchstabe: ب ت ث.",
+       "en": "The letters are shown in their standalone form. Same basic shape, different dots = different letter: ب ت ث."
+      }
+     ],
+     "words": [
+      [
+       [
+        "ا",
+        "alif"
+       ],
+       "ā (langes a) oder Träger für andere Vokale",
+       "ā (long a) or a seat for other vowels"
+      ],
+      [
+       [
+        "ب",
+        "bāʾ"
+       ],
+       "b",
+       "b"
+      ],
+      [
+       [
+        "ت",
+        "tāʾ"
+       ],
+       "t",
+       "t"
+      ],
+      [
+       [
+        "ث",
+        "thāʾ"
+       ],
+       "th wie im englischen „think“",
+       "th as in “think”"
+      ],
+      [
+       [
+        "ج",
+        "jīm"
+       ],
+       "dsch wie in „Dschungel“",
+       "j as in “jam”"
+      ],
+      [
+       [
+        "ح",
+        "ḥāʾ"
+       ],
+       "kräftig gehauchtes h aus dem Hals",
+       "strong breathy h from the throat"
+      ],
+      [
+       [
+        "خ",
+        "khāʾ"
+       ],
+       "ch wie in „Bach“",
+       "ch as in Scottish “loch”"
+      ],
+      [
+       [
+        "د",
+        "dāl"
+       ],
+       "d",
+       "d"
+      ],
+      [
+       [
+        "ذ",
+        "dhāl"
+       ],
+       "th wie im englischen „this“",
+       "th as in “this”"
+      ],
+      [
+       [
+        "ر",
+        "rāʾ"
+       ],
+       "gerolltes r",
+       "rolled r"
+      ],
+      [
+       [
+        "ز",
+        "zāy"
+       ],
+       "stimmhaftes s wie in „Rose“",
+       "z"
+      ],
+      [
+       [
+        "س",
+        "sīn"
+       ],
+       "scharfes s",
+       "s"
+      ],
+      [
+       [
+        "ش",
+        "shīn"
+       ],
+       "sch",
+       "sh"
+      ],
+      [
+       [
+        "ص",
+        "ṣād"
+       ],
+       "dunkles, schweres s",
+       "heavy, dark s"
+      ]
+     ]
+    },
+    {
+     "id": "s03",
+     "type": "vocab",
+     "letters": true,
+     "title": {
+      "de": "Buchstaben 2: ض bis ي",
+      "en": "Letters 2: ض to ي"
+     },
+     "words": [
+      [
+       [
+        "ض",
+        "ḍād"
+       ],
+       "dunkles, schweres d",
+       "heavy, dark d"
+      ],
+      [
+       [
+        "ط",
+        "ṭāʾ"
+       ],
+       "dunkles, schweres t",
+       "heavy, dark t"
+      ],
+      [
+       [
+        "ظ",
+        "ẓāʾ"
+       ],
+       "dunkles th wie in „this“",
+       "heavy, dark th as in “this”"
+      ],
+      [
+       [
+        "ع",
+        "ʿayn"
+       ],
+       "gepresster Laut tief aus der Kehle",
+       "squeezed sound deep in the throat"
+      ],
+      [
+       [
+        "غ",
+        "ghayn"
+       ],
+       "Zäpfchen-r wie im deutschen „Rad“",
+       "gargled r, like French r"
+      ],
+      [
+       [
+        "ف",
+        "fāʾ"
+       ],
+       "f",
+       "f"
+      ],
+      [
+       [
+        "ق",
+        "qāf"
+       ],
+       "k ganz hinten im Rachen",
+       "k far back in the throat"
+      ],
+      [
+       [
+        "ك",
+        "kāf"
+       ],
+       "k",
+       "k"
+      ],
+      [
+       [
+        "ل",
+        "lām"
+       ],
+       "l",
+       "l"
+      ],
+      [
+       [
+        "م",
+        "mīm"
+       ],
+       "m",
+       "m"
+      ],
+      [
+       [
+        "ن",
+        "nūn"
+       ],
+       "n",
+       "n"
+      ],
+      [
+       [
+        "ه",
+        "hāʾ"
+       ],
+       "h wie in „Haus“",
+       "h as in “house”"
+      ],
+      [
+       [
+        "و",
+        "wāw"
+       ],
+       "w (wie englisches w) oder langes ū",
+       "w or long ū"
+      ],
+      [
+       [
+        "ي",
+        "yāʾ"
+       ],
+       "j wie in „ja“ oder langes ī",
+       "y or long ī"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u1",
+   "title": {
+    "de": "Grundwortschatz",
+    "en": "Core words"
+   },
+   "subtitle": {
+    "de": "Die Wörter, die du überall brauchst",
+    "en": "The words you need everywhere"
+   },
+   "lessons": [
+    {
+     "id": "v01",
+     "type": "vocab",
+     "title": {
+      "de": "Begrüßen & Höflichkeit",
+      "en": "Greetings & politeness"
+     },
+     "notes": [
+      {
+       "de": "Auf السلام عليكم antwortet man وعليكم السلام (wa-ʿalaykum as-salām). Auf صباح الخير antwortet man صباح النور (ṣabāḥ an-nūr).",
+       "en": "The answer to السلام عليكم is وعليكم السلام (wa-ʿalaykum as-salām). The answer to صباح الخير is صباح النور (ṣabāḥ an-nūr)."
+      }
+     ],
+     "words": [
+      [
+       [
+        "مرحبا",
+        "marḥaban"
+       ],
+       "hallo",
+       "hello"
+      ],
+      [
+       [
+        "شكرا",
+        "shukran"
+       ],
+       "danke",
+       "thank you"
+      ],
+      [
+       [
+        "من فضلك",
+        "min faḍlik"
+       ],
+       "bitte",
+       "please"
+      ],
+      [
+       [
+        "آسف",
+        "āsif"
+       ],
+       "Entschuldigung, es tut mir leid (Mann; Frau: āsifa)",
+       "sorry (man; woman: āsifa)"
+      ],
+      [
+       [
+        "عفوا",
+        "ʿafwan"
+       ],
+       "gern geschehen",
+       "you're welcome"
+      ],
+      [
+       [
+        "صباح الخير",
+        "ṣabāḥ al-khayr"
+       ],
+       "guten Morgen",
+       "good morning"
+      ],
+      [
+       [
+        "السلام عليكم",
+        "as-salāmu ʿalaykum"
+       ],
+       "guten Tag (wörtlich: Friede sei mit euch)",
+       "hello (literally: peace be upon you)"
+      ],
+      [
+       [
+        "مساء الخير",
+        "masāʾ al-khayr"
+       ],
+       "guten Abend",
+       "good evening"
+      ],
+      [
+       [
+        "كيف حالك؟",
+        "kayfa ḥāluk?"
+       ],
+       "wie geht's?",
+       "how are you?"
+      ],
+      [
+       [
+        "بخير، شكرا",
+        "bi-khayr, shukran"
+       ],
+       "gut, danke",
+       "fine, thanks"
+      ],
+      [
+       [
+        "مع السلامة",
+        "maʿa s-salāma"
+       ],
+       "tschüss / auf Wiedersehen",
+       "bye / goodbye"
+      ],
+      [
+       [
+        "إلى اللقاء",
+        "ilā l-liqāʾ"
+       ],
+       "auf Wiedersehen / bis dann",
+       "see you / goodbye"
+      ],
+      [
+       [
+        "إن شاء الله",
+        "in shāʾa llāh"
+       ],
+       "so Gott will (hoffentlich)",
+       "God willing (hopefully)"
+      ]
+     ]
+    },
+    {
+     "id": "v02",
+     "type": "vocab",
+     "title": {
+      "de": "Kleine Wörter",
+      "en": "Small words"
+     },
+     "words": [
+      [
+       [
+        "نعم",
+        "naʿam"
+       ],
+       "ja",
+       "yes"
+      ],
+      [
+       [
+        "لا",
+        "lā"
+       ],
+       "nein",
+       "no"
+      ],
+      [
+       [
+        "ليس",
+        "laysa"
+       ],
+       "nicht (ist nicht)",
+       "not (is not)"
+      ],
+      [
+       [
+        "وَ",
+        "wa"
+       ],
+       "und",
+       "and"
+      ],
+      [
+       [
+        "لكن",
+        "lākin"
+       ],
+       "aber",
+       "but"
+      ],
+      [
+       [
+        "أو",
+        "aw"
+       ],
+       "oder",
+       "or"
+      ],
+      [
+       [
+        "مع",
+        "maʿa"
+       ],
+       "mit",
+       "with"
+      ],
+      [
+       [
+        "جدا",
+        "jiddan"
+       ],
+       "sehr",
+       "very"
+      ],
+      [
+       [
+        "هنا",
+        "hunā"
+       ],
+       "hier",
+       "here"
+      ],
+      [
+       [
+        "هناك",
+        "hunāka"
+       ],
+       "dort",
+       "there"
+      ],
+      [
+       [
+        "أيضا",
+        "ayḍan"
+       ],
+       "auch",
+       "also / too"
+      ],
+      [
+       [
+        "ربما",
+        "rubbamā"
+       ],
+       "vielleicht",
+       "maybe"
+      ]
+     ]
+    },
+    {
+     "id": "v03",
+     "type": "vocab",
+     "title": {
+      "de": "Personen",
+      "en": "People"
+     },
+     "notes": [
+      {
+       "de": "Arabisch hat keine Höflichkeitsform wie „Sie“. Dafür unterscheidet „du“ nach Geschlecht: أنتَ (anta) zu einem Mann, أنتِ (anti) zu einer Frau.",
+       "en": "Arabic has no polite “you” form. Instead, “you” depends on gender: أنتَ (anta) to a man, أنتِ (anti) to a woman."
+      }
+     ],
+     "words": [
+      [
+       [
+        "أنا",
+        "anā"
+       ],
+       "ich",
+       "I"
+      ],
+      [
+       [
+        "أنتَ",
+        "anta"
+       ],
+       "du / Sie (zu einem Mann)",
+       "you (to a man)"
+      ],
+      [
+       [
+        "أنتِ",
+        "anti"
+       ],
+       "du / Sie (zu einer Frau)",
+       "you (to a woman)"
+      ],
+      [
+       [
+        "هو",
+        "huwa"
+       ],
+       "er",
+       "he"
+      ],
+      [
+       [
+        "هي",
+        "hiya"
+       ],
+       "sie (eine Person)",
+       "she"
+      ],
+      [
+       [
+        "نحن",
+        "naḥnu"
+       ],
+       "wir",
+       "we"
+      ],
+      [
+       [
+        "أنتم",
+        "antum"
+       ],
+       "ihr",
+       "you (plural)"
+      ],
+      [
+       [
+        "هم",
+        "hum"
+       ],
+       "sie (mehrere)",
+       "they"
+      ],
+      [
+       [
+        "شخص",
+        "shakhṣ"
+       ],
+       "die Person",
+       "the person"
+      ],
+      [
+       [
+        "رجل",
+        "rajul"
+       ],
+       "der Mann",
+       "the man"
+      ],
+      [
+       [
+        "امرأة",
+        "imraʾa"
+       ],
+       "die Frau",
+       "the woman"
+      ],
+      [
+       [
+        "صديق",
+        "ṣadīq"
+       ],
+       "der Freund / die Freundin",
+       "the friend"
+      ]
+     ]
+    },
+    {
+     "id": "v04",
+     "type": "vocab",
+     "title": {
+      "de": "Fragewörter",
+      "en": "Question words"
+     },
+     "words": [
+      [
+       [
+        "أين",
+        "ayna"
+       ],
+       "wo",
+       "where"
+      ],
+      [
+       [
+        "ماذا",
+        "mādhā"
+       ],
+       "was",
+       "what"
+      ],
+      [
+       [
+        "من",
+        "man"
+       ],
+       "wer",
+       "who"
+      ],
+      [
+       [
+        "متى",
+        "matā"
+       ],
+       "wann",
+       "when"
+      ],
+      [
+       [
+        "كيف",
+        "kayfa"
+       ],
+       "wie",
+       "how"
+      ],
+      [
+       [
+        "كم",
+        "kam"
+       ],
+       "wie viel",
+       "how much"
+      ],
+      [
+       [
+        "أي",
+        "ayy"
+       ],
+       "welche(r, s)",
+       "which"
+      ],
+      [
+       [
+        "لماذا",
+        "limādhā"
+       ],
+       "warum",
+       "why"
+      ],
+      [
+       [
+        "لأن",
+        "li-anna"
+       ],
+       "weil",
+       "because"
+      ],
+      [
+       [
+        "من أين",
+        "min ayna"
+       ],
+       "woher",
+       "where from"
+      ],
+      [
+       [
+        "إلى أين",
+        "ilā ayna"
+       ],
+       "wohin",
+       "where to"
+      ],
+      [
+       [
+        "في أي ساعة",
+        "fī ayy sāʿa"
+       ],
+       "um wie viel Uhr",
+       "at what time"
+      ]
+     ]
+    },
+    {
+     "id": "v05",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Verben 1",
+      "en": "Key verbs 1"
+     },
+     "notes": [
+      {
+       "de": "Die Verben stehen hier in der Ich-Form – so kannst du sie gleich benutzen. Ein Wort für „sein“ in der Gegenwart gibt es nicht: أنا هنا heißt einfach „ich (bin) hier“.",
+       "en": "The verbs are given in the I-form – so you can use them right away. There's no word for “to be” in the present: أنا هنا simply means “I (am) here”."
+      }
+     ],
+     "words": [
+      [
+       [
+        "عندي",
+        "ʿindī"
+       ],
+       "ich habe (wörtlich: bei mir)",
+       "I have (literally: with me)"
+      ],
+      [
+       [
+        "أريد",
+        "urīd"
+       ],
+       "ich will",
+       "I want"
+      ],
+      [
+       [
+        "أستطيع",
+        "astaṭīʿ"
+       ],
+       "ich kann",
+       "I can"
+      ],
+      [
+       [
+        "أذهب",
+        "adhhab"
+       ],
+       "ich gehe",
+       "I go"
+      ],
+      [
+       [
+        "آتي",
+        "ātī"
+       ],
+       "ich komme",
+       "I come"
+      ],
+      [
+       [
+        "أتكلم",
+        "atakallam"
+       ],
+       "ich spreche",
+       "I speak"
+      ],
+      [
+       [
+        "آكل",
+        "ākul"
+       ],
+       "ich esse",
+       "I eat"
+      ],
+      [
+       [
+        "أشرب",
+        "ashrab"
+       ],
+       "ich trinke",
+       "I drink"
+      ],
+      [
+       [
+        "أفعل",
+        "afʿal"
+       ],
+       "ich mache",
+       "I do"
+      ],
+      [
+       [
+        "أسكن",
+        "askun"
+       ],
+       "ich wohne",
+       "I live"
+      ],
+      [
+       [
+        "أعطي",
+        "uʿṭī"
+       ],
+       "ich gebe",
+       "I give"
+      ]
+     ]
+    },
+    {
+     "id": "v06",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Verben 2",
+      "en": "Key verbs 2"
+     },
+     "words": [
+      [
+       [
+        "أفهم",
+        "afham"
+       ],
+       "ich verstehe",
+       "I understand"
+      ],
+      [
+       [
+        "أعرف",
+        "aʿrif"
+       ],
+       "ich weiß / ich kenne",
+       "I know"
+      ],
+      [
+       [
+        "أحتاج",
+        "aḥtāj"
+       ],
+       "ich brauche",
+       "I need"
+      ],
+      [
+       [
+        "أدفع",
+        "adfaʿ"
+       ],
+       "ich bezahle",
+       "I pay"
+      ],
+      [
+       [
+        "أشتري",
+        "ashtarī"
+       ],
+       "ich kaufe",
+       "I buy"
+      ],
+      [
+       [
+        "أحب",
+        "uḥibb"
+       ],
+       "ich mag / ich liebe",
+       "I like / I love"
+      ],
+      [
+       [
+        "أرى",
+        "arā"
+       ],
+       "ich sehe",
+       "I see"
+      ],
+      [
+       [
+        "أعمل",
+        "aʿmal"
+       ],
+       "ich arbeite",
+       "I work"
+      ],
+      [
+       [
+        "أقرأ",
+        "aqraʾ"
+       ],
+       "ich lese",
+       "I read"
+      ],
+      [
+       [
+        "أكتب",
+        "aktub"
+       ],
+       "ich schreibe",
+       "I write"
+      ],
+      [
+       [
+        "أسمع",
+        "asmaʿ"
+       ],
+       "ich höre",
+       "I hear"
+      ],
+      [
+       [
+        "أنام",
+        "anām"
+       ],
+       "ich schlafe",
+       "I sleep"
+      ]
+     ]
+    },
+    {
+     "id": "v07",
+     "type": "vocab",
+     "title": {
+      "de": "Zahlen 0–10",
+      "en": "Numbers 0–10"
+     },
+     "words": [
+      [
+       [
+        "صفر",
+        "ṣifr"
+       ],
+       "null",
+       "zero"
+      ],
+      [
+       [
+        "واحد",
+        "wāḥid"
+       ],
+       "eins",
+       "one"
+      ],
+      [
+       [
+        "اثنان",
+        "ithnān"
+       ],
+       "zwei",
+       "two"
+      ],
+      [
+       [
+        "ثلاثة",
+        "thalātha"
+       ],
+       "drei",
+       "three"
+      ],
+      [
+       [
+        "أربعة",
+        "arbaʿa"
+       ],
+       "vier",
+       "four"
+      ],
+      [
+       [
+        "خمسة",
+        "khamsa"
+       ],
+       "fünf",
+       "five"
+      ],
+      [
+       [
+        "ستة",
+        "sitta"
+       ],
+       "sechs",
+       "six"
+      ],
+      [
+       [
+        "سبعة",
+        "sabʿa"
+       ],
+       "sieben",
+       "seven"
+      ],
+      [
+       [
+        "ثمانية",
+        "thamāniya"
+       ],
+       "acht",
+       "eight"
+      ],
+      [
+       [
+        "تسعة",
+        "tisʿa"
+       ],
+       "neun",
+       "nine"
+      ],
+      [
+       [
+        "عشرة",
+        "ʿashara"
+       ],
+       "zehn",
+       "ten"
+      ],
+      [
+       [
+        "رقم",
+        "raqm"
+       ],
+       "die Zahl / die Nummer",
+       "the number"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u2",
+   "title": {
+    "de": "Erste Grammatik",
+    "en": "First grammar"
+   },
+   "lessons": [
+    {
+     "id": "g01",
+     "type": "grammar",
+     "title": {
+      "de": "Ich bin …: Sätze ohne „sein“",
+      "en": "I am …: sentences without “to be”"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Im Präsens braucht Arabisch kein „sein“. Man stellt einfach Pronomen und Beschreibung nebeneinander."
+       },
+       {
+        "ex": [
+         [
+          [
+           "أنا ألماني.",
+           "anā almānī."
+          ],
+          "Ich (bin) Deutscher."
+         ],
+         [
+          [
+           "هي طبيبة.",
+           "hiya ṭabība."
+          ],
+          "Sie (ist) Ärztin."
+         ],
+         [
+          [
+           "الفندق قريب.",
+           "al-funduq qarīb."
+          ],
+          "Das Hotel (ist) nah."
+         ]
+        ]
+       },
+       {
+        "table": [
+         [
+          "Person",
+          "Arabisch"
+         ],
+         [
+          "ich",
+          [
+           "أنا",
+           "anā"
+          ]
+         ],
+         [
+          "du (m) / du (f)",
+          [
+           "أنتَ / أنتِ",
+           "anta / anti"
+          ]
+         ],
+         [
+          "er / sie",
+          [
+           "هو / هي",
+           "huwa / hiya"
+          ]
+         ],
+         [
+          "wir",
+          [
+           "نحن",
+           "naḥnu"
+          ]
+         ],
+         [
+          "ihr / sie (Mehrzahl)",
+          [
+           "أنتم / هم",
+           "antum / hum"
+          ]
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "In the present, Arabic needs no “to be”. You simply put the pronoun and the description side by side."
+       },
+       {
+        "ex": [
+         [
+          [
+           "أنا ألماني.",
+           "anā almānī."
+          ],
+          "I (am) German."
+         ],
+         [
+          [
+           "هي طبيبة.",
+           "hiya ṭabība."
+          ],
+          "She (is) a doctor."
+         ],
+         [
+          [
+           "الفندق قريب.",
+           "al-funduq qarīb."
+          ],
+          "The hotel (is) close."
+         ]
+        ]
+       },
+       {
+        "table": [
+         [
+          "Person",
+          "Arabic"
+         ],
+         [
+          "I",
+          [
+           "أنا",
+           "anā"
+          ]
+         ],
+         [
+          "you (m) / you (f)",
+          [
+           "أنتَ / أنتِ",
+           "anta / anti"
+          ]
+         ],
+         [
+          "he / she",
+          [
+           "هو / هي",
+           "huwa / hiya"
+          ]
+         ],
+         [
+          "we",
+          [
+           "نحن",
+           "naḥnu"
+          ]
+         ],
+         [
+          "you (pl.) / they",
+          [
+           "أنتم / هم",
+           "antum / hum"
+          ]
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       [
+        "___ ألماني.",
+        "___ almānī."
+       ],
+       [
+        "أنا",
+        "anā"
+       ],
+       {
+        "de": "Ich bin Deutscher.",
+        "en": "I'm German."
+       },
+       [
+        [
+         "أنا",
+         "anā"
+        ],
+        [
+         "هو",
+         "huwa"
+        ],
+        [
+         "نحن",
+         "naḥnu"
+        ]
+       ]
+      ],
+      [
+       [
+        "___ طبيبة.",
+        "___ ṭabība."
+       ],
+       [
+        "هي",
+        "hiya"
+       ],
+       {
+        "de": "Sie ist Ärztin.",
+        "en": "She is a doctor."
+       },
+       [
+        [
+         "هو",
+         "huwa"
+        ],
+        [
+         "هي",
+         "hiya"
+        ],
+        [
+         "أنا",
+         "anā"
+        ]
+       ]
+      ],
+      [
+       [
+        "___ أصدقاء.",
+        "___ aṣdiqāʾ."
+       ],
+       [
+        "نحن",
+        "naḥnu"
+       ],
+       {
+        "de": "Wir sind Freunde.",
+        "en": "We are friends."
+       },
+       [
+        [
+         "نحن",
+         "naḥnu"
+        ],
+        [
+         "أنا",
+         "anā"
+        ],
+        [
+         "هي",
+         "hiya"
+        ]
+       ]
+      ],
+      [
+       [
+        "___ من ألمانيا؟",
+        "___ min almāniyā?"
+       ],
+       [
+        "أنتَ",
+        "anta"
+       ],
+       {
+        "de": "Bist du (Mann) aus Deutschland?",
+        "en": "Are you (man) from Germany?"
+       },
+       [
+        [
+         "أنتَ",
+         "anta"
+        ],
+        [
+         "أنا",
+         "anā"
+        ],
+        [
+         "هي",
+         "hiya"
+        ]
+       ]
+      ],
+      [
+       {
+        "de": "Das Hotel ist nah.",
+        "en": "The hotel is close."
+       },
+       [
+        "الفندق قريب.",
+        "al-funduq qarīb."
+       ],
+       "",
+       [
+        [
+         "الفندق قريب.",
+         "al-funduq qarīb."
+        ],
+        [
+         "الفندق هو يكون قريب.",
+         "al-funduq huwa yakūn qarīb."
+        ]
+       ],
+       {
+        "de": "Wähle den richtigen Satz",
+        "en": "Choose the correct sentence"
+       }
+      ],
+      [
+       [
+        "___ هنا.",
+        "___ hunā."
+       ],
+       [
+        "أنا",
+        "anā"
+       ],
+       {
+        "de": "Ich bin hier.",
+        "en": "I'm here."
+       },
+       null
+      ],
+      [
+       [
+        "___ رجل.",
+        "___ rajul."
+       ],
+       [
+        "هو",
+        "huwa"
+       ],
+       {
+        "de": "Er ist ein Mann.",
+        "en": "He is a man."
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g02",
+     "type": "grammar",
+     "title": {
+      "de": "Der Artikel ال und männlich & weiblich",
+      "en": "The article ال and masculine & feminine"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "„Der, die, das“ ist immer ال (al-), vorn ans Wort geschrieben. Einen unbestimmten Artikel („ein“) gibt es nicht."
+       },
+       {
+        "ex": [
+         [
+          [
+           "كتاب ← الكتاب",
+           "kitāb → al-kitāb"
+          ],
+          "ein Buch → das Buch"
+         ],
+         [
+          [
+           "بيت ← البيت",
+           "bayt → al-bayt"
+          ],
+          "ein Haus → das Haus"
+         ]
+        ]
+       },
+       {
+        "tip": "Vor manchen Buchstaben (t, d, r, s, sh, n …) wird das l von al- an den nächsten Laut angeglichen: الشمس spricht man ash-shams, nicht al-shams."
+       },
+       {
+        "h": "Männlich & weiblich"
+       },
+       {
+        "p": "Die meisten weiblichen Wörter enden auf ة (-a). Adjektive bekommen die gleiche Endung, wenn sie zu etwas Weiblichem gehören."
+       },
+       {
+        "ex": [
+         [
+          [
+           "طبيب / طبيبة",
+           "ṭabīb / ṭabība"
+          ],
+          "Arzt / Ärztin"
+         ],
+         [
+          [
+           "مدينة كبيرة",
+           "madīna kabīra"
+          ],
+          "eine große Stadt"
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "“The” is always ال (al-), written onto the front of the word. There's no indefinite article (“a”)."
+       },
+       {
+        "ex": [
+         [
+          [
+           "كتاب ← الكتاب",
+           "kitāb → al-kitāb"
+          ],
+          "a book → the book"
+         ],
+         [
+          [
+           "بيت ← البيت",
+           "bayt → al-bayt"
+          ],
+          "a house → the house"
+         ]
+        ]
+       },
+       {
+        "tip": "Before some letters (t, d, r, s, sh, n …) the l of al- turns into the next sound: الشمس is said ash-shams, not al-shams."
+       },
+       {
+        "h": "Masculine & feminine"
+       },
+       {
+        "p": "Most feminine words end in ة (-a). Adjectives take the same ending when they describe something feminine."
+       },
+       {
+        "ex": [
+         [
+          [
+           "طبيب / طبيبة",
+           "ṭabīb / ṭabība"
+          ],
+          "doctor (m / f)"
+         ],
+         [
+          [
+           "مدينة كبيرة",
+           "madīna kabīra"
+          ],
+          "a big city"
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       [
+        "___كتاب",
+        "___kitāb"
+       ],
+       [
+        "ال",
+        "al-"
+       ],
+       {
+        "de": "das Buch",
+        "en": "the book"
+       },
+       [
+        [
+         "ال",
+         "al-"
+        ],
+        [
+         "و",
+         "wa-"
+        ],
+        [
+         "ب",
+         "bi-"
+        ]
+       ]
+      ],
+      [
+       [
+        "مدينة ___",
+        "madīna ___"
+       ],
+       [
+        "كبيرة",
+        "kabīra"
+       ],
+       {
+        "de": "eine große Stadt",
+        "en": "a big city"
+       },
+       [
+        [
+         "كبير",
+         "kabīr"
+        ],
+        [
+         "كبيرة",
+         "kabīra"
+        ]
+       ]
+      ],
+      [
+       [
+        "بيت ___",
+        "bayt ___"
+       ],
+       [
+        "كبير",
+        "kabīr"
+       ],
+       {
+        "de": "ein großes Haus",
+        "en": "a big house"
+       },
+       [
+        [
+         "كبير",
+         "kabīr"
+        ],
+        [
+         "كبيرة",
+         "kabīra"
+        ]
+       ]
+      ],
+      [
+       [
+        "هي ___.",
+        "hiya ___."
+       ],
+       [
+        "طالبة",
+        "ṭāliba"
+       ],
+       {
+        "de": "Sie ist Studentin.",
+        "en": "She is a student."
+       },
+       [
+        [
+         "طالب",
+         "ṭālib"
+        ],
+        [
+         "طالبة",
+         "ṭāliba"
+        ]
+       ]
+      ],
+      [
+       {
+        "de": "Wie spricht man الشمس (die Sonne) aus?",
+        "en": "How do you say الشمس (the sun)?"
+       },
+       "ash-shams",
+       "",
+       [
+        "al-shams",
+        "ash-shams",
+        "a-lshams"
+       ]
+      ],
+      [
+       [
+        "هو ___.",
+        "huwa ___."
+       ],
+       [
+        "طبيب",
+        "ṭabīb"
+       ],
+       {
+        "de": "Er ist Arzt.",
+        "en": "He is a doctor."
+       },
+       null
+      ],
+      [
+       [
+        "السيارة ___.",
+        "as-sayyāra ___."
+       ],
+       [
+        "جديدة",
+        "jadīda"
+       ],
+       {
+        "de": "Das Auto ist neu. (neu = jadīd)",
+        "en": "The car is new. (new = jadīd)"
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g03",
+     "type": "grammar",
+     "title": {
+      "de": "Verneinung & Fragen",
+      "en": "Negation & questions"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Vor Verben verneint man mit لا (lā). In Sätzen ohne Verb verneint man mit ليس (laysa, „ist nicht“)."
+       },
+       {
+        "ex": [
+         [
+          [
+           "لا أفهم.",
+           "lā afham."
+          ],
+          "Ich verstehe nicht."
+         ],
+         [
+          [
+           "لا أشرب القهوة.",
+           "lā ashrabu l-qahwa."
+          ],
+          "Ich trinke keinen Kaffee."
+         ],
+         [
+          [
+           "الفندق ليس بعيدا.",
+           "al-funduq laysa baʿīdan."
+          ],
+          "Das Hotel ist nicht weit."
+         ]
+        ]
+       },
+       {
+        "h": "Ja/Nein-Fragen mit هل"
+       },
+       {
+        "p": "هل (hal) am Satzanfang macht eine Ja/Nein-Frage. Antwort: نعم (ja) oder لا (nein)."
+       },
+       {
+        "ex": [
+         [
+          [
+           "هل تتكلم الإنجليزية؟",
+           "hal tatakallamu l-injilīziyya?"
+          ],
+          "Sprichst du Englisch?"
+         ],
+         [
+          [
+           "هل هو بعيد؟",
+           "hal huwa baʿīd?"
+          ],
+          "Ist es weit?"
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "Before verbs you negate with لا (lā). In sentences without a verb you negate with ليس (laysa, “is not”)."
+       },
+       {
+        "ex": [
+         [
+          [
+           "لا أفهم.",
+           "lā afham."
+          ],
+          "I don't understand."
+         ],
+         [
+          [
+           "لا أشرب القهوة.",
+           "lā ashrabu l-qahwa."
+          ],
+          "I don't drink coffee."
+         ],
+         [
+          [
+           "الفندق ليس بعيدا.",
+           "al-funduq laysa baʿīdan."
+          ],
+          "The hotel isn't far."
+         ]
+        ]
+       },
+       {
+        "h": "Yes/no questions with هل"
+       },
+       {
+        "p": "هل (hal) at the start makes a yes/no question. Answer: نعم (yes) or لا (no)."
+       },
+       {
+        "ex": [
+         [
+          [
+           "هل تتكلم الإنجليزية؟",
+           "hal tatakallamu l-injilīziyya?"
+          ],
+          "Do you speak English?"
+         ],
+         [
+          [
+           "هل هو بعيد؟",
+           "hal huwa baʿīd?"
+          ],
+          "Is it far?"
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       [
+        "___ أفهم.",
+        "___ afham."
+       ],
+       [
+        "لا",
+        "lā"
+       ],
+       {
+        "de": "Ich verstehe nicht.",
+        "en": "I don't understand."
+       },
+       [
+        [
+         "لا",
+         "lā"
+        ],
+        [
+         "ليس",
+         "laysa"
+        ],
+        [
+         "هل",
+         "hal"
+        ]
+       ]
+      ],
+      [
+       [
+        "___ عندك ماء؟",
+        "___ ʿindaka māʾ?"
+       ],
+       [
+        "هل",
+        "hal"
+       ],
+       {
+        "de": "Hast du Wasser?",
+        "en": "Do you have water?"
+       },
+       [
+        [
+         "هل",
+         "hal"
+        ],
+        [
+         "لا",
+         "lā"
+        ],
+        [
+         "من",
+         "man"
+        ]
+       ]
+      ],
+      [
+       [
+        "المطعم ___ مفتوحا.",
+        "al-maṭʿam ___ maftūḥan."
+       ],
+       [
+        "ليس",
+        "laysa"
+       ],
+       {
+        "de": "Das Restaurant ist nicht geöffnet.",
+        "en": "The restaurant isn't open."
+       },
+       [
+        [
+         "لا",
+         "lā"
+        ],
+        [
+         "ليس",
+         "laysa"
+        ]
+       ]
+      ],
+      [
+       [
+        "___ أعرف.",
+        "___ aʿrif."
+       ],
+       [
+        "لا",
+        "lā"
+       ],
+       {
+        "de": "Ich weiß nicht.",
+        "en": "I don't know."
+       },
+       [
+        [
+         "لا",
+         "lā"
+        ],
+        [
+         "ليس",
+         "laysa"
+        ]
+       ]
+      ],
+      [
+       [
+        "___ أنت من هنا؟",
+        "___ anta min hunā?"
+       ],
+       [
+        "هل",
+        "hal"
+       ],
+       {
+        "de": "Bist du von hier?",
+        "en": "Are you from here?"
+       },
+       [
+        [
+         "هل",
+         "hal"
+        ],
+        [
+         "ماذا",
+         "mādhā"
+        ],
+        [
+         "لا",
+         "lā"
+        ]
+       ]
+      ],
+      [
+       [
+        "___ أتكلم العربية.",
+        "___ atakallamu l-ʿarabiyya."
+       ],
+       [
+        "لا",
+        "lā"
+       ],
+       {
+        "de": "Ich spreche kein Arabisch.",
+        "en": "I don't speak Arabic."
+       },
+       null
+      ],
+      [
+       [
+        "___ هو قريب؟",
+        "___ huwa qarīb?"
+       ],
+       [
+        "هل",
+        "hal"
+       ],
+       {
+        "de": "Ist es nah?",
+        "en": "Is it close?"
+       },
+       null
+      ]
+     ]
+    }
+   ],
+   "subtitle": {
+    "de": "Sätze ohne „sein“, der Artikel ال, männlich & weiblich, Verneinung & Fragen",
+    "en": "sentences without “to be”, the article ال, masculine & feminine, negation & questions"
+   }
+  },
+  {
+   "id": "u3",
+   "title": {
+    "de": "Einfache Bitten & Fragen",
+    "en": "Simple requests & questions"
+   },
+   "subtitle": {
+    "de": "Wo bin ich? Wo ist …? Können Sie bitte …? Uhrzeit, Datum, bestellen, bezahlen, Fahrkarten",
+    "en": "Where am I? Where is …? Can you please …? Time, date, ordering, paying, tickets"
+   },
+   "lessons": [
+    {
+     "id": "v08",
+     "type": "vocab",
+     "title": {
+      "de": "Wo bin ich? Wo ist …?",
+      "en": "Where am I? Where is …?"
+     },
+     "words": [
+      [
+       [
+        "أين أنا؟",
+        "ayna anā?"
+       ],
+       "wo bin ich?",
+       "where am I?"
+      ],
+      [
+       [
+        "أنا تائه",
+        "anā tāʾih"
+       ],
+       "ich habe mich verlaufen (Mann; Frau: tāʾiha)",
+       "I'm lost (man; woman: tāʾiha)"
+      ],
+      [
+       [
+        "أين الحمام؟",
+        "ayna l-ḥammām?"
+       ],
+       "wo ist die Toilette?",
+       "where is the toilet?"
+      ],
+      [
+       [
+        "الحمام",
+        "al-ḥammām"
+       ],
+       "die Toilette",
+       "the toilet"
+      ],
+      [
+       [
+        "أين …؟",
+        "ayna …?"
+       ],
+       "wo ist …?",
+       "where is …?"
+      ],
+      [
+       [
+        "هل هو بعيد؟",
+        "hal huwa baʿīd?"
+       ],
+       "ist es weit?",
+       "is it far?"
+      ],
+      [
+       [
+        "يسار",
+        "yasār"
+       ],
+       "links",
+       "(on the) left"
+      ],
+      [
+       [
+        "يمين",
+        "yamīn"
+       ],
+       "rechts",
+       "(on the) right"
+      ],
+      [
+       [
+        "إلى الأمام",
+        "ilā l-amām"
+       ],
+       "geradeaus",
+       "straight ahead"
+      ],
+      [
+       [
+        "قريب",
+        "qarīb"
+       ],
+       "nah / in der Nähe",
+       "near / close by"
+      ],
+      [
+       [
+        "بعيد",
+        "baʿīd"
+       ],
+       "weit weg",
+       "far away"
+      ],
+      [
+       [
+        "خريطة",
+        "kharīṭa"
+       ],
+       "die Landkarte / der Stadtplan",
+       "the map"
+      ]
+     ]
+    },
+    {
+     "id": "v09",
+     "type": "vocab",
+     "title": {
+      "de": "Können Sie bitte …? Einfache Bitten",
+      "en": "Can you please …? Simple requests"
+     },
+     "words": [
+      [
+       [
+        "هل يمكنك مساعدتي؟",
+        "hal yumkinuka musāʿadatī?"
+       ],
+       "können Sie mir helfen?",
+       "can you help me?"
+      ],
+      [
+       [
+        "النجدة!",
+        "an-najda!"
+       ],
+       "Hilfe!",
+       "help!"
+      ],
+      [
+       [
+        "هل يمكنك أن تقول لي …؟",
+        "hal yumkinuka an taqūla lī …?"
+       ],
+       "können Sie mir sagen …?",
+       "can you tell me …?"
+      ],
+      [
+       [
+        "هل يمكنك أن تريني؟",
+        "hal yumkinuka an turiyanī?"
+       ],
+       "können Sie es mir zeigen?",
+       "can you show me?"
+      ],
+      [
+       [
+        "هل يمكنك أن تكتبه؟",
+        "hal yumkinuka an taktubahu?"
+       ],
+       "können Sie das aufschreiben?",
+       "can you write it down?"
+      ],
+      [
+       [
+        "هل يمكنني …؟",
+        "hal yumkinunī …?"
+       ],
+       "darf ich …?",
+       "may I …?"
+      ],
+      [
+       [
+        "هل عندك …؟",
+        "hal ʿindaka …?"
+       ],
+       "haben Sie …?",
+       "do you have …?"
+      ],
+      [
+       [
+        "أريد …",
+        "urīdu …"
+       ],
+       "ich hätte gern …",
+       "I'd like …"
+      ],
+      [
+       [
+        "أحتاج إلى …",
+        "aḥtāju ilā …"
+       ],
+       "ich brauche …",
+       "I need …"
+      ],
+      [
+       [
+        "لحظة من فضلك",
+        "laḥẓa min faḍlik"
+       ],
+       "einen Moment, bitte",
+       "one moment, please"
+      ],
+      [
+       [
+        "عن إذنك",
+        "ʿan idhnik"
+       ],
+       "Entschuldigung, darf ich mal?",
+       "excuse me (may I get past?)"
+      ]
+     ]
+    },
+    {
+     "id": "v10",
+     "type": "vocab",
+     "title": {
+      "de": "Wenn du nicht verstehst",
+      "en": "When you don't understand"
+     },
+     "notes": [
+      {
+       "de": "Im Alltag spricht jedes Land seinen eigenen Dialekt. Hocharabisch versteht trotzdem fast jeder – aus Nachrichten, Schule und Büchern.",
+       "en": "In everyday life each country speaks its own dialect. Still, almost everyone understands Standard Arabic – from the news, school and books."
+      }
+     ],
+     "words": [
+      [
+       [
+        "لا أفهم",
+        "lā afham"
+       ],
+       "ich verstehe nicht",
+       "I don't understand"
+      ],
+      [
+       [
+        "هل يمكنك أن تعيد؟",
+        "hal yumkinuka an tuʿīd?"
+       ],
+       "können Sie das wiederholen?",
+       "can you repeat that?"
+      ],
+      [
+       [
+        "ببطء من فضلك",
+        "bi-buṭʾ min faḍlik"
+       ],
+       "langsamer, bitte",
+       "slower, please"
+      ],
+      [
+       [
+        "هل تتكلم الإنجليزية؟",
+        "hal tatakallamu l-injilīziyya?"
+       ],
+       "sprechen Sie Englisch?",
+       "do you speak English?"
+      ],
+      [
+       [
+        "لا أعرف",
+        "lā aʿrif"
+       ],
+       "ich weiß nicht",
+       "I don't know"
+      ],
+      [
+       [
+        "كيف تقول … بالعربية؟",
+        "kayfa taqūlu … bil-ʿarabiyya?"
+       ],
+       "wie sagt man … auf Arabisch?",
+       "how do you say … in Arabic?"
+      ],
+      [
+       [
+        "ماذا يعني …؟",
+        "mādhā yaʿnī …?"
+       ],
+       "was bedeutet …?",
+       "what does … mean?"
+      ],
+      [
+       [
+        "كلمة",
+        "kalima"
+       ],
+       "das Wort",
+       "the word"
+      ],
+      [
+       [
+        "حسنا",
+        "ḥasanan"
+       ],
+       "in Ordnung / okay",
+       "OK / all right"
+      ],
+      [
+       [
+        "طبعا",
+        "ṭabʿan"
+       ],
+       "klar / natürlich",
+       "sure / of course"
+      ],
+      [
+       [
+        "لا مشكلة",
+        "lā mushkila"
+       ],
+       "kein Problem",
+       "no problem"
+      ]
+     ]
+    },
+    {
+     "id": "v11",
+     "type": "vocab",
+     "title": {
+      "de": "Zahlen 11–30",
+      "en": "Numbers 11–30"
+     },
+     "words": [
+      [
+       [
+        "أحد عشر",
+        "aḥada ʿashar"
+       ],
+       "elf",
+       "eleven"
+      ],
+      [
+       [
+        "اثنا عشر",
+        "ithnā ʿashar"
+       ],
+       "zwölf",
+       "twelve"
+      ],
+      [
+       [
+        "ثلاثة عشر",
+        "thalāthata ʿashar"
+       ],
+       "dreizehn",
+       "thirteen"
+      ],
+      [
+       [
+        "أربعة عشر",
+        "arbaʿata ʿashar"
+       ],
+       "vierzehn",
+       "fourteen"
+      ],
+      [
+       [
+        "خمسة عشر",
+        "khamsata ʿashar"
+       ],
+       "fünfzehn",
+       "fifteen"
+      ],
+      [
+       [
+        "ستة عشر",
+        "sittata ʿashar"
+       ],
+       "sechzehn",
+       "sixteen"
+      ],
+      [
+       [
+        "سبعة عشر",
+        "sabʿata ʿashar"
+       ],
+       "siebzehn",
+       "seventeen"
+      ],
+      [
+       [
+        "ثمانية عشر",
+        "thamāniyata ʿashar"
+       ],
+       "achtzehn",
+       "eighteen"
+      ],
+      [
+       [
+        "تسعة عشر",
+        "tisʿata ʿashar"
+       ],
+       "neunzehn",
+       "nineteen"
+      ],
+      [
+       [
+        "عشرون",
+        "ʿishrūn"
+       ],
+       "zwanzig",
+       "twenty"
+      ],
+      [
+       [
+        "واحد وعشرون",
+        "wāḥid wa-ʿishrūn"
+       ],
+       "einundzwanzig",
+       "twenty-one"
+      ],
+      [
+       [
+        "ثلاثون",
+        "thalāthūn"
+       ],
+       "dreißig",
+       "thirty"
+      ]
+     ]
+    },
+    {
+     "id": "v12",
+     "type": "vocab",
+     "title": {
+      "de": "Wie spät ist es?",
+      "en": "What time is it?"
+     },
+     "words": [
+      [
+       [
+        "كم الساعة؟",
+        "kam as-sāʿa?"
+       ],
+       "wie spät ist es?",
+       "what time is it?"
+      ],
+      [
+       [
+        "ساعة",
+        "sāʿa"
+       ],
+       "die Stunde / die Uhr",
+       "the hour / the clock"
+      ],
+      [
+       [
+        "دقيقة",
+        "daqīqa"
+       ],
+       "die Minute",
+       "the minute"
+      ],
+      [
+       [
+        "نصف",
+        "niṣf"
+       ],
+       "halb",
+       "half"
+      ],
+      [
+       [
+        "الآن",
+        "al-ān"
+       ],
+       "jetzt",
+       "now"
+      ],
+      [
+       [
+        "لاحقا",
+        "lāḥiqan"
+       ],
+       "später",
+       "later"
+      ],
+      [
+       [
+        "قبل",
+        "qabla"
+       ],
+       "vorher",
+       "before"
+      ],
+      [
+       [
+        "مبكرا",
+        "mubakkiran"
+       ],
+       "früh",
+       "early"
+      ],
+      [
+       [
+        "متأخرا",
+        "mutaʾakhkhiran"
+       ],
+       "spät",
+       "late"
+      ],
+      [
+       [
+        "الصباح",
+        "aṣ-ṣabāḥ"
+       ],
+       "der Morgen",
+       "the morning"
+      ],
+      [
+       [
+        "بعد الظهر",
+        "baʿda ẓ-ẓuhr"
+       ],
+       "der Nachmittag",
+       "the afternoon"
+      ],
+      [
+       [
+        "المساء",
+        "al-masāʾ"
+       ],
+       "der Abend",
+       "the evening"
+      ],
+      [
+       [
+        "الليل",
+        "al-layl"
+       ],
+       "die Nacht",
+       "the night"
+      ]
+     ]
+    },
+    {
+     "id": "v13",
+     "type": "vocab",
+     "title": {
+      "de": "Welcher Tag ist heute?",
+      "en": "What day is it today?"
+     },
+     "words": [
+      [
+       [
+        "ما اليوم؟",
+        "mā l-yawm?"
+       ],
+       "welcher Tag ist heute?",
+       "what day is it today?"
+      ],
+      [
+       [
+        "اليوم",
+        "al-yawm"
+       ],
+       "heute",
+       "today"
+      ],
+      [
+       [
+        "غدا",
+        "ghadan"
+       ],
+       "morgen",
+       "tomorrow"
+      ],
+      [
+       [
+        "أمس",
+        "ams"
+       ],
+       "gestern",
+       "yesterday"
+      ],
+      [
+       [
+        "الاثنين",
+        "al-ithnayn"
+       ],
+       "Montag",
+       "Monday"
+      ],
+      [
+       [
+        "الثلاثاء",
+        "ath-thulāthāʾ"
+       ],
+       "Dienstag",
+       "Tuesday"
+      ],
+      [
+       [
+        "الأربعاء",
+        "al-arbiʿāʾ"
+       ],
+       "Mittwoch",
+       "Wednesday"
+      ],
+      [
+       [
+        "الخميس",
+        "al-khamīs"
+       ],
+       "Donnerstag",
+       "Thursday"
+      ],
+      [
+       [
+        "الجمعة",
+        "al-jumuʿa"
+       ],
+       "Freitag",
+       "Friday"
+      ],
+      [
+       [
+        "السبت",
+        "as-sabt"
+       ],
+       "Samstag",
+       "Saturday"
+      ],
+      [
+       [
+        "الأحد",
+        "al-aḥad"
+       ],
+       "Sonntag",
+       "Sunday"
+      ],
+      [
+       [
+        "يوم",
+        "yawm"
+       ],
+       "der Tag",
+       "the day"
+      ],
+      [
+       [
+        "أسبوع",
+        "usbūʿ"
+       ],
+       "die Woche",
+       "the week"
+      ]
+     ]
+    },
+    {
+     "id": "v14",
+     "type": "vocab",
+     "title": {
+      "de": "Sich vorstellen",
+      "en": "Introducing yourself"
+     },
+     "words": [
+      [
+       [
+        "اسمي …",
+        "ismī …"
+       ],
+       "ich heiße …",
+       "my name is …"
+      ],
+      [
+       [
+        "ما اسمك؟",
+        "mā smuk?"
+       ],
+       "wie heißen Sie?",
+       "what's your name?"
+      ],
+      [
+       [
+        "تشرفنا",
+        "tasharrafnā"
+       ],
+       "freut mich",
+       "nice to meet you"
+      ],
+      [
+       [
+        "اسم",
+        "ism"
+       ],
+       "der Name",
+       "the name"
+      ],
+      [
+       [
+        "أنا من …",
+        "anā min …"
+       ],
+       "ich komme aus …",
+       "I'm from …"
+      ],
+      [
+       [
+        "من أين أنت؟",
+        "min ayna anta?"
+       ],
+       "woher kommen Sie?",
+       "where are you from?"
+      ],
+      [
+       [
+        "أسكن في …",
+        "askunu fī …"
+       ],
+       "ich wohne in …",
+       "I live in …"
+      ],
+      [
+       [
+        "أتكلم العربية قليلا",
+        "atakallamu l-ʿarabiyya qalīlan"
+       ],
+       "ich spreche ein bisschen Arabisch",
+       "I speak a little Arabic"
+      ],
+      [
+       [
+        "ألمانيا",
+        "almāniyā"
+       ],
+       "Deutschland",
+       "Germany"
+      ],
+      [
+       [
+        "الألمانية",
+        "al-almāniyya"
+       ],
+       "Deutsch (die Sprache)",
+       "German (the language)"
+      ],
+      [
+       [
+        "الإنجليزية",
+        "al-injilīziyya"
+       ],
+       "Englisch (die Sprache)",
+       "English (the language)"
+      ],
+      [
+       [
+        "العربية",
+        "al-ʿarabiyya"
+       ],
+       "Arabisch (die Sprache)",
+       "Arabic (the language)"
+      ]
+     ]
+    },
+    {
+     "id": "v15",
+     "type": "vocab",
+     "title": {
+      "de": "Im Café: bestellen",
+      "en": "At the café: ordering"
+     },
+     "words": [
+      [
+       [
+        "قهوة",
+        "qahwa"
+       ],
+       "der Kaffee",
+       "the coffee"
+      ],
+      [
+       [
+        "شاي",
+        "shāy"
+       ],
+       "der Tee",
+       "the tea"
+      ],
+      [
+       [
+        "ماء",
+        "māʾ"
+       ],
+       "das Wasser",
+       "the water"
+      ],
+      [
+       [
+        "بيرة",
+        "bīra"
+       ],
+       "das Bier",
+       "the beer"
+      ],
+      [
+       [
+        "نبيذ",
+        "nabīdh"
+       ],
+       "der Wein",
+       "the wine"
+      ],
+      [
+       [
+        "عصير",
+        "ʿaṣīr"
+       ],
+       "der Saft",
+       "the juice"
+      ],
+      [
+       [
+        "حليب",
+        "ḥalīb"
+       ],
+       "die Milch",
+       "the milk"
+      ],
+      [
+       [
+        "سكر",
+        "sukkar"
+       ],
+       "der Zucker",
+       "the sugar"
+      ],
+      [
+       [
+        "خبز",
+        "khubz"
+       ],
+       "das Brot",
+       "the bread"
+      ],
+      [
+       [
+        "واحد آخر من فضلك",
+        "wāḥid ākhar min faḍlik"
+       ],
+       "noch eins, bitte",
+       "one more, please"
+      ],
+      [
+       [
+        "الحساب من فضلك",
+        "al-ḥisāb min faḍlik"
+       ],
+       "die Rechnung, bitte",
+       "the bill, please"
+      ]
+     ]
+    },
+    {
+     "id": "v16",
+     "type": "vocab",
+     "title": {
+      "de": "Bezahlen: Was kostet das?",
+      "en": "Paying: how much is it?"
+     },
+     "notes": [
+      {
+       "de": "Jedes arabische Land hat seine eigene Währung: Dirham (Marokko, VAE), Dinar (Tunesien, Jordanien), Pfund (Ägypten), Riyal (Saudi-Arabien).",
+       "en": "Each Arab country has its own currency: dirham (Morocco, UAE), dinar (Tunisia, Jordan), pound (Egypt), riyal (Saudi Arabia)."
+      }
+     ],
+     "words": [
+      [
+       [
+        "بكم هذا؟",
+        "bi-kam hādhā?"
+       ],
+       "wie viel kostet das?",
+       "how much is it?"
+      ],
+      [
+       [
+        "مال",
+        "māl"
+       ],
+       "das Geld",
+       "the money"
+      ],
+      [
+       [
+        "بطاقة",
+        "biṭāqa"
+       ],
+       "die Karte (Bankkarte)",
+       "the (bank) card"
+      ],
+      [
+       [
+        "هل يمكنني الدفع بالبطاقة؟",
+        "hal yumkinunī d-dafʿ bil-biṭāqa?"
+       ],
+       "kann ich mit Karte zahlen?",
+       "can I pay by card?"
+      ],
+      [
+       [
+        "نقدا",
+        "naqdan"
+       ],
+       "bar / das Bargeld",
+       "cash"
+      ],
+      [
+       [
+        "السعر",
+        "as-siʿr"
+       ],
+       "der Preis",
+       "the price"
+      ],
+      [
+       [
+        "غال",
+        "ghālin"
+       ],
+       "teuer",
+       "expensive"
+      ],
+      [
+       [
+        "رخيص",
+        "rakhīṣ"
+       ],
+       "billig",
+       "cheap"
+      ],
+      [
+       [
+        "هذا غال جدا",
+        "hādhā ghālin jiddan"
+       ],
+       "das ist zu teuer",
+       "that's too expensive"
+      ],
+      [
+       [
+        "كيس",
+        "kīs"
+       ],
+       "die Tüte",
+       "the bag"
+      ],
+      [
+       [
+        "إيصال",
+        "īṣāl"
+       ],
+       "die Quittung",
+       "the receipt"
+      ],
+      [
+       [
+        "دينار",
+        "dīnār"
+       ],
+       "der Dinar",
+       "the dinar"
+      ],
+      [
+       [
+        "درهم",
+        "dirham"
+       ],
+       "der Dirham",
+       "the dirham"
+      ]
+     ]
+    },
+    {
+     "id": "v17",
+     "type": "vocab",
+     "title": {
+      "de": "Unterwegs: Fahrkarten & Verkehrsmittel",
+      "en": "Getting around: tickets & transport"
+     },
+     "words": [
+      [
+       [
+        "تذكرة",
+        "tadhkira"
+       ],
+       "die Fahrkarte / das Ticket",
+       "the ticket"
+      ],
+      [
+       [
+        "تذكرة إلى …",
+        "tadhkira ilā …"
+       ],
+       "eine Fahrkarte nach …",
+       "a ticket to …"
+      ],
+      [
+       [
+        "متى يغادر …؟",
+        "matā yughādiru …?"
+       ],
+       "wann fährt … ab?",
+       "what time does … leave?"
+      ],
+      [
+       [
+        "حافلة",
+        "ḥāfila"
+       ],
+       "der Bus",
+       "the bus"
+      ],
+      [
+       [
+        "قطار",
+        "qiṭār"
+       ],
+       "der Zug",
+       "the train"
+      ],
+      [
+       [
+        "مترو",
+        "mitrū"
+       ],
+       "die U-Bahn",
+       "the underground / metro"
+      ],
+      [
+       [
+        "موقف",
+        "mawqif"
+       ],
+       "die Haltestelle",
+       "the stop"
+      ],
+      [
+       [
+        "محطة",
+        "maḥaṭṭa"
+       ],
+       "der Bahnhof",
+       "the station"
+      ],
+      [
+       [
+        "تاكسي",
+        "tāksī"
+       ],
+       "das Taxi",
+       "the taxi"
+      ],
+      [
+       [
+        "مطار",
+        "maṭār"
+       ],
+       "der Flughafen",
+       "the airport"
+      ],
+      [
+       [
+        "سيارة",
+        "sayyāra"
+       ],
+       "das Auto",
+       "the car"
+      ],
+      [
+       [
+        "طائرة",
+        "ṭāʾira"
+       ],
+       "das Flugzeug",
+       "the plane"
+      ]
+     ]
+    },
+    {
+     "id": "v18",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Orte in der Stadt",
+      "en": "Important places in town"
+     },
+     "words": [
+      [
+       [
+        "صيدلية",
+        "ṣaydaliyya"
+       ],
+       "die Apotheke",
+       "the pharmacy"
+      ],
+      [
+       [
+        "سوبرماركت",
+        "sūbarmārkit"
+       ],
+       "der Supermarkt",
+       "the supermarket"
+      ],
+      [
+       [
+        "صراف آلي",
+        "ṣarrāf ālī"
+       ],
+       "der Geldautomat",
+       "the cash machine / ATM"
+      ],
+      [
+       [
+        "مطعم",
+        "maṭʿam"
+       ],
+       "das Restaurant",
+       "the restaurant"
+      ],
+      [
+       [
+        "بنك",
+        "bank"
+       ],
+       "die Bank",
+       "the bank"
+      ],
+      [
+       [
+        "متجر",
+        "matjar"
+       ],
+       "der Laden",
+       "the shop"
+      ],
+      [
+       [
+        "سوق",
+        "sūq"
+       ],
+       "der Markt",
+       "the market"
+      ],
+      [
+       [
+        "مستشفى",
+        "mustashfā"
+       ],
+       "das Krankenhaus",
+       "the hospital"
+      ],
+      [
+       [
+        "فندق",
+        "funduq"
+       ],
+       "das Hotel",
+       "the hotel"
+      ],
+      [
+       [
+        "مفتوح",
+        "maftūḥ"
+       ],
+       "geöffnet / offen",
+       "open"
+      ],
+      [
+       [
+        "مغلق",
+        "mughlaq"
+       ],
+       "geschlossen",
+       "closed"
+      ],
+      [
+       [
+        "شارع",
+        "shāriʿ"
+       ],
+       "die Straße",
+       "the street"
+      ],
+      [
+       [
+        "مدينة",
+        "madīna"
+       ],
+       "die Stadt",
+       "the city / town"
+      ]
+     ]
+    },
+    {
+     "id": "v19",
+     "type": "vocab",
+     "title": {
+      "de": "Im Restaurant",
+      "en": "At the restaurant"
+     },
+     "words": [
+      [
+       [
+        "طاولة لشخصين",
+        "ṭāwila li-shakhṣayn"
+       ],
+       "einen Tisch für zwei, bitte",
+       "a table for two, please"
+      ],
+      [
+       [
+        "قائمة الطعام",
+        "qāʾimat aṭ-ṭaʿām"
+       ],
+       "die Speisekarte",
+       "the menu"
+      ],
+      [
+       [
+        "نادل",
+        "nādil"
+       ],
+       "der Kellner",
+       "the waiter"
+      ],
+      [
+       [
+        "طعام",
+        "ṭaʿām"
+       ],
+       "das Essen",
+       "the food"
+      ],
+      [
+       [
+        "لحم",
+        "laḥm"
+       ],
+       "das Fleisch",
+       "the meat"
+      ],
+      [
+       [
+        "سمك",
+        "samak"
+       ],
+       "der Fisch",
+       "the fish"
+      ],
+      [
+       [
+        "أنا نباتي",
+        "anā nabātī"
+       ],
+       "ich bin Vegetarier (Frau: nabātiyya)",
+       "I'm vegetarian (woman: nabātiyya)"
+      ],
+      [
+       [
+        "لذيذ",
+        "ladhīdh"
+       ],
+       "lecker",
+       "delicious"
+      ],
+      [
+       [
+        "الحساب",
+        "al-ḥisāb"
+       ],
+       "die Rechnung",
+       "the bill"
+      ],
+      [
+       [
+        "بالهناء والشفاء",
+        "bil-hanāʾ wa-sh-shifāʾ"
+       ],
+       "guten Appetit",
+       "enjoy your meal"
+      ],
+      [
+       [
+        "في صحتك",
+        "fī ṣiḥḥatik"
+       ],
+       "Prost!",
+       "cheers!"
+      ],
+      [
+       [
+        "العشاء",
+        "al-ʿashāʾ"
+       ],
+       "das Abendessen",
+       "the dinner"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u4",
+   "title": {
+    "de": "Einfache Grammatik",
+    "en": "Simple grammar"
+   },
+   "lessons": [
+    {
+     "id": "g04",
+     "type": "grammar",
+     "title": {
+      "de": "Mein, dein & „ich habe“",
+      "en": "My, your & “I have”"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "„Mein“, „dein“ usw. werden ans Ende des Wortes gehängt:"
+       },
+       {
+        "table": [
+         [
+          "Endung",
+          "Bedeutung",
+          "Beispiel"
+         ],
+         [
+          [
+           "ـي",
+           "-ī"
+          ],
+          "mein",
+          [
+           "اسمي",
+           "ismī"
+          ]
+         ],
+         [
+          [
+           "ـكَ / ـكِ",
+           "-ka / -ki"
+          ],
+          "dein (m / f)",
+          [
+           "اسمكَ",
+           "ismuka"
+          ]
+         ],
+         [
+          [
+           "ـه / ـها",
+           "-hu / -hā"
+          ],
+          "sein / ihr",
+          [
+           "اسمه",
+           "ismuhu"
+          ]
+         ],
+         [
+          [
+           "ـنا",
+           "-nā"
+          ],
+          "unser",
+          [
+           "بيتنا",
+           "baytunā"
+          ]
+         ]
+        ]
+       },
+       {
+        "h": "„Haben“ = bei mir"
+       },
+       {
+        "p": "Ein Verb „haben“ gibt es nicht. Man sagt عند (ʿinda, „bei“) + Endung: عندي – „bei mir“ = ich habe."
+       },
+       {
+        "ex": [
+         [
+          [
+           "عندي سؤال.",
+           "ʿindī suʾāl."
+          ],
+          "Ich habe eine Frage."
+         ],
+         [
+          [
+           "هل عندك غرفة؟",
+           "hal ʿindaka ghurfa?"
+          ],
+          "Haben Sie ein Zimmer?"
+         ],
+         [
+          [
+           "ليس عندي وقت.",
+           "laysa ʿindī waqt."
+          ],
+          "Ich habe keine Zeit."
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "“My”, “your” etc. are attached to the end of the word:"
+       },
+       {
+        "table": [
+         [
+          "Ending",
+          "Meaning",
+          "Example"
+         ],
+         [
+          [
+           "ـي",
+           "-ī"
+          ],
+          "my",
+          [
+           "اسمي",
+           "ismī"
+          ]
+         ],
+         [
+          [
+           "ـكَ / ـكِ",
+           "-ka / -ki"
+          ],
+          "your (m / f)",
+          [
+           "اسمكَ",
+           "ismuka"
+          ]
+         ],
+         [
+          [
+           "ـه / ـها",
+           "-hu / -hā"
+          ],
+          "his / her",
+          [
+           "اسمه",
+           "ismuhu"
+          ]
+         ],
+         [
+          [
+           "ـنا",
+           "-nā"
+          ],
+          "our",
+          [
+           "بيتنا",
+           "baytunā"
+          ]
+         ]
+        ]
+       },
+       {
+        "h": "“To have” = with me"
+       },
+       {
+        "p": "There's no verb “to have”. You say عند (ʿinda, “with”) + ending: عندي – “with me” = I have."
+       },
+       {
+        "ex": [
+         [
+          [
+           "عندي سؤال.",
+           "ʿindī suʾāl."
+          ],
+          "I have a question."
+         ],
+         [
+          [
+           "هل عندك غرفة؟",
+           "hal ʿindaka ghurfa?"
+          ],
+          "Do you have a room?"
+         ],
+         [
+          [
+           "ليس عندي وقت.",
+           "laysa ʿindī waqt."
+          ],
+          "I don't have time."
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       [
+        "___ سؤال.",
+        "___ suʾāl."
+       ],
+       [
+        "عندي",
+        "ʿindī"
+       ],
+       {
+        "de": "Ich habe eine Frage.",
+        "en": "I have a question."
+       },
+       [
+        [
+         "عندي",
+         "ʿindī"
+        ],
+        [
+         "عندك",
+         "ʿindaka"
+        ],
+        [
+         "عنده",
+         "ʿindahu"
+        ]
+       ]
+      ],
+      [
+       [
+        "هل ___ غرفة؟",
+        "hal ___ ghurfa?"
+       ],
+       [
+        "عندك",
+        "ʿindaka"
+       ],
+       {
+        "de": "Haben Sie ein Zimmer?",
+        "en": "Do you have a room?"
+       },
+       [
+        [
+         "عندي",
+         "ʿindī"
+        ],
+        [
+         "عندك",
+         "ʿindaka"
+        ],
+        [
+         "عندنا",
+         "ʿindanā"
+        ]
+       ]
+      ],
+      [
+       [
+        "اسم___ أحمد.",
+        "ism___ aḥmad."
+       ],
+       [
+        "ي",
+        "ī"
+       ],
+       {
+        "de": "Mein Name ist Ahmad.",
+        "en": "My name is Ahmad."
+       },
+       [
+        [
+         "ي",
+         "ī"
+        ],
+        [
+         "ك",
+         "uka"
+        ],
+        [
+         "ه",
+         "uhu"
+        ]
+       ]
+      ],
+      [
+       [
+        "ما اسم___؟",
+        "mā sm___?"
+       ],
+       [
+        "ك",
+        "uk"
+       ],
+       {
+        "de": "Wie heißt du?",
+        "en": "What's your name?"
+       },
+       [
+        [
+         "ي",
+         "ī"
+        ],
+        [
+         "ك",
+         "uk"
+        ],
+        [
+         "نا",
+         "unā"
+        ]
+       ]
+      ],
+      [
+       [
+        "بيت___ قريب.",
+        "bayt___ qarīb."
+       ],
+       [
+        "نا",
+        "unā"
+       ],
+       {
+        "de": "Unser Haus ist nah.",
+        "en": "Our house is close."
+       },
+       [
+        [
+         "نا",
+         "unā"
+        ],
+        [
+         "ي",
+         "ī"
+        ],
+        [
+         "ها",
+         "uhā"
+        ]
+       ]
+      ],
+      [
+       [
+        "ليس ___ وقت.",
+        "laysa ___ waqt."
+       ],
+       [
+        "عندي",
+        "ʿindī"
+       ],
+       {
+        "de": "Ich habe keine Zeit.",
+        "en": "I don't have time."
+       },
+       null
+      ],
+      [
+       [
+        "___ سيارة.",
+        "___ sayyāra."
+       ],
+       [
+        "عندنا",
+        "ʿindanā"
+       ],
+       {
+        "de": "Wir haben ein Auto.",
+        "en": "We have a car."
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g05",
+     "type": "grammar",
+     "title": {
+      "de": "Das Präsens: ich, du, er",
+      "en": "The present tense: I, you, he"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Im Präsens zeigt eine Vorsilbe, wer etwas tut. Der Wortstamm bleibt gleich – hier am Beispiel كتب (k-t-b, schreiben):"
+       },
+       {
+        "table": [
+         [
+          "Person",
+          "Vorsilbe",
+          "schreiben"
+         ],
+         [
+          [
+           "أنا",
+           "anā"
+          ],
+          [
+           "أ",
+           "a-"
+          ],
+          [
+           "أكتب",
+           "aktub"
+          ]
+         ],
+         [
+          [
+           "أنتَ",
+           "anta"
+          ],
+          [
+           "ت",
+           "ta-"
+          ],
+          [
+           "تكتب",
+           "taktub"
+          ]
+         ],
+         [
+          [
+           "هو",
+           "huwa"
+          ],
+          [
+           "ي",
+           "ya-"
+          ],
+          [
+           "يكتب",
+           "yaktub"
+          ]
+         ],
+         [
+          [
+           "هي",
+           "hiya"
+          ],
+          [
+           "ت",
+           "ta-"
+          ],
+          [
+           "تكتب",
+           "taktub"
+          ]
+         ],
+         [
+          [
+           "نحن",
+           "naḥnu"
+          ],
+          [
+           "ن",
+           "na-"
+          ],
+          [
+           "نكتب",
+           "naktub"
+          ]
+         ]
+        ]
+       },
+       {
+        "tip": "„Du schreibst“ und „sie schreibt“ sehen gleich aus: تكتب. Das Pronomen oder der Zusammenhang zeigt, wer gemeint ist."
+       }
+      ],
+      "en": [
+       {
+        "p": "In the present a prefix shows who is doing something. The stem stays the same – here with كتب (k-t-b, to write):"
+       },
+       {
+        "table": [
+         [
+          "Person",
+          "Prefix",
+          "to write"
+         ],
+         [
+          [
+           "أنا",
+           "anā"
+          ],
+          [
+           "أ",
+           "a-"
+          ],
+          [
+           "أكتب",
+           "aktub"
+          ]
+         ],
+         [
+          [
+           "أنتَ",
+           "anta"
+          ],
+          [
+           "ت",
+           "ta-"
+          ],
+          [
+           "تكتب",
+           "taktub"
+          ]
+         ],
+         [
+          [
+           "هو",
+           "huwa"
+          ],
+          [
+           "ي",
+           "ya-"
+          ],
+          [
+           "يكتب",
+           "yaktub"
+          ]
+         ],
+         [
+          [
+           "هي",
+           "hiya"
+          ],
+          [
+           "ت",
+           "ta-"
+          ],
+          [
+           "تكتب",
+           "taktub"
+          ]
+         ],
+         [
+          [
+           "نحن",
+           "naḥnu"
+          ],
+          [
+           "ن",
+           "na-"
+          ],
+          [
+           "نكتب",
+           "naktub"
+          ]
+         ]
+        ]
+       },
+       {
+        "tip": "“You write” and “she writes” look the same: تكتب. The pronoun or the context shows who is meant."
+       }
+      ]
+     },
+     "exercises": [
+      [
+       [
+        "أنا ___ العربية.",
+        "anā ___ l-ʿarabiyya."
+       ],
+       [
+        "أتكلم",
+        "atakallam"
+       ],
+       {
+        "de": "Ich spreche Arabisch.",
+        "en": "I speak Arabic."
+       },
+       [
+        [
+         "أتكلم",
+         "atakallam"
+        ],
+        [
+         "يتكلم",
+         "yatakallam"
+        ],
+        [
+         "نتكلم",
+         "natakallam"
+        ]
+       ]
+      ],
+      [
+       [
+        "هو ___ في القاهرة.",
+        "huwa ___ fī l-qāhira."
+       ],
+       [
+        "يسكن",
+        "yaskun"
+       ],
+       {
+        "de": "Er wohnt in Kairo.",
+        "en": "He lives in Cairo."
+       },
+       [
+        [
+         "أسكن",
+         "askun"
+        ],
+        [
+         "يسكن",
+         "yaskun"
+        ],
+        [
+         "نسكن",
+         "naskun"
+        ]
+       ]
+      ],
+      [
+       [
+        "نحن ___ القهوة.",
+        "naḥnu ___ l-qahwa."
+       ],
+       [
+        "نشرب",
+        "nashrab"
+       ],
+       {
+        "de": "Wir trinken Kaffee.",
+        "en": "We drink coffee."
+       },
+       [
+        [
+         "أشرب",
+         "ashrab"
+        ],
+        [
+         "تشرب",
+         "tashrab"
+        ],
+        [
+         "نشرب",
+         "nashrab"
+        ]
+       ]
+      ],
+      [
+       [
+        "هل ___ الإنجليزية؟",
+        "hal ___ l-injilīziyya?"
+       ],
+       [
+        "تتكلم",
+        "tatakallam"
+       ],
+       {
+        "de": "Sprichst du Englisch?",
+        "en": "Do you speak English?"
+       },
+       [
+        [
+         "أتكلم",
+         "atakallam"
+        ],
+        [
+         "تتكلم",
+         "tatakallam"
+        ],
+        [
+         "يتكلم",
+         "yatakallam"
+        ]
+       ]
+      ],
+      [
+       [
+        "هي ___ في بنك.",
+        "hiya ___ fī bank."
+       ],
+       [
+        "تعمل",
+        "taʿmal"
+       ],
+       {
+        "de": "Sie arbeitet in einer Bank.",
+        "en": "She works in a bank."
+       },
+       [
+        [
+         "أعمل",
+         "aʿmal"
+        ],
+        [
+         "تعمل",
+         "taʿmal"
+        ],
+        [
+         "يعمل",
+         "yaʿmal"
+        ]
+       ]
+      ],
+      [
+       [
+        "أنا ___ في برلين.",
+        "anā ___ fī barlīn."
+       ],
+       [
+        "أسكن",
+        "askun"
+       ],
+       {
+        "de": "Ich wohne in Berlin.",
+        "en": "I live in Berlin."
+       },
+       null
+      ],
+      [
+       [
+        "هو ___ كثيرا.",
+        "huwa ___ kathīran."
+       ],
+       [
+        "يعمل",
+        "yaʿmal"
+       ],
+       {
+        "de": "Er arbeitet viel.",
+        "en": "He works a lot."
+       },
+       null
+      ]
+     ]
+    }
+   ],
+   "subtitle": {
+    "de": "mein & dein, عندي (ich habe), das Präsens",
+    "en": "my & your, عندي (I have), the present tense"
+   }
+  }
+ ]
+}

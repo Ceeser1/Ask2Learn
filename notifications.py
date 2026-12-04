@@ -95,9 +95,9 @@ class Notifier:
 
     def show_feedback(self, q: Question, chosen: int, ok: bool, extra: str = "") -> None:
         if q.reverse:
-            pair = t("fmt.pair", a=quote(q.translation), b=quote(q.word))
+            pair = t("fmt.pair", a=quote(q.translation), b=quote(q.shown or q.word))
         else:
-            pair = t("fmt.pair", a=quote(q.word), b=quote(q.translation))
+            pair = t("fmt.pair", a=quote(q.shown or q.word), b=quote(q.translation))
 
         if ok:
             lines = [t("notif.right"), pair]

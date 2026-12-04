@@ -1,0 +1,3486 @@
+{
+ "id": "te-IN",
+ "language": "te",
+ "tag": "TE",
+ "name": {
+  "de": "Telugu",
+  "en": "Telugu"
+ },
+ "short": {
+  "de": "Telugu",
+  "en": "Telugu"
+ },
+ "variant": {
+  "de": "Telugu (Andhra Pradesh, Telangana) in Telugu-Schrift, mit Umschrift",
+  "en": "Telugu (Andhra Pradesh, Telangana) in Telugu script, with transliteration"
+ },
+ "level": "A1",
+ "coverage": {
+  "de": "A1 Teile 1–4 – wird erweitert",
+  "en": "A1 parts 1–4 – more coming"
+ },
+ "natives": [
+  "de",
+  "en"
+ ],
+ "romanization": {
+  "de": "Umschrift",
+  "en": "transliteration"
+ },
+ "accents": "āīūēōṭḍṇḷśṣṅñṁ",
+ "articles": [],
+ "equivalents": {},
+ "units": [
+  {
+   "id": "u0",
+   "title": {
+    "de": "Die Schrift: Telugu",
+    "en": "The script: Telugu"
+   },
+   "subtitle": {
+    "de": "Runde Buchstaben mit einem Häkchen obendrauf",
+    "en": "Round letters with a little tick on top"
+   },
+   "lessons": [
+    {
+     "id": "s01",
+     "type": "grammar",
+     "title": {
+      "de": "So funktioniert die Telugu-Schrift",
+      "en": "How Telugu script works"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Telugu schreibt man von links nach rechts in runden Buchstaben, viele mit einem kleinen Häkchen obendrauf. Jeder Konsonant enthält ein kurzes „a“: క = ka."
+       },
+       {
+        "p": "Andere Vokale ändern die Form des Konsonanten: కా (kā), కి (ki), కు (ku), కె (ke), కో (kō). Fast jedes Telugu-Wort endet auf einen Vokal."
+       },
+       {
+        "ex": [
+         [
+          [
+           "తెలుగు",
+           "telugu"
+          ],
+          "Telugu"
+         ],
+         [
+          [
+           "నమస్కారం",
+           "namaskāram"
+          ],
+          "hallo"
+         ],
+         [
+          [
+           "పాలు",
+           "pālu"
+          ],
+          "Milch"
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "Telugu is written from left to right in round letters, many with a small tick on top. Every consonant contains a short “a”: క = ka."
+       },
+       {
+        "p": "Other vowels change the consonant's shape: కా (kā), కి (ki), కు (ku), కె (ke), కో (kō). Almost every Telugu word ends in a vowel."
+       },
+       {
+        "ex": [
+         [
+          [
+           "తెలుగు",
+           "telugu"
+          ],
+          "Telugu"
+         ],
+         [
+          [
+           "నమస్కారం",
+           "namaskāram"
+          ],
+          "hello"
+         ],
+         [
+          [
+           "పాలు",
+           "pālu"
+          ],
+          "milk"
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       {
+        "de": "Wie spricht man క allein?",
+        "en": "How do you say క on its own?"
+       },
+       "ka",
+       "",
+       [
+        "k",
+        "ka",
+        "kā"
+       ]
+      ],
+      [
+       "కా",
+       "kā",
+       "",
+       [
+        "ka",
+        "kā",
+        "ki"
+       ],
+       {
+        "de": "Wie spricht man das aus?",
+        "en": "How is this pronounced?"
+       }
+      ],
+      [
+       "కు",
+       "ku",
+       "",
+       [
+        "ku",
+        "ka",
+        "ke"
+       ],
+       {
+        "de": "Wie spricht man das aus?",
+        "en": "How is this pronounced?"
+       }
+      ],
+      [
+       {
+        "de": "Womit enden fast alle Telugu-Wörter?",
+        "en": "What do almost all Telugu words end in?"
+       },
+       {
+        "de": "mit einem Vokal",
+        "en": "a vowel"
+       },
+       "",
+       [
+        {
+         "de": "mit einem Vokal",
+         "en": "a vowel"
+        },
+        {
+         "de": "mit einem Konsonanten",
+         "en": "a consonant"
+        }
+       ]
+      ],
+      [
+       "పాలు",
+       [
+        "పాలు",
+        "pālu"
+       ],
+       "",
+       null,
+       {
+        "de": "Schreib es in Umschrift (heißt: Milch)",
+        "en": "Write it in transliteration (means: milk)"
+       }
+      ]
+     ]
+    },
+    {
+     "id": "s02",
+     "type": "vocab",
+     "letters": true,
+     "title": {
+      "de": "Vokale",
+      "en": "Vowels"
+     },
+     "words": [
+      [
+       [
+        "అ",
+        "a"
+       ],
+       "kurzes a",
+       "short a"
+      ],
+      [
+       [
+        "ఆ",
+        "ā"
+       ],
+       "langes a",
+       "long a"
+      ],
+      [
+       [
+        "ఇ",
+        "i"
+       ],
+       "kurzes i",
+       "short i"
+      ],
+      [
+       [
+        "ఈ",
+        "ī"
+       ],
+       "langes i",
+       "long ee"
+      ],
+      [
+       [
+        "ఉ",
+        "u"
+       ],
+       "kurzes u",
+       "short u"
+      ],
+      [
+       [
+        "ఊ",
+        "ū"
+       ],
+       "langes u",
+       "long oo"
+      ],
+      [
+       [
+        "ఎ",
+        "e"
+       ],
+       "kurzes e",
+       "short e"
+      ],
+      [
+       [
+        "ఏ",
+        "ē"
+       ],
+       "langes e",
+       "long e"
+      ],
+      [
+       [
+        "ఐ",
+        "ai"
+       ],
+       "ai",
+       "ai"
+      ],
+      [
+       [
+        "ఒ",
+        "o"
+       ],
+       "kurzes o",
+       "short o"
+      ],
+      [
+       [
+        "ఓ",
+        "ō"
+       ],
+       "langes o",
+       "long o"
+      ],
+      [
+       [
+        "ఔ",
+        "au"
+       ],
+       "au",
+       "au"
+      ]
+     ]
+    },
+    {
+     "id": "s03",
+     "type": "vocab",
+     "letters": true,
+     "title": {
+      "de": "Wichtige Konsonanten",
+      "en": "Important consonants"
+     },
+     "words": [
+      [
+       [
+        "క",
+        "ka"
+       ],
+       "k",
+       "k"
+      ],
+      [
+       [
+        "గ",
+        "ga"
+       ],
+       "g",
+       "g"
+      ],
+      [
+       [
+        "చ",
+        "ca"
+       ],
+       "tsch",
+       "ch"
+      ],
+      [
+       [
+        "జ",
+        "ja"
+       ],
+       "dsch",
+       "j"
+      ],
+      [
+       [
+        "ట",
+        "ṭa"
+       ],
+       "t (Zunge zurückgebogen)",
+       "t (tongue curled back)"
+      ],
+      [
+       [
+        "డ",
+        "ḍa"
+       ],
+       "d (Zunge zurückgebogen)",
+       "d (tongue curled back)"
+      ],
+      [
+       [
+        "త",
+        "ta"
+       ],
+       "t (an den Zähnen)",
+       "t (on the teeth)"
+      ],
+      [
+       [
+        "ద",
+        "da"
+       ],
+       "d (an den Zähnen)",
+       "d (on the teeth)"
+      ],
+      [
+       [
+        "న",
+        "na"
+       ],
+       "n",
+       "n"
+      ],
+      [
+       [
+        "ప",
+        "pa"
+       ],
+       "p",
+       "p"
+      ],
+      [
+       [
+        "బ",
+        "ba"
+       ],
+       "b",
+       "b"
+      ],
+      [
+       [
+        "మ",
+        "ma"
+       ],
+       "m",
+       "m"
+      ],
+      [
+       [
+        "య",
+        "ya"
+       ],
+       "j",
+       "y"
+      ],
+      [
+       [
+        "ర",
+        "ra"
+       ],
+       "r",
+       "r"
+      ],
+      [
+       [
+        "ల",
+        "la"
+       ],
+       "l",
+       "l"
+      ],
+      [
+       [
+        "వ",
+        "va"
+       ],
+       "w / v",
+       "v / w"
+      ],
+      [
+       [
+        "స",
+        "sa"
+       ],
+       "s",
+       "s"
+      ],
+      [
+       [
+        "హ",
+        "ha"
+       ],
+       "h",
+       "h"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u1",
+   "title": {
+    "de": "Grundwortschatz",
+    "en": "Core words"
+   },
+   "subtitle": {
+    "de": "Die Wörter, die du überall brauchst",
+    "en": "The words you need everywhere"
+   },
+   "lessons": [
+    {
+     "id": "v01",
+     "type": "vocab",
+     "title": {
+      "de": "Begrüßen & Höflichkeit",
+      "en": "Greetings & politeness"
+     },
+     "notes": [
+      {
+       "de": "నమస్కారం passt immer, mit zusammengelegten Händen. Telugu nennt man wegen der vielen Vokale am Wortende auch „Italienisch des Ostens“.",
+       "en": "నమస్కారం always works, with palms pressed together. Because so many words end in vowels, Telugu is sometimes called the “Italian of the East”."
+      }
+     ],
+     "words": [
+      [
+       [
+        "నమస్కారం",
+        "namaskāraṁ"
+       ],
+       "hallo",
+       "hello"
+      ],
+      [
+       [
+        "ధన్యవాదాలు",
+        "dhanyavādālu"
+       ],
+       "danke",
+       "thank you"
+      ],
+      [
+       [
+        "దయచేసి",
+        "dayacēsi"
+       ],
+       "bitte",
+       "please"
+      ],
+      [
+       [
+        "క్షమించండి",
+        "kṣamiñcaṇḍi"
+       ],
+       "Entschuldigung",
+       "sorry / excuse me"
+      ],
+      [
+       [
+        "పర్వాలేదు",
+        "parvālēdu"
+       ],
+       "macht nichts / keine Ursache",
+       "never mind / you're welcome"
+      ],
+      [
+       [
+        "శుభోదయం",
+        "śubhōdayaṁ"
+       ],
+       "guten Morgen (förmlich)",
+       "good morning (formal)"
+      ],
+      [
+       [
+        "మీరు ఎలా ఉన్నారు?",
+        "mīru elā unnāru?"
+       ],
+       "wie geht's?",
+       "how are you?"
+      ],
+      [
+       [
+        "నేను బాగున్నాను, ధన్యవాదాలు",
+        "nēnu bāgunnānu, dhanyavādālu"
+       ],
+       "gut, danke",
+       "fine, thanks"
+      ],
+      [
+       [
+        "వెళ్ళొస్తాను",
+        "veḷḷostānu"
+       ],
+       "tschüss (wörtlich: ich gehe und komme wieder)",
+       "bye (literally: I'll go and come back)"
+      ],
+      [
+       [
+        "తర్వాత కలుద్దాం",
+        "tarvāta kaluddāṁ"
+       ],
+       "bis später",
+       "see you later"
+      ]
+     ]
+    },
+    {
+     "id": "v02",
+     "type": "vocab",
+     "title": {
+      "de": "Kleine Wörter",
+      "en": "Small words"
+     },
+     "words": [
+      [
+       [
+        "అవును",
+        "avunu"
+       ],
+       "ja",
+       "yes"
+      ],
+      [
+       [
+        "కాదు",
+        "kādu"
+       ],
+       "nein (ist nicht so)",
+       "no (that's not it)"
+      ],
+      [
+       [
+        "లేదు",
+        "lēdu"
+       ],
+       "nicht / gibt es nicht",
+       "not / there isn't"
+      ],
+      [
+       [
+        "మరియు",
+        "mariyu"
+       ],
+       "und",
+       "and"
+      ],
+      [
+       [
+        "కానీ",
+        "kānī"
+       ],
+       "aber",
+       "but"
+      ],
+      [
+       [
+        "లేదా",
+        "lēdā"
+       ],
+       "oder",
+       "or"
+      ],
+      [
+       [
+        "తో",
+        "tō"
+       ],
+       "mit (nach dem Wort)",
+       "with (after the word)"
+      ],
+      [
+       [
+        "చాలా",
+        "cālā"
+       ],
+       "sehr",
+       "very"
+      ],
+      [
+       [
+        "ఇక్కడ",
+        "ikkaḍa"
+       ],
+       "hier",
+       "here"
+      ],
+      [
+       [
+        "అక్కడ",
+        "akkaḍa"
+       ],
+       "dort",
+       "there"
+      ],
+      [
+       [
+        "కూడా",
+        "kūḍā"
+       ],
+       "auch",
+       "also / too"
+      ],
+      [
+       [
+        "బహుశా",
+        "bahuśā"
+       ],
+       "vielleicht",
+       "maybe"
+      ]
+     ]
+    },
+    {
+     "id": "v03",
+     "type": "vocab",
+     "title": {
+      "de": "Personen",
+      "en": "People"
+     },
+     "notes": [
+      {
+       "de": "మీరు ist die höfliche Form (Sie), నువ్వు die vertraute.",
+       "en": "మీరు is the polite “you”, నువ్వు the familiar one."
+      }
+     ],
+     "words": [
+      [
+       [
+        "నేను",
+        "nēnu"
+       ],
+       "ich",
+       "I"
+      ],
+      [
+       [
+        "నువ్వు",
+        "nuvvu"
+       ],
+       "du",
+       "you (informal)"
+      ],
+      [
+       [
+        "మీరు",
+        "mīru"
+       ],
+       "Sie (höflich)",
+       "you (polite)"
+      ],
+      [
+       [
+        "అతను",
+        "atanu"
+       ],
+       "er",
+       "he"
+      ],
+      [
+       [
+        "ఆమె",
+        "āme"
+       ],
+       "sie (eine Person)",
+       "she"
+      ],
+      [
+       [
+        "మేము",
+        "mēmu"
+       ],
+       "wir",
+       "we"
+      ],
+      [
+       [
+        "వాళ్ళు",
+        "vāḷḷu"
+       ],
+       "sie (mehrere)",
+       "they"
+      ],
+      [
+       [
+        "మనిషి",
+        "maniṣi"
+       ],
+       "die Person",
+       "the person"
+      ],
+      [
+       [
+        "మగవాడు",
+        "magavāḍu"
+       ],
+       "der Mann",
+       "the man"
+      ],
+      [
+       [
+        "స్త్రీ",
+        "strī"
+       ],
+       "die Frau",
+       "the woman"
+      ],
+      [
+       [
+        "స్నేహితుడు",
+        "snēhituḍu"
+       ],
+       "der Freund",
+       "the friend"
+      ]
+     ]
+    },
+    {
+     "id": "v04",
+     "type": "vocab",
+     "title": {
+      "de": "Fragewörter",
+      "en": "Question words"
+     },
+     "words": [
+      [
+       [
+        "ఎక్కడ",
+        "ekkaḍa"
+       ],
+       "wo",
+       "where"
+      ],
+      [
+       [
+        "ఏమిటి",
+        "ēmiṭi"
+       ],
+       "was",
+       "what"
+      ],
+      [
+       [
+        "ఎవరు",
+        "evaru"
+       ],
+       "wer",
+       "who"
+      ],
+      [
+       [
+        "ఎప్పుడు",
+        "eppuḍu"
+       ],
+       "wann",
+       "when"
+      ],
+      [
+       [
+        "ఎలా",
+        "elā"
+       ],
+       "wie",
+       "how"
+      ],
+      [
+       [
+        "ఎంత",
+        "enta"
+       ],
+       "wie viel",
+       "how much"
+      ],
+      [
+       [
+        "ఏది",
+        "ēdi"
+       ],
+       "welche(r, s)",
+       "which"
+      ],
+      [
+       [
+        "ఎందుకు",
+        "enduku"
+       ],
+       "warum",
+       "why"
+      ],
+      [
+       [
+        "ఎందుకంటే",
+        "endukaṇṭē"
+       ],
+       "weil",
+       "because"
+      ],
+      [
+       [
+        "ఎక్కడి నుండి",
+        "ekkaḍi nuṇḍi"
+       ],
+       "woher",
+       "where from"
+      ],
+      [
+       [
+        "ఎన్ని గంటలకు",
+        "enni gaṇṭalaku"
+       ],
+       "um wie viel Uhr",
+       "at what time"
+      ]
+     ]
+    },
+    {
+     "id": "v05",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Verben 1",
+      "en": "Key verbs 1"
+     },
+     "notes": [
+      {
+       "de": "Die Verben stehen in der Grundform (Befehlsform), wie im Wörterbuch: వెళ్ళు (geh), రా (komm).",
+       "en": "The verbs are given in their basic (imperative) form, as in a dictionary: వెళ్ళు (go), రా (come)."
+      }
+     ],
+     "words": [
+      [
+       [
+        "ఉండు",
+        "uṇḍu"
+       ],
+       "sein",
+       "to be"
+      ],
+      [
+       [
+        "కావాలి",
+        "kāvāli"
+       ],
+       "gewünscht / nötig (నాకు … కావాలి = ich möchte …)",
+       "wanted / needed (నాకు … కావాలి = I'd like …)"
+      ],
+      [
+       [
+        "వెళ్ళు",
+        "veḷḷu"
+       ],
+       "gehen",
+       "to go"
+      ],
+      [
+       [
+        "రా",
+        "rā"
+       ],
+       "kommen",
+       "to come"
+      ],
+      [
+       [
+        "మాట్లాడు",
+        "māṭlāḍu"
+       ],
+       "sprechen",
+       "to speak"
+      ],
+      [
+       [
+        "తిను",
+        "tinu"
+       ],
+       "essen",
+       "to eat"
+      ],
+      [
+       [
+        "తాగు",
+        "tāgu"
+       ],
+       "trinken",
+       "to drink"
+      ],
+      [
+       [
+        "చేయు",
+        "cēyu"
+       ],
+       "machen / tun",
+       "to do / to make"
+      ],
+      [
+       [
+        "నివసించు",
+        "nivasiñcu"
+       ],
+       "wohnen",
+       "to live (reside)"
+      ],
+      [
+       [
+        "ఇవ్వు",
+        "ivvu"
+       ],
+       "geben",
+       "to give"
+      ]
+     ]
+    },
+    {
+     "id": "v06",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Verben 2",
+      "en": "Key verbs 2"
+     },
+     "words": [
+      [
+       [
+        "అర్థం చేసుకో",
+        "arthaṁ cēsukō"
+       ],
+       "verstehen",
+       "to understand"
+      ],
+      [
+       [
+        "తెలుసు",
+        "telusu"
+       ],
+       "bekannt sein (నాకు తెలుసు = ich weiß)",
+       "to be known (నాకు తెలుసు = I know)"
+      ],
+      [
+       [
+        "అవసరం",
+        "avasaraṁ"
+       ],
+       "der Bedarf / nötig",
+       "need / necessary"
+      ],
+      [
+       [
+        "డబ్బులు ఇవ్వు",
+        "ḍabbulu ivvu"
+       ],
+       "bezahlen",
+       "to pay"
+      ],
+      [
+       [
+        "కొను",
+        "konu"
+       ],
+       "kaufen",
+       "to buy"
+      ],
+      [
+       [
+        "ఇష్టం",
+        "iṣṭaṁ"
+       ],
+       "die Vorliebe (నాకు ఇష్టం = ich mag es)",
+       "liking (నాకు ఇష్టం = I like it)"
+      ],
+      [
+       [
+        "చూడు",
+        "cūḍu"
+       ],
+       "sehen",
+       "to see"
+      ],
+      [
+       [
+        "పని చేయు",
+        "pani cēyu"
+       ],
+       "arbeiten",
+       "to work"
+      ],
+      [
+       [
+        "చదువు",
+        "caduvu"
+       ],
+       "lesen",
+       "to read"
+      ],
+      [
+       [
+        "రాయు",
+        "rāyu"
+       ],
+       "schreiben",
+       "to write"
+      ],
+      [
+       [
+        "విను",
+        "vinu"
+       ],
+       "hören",
+       "to hear"
+      ],
+      [
+       [
+        "నిద్రపోవు",
+        "nidrapōvu"
+       ],
+       "schlafen",
+       "to sleep"
+      ]
+     ]
+    },
+    {
+     "id": "v07",
+     "type": "vocab",
+     "title": {
+      "de": "Zahlen 0–10",
+      "en": "Numbers 0–10"
+     },
+     "words": [
+      [
+       [
+        "సున్నా",
+        "sunnā"
+       ],
+       "null",
+       "zero"
+      ],
+      [
+       [
+        "ఒకటి",
+        "okaṭi"
+       ],
+       "eins",
+       "one"
+      ],
+      [
+       [
+        "రెండు",
+        "reṇḍu"
+       ],
+       "zwei",
+       "two"
+      ],
+      [
+       [
+        "మూడు",
+        "mūḍu"
+       ],
+       "drei",
+       "three"
+      ],
+      [
+       [
+        "నాలుగు",
+        "nālugu"
+       ],
+       "vier",
+       "four"
+      ],
+      [
+       [
+        "ఐదు",
+        "aidu"
+       ],
+       "fünf",
+       "five"
+      ],
+      [
+       [
+        "ఆరు",
+        "āru"
+       ],
+       "sechs",
+       "six"
+      ],
+      [
+       [
+        "ఏడు",
+        "ēḍu"
+       ],
+       "sieben",
+       "seven"
+      ],
+      [
+       [
+        "ఎనిమిది",
+        "enimidi"
+       ],
+       "acht",
+       "eight"
+      ],
+      [
+       [
+        "తొమ్మిది",
+        "tommidi"
+       ],
+       "neun",
+       "nine"
+      ],
+      [
+       [
+        "పది",
+        "padi"
+       ],
+       "zehn",
+       "ten"
+      ],
+      [
+       [
+        "సంఖ్య",
+        "saṅkhya"
+       ],
+       "die Zahl / die Nummer",
+       "the number"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u2",
+   "title": {
+    "de": "Erste Grammatik",
+    "en": "First grammar"
+   },
+   "lessons": [
+    {
+     "id": "g01",
+     "type": "grammar",
+     "title": {
+      "de": "Ich bin …: ohne „sein“",
+      "en": "I am …: without “to be”"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Zwischen zwei Nomen steht kein „sein“. Für „ich bin …“ hängt man oft eine Endung an: -ని (ich), -వు (du), -రు (Sie)."
+       },
+       {
+        "ex": [
+         [
+          [
+           "నేను జర్మన్‌ని.",
+           "nēnu jarmanni."
+          ],
+          "Ich bin Deutsche(r)."
+         ],
+         [
+          [
+           "ఇది నా స్నేహితుడు.",
+           "idi nā snēhituḍu."
+          ],
+          "Das ist mein Freund."
+         ],
+         [
+          [
+           "ఆమె డాక్టర్.",
+           "āme ḍākṭar."
+          ],
+          "Sie (ist) Ärztin."
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "There's no “to be” between two nouns. For “I am …” an ending is often attached: -ని (I), -వు (you), -రు (polite you)."
+       },
+       {
+        "ex": [
+         [
+          [
+           "నేను జర్మన్‌ని.",
+           "nēnu jarmanni."
+          ],
+          "I'm German."
+         ],
+         [
+          [
+           "ఇది నా స్నేహితుడు.",
+           "idi nā snēhituḍu."
+          ],
+          "This is my friend."
+         ],
+         [
+          [
+           "ఆమె డాక్టర్.",
+           "āme ḍākṭar."
+          ],
+          "She (is a) doctor."
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       {
+        "de": "Das ist mein Freund.",
+        "en": "This is my friend."
+       },
+       [
+        "ఇది నా స్నేహితుడు.",
+        "idi nā snēhituḍu."
+       ],
+       "",
+       [
+        [
+         "ఇది నా స్నేహితుడు.",
+         "idi nā snēhituḍu."
+        ],
+        [
+         "ఇది ఉండు నా స్నేహితుడు.",
+         "idi uṇḍu nā snēhituḍu."
+        ]
+       ],
+       {
+        "de": "Wähle den richtigen Satz",
+        "en": "Choose the correct sentence"
+       }
+      ],
+      [
+       [
+        "___ నా స్నేహితుడు.",
+        "___ nā snēhituḍu."
+       ],
+       [
+        "ఇది",
+        "idi"
+       ],
+       {
+        "de": "Das ist mein Freund.",
+        "en": "This is my friend."
+       },
+       [
+        [
+         "ఇది",
+         "idi"
+        ],
+        [
+         "ఏది",
+         "ēdi"
+        ]
+       ]
+      ],
+      [
+       [
+        "ఇది ___?",
+        "idi ___?"
+       ],
+       [
+        "ఏమిటి",
+        "ēmiṭi"
+       ],
+       {
+        "de": "Was ist das?",
+        "en": "What is this?"
+       },
+       [
+        [
+         "ఏమిటి",
+         "ēmiṭi"
+        ],
+        [
+         "ఎక్కడ",
+         "ekkaḍa"
+        ]
+       ]
+      ],
+      [
+       [
+        "నా ___ రవి.",
+        "nā ___ ravi."
+       ],
+       [
+        "పేరు",
+        "pēru"
+       ],
+       {
+        "de": "Ich heiße Ravi.",
+        "en": "My name is Ravi."
+       },
+       [
+        [
+         "పేరు",
+         "pēru"
+        ],
+        [
+         "నేను",
+         "nēnu"
+        ]
+       ]
+      ],
+      [
+       [
+        "___ డాక్టర్.",
+        "___ ḍākṭar."
+       ],
+       [
+        "ఆమె",
+        "āme"
+       ],
+       {
+        "de": "Sie ist Ärztin.",
+        "en": "She's a doctor."
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g02",
+     "type": "grammar",
+     "title": {
+      "de": "Endungen für Orte: -లో, -నుండి, -కి",
+      "en": "Place endings: -లో, -నుండి, -కి"
+     },
+     "explanation": {
+      "de": [
+       {
+        "table": [
+         [
+          "Endung",
+          "Bedeutung",
+          "Beispiel"
+         ],
+         [
+          [
+           "-లో",
+           "-lō"
+          ],
+          "in",
+          [
+           "హైదరాబాద్‌లో",
+           "haidarābādlō"
+          ]
+         ],
+         [
+          [
+           "నుండి",
+           "nuṇḍi"
+          ],
+          "aus, von",
+          [
+           "జర్మనీ నుండి",
+           "jarmanī nuṇḍi"
+          ]
+         ],
+         [
+          [
+           "-కి",
+           "-ki"
+          ],
+          "nach, zu",
+          [
+           "విజయవాడకి",
+           "vijayavāḍaki"
+          ]
+         ]
+        ]
+       },
+       {
+        "p": "Das Verb steht am Satzende: నేను టీ తాగుతాను (ich Tee trinke)."
+       }
+      ],
+      "en": [
+       {
+        "table": [
+         [
+          "Ending",
+          "Meaning",
+          "Example"
+         ],
+         [
+          [
+           "-లో",
+           "-lō"
+          ],
+          "in",
+          [
+           "హైదరాబాద్‌లో",
+           "haidarābādlō"
+          ]
+         ],
+         [
+          [
+           "నుండి",
+           "nuṇḍi"
+          ],
+          "from",
+          [
+           "జర్మనీ నుండి",
+           "jarmanī nuṇḍi"
+          ]
+         ],
+         [
+          [
+           "-కి",
+           "-ki"
+          ],
+          "to",
+          [
+           "విజయవాడకి",
+           "vijayavāḍaki"
+          ]
+         ]
+        ]
+       },
+       {
+        "p": "The verb comes last: నేను టీ తాగుతాను (I tea drink)."
+       }
+      ]
+     },
+     "exercises": [
+      [
+       [
+        "నేను హైదరాబాద్___ ఉంటాను.",
+        "nēnu haidarābād___ uṇṭānu."
+       ],
+       [
+        "లో",
+        "lō"
+       ],
+       {
+        "de": "Ich wohne in Hyderabad.",
+        "en": "I live in Hyderabad."
+       },
+       [
+        [
+         "లో",
+         "lō"
+        ],
+        [
+         "కి",
+         "ki"
+        ]
+       ]
+      ],
+      [
+       [
+        "నేను జర్మనీ ___ వచ్చాను.",
+        "nēnu jarmanī ___ vaccānu."
+       ],
+       [
+        "నుండి",
+        "nuṇḍi"
+       ],
+       {
+        "de": "Ich komme aus Deutschland.",
+        "en": "I've come from Germany."
+       },
+       [
+        [
+         "నుండి",
+         "nuṇḍi"
+        ],
+        [
+         "లో",
+         "lō"
+        ]
+       ]
+      ],
+      [
+       [
+        "నేను విజయవాడ___ వెళ్తున్నాను.",
+        "nēnu vijayavāḍa___ veḷtunnānu."
+       ],
+       [
+        "కి",
+        "ki"
+       ],
+       {
+        "de": "Ich fahre nach Vijayawada.",
+        "en": "I'm going to Vijayawada."
+       },
+       [
+        [
+         "లో",
+         "lō"
+        ],
+        [
+         "కి",
+         "ki"
+        ]
+       ]
+      ],
+      [
+       {
+        "de": "Ich trinke Tee.",
+        "en": "I drink tea."
+       },
+       [
+        "నేను టీ తాగుతాను.",
+        "nēnu ṭī tāgutānu."
+       ],
+       "",
+       [
+        [
+         "నేను టీ తాగుతాను.",
+         "nēnu ṭī tāgutānu."
+        ],
+        [
+         "నేను తాగుతాను టీ.",
+         "nēnu tāgutānu ṭī."
+        ]
+       ],
+       {
+        "de": "Wähle den richtigen Satz",
+        "en": "Choose the correct sentence"
+       }
+      ],
+      [
+       [
+        "మీరు ఎక్కడి ___ వచ్చారు?",
+        "mīru ekkaḍi ___ vaccāru?"
+       ],
+       [
+        "నుండి",
+        "nuṇḍi"
+       ],
+       {
+        "de": "Woher kommen Sie?",
+        "en": "Where are you from?"
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g03",
+     "type": "grammar",
+     "title": {
+      "de": "Verneinung & Fragen",
+      "en": "Negation & questions"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "కాదు verneint „etwas sein“ (ist kein …), లేదు verneint „da sein / es gibt“. Ein -ఆ (-ā) am Ende macht eine Ja/Nein-Frage."
+       },
+       {
+        "ex": [
+         [
+          [
+           "అది నా బ్యాగ్ కాదు.",
+           "adi nā byāg kādu."
+          ],
+          "Das ist nicht meine Tasche."
+         ],
+         [
+          [
+           "సమస్య లేదు.",
+           "samasya lēdu."
+          ],
+          "Kein Problem."
+         ],
+         [
+          [
+           "దూరమా?",
+           "dūramā?"
+          ],
+          "Ist es weit?"
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "కాదు negates “being something” (isn't a …), లేదు negates “being there / there is”. An -ఆ (-ā) at the end makes a yes/no question."
+       },
+       {
+        "ex": [
+         [
+          [
+           "అది నా బ్యాగ్ కాదు.",
+           "adi nā byāg kādu."
+          ],
+          "That's not my bag."
+         ],
+         [
+          [
+           "సమస్య లేదు.",
+           "samasya lēdu."
+          ],
+          "No problem."
+         ],
+         [
+          [
+           "దూరమా?",
+           "dūramā?"
+          ],
+          "Is it far?"
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       [
+        "సమస్య ___.",
+        "samasya ___."
+       ],
+       [
+        "లేదు",
+        "lēdu"
+       ],
+       {
+        "de": "Kein Problem.",
+        "en": "No problem."
+       },
+       [
+        [
+         "లేదు",
+         "lēdu"
+        ],
+        [
+         "కాదు",
+         "kādu"
+        ]
+       ]
+      ],
+      [
+       [
+        "అది నా బ్యాగ్ ___.",
+        "adi nā byāg ___."
+       ],
+       [
+        "కాదు",
+        "kādu"
+       ],
+       {
+        "de": "Das ist nicht meine Tasche.",
+        "en": "That's not my bag."
+       },
+       [
+        [
+         "లేదు",
+         "lēdu"
+        ],
+        [
+         "కాదు",
+         "kādu"
+        ]
+       ]
+      ],
+      [
+       [
+        "దూరమ___?",
+        "dūrama___?"
+       ],
+       [
+        "ా",
+        "ā"
+       ],
+       {
+        "de": "Ist es weit?",
+        "en": "Is it far?"
+       },
+       [
+        [
+         "ా",
+         "ā"
+        ],
+        [
+         "ు",
+         "u"
+        ]
+       ]
+      ],
+      [
+       [
+        "టాయిలెట్ ___ ఉంది?",
+        "ṭāyileṭ ___ undi?"
+       ],
+       [
+        "ఎక్కడ",
+        "ekkaḍa"
+       ],
+       {
+        "de": "Wo ist die Toilette?",
+        "en": "Where is the toilet?"
+       },
+       [
+        [
+         "ఎక్కడ",
+         "ekkaḍa"
+        ],
+        [
+         "ఏమిటి",
+         "ēmiṭi"
+        ]
+       ]
+      ],
+      [
+       [
+        "నాకు తెలియ___.",
+        "nāku teliya___."
+       ],
+       [
+        "దు",
+        "du"
+       ],
+       {
+        "de": "Ich weiß nicht.",
+        "en": "I don't know."
+       },
+       null
+      ]
+     ]
+    }
+   ],
+   "subtitle": {
+    "de": "Ohne „sein“, Endungen für Orte, లేదు / కాదు & -ఆ",
+    "en": "without “to be”, endings for places, లేదు / కాదు & -ఆ"
+   }
+  },
+  {
+   "id": "u3",
+   "title": {
+    "de": "Einfache Bitten & Fragen",
+    "en": "Simple requests & questions"
+   },
+   "subtitle": {
+    "de": "Wo bin ich? Wo ist …? Können Sie bitte …? Uhrzeit, Datum, bestellen, bezahlen, Fahrkarten",
+    "en": "Where am I? Where is …? Can you please …? Time, date, ordering, paying, tickets"
+   },
+   "lessons": [
+    {
+     "id": "v08",
+     "type": "vocab",
+     "title": {
+      "de": "Wo bin ich? Wo ist …?",
+      "en": "Where am I? Where is …?"
+     },
+     "words": [
+      [
+       [
+        "నేను ఎక్కడ ఉన్నాను?",
+        "nēnu ekkaḍa unnānu?"
+       ],
+       "wo bin ich?",
+       "where am I?"
+      ],
+      [
+       [
+        "నేను దారి తప్పిపోయాను",
+        "nēnu dāri tappipōyānu"
+       ],
+       "ich habe mich verlaufen",
+       "I'm lost"
+      ],
+      [
+       [
+        "టాయిలెట్ ఎక్కడ ఉంది?",
+        "ṭāyileṭ ekkaḍa undi?"
+       ],
+       "wo ist die Toilette?",
+       "where is the toilet?"
+      ],
+      [
+       [
+        "టాయిలెట్",
+        "ṭāyileṭ"
+       ],
+       "die Toilette",
+       "the toilet"
+      ],
+      [
+       [
+        "… ఎక్కడ ఉంది?",
+        "… ekkaḍa undi?"
+       ],
+       "wo ist …?",
+       "where is …?"
+      ],
+      [
+       [
+        "దూరమా?",
+        "dūramā?"
+       ],
+       "ist es weit?",
+       "is it far?"
+      ],
+      [
+       [
+        "ఎడమ",
+        "eḍama"
+       ],
+       "links",
+       "(on the) left"
+      ],
+      [
+       [
+        "కుడి",
+        "kuḍi"
+       ],
+       "rechts",
+       "(on the) right"
+      ],
+      [
+       [
+        "నేరుగా",
+        "nērugā"
+       ],
+       "geradeaus",
+       "straight ahead"
+      ],
+      [
+       [
+        "దగ్గర",
+        "daggara"
+       ],
+       "nah / in der Nähe",
+       "near / close by"
+      ],
+      [
+       [
+        "దూరం",
+        "dūraṁ"
+       ],
+       "weit weg",
+       "far away"
+      ],
+      [
+       [
+        "మ్యాప్",
+        "myāp"
+       ],
+       "die Landkarte / der Stadtplan",
+       "the map"
+      ]
+     ]
+    },
+    {
+     "id": "v09",
+     "type": "vocab",
+     "title": {
+      "de": "Können Sie bitte …? Einfache Bitten",
+      "en": "Can you please …? Simple requests"
+     },
+     "words": [
+      [
+       [
+        "నాకు సహాయం చేస్తారా?",
+        "nāku sahāyaṁ cēstārā?"
+       ],
+       "können Sie mir helfen?",
+       "can you help me?"
+      ],
+      [
+       [
+        "సహాయం!",
+        "sahāyaṁ!"
+       ],
+       "Hilfe!",
+       "help!"
+      ],
+      [
+       [
+        "చెప్పండి …",
+        "ceppaṇḍi …"
+       ],
+       "sagen Sie (mir) …",
+       "please tell (me) …"
+      ],
+      [
+       [
+        "చూపించండి",
+        "cūpiñcaṇḍi"
+       ],
+       "zeigen Sie es (mir)",
+       "please show (me)"
+      ],
+      [
+       [
+        "రాసి ఇవ్వండి",
+        "rāsi ivvaṇḍi"
+       ],
+       "schreiben Sie es mir auf",
+       "please write it down for me"
+      ],
+      [
+       [
+        "నేను … చేయవచ్చా?",
+        "nēnu … cēyavaccā?"
+       ],
+       "darf ich …?",
+       "may I …?"
+      ],
+      [
+       [
+        "మీ దగ్గర … ఉందా?",
+        "mī daggara … undā?"
+       ],
+       "haben Sie …?",
+       "do you have …?"
+      ],
+      [
+       [
+        "నాకు … కావాలి",
+        "nāku … kāvāli"
+       ],
+       "ich hätte gern …",
+       "I'd like …"
+      ],
+      [
+       [
+        "నాకు … అవసరం",
+        "nāku … avasaraṁ"
+       ],
+       "ich brauche …",
+       "I need …"
+      ],
+      [
+       [
+        "ఒక్క నిమిషం",
+        "okka nimiṣaṁ"
+       ],
+       "einen Moment, bitte",
+       "one moment, please"
+      ],
+      [
+       [
+        "కొంచెం దారి ఇవ్వండి",
+        "koñceṁ dāri ivvaṇḍi"
+       ],
+       "Entschuldigung, darf ich mal?",
+       "excuse me (may I get past?)"
+      ]
+     ]
+    },
+    {
+     "id": "v10",
+     "type": "vocab",
+     "title": {
+      "de": "Wenn du nicht verstehst",
+      "en": "When you don't understand"
+     },
+     "words": [
+      [
+       [
+        "నాకు అర్థం కాలేదు",
+        "nāku arthaṁ kālēdu"
+       ],
+       "ich verstehe nicht",
+       "I don't understand"
+      ],
+      [
+       [
+        "మళ్ళీ చెప్పండి",
+        "maḷḷī ceppaṇḍi"
+       ],
+       "bitte noch einmal sagen",
+       "please say it again"
+      ],
+      [
+       [
+        "నెమ్మదిగా మాట్లాడండి",
+        "nemmadigā māṭlāḍaṇḍi"
+       ],
+       "bitte langsam sprechen",
+       "please speak slowly"
+      ],
+      [
+       [
+        "మీరు ఇంగ్లీష్ మాట్లాడతారా?",
+        "mīru iṅglīṣ māṭlāḍatārā?"
+       ],
+       "sprechen Sie Englisch?",
+       "do you speak English?"
+      ],
+      [
+       [
+        "నాకు తెలియదు",
+        "nāku teliyadu"
+       ],
+       "ich weiß nicht",
+       "I don't know"
+      ],
+      [
+       [
+        "… ని తెలుగులో ఏమంటారు?",
+        "… ni telugulō ēmaṇṭāru?"
+       ],
+       "wie sagt man … auf Telugu?",
+       "how do you say … in Telugu?"
+      ],
+      [
+       [
+        "… అంటే ఏమిటి?",
+        "… aṇṭē ēmiṭi?"
+       ],
+       "was bedeutet …?",
+       "what does … mean?"
+      ],
+      [
+       [
+        "పదం",
+        "padaṁ"
+       ],
+       "das Wort",
+       "the word"
+      ],
+      [
+       [
+        "సరే",
+        "sarē"
+       ],
+       "in Ordnung / okay",
+       "OK / all right"
+      ],
+      [
+       [
+        "తప్పకుండా",
+        "tappakuṇḍā"
+       ],
+       "klar / natürlich",
+       "sure / of course"
+      ],
+      [
+       [
+        "సమస్య లేదు",
+        "samasya lēdu"
+       ],
+       "kein Problem",
+       "no problem"
+      ]
+     ]
+    },
+    {
+     "id": "v11",
+     "type": "vocab",
+     "title": {
+      "de": "Zahlen 11–30",
+      "en": "Numbers 11–30"
+     },
+     "words": [
+      [
+       [
+        "పదకొండు",
+        "padakoṇḍu"
+       ],
+       "elf",
+       "eleven"
+      ],
+      [
+       [
+        "పన్నెండు",
+        "panneṇḍu"
+       ],
+       "zwölf",
+       "twelve"
+      ],
+      [
+       [
+        "పదమూడు",
+        "padamūḍu"
+       ],
+       "dreizehn",
+       "thirteen"
+      ],
+      [
+       [
+        "పద్నాలుగు",
+        "padnālugu"
+       ],
+       "vierzehn",
+       "fourteen"
+      ],
+      [
+       [
+        "పదిహేను",
+        "padihēnu"
+       ],
+       "fünfzehn",
+       "fifteen"
+      ],
+      [
+       [
+        "పదహారు",
+        "padahāru"
+       ],
+       "sechzehn",
+       "sixteen"
+      ],
+      [
+       [
+        "పదిహేడు",
+        "padihēḍu"
+       ],
+       "siebzehn",
+       "seventeen"
+      ],
+      [
+       [
+        "పద్దెనిమిది",
+        "paddenimidi"
+       ],
+       "achtzehn",
+       "eighteen"
+      ],
+      [
+       [
+        "పందొమ్మిది",
+        "pandommidi"
+       ],
+       "neunzehn",
+       "nineteen"
+      ],
+      [
+       [
+        "ఇరవై",
+        "iravai"
+       ],
+       "zwanzig",
+       "twenty"
+      ],
+      [
+       [
+        "ఇరవై ఒకటి",
+        "iravai okaṭi"
+       ],
+       "einundzwanzig",
+       "twenty-one"
+      ],
+      [
+       [
+        "ముప్పై",
+        "muppai"
+       ],
+       "dreißig",
+       "thirty"
+      ]
+     ]
+    },
+    {
+     "id": "v12",
+     "type": "vocab",
+     "title": {
+      "de": "Wie spät ist es?",
+      "en": "What time is it?"
+     },
+     "words": [
+      [
+       [
+        "టైం ఎంత?",
+        "ṭaiṁ enta?"
+       ],
+       "wie spät ist es?",
+       "what time is it?"
+      ],
+      [
+       [
+        "గంట",
+        "gaṇṭa"
+       ],
+       "die Stunde / die Uhr",
+       "the hour / o'clock"
+      ],
+      [
+       [
+        "నిమిషం",
+        "nimiṣaṁ"
+       ],
+       "die Minute",
+       "the minute"
+      ],
+      [
+       [
+        "అర",
+        "ara"
+       ],
+       "halb",
+       "half"
+      ],
+      [
+       [
+        "ఇప్పుడు",
+        "ippuḍu"
+       ],
+       "jetzt",
+       "now"
+      ],
+      [
+       [
+        "తర్వాత",
+        "tarvāta"
+       ],
+       "später",
+       "later"
+      ],
+      [
+       [
+        "ముందు",
+        "mundu"
+       ],
+       "vorher",
+       "before"
+      ],
+      [
+       [
+        "తొందరగా",
+        "tondaragā"
+       ],
+       "früh",
+       "early"
+      ],
+      [
+       [
+        "ఆలస్యంగా",
+        "ālasyaṅgā"
+       ],
+       "spät",
+       "late"
+      ],
+      [
+       [
+        "ఉదయం",
+        "udayaṁ"
+       ],
+       "der Morgen",
+       "the morning"
+      ],
+      [
+       [
+        "మధ్యాహ్నం",
+        "madhyāhnaṁ"
+       ],
+       "der Nachmittag",
+       "the afternoon"
+      ],
+      [
+       [
+        "సాయంత్రం",
+        "sāyantraṁ"
+       ],
+       "der Abend",
+       "the evening"
+      ],
+      [
+       [
+        "రాత్రి",
+        "rātri"
+       ],
+       "die Nacht",
+       "the night"
+      ]
+     ]
+    },
+    {
+     "id": "v13",
+     "type": "vocab",
+     "title": {
+      "de": "Welcher Tag ist heute?",
+      "en": "What day is it today?"
+     },
+     "words": [
+      [
+       [
+        "ఈరోజు ఏ వారం?",
+        "īrōju ē vāraṁ?"
+       ],
+       "welcher Tag ist heute?",
+       "what day is it today?"
+      ],
+      [
+       [
+        "ఈరోజు",
+        "īrōju"
+       ],
+       "heute",
+       "today"
+      ],
+      [
+       [
+        "రేపు",
+        "rēpu"
+       ],
+       "morgen",
+       "tomorrow"
+      ],
+      [
+       [
+        "నిన్న",
+        "ninna"
+       ],
+       "gestern",
+       "yesterday"
+      ],
+      [
+       [
+        "సోమవారం",
+        "sōmavāraṁ"
+       ],
+       "Montag",
+       "Monday"
+      ],
+      [
+       [
+        "మంగళవారం",
+        "maṅgaḷavāraṁ"
+       ],
+       "Dienstag",
+       "Tuesday"
+      ],
+      [
+       [
+        "బుధవారం",
+        "budhavāraṁ"
+       ],
+       "Mittwoch",
+       "Wednesday"
+      ],
+      [
+       [
+        "గురువారం",
+        "guruvāraṁ"
+       ],
+       "Donnerstag",
+       "Thursday"
+      ],
+      [
+       [
+        "శుక్రవారం",
+        "śukravāraṁ"
+       ],
+       "Freitag",
+       "Friday"
+      ],
+      [
+       [
+        "శనివారం",
+        "śanivāraṁ"
+       ],
+       "Samstag",
+       "Saturday"
+      ],
+      [
+       [
+        "ఆదివారం",
+        "ādivāraṁ"
+       ],
+       "Sonntag",
+       "Sunday"
+      ],
+      [
+       [
+        "రోజు",
+        "rōju"
+       ],
+       "der Tag",
+       "the day"
+      ],
+      [
+       [
+        "వారం",
+        "vāraṁ"
+       ],
+       "die Woche",
+       "the week"
+      ]
+     ]
+    },
+    {
+     "id": "v14",
+     "type": "vocab",
+     "title": {
+      "de": "Sich vorstellen",
+      "en": "Introducing yourself"
+     },
+     "words": [
+      [
+       [
+        "నా పేరు …",
+        "nā pēru …"
+       ],
+       "ich heiße …",
+       "my name is …"
+      ],
+      [
+       [
+        "మీ పేరు ఏమిటి?",
+        "mī pēru ēmiṭi?"
+       ],
+       "wie heißen Sie?",
+       "what's your name?"
+      ],
+      [
+       [
+        "మిమ్మల్ని కలవడం సంతోషం",
+        "mimmalni kalavaḍaṁ santōṣaṁ"
+       ],
+       "freut mich",
+       "nice to meet you"
+      ],
+      [
+       [
+        "పేరు",
+        "pēru"
+       ],
+       "der Name",
+       "the name"
+      ],
+      [
+       [
+        "నేను … నుండి వచ్చాను",
+        "nēnu … nuṇḍi vaccānu"
+       ],
+       "ich komme aus …",
+       "I'm from …"
+      ],
+      [
+       [
+        "మీరు ఎక్కడి నుండి వచ్చారు?",
+        "mīru ekkaḍi nuṇḍi vaccāru?"
+       ],
+       "woher kommen Sie?",
+       "where are you from?"
+      ],
+      [
+       [
+        "నేను … లో ఉంటాను",
+        "nēnu … lō uṇṭānu"
+       ],
+       "ich wohne in …",
+       "I live in …"
+      ],
+      [
+       [
+        "నాకు కొంచెం తెలుగు వచ్చు",
+        "nāku koñceṁ telugu vaccu"
+       ],
+       "ich spreche ein bisschen Telugu",
+       "I speak a little Telugu"
+      ],
+      [
+       [
+        "జర్మనీ",
+        "jarmanī"
+       ],
+       "Deutschland",
+       "Germany"
+      ],
+      [
+       [
+        "జర్మన్",
+        "jarman"
+       ],
+       "Deutsch (die Sprache)",
+       "German (the language)"
+      ],
+      [
+       [
+        "ఇంగ్లీష్",
+        "iṅglīṣ"
+       ],
+       "Englisch (die Sprache)",
+       "English (the language)"
+      ],
+      [
+       [
+        "తెలుగు",
+        "telugu"
+       ],
+       "Telugu (die Sprache)",
+       "Telugu (the language)"
+      ]
+     ]
+    },
+    {
+     "id": "v15",
+     "type": "vocab",
+     "title": {
+      "de": "Im Café: bestellen",
+      "en": "At the café: ordering"
+     },
+     "words": [
+      [
+       [
+        "కాఫీ",
+        "kāphī"
+       ],
+       "der Kaffee",
+       "the coffee"
+      ],
+      [
+       [
+        "టీ",
+        "ṭī"
+       ],
+       "der Tee",
+       "the tea"
+      ],
+      [
+       [
+        "నీళ్ళు",
+        "nīḷḷu"
+       ],
+       "das Wasser",
+       "the water"
+      ],
+      [
+       [
+        "బీర్",
+        "bīr"
+       ],
+       "das Bier",
+       "the beer"
+      ],
+      [
+       [
+        "వైన్",
+        "vain"
+       ],
+       "der Wein",
+       "the wine"
+      ],
+      [
+       [
+        "రసం",
+        "rasaṁ"
+       ],
+       "der Saft",
+       "the juice"
+      ],
+      [
+       [
+        "పాలు",
+        "pālu"
+       ],
+       "die Milch",
+       "the milk"
+      ],
+      [
+       [
+        "చక్కెర",
+        "cakkera"
+       ],
+       "der Zucker",
+       "the sugar"
+      ],
+      [
+       [
+        "రొట్టె",
+        "roṭṭe"
+       ],
+       "das Brot",
+       "the bread"
+      ],
+      [
+       [
+        "ఇంకొకటి",
+        "iṅkokaṭi"
+       ],
+       "noch eins, bitte",
+       "one more, please"
+      ],
+      [
+       [
+        "బిల్ ఇవ్వండి",
+        "bil ivvaṇḍi"
+       ],
+       "die Rechnung, bitte",
+       "the bill, please"
+      ]
+     ]
+    },
+    {
+     "id": "v16",
+     "type": "vocab",
+     "title": {
+      "de": "Bezahlen: Was kostet das?",
+      "en": "Paying: how much is it?"
+     },
+     "words": [
+      [
+       [
+        "ఇది ఎంత?",
+        "idi enta?"
+       ],
+       "wie viel kostet das?",
+       "how much is it?"
+      ],
+      [
+       [
+        "డబ్బు",
+        "ḍabbu"
+       ],
+       "das Geld",
+       "the money"
+      ],
+      [
+       [
+        "రూపాయి",
+        "rūpāyi"
+       ],
+       "die Rupie",
+       "the rupee"
+      ],
+      [
+       [
+        "కార్డు",
+        "kārḍu"
+       ],
+       "die Karte (Bankkarte)",
+       "the (bank) card"
+      ],
+      [
+       [
+        "కార్డుతో కట్టవచ్చా?",
+        "kārḍutō kaṭṭavaccā?"
+       ],
+       "kann ich mit Karte zahlen?",
+       "can I pay by card?"
+      ],
+      [
+       [
+        "నగదు",
+        "nagadu"
+       ],
+       "bar / das Bargeld",
+       "cash"
+      ],
+      [
+       [
+        "ధర",
+        "dhara"
+       ],
+       "der Preis",
+       "the price"
+      ],
+      [
+       [
+        "ఖరీదు",
+        "kharīdu"
+       ],
+       "teuer",
+       "expensive"
+      ],
+      [
+       [
+        "చౌక",
+        "cauka"
+       ],
+       "billig",
+       "cheap"
+      ],
+      [
+       [
+        "చాలా ఖరీదు",
+        "cālā kharīdu"
+       ],
+       "das ist zu teuer",
+       "that's too expensive"
+      ],
+      [
+       [
+        "సంచి",
+        "sañci"
+       ],
+       "die Tüte",
+       "the bag"
+      ],
+      [
+       [
+        "రసీదు",
+        "rasīdu"
+       ],
+       "die Quittung",
+       "the receipt"
+      ]
+     ]
+    },
+    {
+     "id": "v17",
+     "type": "vocab",
+     "title": {
+      "de": "Unterwegs: Fahrkarten & Verkehrsmittel",
+      "en": "Getting around: tickets & transport"
+     },
+     "words": [
+      [
+       [
+        "టికెట్",
+        "ṭikeṭ"
+       ],
+       "die Fahrkarte / das Ticket",
+       "the ticket"
+      ],
+      [
+       [
+        "… కి ఒక టికెట్",
+        "… ki oka ṭikeṭ"
+       ],
+       "eine Fahrkarte nach …",
+       "a ticket to …"
+      ],
+      [
+       [
+        "… ఎప్పుడు బయలుదేరుతుంది?",
+        "… eppuḍu bayaludērutundi?"
+       ],
+       "wann fährt … ab?",
+       "what time does … leave?"
+      ],
+      [
+       [
+        "బస్సు",
+        "bassu"
+       ],
+       "der Bus",
+       "the bus"
+      ],
+      [
+       [
+        "రైలు",
+        "railu"
+       ],
+       "der Zug",
+       "the train"
+      ],
+      [
+       [
+        "మెట్రో",
+        "meṭrō"
+       ],
+       "die U-Bahn",
+       "the underground / metro"
+      ],
+      [
+       [
+        "బస్ స్టాప్",
+        "bas sṭāp"
+       ],
+       "die Haltestelle",
+       "the stop"
+      ],
+      [
+       [
+        "స్టేషన్",
+        "sṭēṣan"
+       ],
+       "der Bahnhof",
+       "the station"
+      ],
+      [
+       [
+        "టాక్సీ",
+        "ṭāksī"
+       ],
+       "das Taxi",
+       "the taxi"
+      ],
+      [
+       [
+        "విమానాశ్రయం",
+        "vimānāśrayaṁ"
+       ],
+       "der Flughafen",
+       "the airport"
+      ],
+      [
+       [
+        "కారు",
+        "kāru"
+       ],
+       "das Auto",
+       "the car"
+      ],
+      [
+       [
+        "విమానం",
+        "vimānaṁ"
+       ],
+       "das Flugzeug",
+       "the plane"
+      ]
+     ]
+    },
+    {
+     "id": "v18",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Orte in der Stadt",
+      "en": "Important places in town"
+     },
+     "words": [
+      [
+       [
+        "మందుల షాపు",
+        "mandula ṣāpu"
+       ],
+       "die Apotheke",
+       "the pharmacy"
+      ],
+      [
+       [
+        "సూపర్ మార్కెట్",
+        "sūpar mārkeṭ"
+       ],
+       "der Supermarkt",
+       "the supermarket"
+      ],
+      [
+       [
+        "ఏటీఎం",
+        "ēṭīeṁ"
+       ],
+       "der Geldautomat",
+       "the cash machine / ATM"
+      ],
+      [
+       [
+        "రెస్టారెంట్",
+        "resṭāreṇṭ"
+       ],
+       "das Restaurant",
+       "the restaurant"
+      ],
+      [
+       [
+        "బ్యాంకు",
+        "byāṅku"
+       ],
+       "die Bank",
+       "the bank"
+      ],
+      [
+       [
+        "దుకాణం",
+        "dukāṇaṁ"
+       ],
+       "der Laden",
+       "the shop"
+      ],
+      [
+       [
+        "మార్కెట్",
+        "mārkeṭ"
+       ],
+       "der Markt",
+       "the market"
+      ],
+      [
+       [
+        "ఆసుపత్రి",
+        "āsupatri"
+       ],
+       "das Krankenhaus",
+       "the hospital"
+      ],
+      [
+       [
+        "హోటల్",
+        "hōṭal"
+       ],
+       "das Hotel",
+       "the hotel"
+      ],
+      [
+       [
+        "తెరిచి ఉంది",
+        "terici undi"
+       ],
+       "geöffnet / offen",
+       "open"
+      ],
+      [
+       [
+        "మూసి ఉంది",
+        "mūsi undi"
+       ],
+       "geschlossen",
+       "closed"
+      ],
+      [
+       [
+        "వీధి",
+        "vīdhi"
+       ],
+       "die Straße",
+       "the street"
+      ],
+      [
+       [
+        "నగరం",
+        "nagaraṁ"
+       ],
+       "die Stadt",
+       "the city / town"
+      ]
+     ]
+    },
+    {
+     "id": "v19",
+     "type": "vocab",
+     "title": {
+      "de": "Im Restaurant",
+      "en": "At the restaurant"
+     },
+     "words": [
+      [
+       [
+        "ఇద్దరికి టేబుల్",
+        "iddariki ṭēbul"
+       ],
+       "einen Tisch für zwei, bitte",
+       "a table for two, please"
+      ],
+      [
+       [
+        "మెనూ",
+        "menū"
+       ],
+       "die Speisekarte",
+       "the menu"
+      ],
+      [
+       [
+        "వెయిటర్",
+        "veyiṭar"
+       ],
+       "der Kellner",
+       "the waiter"
+      ],
+      [
+       [
+        "భోజనం",
+        "bhōjanaṁ"
+       ],
+       "das Essen",
+       "the food"
+      ],
+      [
+       [
+        "మాంసం",
+        "māṁsaṁ"
+       ],
+       "das Fleisch",
+       "the meat"
+      ],
+      [
+       [
+        "చేప",
+        "cēpa"
+       ],
+       "der Fisch",
+       "the fish"
+      ],
+      [
+       [
+        "నేను శాకాహారిని",
+        "nēnu śākāhārini"
+       ],
+       "ich bin Vegetarier(in)",
+       "I'm vegetarian"
+      ],
+      [
+       [
+        "రుచిగా ఉంది",
+        "rucigā undi"
+       ],
+       "lecker",
+       "delicious"
+      ],
+      [
+       [
+        "బిల్",
+        "bil"
+       ],
+       "die Rechnung",
+       "the bill"
+      ],
+      [
+       [
+        "రాత్రి భోజనం",
+        "rātri bhōjanaṁ"
+       ],
+       "das Abendessen",
+       "the dinner"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u4",
+   "title": {
+    "de": "Einfache Grammatik",
+    "en": "Simple grammar"
+   },
+   "lessons": [
+    {
+     "id": "g04",
+     "type": "grammar",
+     "title": {
+      "de": "Präsens & Zukunft: -తాను",
+      "en": "Present & future: -తాను"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Dieselbe Form steht für „gewöhnlich“ und „werde“: Stamm + -తా- + Personenendung."
+       },
+       {
+        "table": [
+         [
+          "Person",
+          "sprechen"
+         ],
+         [
+          [
+           "నేను",
+           "nēnu"
+          ],
+          [
+           "మాట్లాడతాను",
+           "māṭlāḍatānu"
+          ]
+         ],
+         [
+          [
+           "నువ్వు",
+           "nuvvu"
+          ],
+          [
+           "మాట్లాడతావు",
+           "māṭlāḍatāvu"
+          ]
+         ],
+         [
+          [
+           "మీరు",
+           "mīru"
+          ],
+          [
+           "మాట్లాడతారు",
+           "māṭlāḍatāru"
+          ]
+         ],
+         [
+          [
+           "అతను",
+           "atanu"
+          ],
+          [
+           "మాట్లాడతాడు",
+           "māṭlāḍatāḍu"
+          ]
+         ],
+         [
+          [
+           "మేము",
+           "mēmu"
+          ],
+          [
+           "మాట్లాడతాము",
+           "māṭlāḍatāmu"
+          ]
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "The same form covers “usually” and “will”: stem + -తా- + person ending."
+       },
+       {
+        "table": [
+         [
+          "Person",
+          "to speak"
+         ],
+         [
+          [
+           "నేను",
+           "nēnu"
+          ],
+          [
+           "మాట్లాడతాను",
+           "māṭlāḍatānu"
+          ]
+         ],
+         [
+          [
+           "నువ్వు",
+           "nuvvu"
+          ],
+          [
+           "మాట్లాడతావు",
+           "māṭlāḍatāvu"
+          ]
+         ],
+         [
+          [
+           "మీరు",
+           "mīru"
+          ],
+          [
+           "మాట్లాడతారు",
+           "māṭlāḍatāru"
+          ]
+         ],
+         [
+          [
+           "అతను",
+           "atanu"
+          ],
+          [
+           "మాట్లాడతాడు",
+           "māṭlāḍatāḍu"
+          ]
+         ],
+         [
+          [
+           "మేము",
+           "mēmu"
+          ],
+          [
+           "మాట్లాడతాము",
+           "māṭlāḍatāmu"
+          ]
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       [
+        "నేను తెలుగు ___.",
+        "nēnu telugu ___."
+       ],
+       [
+        "మాట్లాడతాను",
+        "māṭlāḍatānu"
+       ],
+       {
+        "de": "Ich spreche Telugu.",
+        "en": "I speak Telugu."
+       },
+       [
+        [
+         "మాట్లాడతాను",
+         "māṭlāḍatānu"
+        ],
+        [
+         "మాట్లాడతారు",
+         "māṭlāḍatāru"
+        ]
+       ]
+      ],
+      [
+       [
+        "మీరు ఇంగ్లీష్ ___?",
+        "mīru iṅglīṣ ___?"
+       ],
+       [
+        "మాట్లాడతారా",
+        "māṭlāḍatārā"
+       ],
+       {
+        "de": "Sprechen Sie Englisch?",
+        "en": "Do you speak English?"
+       },
+       [
+        [
+         "మాట్లాడతారా",
+         "māṭlāḍatārā"
+        ],
+        [
+         "మాట్లాడతాను",
+         "māṭlāḍatānu"
+        ]
+       ]
+      ],
+      [
+       [
+        "అతను కాఫీ ___.",
+        "atanu kāphī ___."
+       ],
+       [
+        "తాగుతాడు",
+        "tāgutāḍu"
+       ],
+       {
+        "de": "Er trinkt Kaffee.",
+        "en": "He drinks coffee."
+       },
+       [
+        [
+         "తాగుతాడు",
+         "tāgutāḍu"
+        ],
+        [
+         "తాగుతాను",
+         "tāgutānu"
+        ]
+       ]
+      ],
+      [
+       [
+        "మేము రేపు ___.",
+        "mēmu rēpu ___."
+       ],
+       [
+        "వెళ్తాము",
+        "veḷtāmu"
+       ],
+       {
+        "de": "Wir fahren morgen.",
+        "en": "We're leaving tomorrow."
+       },
+       [
+        [
+         "వెళ్తాము",
+         "veḷtāmu"
+        ],
+        [
+         "వెళ్తాడు",
+         "veḷtāḍu"
+        ]
+       ]
+      ],
+      [
+       [
+        "నేను పని ___.",
+        "nēnu pani ___."
+       ],
+       [
+        "చేస్తాను",
+        "cēstānu"
+       ],
+       {
+        "de": "Ich arbeite.",
+        "en": "I work."
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g05",
+     "type": "grammar",
+     "title": {
+      "de": "నాకు … కావాలి – ich hätte gern",
+      "en": "నాకు … కావాలి – I'd like"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "„Ich möchte / brauche“: నాకు (mir) + Ding + కావాలి. Genauso: నాకు తెలుసు (ich weiß), నాకు ఇష్టం (ich mag)."
+       },
+       {
+        "ex": [
+         [
+          [
+           "నాకు నీళ్ళు కావాలి.",
+           "nāku nīḷḷu kāvāli."
+          ],
+          "Ich hätte gern Wasser."
+         ],
+         [
+          [
+           "మీకు ఏమి కావాలి?",
+           "mīku ēmi kāvāli?"
+          ],
+          "Was möchten Sie?"
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "“I'd like / need”: నాకు (to me) + thing + కావాలి. The same way: నాకు తెలుసు (I know), నాకు ఇష్టం (I like)."
+       },
+       {
+        "ex": [
+         [
+          [
+           "నాకు నీళ్ళు కావాలి.",
+           "nāku nīḷḷu kāvāli."
+          ],
+          "I'd like water."
+         ],
+         [
+          [
+           "మీకు ఏమి కావాలి?",
+           "mīku ēmi kāvāli?"
+          ],
+          "What would you like?"
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       [
+        "___ నీళ్ళు కావాలి.",
+        "___ nīḷḷu kāvāli."
+       ],
+       [
+        "నాకు",
+        "nāku"
+       ],
+       {
+        "de": "Ich hätte gern Wasser.",
+        "en": "I'd like water."
+       },
+       [
+        [
+         "నాకు",
+         "nāku"
+        ],
+        [
+         "నేను",
+         "nēnu"
+        ]
+       ]
+      ],
+      [
+       [
+        "నాకు రెండు టికెట్లు ___.",
+        "nāku reṇḍu ṭikeṭlu ___."
+       ],
+       [
+        "కావాలి",
+        "kāvāli"
+       ],
+       {
+        "de": "Ich möchte zwei Fahrkarten.",
+        "en": "I'd like two tickets."
+       },
+       [
+        [
+         "కావాలి",
+         "kāvāli"
+        ],
+        [
+         "లేదు",
+         "lēdu"
+        ]
+       ]
+      ],
+      [
+       [
+        "___ ఏమి కావాలి?",
+        "___ ēmi kāvāli?"
+       ],
+       [
+        "మీకు",
+        "mīku"
+       ],
+       {
+        "de": "Was möchten Sie?",
+        "en": "What would you like?"
+       },
+       [
+        [
+         "మీకు",
+         "mīku"
+        ],
+        [
+         "మీరు",
+         "mīru"
+        ]
+       ]
+      ],
+      [
+       [
+        "నాకు తెలుగు ___.",
+        "nāku telugu ___."
+       ],
+       [
+        "ఇష్టం",
+        "iṣṭaṁ"
+       ],
+       {
+        "de": "Ich mag Telugu.",
+        "en": "I like Telugu."
+       },
+       [
+        [
+         "ఇష్టం",
+         "iṣṭaṁ"
+        ],
+        [
+         "కావాలి",
+         "kāvāli"
+        ]
+       ]
+      ],
+      [
+       [
+        "నాకు ఒక టీ ___.",
+        "nāku oka ṭī ___."
+       ],
+       [
+        "కావాలి",
+        "kāvāli"
+       ],
+       {
+        "de": "Ich hätte gern einen Tee.",
+        "en": "I'd like a tea."
+       },
+       null
+      ]
+     ]
+    }
+   ],
+   "subtitle": {
+    "de": "Präsens / Zukunft, నాకు … కావాలి",
+    "en": "present / future, నాకు … కావాలి"
+   }
+  }
+ ]
+}

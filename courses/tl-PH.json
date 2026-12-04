@@ -1,0 +1,2128 @@
+{
+ "id": "tl-PH",
+ "language": "tl",
+ "tag": "TL",
+ "name": {
+  "de": "Tagalog (Filipino)",
+  "en": "Tagalog (Filipino)"
+ },
+ "short": {
+  "de": "Tagalog",
+  "en": "Tagalog"
+ },
+ "variant": {
+  "de": "Tagalog / Filipino, die Landessprache der Philippinen",
+  "en": "Tagalog / Filipino, the national language of the Philippines"
+ },
+ "level": "A1",
+ "coverage": {
+  "de": "A1 Teile 1–4 – wird erweitert",
+  "en": "A1 parts 1–4 – more coming"
+ },
+ "natives": [
+  "de",
+  "en"
+ ],
+ "accents": "",
+ "articles": [],
+ "equivalents": {},
+ "units": [
+  {
+   "id": "u1",
+   "title": {
+    "de": "Grundwortschatz",
+    "en": "Core words"
+   },
+   "subtitle": {
+    "de": "Die Wörter, die du überall brauchst",
+    "en": "The words you need everywhere"
+   },
+   "lessons": [
+    {
+     "id": "v01",
+     "type": "vocab",
+     "title": {
+      "de": "Begrüßen & Höflichkeit",
+      "en": "Greetings & politeness"
+     },
+     "notes": [
+      {
+       "de": "po macht jeden Satz höflich – zu Älteren, Fremden und im Laden: Salamat po. Opo statt oo heißt höflich „ja“.",
+       "en": "po makes any sentence polite – to elders, strangers and in shops: Salamat po. Opo instead of oo is a polite “yes”."
+      }
+     ],
+     "words": [
+      [
+       "kumusta",
+       "hallo / wie geht's?",
+       "hello / how are you?"
+      ],
+      [
+       "salamat",
+       "danke",
+       "thank you"
+      ],
+      [
+       "pakiusap",
+       "bitte (ich bitte darum)",
+       "please (I ask you)"
+      ],
+      [
+       "pasensya na",
+       "Entschuldigung",
+       "sorry / excuse me"
+      ],
+      [
+       "walang anuman",
+       "gern geschehen",
+       "you're welcome"
+      ],
+      [
+       "magandang umaga",
+       "guten Morgen",
+       "good morning"
+      ],
+      [
+       "magandang tanghali",
+       "guten Tag (mittags)",
+       "good day (around noon)"
+      ],
+      [
+       "magandang gabi",
+       "guten Abend / gute Nacht",
+       "good evening / good night"
+      ],
+      [
+       "kumusta ka?",
+       "wie geht's?",
+       "how are you?"
+      ],
+      [
+       "mabuti naman, salamat",
+       "gut, danke",
+       "fine, thanks"
+      ],
+      [
+       "paalam",
+       "tschüss / auf Wiedersehen",
+       "bye / goodbye"
+      ],
+      [
+       "kita tayo mamaya",
+       "bis später",
+       "see you later"
+      ],
+      [
+       "opo",
+       "ja (höflich, zu Älteren)",
+       "yes (polite, to elders)"
+      ]
+     ]
+    },
+    {
+     "id": "v02",
+     "type": "vocab",
+     "title": {
+      "de": "Kleine Wörter",
+      "en": "Small words"
+     },
+     "words": [
+      [
+       "oo",
+       "ja",
+       "yes"
+      ],
+      [
+       "hindi",
+       "nein / nicht",
+       "no / not"
+      ],
+      [
+       "at",
+       "und",
+       "and"
+      ],
+      [
+       "pero",
+       "aber",
+       "but"
+      ],
+      [
+       "o",
+       "oder",
+       "or"
+      ],
+      [
+       "kasama",
+       "zusammen mit",
+       "together with"
+      ],
+      [
+       "talaga",
+       "wirklich / sehr",
+       "really / very"
+      ],
+      [
+       "dito",
+       "hier",
+       "here"
+      ],
+      [
+       "doon",
+       "dort",
+       "there"
+      ],
+      [
+       "din",
+       "auch",
+       "also / too"
+      ],
+      [
+       "siguro",
+       "vielleicht",
+       "maybe"
+      ]
+     ]
+    },
+    {
+     "id": "v03",
+     "type": "vocab",
+     "title": {
+      "de": "Personen",
+      "en": "People"
+     },
+     "words": [
+      [
+       "ako",
+       "ich",
+       "I"
+      ],
+      [
+       "ikaw",
+       "du",
+       "you (informal)"
+      ],
+      [
+       "kayo",
+       "Sie (höflich) / ihr",
+       "you (polite or plural)"
+      ],
+      [
+       "siya",
+       "er / sie",
+       "he / she"
+      ],
+      [
+       "tayo",
+       "wir (mit dir)",
+       "we (including you)"
+      ],
+      [
+       "sila",
+       "sie (mehrere)",
+       "they"
+      ],
+      [
+       "tao",
+       "die Person",
+       "the person"
+      ],
+      [
+       "lalaki",
+       "der Mann",
+       "the man"
+      ],
+      [
+       "babae",
+       "die Frau",
+       "the woman"
+      ],
+      [
+       "kaibigan",
+       "der Freund / die Freundin",
+       "the friend"
+      ],
+      [
+       "kami",
+       "wir (ohne dich)",
+       "we (not including you)"
+      ]
+     ]
+    },
+    {
+     "id": "v04",
+     "type": "vocab",
+     "title": {
+      "de": "Fragewörter",
+      "en": "Question words"
+     },
+     "words": [
+      [
+       "saan",
+       "wo",
+       "where"
+      ],
+      [
+       "ano",
+       "was",
+       "what"
+      ],
+      [
+       "sino",
+       "wer",
+       "who"
+      ],
+      [
+       "kailan",
+       "wann",
+       "when"
+      ],
+      [
+       "paano",
+       "wie",
+       "how"
+      ],
+      [
+       "magkano",
+       "wie viel (Preis)",
+       "how much (price)"
+      ],
+      [
+       "alin",
+       "welche(r, s)",
+       "which"
+      ],
+      [
+       "bakit",
+       "warum",
+       "why"
+      ],
+      [
+       "dahil",
+       "weil",
+       "because"
+      ],
+      [
+       "taga-saan",
+       "woher",
+       "where from"
+      ],
+      [
+       "anong oras",
+       "um wie viel Uhr",
+       "at what time"
+      ]
+     ]
+    },
+    {
+     "id": "v05",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Verben 1",
+      "en": "Key verbs 1"
+     },
+     "words": [
+      [
+       "mayroon",
+       "haben / es gibt",
+       "to have / there is"
+      ],
+      [
+       "gusto",
+       "wollen / mögen",
+       "to want / to like"
+      ],
+      [
+       "puwede",
+       "können / dürfen",
+       "can / may"
+      ],
+      [
+       "pumunta",
+       "gehen",
+       "to go"
+      ],
+      [
+       "dumating",
+       "kommen",
+       "to come"
+      ],
+      [
+       "magsalita",
+       "sprechen",
+       "to speak"
+      ],
+      [
+       "kumain",
+       "essen",
+       "to eat"
+      ],
+      [
+       "uminom",
+       "trinken",
+       "to drink"
+      ],
+      [
+       "gumawa",
+       "machen / tun",
+       "to do / to make"
+      ],
+      [
+       "tumira",
+       "wohnen",
+       "to live (reside)"
+      ],
+      [
+       "magbigay",
+       "geben",
+       "to give"
+      ]
+     ]
+    },
+    {
+     "id": "v06",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Verben 2",
+      "en": "Key verbs 2"
+     },
+     "words": [
+      [
+       "maintindihan",
+       "verstehen",
+       "to understand"
+      ],
+      [
+       "alam",
+       "wissen (alam ko = ich weiß)",
+       "to know (alam ko = I know)"
+      ],
+      [
+       "kailangan",
+       "brauchen",
+       "to need"
+      ],
+      [
+       "magbayad",
+       "bezahlen",
+       "to pay"
+      ],
+      [
+       "bumili",
+       "kaufen",
+       "to buy"
+      ],
+      [
+       "mahilig sa",
+       "gern haben, mögen",
+       "to be fond of"
+      ],
+      [
+       "makita",
+       "sehen",
+       "to see"
+      ],
+      [
+       "magtrabaho",
+       "arbeiten",
+       "to work"
+      ],
+      [
+       "magbasa",
+       "lesen",
+       "to read"
+      ],
+      [
+       "sumulat",
+       "schreiben",
+       "to write"
+      ],
+      [
+       "marinig",
+       "hören",
+       "to hear"
+      ],
+      [
+       "matulog",
+       "schlafen",
+       "to sleep"
+      ]
+     ]
+    },
+    {
+     "id": "v07",
+     "type": "vocab",
+     "title": {
+      "de": "Zahlen 0–10",
+      "en": "Numbers 0–10"
+     },
+     "notes": [
+      {
+       "de": "Für Preise, Uhrzeiten und Daten benutzt man oft spanische Zahlen: alas tres (3 Uhr), singkuwenta pesos (50 Peso).",
+       "en": "For prices, times and dates people often use Spanish-based numbers: alas tres (3 o'clock), singkuwenta pesos (50 pesos)."
+      }
+     ],
+     "words": [
+      [
+       "sero",
+       "null",
+       "zero"
+      ],
+      [
+       "isa",
+       "eins",
+       "one"
+      ],
+      [
+       "dalawa",
+       "zwei",
+       "two"
+      ],
+      [
+       "tatlo",
+       "drei",
+       "three"
+      ],
+      [
+       "apat",
+       "vier",
+       "four"
+      ],
+      [
+       "lima",
+       "fünf",
+       "five"
+      ],
+      [
+       "anim",
+       "sechs",
+       "six"
+      ],
+      [
+       "pito",
+       "sieben",
+       "seven"
+      ],
+      [
+       "walo",
+       "acht",
+       "eight"
+      ],
+      [
+       "siyam",
+       "neun",
+       "nine"
+      ],
+      [
+       "sampu",
+       "zehn",
+       "ten"
+      ],
+      [
+       "numero",
+       "die Zahl / die Nummer",
+       "the number"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u2",
+   "title": {
+    "de": "Erste Grammatik",
+    "en": "First grammar"
+   },
+   "lessons": [
+    {
+     "id": "g01",
+     "type": "grammar",
+     "title": {
+      "de": "Höflich mit po & opo",
+      "en": "Polite with po & opo"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "po ist ein kleines Wort, das Respekt zeigt. Es steht meist nach dem ersten Wort des Satzes. Zu Älteren, Fremden und Kunden benutzt man es fast immer."
+       },
+       {
+        "ex": [
+         [
+          "Salamat po.",
+          "Danke (höflich)."
+         ],
+         [
+          "Magkano po ito?",
+          "Was kostet das, bitte?"
+         ],
+         [
+          "Opo.",
+          "Ja (höflich)."
+         ],
+         [
+          "Hindi po.",
+          "Nein (höflich)."
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "po is a little word that shows respect. It usually comes after the first word of the sentence. With elders, strangers and customers you use it almost always."
+       },
+       {
+        "ex": [
+         [
+          "Salamat po.",
+          "Thank you (polite)."
+         ],
+         [
+          "Magkano po ito?",
+          "How much is this, please?"
+         ],
+         [
+          "Opo.",
+          "Yes (polite)."
+         ],
+         [
+          "Hindi po.",
+          "No (polite)."
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "Salamat ___.",
+       "po",
+       {
+        "de": "Danke (höflich).",
+        "en": "Thank you (polite)."
+       },
+       [
+        "po",
+        "ba",
+        "ng"
+       ]
+      ],
+      [
+       {
+        "de": "Ja (höflich)",
+        "en": "Yes (polite)"
+       },
+       "opo",
+       "",
+       [
+        "opo",
+        "oo",
+        "hindi"
+       ]
+      ],
+      [
+       "Magkano ___ ito?",
+       "po",
+       {
+        "de": "Was kostet das, bitte?",
+        "en": "How much is this, please?"
+       },
+       [
+        "po",
+        "ng",
+        "sa"
+       ]
+      ],
+      [
+       "Hindi ___.",
+       "po",
+       {
+        "de": "Nein (höflich).",
+        "en": "No (polite)."
+       },
+       [
+        "po",
+        "ba"
+       ]
+      ],
+      [
+       "Magandang umaga ___!",
+       "po",
+       {
+        "de": "Guten Morgen! (höflich)",
+        "en": "Good morning! (polite)"
+       },
+       [
+        "po",
+        "ka"
+       ]
+      ],
+      [
+       "Pasensya na ___.",
+       "po",
+       {
+        "de": "Entschuldigung (höflich).",
+        "en": "Sorry (polite)."
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g02",
+     "type": "grammar",
+     "title": {
+      "de": "Das Wichtige zuerst",
+      "en": "The important part first"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Ein Wort für „sein“ gibt es nicht. Typisch ist: erst die Aussage, dann wer oder was gemeint ist."
+       },
+       {
+        "ex": [
+         [
+          "Guro ako.",
+          "Ich bin Lehrer(in). (wörtlich: Lehrer ich)"
+         ],
+         [
+          "Masarap ito.",
+          "Das ist lecker."
+         ],
+         [
+          "Mahal ang kape.",
+          "Der Kaffee ist teuer."
+         ]
+        ]
+       },
+       {
+        "tip": "ang steht vor dem Nomen, über das man spricht – ungefähr wie „der/die/das“. Vor Namen steht si: Si Maria ay guro. / Guro si Maria."
+       }
+      ],
+      "en": [
+       {
+        "p": "There's no word for “to be”. Typically the statement comes first, then who or what it's about."
+       },
+       {
+        "ex": [
+         [
+          "Guro ako.",
+          "I'm a teacher. (literally: teacher I)"
+         ],
+         [
+          "Masarap ito.",
+          "This is delicious."
+         ],
+         [
+          "Mahal ang kape.",
+          "The coffee is expensive."
+         ]
+        ]
+       },
+       {
+        "tip": "ang goes before the noun being talked about – roughly like “the”. Before names it's si: Guro si Maria. (Maria is a teacher.)"
+       }
+      ]
+     },
+     "exercises": [
+      [
+       {
+        "de": "Ich bin Lehrer.",
+        "en": "I'm a teacher."
+       },
+       "Guro ako.",
+       "",
+       [
+        "Guro ako.",
+        "Ako ay ay guro.",
+        "Ako guro ang."
+       ],
+       {
+        "de": "Wähle den richtigen Satz",
+        "en": "Choose the correct sentence"
+       }
+      ],
+      [
+       "Masarap ___.",
+       "ito",
+       {
+        "de": "Das ist lecker.",
+        "en": "This is delicious."
+       },
+       [
+        "ito",
+        "ako",
+        "si"
+       ]
+      ],
+      [
+       "Mahal ___ kape.",
+       "ang",
+       {
+        "de": "Der Kaffee ist teuer.",
+        "en": "The coffee is expensive."
+       },
+       [
+        "ang",
+        "si",
+        "po"
+       ]
+      ],
+      [
+       "Guro ___ Maria.",
+       "si",
+       {
+        "de": "Maria ist Lehrerin.",
+        "en": "Maria is a teacher."
+       },
+       [
+        "si",
+        "ang"
+       ]
+      ],
+      [
+       "Aleman ___.",
+       "ako",
+       {
+        "de": "Ich bin Deutsche(r).",
+        "en": "I'm German."
+       },
+       [
+        "ako",
+        "ka",
+        "siya"
+       ]
+      ],
+      [
+       "Malayo ___ hotel.",
+       "ang",
+       {
+        "de": "Das Hotel ist weit weg.",
+        "en": "The hotel is far."
+       },
+       null
+      ],
+      [
+       "Turista ___.",
+       "kami",
+       {
+        "de": "Wir sind Touristen.",
+        "en": "We're tourists."
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g03",
+     "type": "grammar",
+     "title": {
+      "de": "Verneinung & Fragen: hindi & ba",
+      "en": "Negation & questions: hindi & ba"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "hindi steht ganz vorne und verneint. ba macht eine Ja/Nein-Frage – es steht nach dem ersten Wort."
+       },
+       {
+        "ex": [
+         [
+          "Hindi ko alam.",
+          "Ich weiß nicht."
+         ],
+         [
+          "Hindi mahal.",
+          "Nicht teuer."
+         ],
+         [
+          "Malayo ba?",
+          "Ist es weit?"
+         ],
+         [
+          "Marunong ka ba mag-Ingles?",
+          "Kannst du Englisch?"
+         ]
+        ]
+       },
+       {
+        "tip": "„Gibt es nicht / habe nicht“ ist wala: Walang tubig. (Es gibt kein Wasser.)"
+       }
+      ],
+      "en": [
+       {
+        "p": "hindi goes at the very front and negates. ba makes a yes/no question – it goes after the first word."
+       },
+       {
+        "ex": [
+         [
+          "Hindi ko alam.",
+          "I don't know."
+         ],
+         [
+          "Hindi mahal.",
+          "Not expensive."
+         ],
+         [
+          "Malayo ba?",
+          "Is it far?"
+         ],
+         [
+          "Marunong ka ba mag-Ingles?",
+          "Can you speak English?"
+         ]
+        ]
+       },
+       {
+        "tip": "“There isn't / don't have” is wala: Walang tubig. (There's no water.)"
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "___ ko alam.",
+       "Hindi",
+       {
+        "de": "Ich weiß nicht.",
+        "en": "I don't know."
+       },
+       [
+        "Hindi",
+        "Wala",
+        "Ba"
+       ]
+      ],
+      [
+       "Malayo ___?",
+       "ba",
+       {
+        "de": "Ist es weit?",
+        "en": "Is it far?"
+       },
+       [
+        "ba",
+        "po",
+        "ang"
+       ]
+      ],
+      [
+       "___ mahal.",
+       "Hindi",
+       {
+        "de": "Es ist nicht teuer.",
+        "en": "It's not expensive."
+       },
+       [
+        "Hindi",
+        "Wala"
+       ]
+      ],
+      [
+       "___ng tubig.",
+       "Wala",
+       {
+        "de": "Es gibt kein Wasser.",
+        "en": "There's no water."
+       },
+       [
+        "Wala",
+        "Hindi"
+       ]
+      ],
+      [
+       "Bukas ___ ang botika?",
+       "ba",
+       {
+        "de": "Ist die Apotheke geöffnet?",
+        "en": "Is the pharmacy open?"
+       },
+       [
+        "ba",
+        "po",
+        "si"
+       ]
+      ],
+      [
+       "___ ko maintindihan.",
+       "Hindi",
+       {
+        "de": "Ich verstehe nicht.",
+        "en": "I don't understand."
+       },
+       null
+      ],
+      [
+       "Masarap ___?",
+       "ba",
+       {
+        "de": "Ist es lecker?",
+        "en": "Is it tasty?"
+       },
+       null
+      ]
+     ]
+    }
+   ],
+   "subtitle": {
+    "de": "po & opo, das Wichtige zuerst, hindi & ba",
+    "en": "po & opo, the important part first, hindi & ba"
+   }
+  },
+  {
+   "id": "u3",
+   "title": {
+    "de": "Einfache Bitten & Fragen",
+    "en": "Simple requests & questions"
+   },
+   "subtitle": {
+    "de": "Wo bin ich? Wo ist …? Können Sie bitte …? Uhrzeit, Datum, bestellen, bezahlen, Fahrkarten",
+    "en": "Where am I? Where is …? Can you please …? Time, date, ordering, paying, tickets"
+   },
+   "lessons": [
+    {
+     "id": "v08",
+     "type": "vocab",
+     "title": {
+      "de": "Wo bin ich? Wo ist …?",
+      "en": "Where am I? Where is …?"
+     },
+     "notes": [
+      {
+       "de": "Die Toilette heißt im Alltag fast immer CR (comfort room).",
+       "en": "In everyday speech the toilet is almost always called CR (comfort room)."
+      }
+     ],
+     "words": [
+      [
+       "nasaan ako?",
+       "wo bin ich?",
+       "where am I?"
+      ],
+      [
+       "naliligaw ako",
+       "ich habe mich verlaufen",
+       "I'm lost"
+      ],
+      [
+       "nasaan ang CR?",
+       "wo ist die Toilette?",
+       "where is the toilet?"
+      ],
+      [
+       "banyo",
+       "die Toilette",
+       "the toilet"
+      ],
+      [
+       "nasaan ang …?",
+       "wo ist …?",
+       "where is …?"
+      ],
+      [
+       "malayo ba?",
+       "ist es weit?",
+       "is it far?"
+      ],
+      [
+       "kaliwa",
+       "links",
+       "(on the) left"
+      ],
+      [
+       "kanan",
+       "rechts",
+       "(on the) right"
+      ],
+      [
+       "diretso",
+       "geradeaus",
+       "straight ahead"
+      ],
+      [
+       "malapit",
+       "nah / in der Nähe",
+       "near / close by"
+      ],
+      [
+       "malayo",
+       "weit weg",
+       "far away"
+      ],
+      [
+       "mapa",
+       "die Landkarte / der Stadtplan",
+       "the map"
+      ]
+     ]
+    },
+    {
+     "id": "v09",
+     "type": "vocab",
+     "title": {
+      "de": "Können Sie bitte …? Einfache Bitten",
+      "en": "Can you please …? Simple requests"
+     },
+     "words": [
+      [
+       "puwede mo ba akong tulungan?",
+       "können Sie mir helfen?",
+       "can you help me?"
+      ],
+      [
+       "tulong!",
+       "Hilfe!",
+       "help!"
+      ],
+      [
+       "pakisabi …",
+       "sagen Sie mir bitte …",
+       "please tell me …"
+      ],
+      [
+       "pakita mo nga",
+       "zeig es mir bitte",
+       "please show me"
+      ],
+      [
+       "pakisulat",
+       "bitte aufschreiben",
+       "please write it down"
+      ],
+      [
+       "puwede ba akong …?",
+       "darf ich …?",
+       "may I …?"
+      ],
+      [
+       "may … ba kayo?",
+       "haben Sie …?",
+       "do you have …?"
+      ],
+      [
+       "gusto ko ng …",
+       "ich hätte gern …",
+       "I'd like …"
+      ],
+      [
+       "kailangan ko ng …",
+       "ich brauche …",
+       "I need …"
+      ],
+      [
+       "sandali lang",
+       "einen Moment, bitte",
+       "one moment, please"
+      ],
+      [
+       "makikiraan po",
+       "Entschuldigung, darf ich mal?",
+       "excuse me (may I get past?)"
+      ]
+     ]
+    },
+    {
+     "id": "v10",
+     "type": "vocab",
+     "title": {
+      "de": "Wenn du nicht verstehst",
+      "en": "When you don't understand"
+     },
+     "words": [
+      [
+       "hindi ko maintindihan",
+       "ich verstehe nicht",
+       "I don't understand"
+      ],
+      [
+       "pakiulit po",
+       "bitte noch einmal",
+       "please repeat"
+      ],
+      [
+       "dahan-dahan lang po",
+       "bitte langsam",
+       "slowly, please"
+      ],
+      [
+       "marunong ka bang mag-Ingles?",
+       "sprechen Sie Englisch?",
+       "do you speak English?"
+      ],
+      [
+       "hindi ko alam",
+       "ich weiß nicht",
+       "I don't know"
+      ],
+      [
+       "paano sabihin ang … sa Tagalog?",
+       "wie sagt man … auf Tagalog?",
+       "how do you say … in Tagalog?"
+      ],
+      [
+       "ano ang ibig sabihin ng …?",
+       "was bedeutet …?",
+       "what does … mean?"
+      ],
+      [
+       "salita",
+       "das Wort",
+       "the word"
+      ],
+      [
+       "sige",
+       "in Ordnung / okay",
+       "OK / all right"
+      ],
+      [
+       "siyempre",
+       "klar / natürlich",
+       "sure / of course"
+      ],
+      [
+       "walang problema",
+       "kein Problem",
+       "no problem"
+      ]
+     ]
+    },
+    {
+     "id": "v11",
+     "type": "vocab",
+     "title": {
+      "de": "Zahlen 11–30",
+      "en": "Numbers 11–30"
+     },
+     "words": [
+      [
+       "labing-isa",
+       "elf",
+       "eleven"
+      ],
+      [
+       "labindalawa",
+       "zwölf",
+       "twelve"
+      ],
+      [
+       "labintatlo",
+       "dreizehn",
+       "thirteen"
+      ],
+      [
+       "labing-apat",
+       "vierzehn",
+       "fourteen"
+      ],
+      [
+       "labinlima",
+       "fünfzehn",
+       "fifteen"
+      ],
+      [
+       "labing-anim",
+       "sechzehn",
+       "sixteen"
+      ],
+      [
+       "labimpito",
+       "siebzehn",
+       "seventeen"
+      ],
+      [
+       "labingwalo",
+       "achtzehn",
+       "eighteen"
+      ],
+      [
+       "labinsiyam",
+       "neunzehn",
+       "nineteen"
+      ],
+      [
+       "dalawampu",
+       "zwanzig",
+       "twenty"
+      ],
+      [
+       "dalawampu't isa",
+       "einundzwanzig",
+       "twenty-one"
+      ],
+      [
+       "tatlumpu",
+       "dreißig",
+       "thirty"
+      ]
+     ]
+    },
+    {
+     "id": "v12",
+     "type": "vocab",
+     "title": {
+      "de": "Wie spät ist es?",
+      "en": "What time is it?"
+     },
+     "words": [
+      [
+       "anong oras na?",
+       "wie spät ist es?",
+       "what time is it?"
+      ],
+      [
+       "oras",
+       "die Stunde / die Uhr",
+       "the hour / o'clock"
+      ],
+      [
+       "minuto",
+       "die Minute",
+       "the minute"
+      ],
+      [
+       "kalahati",
+       "halb",
+       "half"
+      ],
+      [
+       "ngayon",
+       "jetzt",
+       "now"
+      ],
+      [
+       "mamaya",
+       "später",
+       "later"
+      ],
+      [
+       "bago",
+       "vorher",
+       "before"
+      ],
+      [
+       "maaga",
+       "früh",
+       "early"
+      ],
+      [
+       "huli",
+       "spät",
+       "late"
+      ],
+      [
+       "umaga",
+       "der Morgen",
+       "the morning"
+      ],
+      [
+       "hapon",
+       "der Nachmittag",
+       "the afternoon"
+      ],
+      [
+       "gabi",
+       "der Abend / die Nacht",
+       "the evening / the night"
+      ]
+     ]
+    },
+    {
+     "id": "v13",
+     "type": "vocab",
+     "title": {
+      "de": "Welcher Tag ist heute?",
+      "en": "What day is it today?"
+     },
+     "notes": [
+      {
+       "de": "bukas heißt „morgen“ und auch „offen“ – der Zusammenhang zeigt, was gemeint ist.",
+       "en": "bukas means “tomorrow” and also “open” – context tells which."
+      }
+     ],
+     "words": [
+      [
+       "anong araw ngayon?",
+       "welcher Tag ist heute?",
+       "what day is it today?"
+      ],
+      [
+       "ngayong araw",
+       "heute",
+       "today"
+      ],
+      [
+       "bukas",
+       "morgen",
+       "tomorrow"
+      ],
+      [
+       "kahapon",
+       "gestern",
+       "yesterday"
+      ],
+      [
+       "Lunes",
+       "Montag",
+       "Monday"
+      ],
+      [
+       "Martes",
+       "Dienstag",
+       "Tuesday"
+      ],
+      [
+       "Miyerkoles",
+       "Mittwoch",
+       "Wednesday"
+      ],
+      [
+       "Huwebes",
+       "Donnerstag",
+       "Thursday"
+      ],
+      [
+       "Biyernes",
+       "Freitag",
+       "Friday"
+      ],
+      [
+       "Sabado",
+       "Samstag",
+       "Saturday"
+      ],
+      [
+       "Linggo",
+       "Sonntag",
+       "Sunday"
+      ],
+      [
+       "araw",
+       "der Tag",
+       "the day"
+      ],
+      [
+       "linggo",
+       "die Woche",
+       "the week"
+      ]
+     ]
+    },
+    {
+     "id": "v14",
+     "type": "vocab",
+     "title": {
+      "de": "Sich vorstellen",
+      "en": "Introducing yourself"
+     },
+     "words": [
+      [
+       "ako si …",
+       "ich bin … / ich heiße …",
+       "I'm … / my name is …"
+      ],
+      [
+       "ano ang pangalan mo?",
+       "wie heißen Sie?",
+       "what's your name?"
+      ],
+      [
+       "ikinagagalak kitang makilala",
+       "freut mich",
+       "nice to meet you"
+      ],
+      [
+       "pangalan",
+       "der Name",
+       "the name"
+      ],
+      [
+       "taga-… ako",
+       "ich komme aus …",
+       "I'm from …"
+      ],
+      [
+       "taga-saan ka?",
+       "woher kommen Sie?",
+       "where are you from?"
+      ],
+      [
+       "nakatira ako sa …",
+       "ich wohne in …",
+       "I live in …"
+      ],
+      [
+       "marunong ako ng kaunting Tagalog",
+       "ich spreche ein bisschen Tagalog",
+       "I speak a little Tagalog"
+      ],
+      [
+       "Alemanya",
+       "Deutschland",
+       "Germany"
+      ],
+      [
+       "Aleman",
+       "Deutsch (die Sprache)",
+       "German (the language)"
+      ],
+      [
+       "Ingles",
+       "Englisch (die Sprache)",
+       "English (the language)"
+      ],
+      [
+       "Tagalog",
+       "Tagalog (die Sprache)",
+       "Tagalog (the language)"
+      ]
+     ]
+    },
+    {
+     "id": "v15",
+     "type": "vocab",
+     "title": {
+      "de": "Im Café: bestellen",
+      "en": "At the café: ordering"
+     },
+     "words": [
+      [
+       "kape",
+       "der Kaffee",
+       "the coffee"
+      ],
+      [
+       "tsaa",
+       "der Tee",
+       "the tea"
+      ],
+      [
+       "tubig",
+       "das Wasser",
+       "the water"
+      ],
+      [
+       "serbesa",
+       "das Bier",
+       "the beer"
+      ],
+      [
+       "alak",
+       "der Wein / der Alkohol",
+       "the wine / alcohol"
+      ],
+      [
+       "juice",
+       "der Saft",
+       "the juice"
+      ],
+      [
+       "gatas",
+       "die Milch",
+       "the milk"
+      ],
+      [
+       "asukal",
+       "der Zucker",
+       "the sugar"
+      ],
+      [
+       "tinapay",
+       "das Brot",
+       "the bread"
+      ],
+      [
+       "isa pa po",
+       "noch eins, bitte",
+       "one more, please"
+      ],
+      [
+       "bill po",
+       "die Rechnung, bitte",
+       "the bill, please"
+      ]
+     ]
+    },
+    {
+     "id": "v16",
+     "type": "vocab",
+     "title": {
+      "de": "Bezahlen: Was kostet das?",
+      "en": "Paying: how much is it?"
+     },
+     "words": [
+      [
+       "magkano ito?",
+       "wie viel kostet das?",
+       "how much is it?"
+      ],
+      [
+       "pera",
+       "das Geld",
+       "the money"
+      ],
+      [
+       "piso",
+       "der Peso",
+       "the peso"
+      ],
+      [
+       "card",
+       "die Karte (Bankkarte)",
+       "the (bank) card"
+      ],
+      [
+       "puwede bang magbayad gamit ang card?",
+       "kann ich mit Karte zahlen?",
+       "can I pay by card?"
+      ],
+      [
+       "cash",
+       "bar / das Bargeld",
+       "cash"
+      ],
+      [
+       "presyo",
+       "der Preis",
+       "the price"
+      ],
+      [
+       "mahal",
+       "teuer",
+       "expensive"
+      ],
+      [
+       "mura",
+       "billig",
+       "cheap"
+      ],
+      [
+       "masyadong mahal",
+       "das ist zu teuer",
+       "that's too expensive"
+      ],
+      [
+       "supot",
+       "die Tüte",
+       "the bag"
+      ],
+      [
+       "resibo",
+       "die Quittung",
+       "the receipt"
+      ]
+     ]
+    },
+    {
+     "id": "v17",
+     "type": "vocab",
+     "title": {
+      "de": "Unterwegs: Fahrkarten & Verkehrsmittel",
+      "en": "Getting around: tickets & transport"
+     },
+     "words": [
+      [
+       "tiket",
+       "die Fahrkarte / das Ticket",
+       "the ticket"
+      ],
+      [
+       "tiket papunta sa …",
+       "eine Fahrkarte nach …",
+       "a ticket to …"
+      ],
+      [
+       "anong oras aalis ang …?",
+       "wann fährt … ab?",
+       "what time does … leave?"
+      ],
+      [
+       "bus",
+       "der Bus",
+       "the bus"
+      ],
+      [
+       "tren",
+       "der Zug",
+       "the train"
+      ],
+      [
+       "MRT",
+       "die U-Bahn",
+       "the underground / metro"
+      ],
+      [
+       "sakayan",
+       "die Haltestelle",
+       "the (bus) stop"
+      ],
+      [
+       "istasyon",
+       "der Bahnhof",
+       "the station"
+      ],
+      [
+       "taksi",
+       "das Taxi",
+       "the taxi"
+      ],
+      [
+       "paliparan",
+       "der Flughafen",
+       "the airport"
+      ],
+      [
+       "kotse",
+       "das Auto",
+       "the car"
+      ],
+      [
+       "eroplano",
+       "das Flugzeug",
+       "the plane"
+      ]
+     ]
+    },
+    {
+     "id": "v18",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Orte in der Stadt",
+      "en": "Important places in town"
+     },
+     "words": [
+      [
+       "botika",
+       "die Apotheke",
+       "the pharmacy"
+      ],
+      [
+       "supermarket",
+       "der Supermarkt",
+       "the supermarket"
+      ],
+      [
+       "ATM",
+       "der Geldautomat",
+       "the cash machine / ATM"
+      ],
+      [
+       "restawran",
+       "das Restaurant",
+       "the restaurant"
+      ],
+      [
+       "bangko",
+       "die Bank",
+       "the bank"
+      ],
+      [
+       "tindahan",
+       "der Laden",
+       "the shop"
+      ],
+      [
+       "palengke",
+       "der Markt",
+       "the market"
+      ],
+      [
+       "ospital",
+       "das Krankenhaus",
+       "the hospital"
+      ],
+      [
+       "hotel",
+       "das Hotel",
+       "the hotel"
+      ],
+      [
+       "bukas na",
+       "geöffnet (ist offen)",
+       "open (now)"
+      ],
+      [
+       "sarado",
+       "geschlossen",
+       "closed"
+      ],
+      [
+       "kalye",
+       "die Straße",
+       "the street"
+      ],
+      [
+       "lungsod",
+       "die Stadt",
+       "the city / town"
+      ]
+     ]
+    },
+    {
+     "id": "v19",
+     "type": "vocab",
+     "title": {
+      "de": "Im Restaurant",
+      "en": "At the restaurant"
+     },
+     "words": [
+      [
+       "mesa para sa dalawa",
+       "einen Tisch für zwei, bitte",
+       "a table for two, please"
+      ],
+      [
+       "menu",
+       "die Speisekarte",
+       "the menu"
+      ],
+      [
+       "waiter",
+       "der Kellner",
+       "the waiter"
+      ],
+      [
+       "pagkain",
+       "das Essen",
+       "the food"
+      ],
+      [
+       "karne",
+       "das Fleisch",
+       "the meat"
+      ],
+      [
+       "isda",
+       "der Fisch",
+       "the fish"
+      ],
+      [
+       "vegetarian ako",
+       "vegetarisch",
+       "vegetarian"
+      ],
+      [
+       "masarap",
+       "lecker",
+       "delicious"
+      ],
+      [
+       "kain tayo",
+       "lass uns essen (Einladung zum Mitessen)",
+       "let's eat (an invitation to join)"
+      ],
+      [
+       "tagay!",
+       "Prost!",
+       "cheers!"
+      ],
+      [
+       "hapunan",
+       "das Abendessen",
+       "the dinner"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u4",
+   "title": {
+    "de": "Einfache Grammatik",
+    "en": "Simple grammar"
+   },
+   "lessons": [
+    {
+     "id": "g04",
+     "type": "grammar",
+     "title": {
+      "de": "gusto, kailangan, puwede",
+      "en": "gusto, kailangan, puwede"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Mit drei Wörtern kommst du weit: gusto (wollen / mögen), kailangan (brauchen / müssen), puwede (können / dürfen). Danach folgt die Person mit ko (ich), mo (du), niya (er/sie)."
+       },
+       {
+        "ex": [
+         [
+          "Gusto ko ng kape.",
+          "Ich hätte gern Kaffee."
+         ],
+         [
+          "Kailangan ko ng tulong.",
+          "Ich brauche Hilfe."
+         ],
+         [
+          "Puwede ba akong magbayad gamit ang card?",
+          "Kann ich mit Karte zahlen?"
+         ]
+        ]
+       },
+       {
+        "tip": "ng (gesprochen „nang“) steht vor dem, was man will oder braucht: gusto ko ng tubig (ich will Wasser)."
+       }
+      ],
+      "en": [
+       {
+        "p": "Three words get you far: gusto (want / like), kailangan (need / must), puwede (can / may). Then comes the person: ko (I), mo (you), niya (he/she)."
+       },
+       {
+        "ex": [
+         [
+          "Gusto ko ng kape.",
+          "I'd like coffee."
+         ],
+         [
+          "Kailangan ko ng tulong.",
+          "I need help."
+         ],
+         [
+          "Puwede ba akong magbayad gamit ang card?",
+          "Can I pay by card?"
+         ]
+        ]
+       },
+       {
+        "tip": "ng (said “nang”) comes before the thing you want or need: gusto ko ng tubig (I want water)."
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "___ ko ng kape.",
+       "Gusto",
+       {
+        "de": "Ich hätte gern Kaffee.",
+        "en": "I'd like coffee."
+       },
+       [
+        "Gusto",
+        "Kailangan",
+        "Puwede"
+       ]
+      ],
+      [
+       "___ ko ng tulong.",
+       "Kailangan",
+       {
+        "de": "Ich brauche Hilfe.",
+        "en": "I need help."
+       },
+       [
+        "Gusto",
+        "Kailangan",
+        "Hindi"
+       ]
+      ],
+      [
+       "___ ba akong umupo dito?",
+       "Puwede",
+       {
+        "de": "Darf ich mich hier hinsetzen?",
+        "en": "May I sit here?"
+       },
+       [
+        "Puwede",
+        "Gusto",
+        "Kailangan"
+       ]
+      ],
+      [
+       "Gusto ___ ng tubig.",
+       "ko",
+       {
+        "de": "Ich möchte Wasser.",
+        "en": "I'd like water."
+       },
+       [
+        "ko",
+        "ako",
+        "mo"
+       ]
+      ],
+      [
+       "Gusto ko ___ tinapay.",
+       "ng",
+       {
+        "de": "Ich hätte gern Brot.",
+        "en": "I'd like bread."
+       },
+       [
+        "ng",
+        "ang",
+        "sa"
+       ]
+      ],
+      [
+       "Kailangan ko ___ taksi.",
+       "ng",
+       {
+        "de": "Ich brauche ein Taxi.",
+        "en": "I need a taxi."
+       },
+       null
+      ],
+      [
+       "Ano ang gusto ___?",
+       "mo",
+       {
+        "de": "Was möchtest du?",
+        "en": "What would you like?"
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g05",
+     "type": "grammar",
+     "title": {
+      "de": "Wo? – nasa & sa",
+      "en": "Where? – nasa & sa"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "sa heißt „in, an, zu, nach“ – für fast jeden Ort. nasa heißt „ist in / befindet sich in“."
+       },
+       {
+        "ex": [
+         [
+          "Nakatira ako sa Berlin.",
+          "Ich wohne in Berlin."
+         ],
+         [
+          "Pupunta ako sa Maynila.",
+          "Ich fahre nach Manila."
+         ],
+         [
+          "Nasa hotel siya.",
+          "Er/Sie ist im Hotel."
+         ],
+         [
+          "Nasaan ang banyo?",
+          "Wo ist das Bad?"
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "sa means “in, at, to” – for almost any place. nasa means “is in / is located at”."
+       },
+       {
+        "ex": [
+         [
+          "Nakatira ako sa Berlin.",
+          "I live in Berlin."
+         ],
+         [
+          "Pupunta ako sa Maynila.",
+          "I'm going to Manila."
+         ],
+         [
+          "Nasa hotel siya.",
+          "He/She is at the hotel."
+         ],
+         [
+          "Nasaan ang banyo?",
+          "Where is the bathroom?"
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "Nakatira ako ___ Berlin.",
+       "sa",
+       {
+        "de": "Ich wohne in Berlin.",
+        "en": "I live in Berlin."
+       },
+       [
+        "sa",
+        "nasa",
+        "ang"
+       ]
+      ],
+      [
+       "___ hotel siya.",
+       "Nasa",
+       {
+        "de": "Er/Sie ist im Hotel.",
+        "en": "He/She is at the hotel."
+       },
+       [
+        "Nasa",
+        "Sa",
+        "Ang"
+       ]
+      ],
+      [
+       "___ ang banyo?",
+       "Nasaan",
+       {
+        "de": "Wo ist das Bad?",
+        "en": "Where is the bathroom?"
+       },
+       [
+        "Nasaan",
+        "Saan",
+        "Kailan"
+       ]
+      ],
+      [
+       "Pupunta ako ___ Maynila.",
+       "sa",
+       {
+        "de": "Ich fahre nach Manila.",
+        "en": "I'm going to Manila."
+       },
+       [
+        "sa",
+        "nasa"
+       ]
+      ],
+      [
+       "___ ka nakatira?",
+       "Saan",
+       {
+        "de": "Wo wohnst du?",
+        "en": "Where do you live?"
+       },
+       [
+        "Saan",
+        "Nasaan",
+        "Sino"
+       ]
+      ],
+      [
+       "Taga-___ ka?",
+       "saan",
+       {
+        "de": "Woher kommst du?",
+        "en": "Where are you from?"
+       },
+       null
+      ],
+      [
+       "Nasa ___ ang pera ko.",
+       "bag",
+       {
+        "de": "Mein Geld ist in der Tasche.",
+        "en": "My money is in the bag."
+       },
+       null
+      ]
+     ]
+    }
+   ],
+   "subtitle": {
+    "de": "gusto & kailangan, wo? – nasa & sa",
+    "en": "gusto & kailangan, where? – nasa & sa"
+   }
+  }
+ ]
+}

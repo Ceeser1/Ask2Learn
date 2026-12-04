@@ -1,0 +1,2000 @@
+{
+ "id": "pcm-NG",
+ "language": "pcm",
+ "tag": "PCM",
+ "name": {
+  "de": "Nigerianisches Pidgin (Naijá)",
+  "en": "Nigerian Pidgin (Naijá)"
+ },
+ "short": {
+  "de": "Nigerianisches Pidgin",
+  "en": "Nigerian Pidgin"
+ },
+ "variant": {
+  "de": "Naijá, die Verkehrssprache Nigerias",
+  "en": "Naijá, Nigeria's lingua franca"
+ },
+ "level": "A1",
+ "coverage": {
+  "de": "A1 Teile 1–4 – wird erweitert",
+  "en": "A1 parts 1–4 – more coming"
+ },
+ "natives": [
+  "de",
+  "en"
+ ],
+ "accents": "",
+ "articles": [],
+ "equivalents": {},
+ "units": [
+  {
+   "id": "u1",
+   "title": {
+    "de": "Grundwortschatz",
+    "en": "Core words"
+   },
+   "subtitle": {
+    "de": "Die Wörter, die du überall brauchst",
+    "en": "The words you need everywhere"
+   },
+   "lessons": [
+    {
+     "id": "v01",
+     "type": "vocab",
+     "title": {
+      "de": "Begrüßen & Höflichkeit",
+      "en": "Greetings & politeness"
+     },
+     "notes": [
+      {
+       "de": "Naijá ist die Sprache, die fast alle Nigerianer untereinander verstehen – auf dem Markt, im Bus, in der Musik. Viele Wörter kommen aus dem Englischen, Grammatik und Aussprache sind aber eigenständig.",
+       "en": "Naijá is the language almost all Nigerians share – at the market, on the bus, in music. Many words come from English, but grammar and pronunciation are its own."
+      }
+     ],
+     "words": [
+      [
+       "how far?",
+       "hallo / was geht?",
+       "hi / what's up?"
+      ],
+      [
+       "tank you",
+       "danke",
+       "thank you"
+      ],
+      [
+       "abeg",
+       "bitte",
+       "please"
+      ],
+      [
+       "sorry o",
+       "Entschuldigung",
+       "sorry / excuse me"
+      ],
+      [
+       "no wahala",
+       "kein Problem / gern geschehen",
+       "no problem / you're welcome"
+      ],
+      [
+       "gud morning",
+       "guten Morgen",
+       "good morning"
+      ],
+      [
+       "gud evening",
+       "guten Abend",
+       "good evening"
+      ],
+      [
+       "how you dey?",
+       "wie geht's?",
+       "how are you?"
+      ],
+      [
+       "I dey fine, tank you",
+       "gut, danke",
+       "fine, thanks"
+      ],
+      [
+       "bye bye",
+       "tschüss / auf Wiedersehen",
+       "bye / goodbye"
+      ],
+      [
+       "we go see later",
+       "bis später",
+       "see you later"
+      ],
+      [
+       "wetin dey happen?",
+       "was ist los? / was geht?",
+       "what's happening?"
+      ]
+     ]
+    },
+    {
+     "id": "v02",
+     "type": "vocab",
+     "title": {
+      "de": "Kleine Wörter",
+      "en": "Small words"
+     },
+     "words": [
+      [
+       "yes",
+       "ja",
+       "yes"
+      ],
+      [
+       "no",
+       "nein",
+       "no"
+      ],
+      [
+       "and",
+       "und",
+       "and"
+      ],
+      [
+       "but",
+       "aber",
+       "but"
+      ],
+      [
+       "or",
+       "oder",
+       "or"
+      ],
+      [
+       "with",
+       "mit",
+       "with"
+      ],
+      [
+       "well well",
+       "sehr (wörtlich: gut gut)",
+       "very (literally: well well)"
+      ],
+      [
+       "here",
+       "hier",
+       "here"
+      ],
+      [
+       "there",
+       "dort",
+       "there"
+      ],
+      [
+       "too",
+       "auch",
+       "also / too"
+      ],
+      [
+       "maybe",
+       "vielleicht",
+       "maybe"
+      ]
+     ]
+    },
+    {
+     "id": "v03",
+     "type": "vocab",
+     "title": {
+      "de": "Personen",
+      "en": "People"
+     },
+     "notes": [
+      {
+       "de": "im heißt er, sie und es. una ist „ihr“, dem ist „sie“ (Mehrzahl).",
+       "en": "im means he, she and it. una is “you all”, dem is “they”."
+      }
+     ],
+     "words": [
+      [
+       "I",
+       "ich",
+       "I"
+      ],
+      [
+       "you",
+       "du",
+       "you (informal)"
+      ],
+      [
+       "im",
+       "er / sie / es",
+       "he / she / it"
+      ],
+      [
+       "we",
+       "wir",
+       "we"
+      ],
+      [
+       "una",
+       "ihr",
+       "you (plural)"
+      ],
+      [
+       "dem",
+       "sie (mehrere)",
+       "they"
+      ],
+      [
+       "pesin",
+       "die Person",
+       "the person"
+      ],
+      [
+       "man",
+       "der Mann",
+       "the man"
+      ],
+      [
+       "woman",
+       "die Frau",
+       "the woman"
+      ],
+      [
+       "paddy",
+       "der Freund / die Freundin",
+       "the friend"
+      ]
+     ]
+    },
+    {
+     "id": "v04",
+     "type": "vocab",
+     "title": {
+      "de": "Fragewörter",
+      "en": "Question words"
+     },
+     "words": [
+      [
+       "wia",
+       "wo",
+       "where"
+      ],
+      [
+       "wetin",
+       "was",
+       "what"
+      ],
+      [
+       "who",
+       "wer",
+       "who"
+      ],
+      [
+       "wen",
+       "wann",
+       "when"
+      ],
+      [
+       "how",
+       "wie",
+       "how"
+      ],
+      [
+       "how much",
+       "wie viel",
+       "how much"
+      ],
+      [
+       "which one",
+       "welche(r, s)",
+       "which"
+      ],
+      [
+       "why",
+       "warum",
+       "why"
+      ],
+      [
+       "because",
+       "weil",
+       "because"
+      ],
+      [
+       "from wia",
+       "woher",
+       "where from"
+      ],
+      [
+       "wetin time",
+       "um wie viel Uhr",
+       "at what time"
+      ]
+     ]
+    },
+    {
+     "id": "v05",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Verben 1",
+      "en": "Key verbs 1"
+     },
+     "notes": [
+      {
+       "de": "Einige Verben klingen englisch, haben aber eine eigene Bedeutung: chop = essen, sabi = wissen / können, comot = rausgehen, tok = sprechen.",
+       "en": "Some verbs sound English but mean something specific: chop = eat, sabi = know / be able to, comot = leave, tok = talk."
+      }
+     ],
+     "words": [
+      [
+       "dey",
+       "sein (an einem Ort / in einem Zustand)",
+       "to be (somewhere / in a state)"
+      ],
+      [
+       "get",
+       "haben",
+       "to have"
+      ],
+      [
+       "wan",
+       "wollen",
+       "to want"
+      ],
+      [
+       "fit",
+       "können",
+       "can / to be able to"
+      ],
+      [
+       "go",
+       "gehen",
+       "to go"
+      ],
+      [
+       "come",
+       "kommen",
+       "to come"
+      ],
+      [
+       "tok",
+       "sprechen",
+       "to speak"
+      ],
+      [
+       "chop",
+       "essen",
+       "to eat"
+      ],
+      [
+       "drink",
+       "trinken",
+       "to drink"
+      ],
+      [
+       "do",
+       "machen / tun",
+       "to do / to make"
+      ],
+      [
+       "stay",
+       "wohnen",
+       "to live (reside)"
+      ],
+      [
+       "give",
+       "geben",
+       "to give"
+      ],
+      [
+       "comot",
+       "rausgehen / weggehen",
+       "to leave / go out"
+      ]
+     ]
+    },
+    {
+     "id": "v06",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Verben 2",
+      "en": "Key verbs 2"
+     },
+     "words": [
+      [
+       "understand",
+       "verstehen",
+       "to understand"
+      ],
+      [
+       "sabi",
+       "wissen",
+       "to know"
+      ],
+      [
+       "need",
+       "brauchen",
+       "to need"
+      ],
+      [
+       "pay",
+       "bezahlen",
+       "to pay"
+      ],
+      [
+       "buy",
+       "kaufen",
+       "to buy"
+      ],
+      [
+       "like",
+       "mögen",
+       "to like"
+      ],
+      [
+       "see",
+       "sehen",
+       "to see"
+      ],
+      [
+       "work",
+       "arbeiten",
+       "to work"
+      ],
+      [
+       "read",
+       "lesen",
+       "to read"
+      ],
+      [
+       "write",
+       "schreiben",
+       "to write"
+      ],
+      [
+       "hear",
+       "hören",
+       "to hear"
+      ],
+      [
+       "sleep",
+       "schlafen",
+       "to sleep"
+      ]
+     ]
+    },
+    {
+     "id": "v07",
+     "type": "vocab",
+     "title": {
+      "de": "Zahlen 0–10",
+      "en": "Numbers 0–10"
+     },
+     "words": [
+      [
+       "zero",
+       "null",
+       "zero"
+      ],
+      [
+       "one",
+       "eins",
+       "one"
+      ],
+      [
+       "two",
+       "zwei",
+       "two"
+      ],
+      [
+       "three",
+       "drei",
+       "three"
+      ],
+      [
+       "four",
+       "vier",
+       "four"
+      ],
+      [
+       "five",
+       "fünf",
+       "five"
+      ],
+      [
+       "six",
+       "sechs",
+       "six"
+      ],
+      [
+       "seven",
+       "sieben",
+       "seven"
+      ],
+      [
+       "eight",
+       "acht",
+       "eight"
+      ],
+      [
+       "nine",
+       "neun",
+       "nine"
+      ],
+      [
+       "ten",
+       "zehn",
+       "ten"
+      ],
+      [
+       "number",
+       "die Zahl / die Nummer",
+       "the number"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u2",
+   "title": {
+    "de": "Erste Grammatik",
+    "en": "First grammar"
+   },
+   "lessons": [
+    {
+     "id": "g01",
+     "type": "grammar",
+     "title": {
+      "de": "dey – sein & gerade tun",
+      "en": "dey – to be & to be doing"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "dey heißt „sich befinden / in einem Zustand sein“. Vor einem Verb heißt es „gerade tun“ oder „gewöhnlich tun“."
+       },
+       {
+        "ex": [
+         [
+          "I dey fine.",
+          "Mir geht's gut."
+         ],
+         [
+          "Im dey house.",
+          "Er/Sie ist zu Hause."
+         ],
+         [
+          "I dey come.",
+          "Ich komme (gleich)."
+         ],
+         [
+          "Wetin you dey do?",
+          "Was machst du gerade?"
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "dey means “to be (somewhere / in a state)”. Before a verb it means “to be doing” or “usually do”."
+       },
+       {
+        "ex": [
+         [
+          "I dey fine.",
+          "I'm fine."
+         ],
+         [
+          "Im dey house.",
+          "He/She is at home."
+         ],
+         [
+          "I dey come.",
+          "I'm coming."
+         ],
+         [
+          "Wetin you dey do?",
+          "What are you doing?"
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "I ___ fine.",
+       "dey",
+       {
+        "de": "Mir geht's gut.",
+        "en": "I'm fine."
+       },
+       [
+        "dey",
+        "na",
+        "go"
+       ]
+      ],
+      [
+       "Wia toilet ___?",
+       "dey",
+       {
+        "de": "Wo ist die Toilette?",
+        "en": "Where is the toilet?"
+       },
+       [
+        "dey",
+        "na"
+       ]
+      ],
+      [
+       "I ___ come.",
+       "dey",
+       {
+        "de": "Ich komme.",
+        "en": "I'm coming."
+       },
+       [
+        "dey",
+        "na",
+        "get"
+       ]
+      ],
+      [
+       "Wetin you ___ do?",
+       "dey",
+       {
+        "de": "Was machst du gerade?",
+        "en": "What are you doing?"
+       },
+       [
+        "dey",
+        "na"
+       ]
+      ],
+      [
+       "How you ___?",
+       "dey",
+       {
+        "de": "Wie geht's dir?",
+        "en": "How are you?"
+       },
+       [
+        "dey",
+        "be"
+       ]
+      ],
+      [
+       "Im ___ house.",
+       "dey",
+       {
+        "de": "Er/Sie ist zu Hause.",
+        "en": "He/She is at home."
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g02",
+     "type": "grammar",
+     "title": {
+      "de": "na – das ist",
+      "en": "na – it is"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "na verbindet zwei Dinge – wie „ist“ zwischen zwei Nomen."
+       },
+       {
+        "ex": [
+         [
+          "My name na Tunde.",
+          "Ich heiße Tunde."
+         ],
+         [
+          "Na my paddy.",
+          "Das ist mein Kumpel."
+         ],
+         [
+          "Na how much?",
+          "Wie viel kostet das?"
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "na links two things – like “is” between two nouns."
+       },
+       {
+        "ex": [
+         [
+          "My name na Tunde.",
+          "My name is Tunde."
+         ],
+         [
+          "Na my paddy.",
+          "That's my friend."
+         ],
+         [
+          "Na how much?",
+          "How much is it?"
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "My name ___ Tunde.",
+       "na",
+       {
+        "de": "Ich heiße Tunde.",
+        "en": "My name is Tunde."
+       },
+       [
+        "na",
+        "dey"
+       ]
+      ],
+      [
+       "___ my paddy.",
+       "Na",
+       {
+        "de": "Das ist mein Kumpel.",
+        "en": "That's my friend."
+       },
+       [
+        "Na",
+        "Dey"
+       ]
+      ],
+      [
+       "Im ___ teacher.",
+       "na",
+       {
+        "de": "Er/Sie ist Lehrer(in).",
+        "en": "He/She is a teacher."
+       },
+       [
+        "na",
+        "dey"
+       ]
+      ],
+      [
+       "I ___ for hotel.",
+       "dey",
+       {
+        "de": "Ich bin im Hotel.",
+        "en": "I'm at the hotel."
+       },
+       [
+        "na",
+        "dey"
+       ]
+      ],
+      [
+       "___ how much?",
+       "Na",
+       {
+        "de": "Wie viel kostet das?",
+        "en": "How much is it?"
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g03",
+     "type": "grammar",
+     "title": {
+      "de": "Verneinung mit no",
+      "en": "Negation with no"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "no steht vor dem Verb. Fragen macht man mit der Stimme."
+       },
+       {
+        "ex": [
+         [
+          "I no understand.",
+          "Ich verstehe nicht."
+         ],
+         [
+          "I no sabi.",
+          "Ich weiß es nicht."
+         ],
+         [
+          "E no far.",
+          "Es ist nicht weit."
+         ],
+         [
+          "You get change?",
+          "Hast du Wechselgeld?"
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "no goes before the verb. Questions are made with intonation."
+       },
+       {
+        "ex": [
+         [
+          "I no understand.",
+          "I don't understand."
+         ],
+         [
+          "I no sabi.",
+          "I don't know."
+         ],
+         [
+          "E no far.",
+          "It's not far."
+         ],
+         [
+          "You get change?",
+          "Do you have change?"
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "I ___ understand.",
+       "no",
+       {
+        "de": "Ich verstehe nicht.",
+        "en": "I don't understand."
+       },
+       [
+        "no",
+        "not",
+        "don"
+       ]
+      ],
+      [
+       "I no ___.",
+       "sabi",
+       {
+        "de": "Ich weiß nicht.",
+        "en": "I don't know."
+       },
+       [
+        "sabi",
+        "know am"
+       ]
+      ],
+      [
+       "E ___ far.",
+       "no",
+       {
+        "de": "Es ist nicht weit.",
+        "en": "It's not far."
+       },
+       [
+        "no",
+        "na"
+       ]
+      ],
+      [
+       "You ___ change?",
+       "get",
+       {
+        "de": "Hast du Wechselgeld?",
+        "en": "Do you have change?"
+       },
+       [
+        "get",
+        "dey"
+       ]
+      ],
+      [
+       "E ___ mata.",
+       "no",
+       {
+        "de": "Macht nichts.",
+        "en": "It doesn't matter."
+       },
+       null
+      ]
+     ]
+    }
+   ],
+   "subtitle": {
+    "de": "dey & na (sein), Verneinung mit no",
+    "en": "dey & na (to be), negation with no"
+   }
+  },
+  {
+   "id": "u3",
+   "title": {
+    "de": "Einfache Bitten & Fragen",
+    "en": "Simple requests & questions"
+   },
+   "subtitle": {
+    "de": "Wo bin ich? Wo ist …? Können Sie bitte …? Uhrzeit, Datum, bestellen, bezahlen, Fahrkarten",
+    "en": "Where am I? Where is …? Can you please …? Time, date, ordering, paying, tickets"
+   },
+   "lessons": [
+    {
+     "id": "v08",
+     "type": "vocab",
+     "title": {
+      "de": "Wo bin ich? Wo ist …?",
+      "en": "Where am I? Where is …?"
+     },
+     "words": [
+      [
+       "wia I dey?",
+       "wo bin ich?",
+       "where am I?"
+      ],
+      [
+       "I don lost",
+       "ich habe mich verlaufen",
+       "I'm lost"
+      ],
+      [
+       "wia toilet dey?",
+       "wo ist die Toilette?",
+       "where is the toilet?"
+      ],
+      [
+       "toilet",
+       "die Toilette",
+       "the toilet"
+      ],
+      [
+       "wia … dey?",
+       "wo ist …?",
+       "where is …?"
+      ],
+      [
+       "e far?",
+       "ist es weit?",
+       "is it far?"
+      ],
+      [
+       "left",
+       "links",
+       "(on the) left"
+      ],
+      [
+       "right",
+       "rechts",
+       "(on the) right"
+      ],
+      [
+       "straight",
+       "geradeaus",
+       "straight ahead"
+      ],
+      [
+       "near",
+       "nah / in der Nähe",
+       "near / close by"
+      ],
+      [
+       "far",
+       "weit weg",
+       "far away"
+      ],
+      [
+       "map",
+       "die Landkarte / der Stadtplan",
+       "the map"
+      ]
+     ]
+    },
+    {
+     "id": "v09",
+     "type": "vocab",
+     "title": {
+      "de": "Können Sie bitte …? Einfache Bitten",
+      "en": "Can you please …? Simple requests"
+     },
+     "words": [
+      [
+       "abeg help me",
+       "können Sie mir helfen?",
+       "can you help me?"
+      ],
+      [
+       "help!",
+       "Hilfe!",
+       "help!"
+      ],
+      [
+       "abeg tell me …",
+       "können Sie mir sagen …?",
+       "can you tell me …?"
+      ],
+      [
+       "abeg show me",
+       "können Sie es mir zeigen?",
+       "can you show me?"
+      ],
+      [
+       "abeg write am",
+       "können Sie das aufschreiben?",
+       "can you write it down?"
+      ],
+      [
+       "I fit …?",
+       "darf ich …?",
+       "may I …?"
+      ],
+      [
+       "you get …?",
+       "haben Sie …?",
+       "do you have …?"
+      ],
+      [
+       "I wan …",
+       "ich hätte gern …",
+       "I'd like …"
+      ],
+      [
+       "I need …",
+       "ich brauche …",
+       "I need …"
+      ],
+      [
+       "wait small",
+       "einen Moment, bitte",
+       "one moment, please"
+      ],
+      [
+       "abeg make I pass",
+       "Entschuldigung, darf ich mal?",
+       "excuse me (may I get past?)"
+      ]
+     ]
+    },
+    {
+     "id": "v10",
+     "type": "vocab",
+     "title": {
+      "de": "Wenn du nicht verstehst",
+      "en": "When you don't understand"
+     },
+     "words": [
+      [
+       "I no understand",
+       "ich verstehe nicht",
+       "I don't understand"
+      ],
+      [
+       "abeg talk am again",
+       "können Sie das wiederholen?",
+       "can you repeat that?"
+      ],
+      [
+       "abeg talk slow",
+       "langsamer, bitte",
+       "slower, please"
+      ],
+      [
+       "you dey speak English?",
+       "sprechen Sie Englisch?",
+       "do you speak English?"
+      ],
+      [
+       "I no sabi",
+       "ich weiß nicht",
+       "I don't know"
+      ],
+      [
+       "how una dey talk … for Pidgin?",
+       "wie sagt man … auf Nigerianisches Pidgin?",
+       "how do you say … in Nigerian Pidgin?"
+      ],
+      [
+       "wetin … mean?",
+       "was bedeutet …?",
+       "what does … mean?"
+      ],
+      [
+       "word",
+       "das Wort",
+       "the word"
+      ],
+      [
+       "okay",
+       "in Ordnung / okay",
+       "OK / all right"
+      ],
+      [
+       "of course",
+       "klar / natürlich",
+       "sure / of course"
+      ],
+      [
+       "e no mata",
+       "macht nichts",
+       "it doesn't matter"
+      ]
+     ]
+    },
+    {
+     "id": "v11",
+     "type": "vocab",
+     "title": {
+      "de": "Zahlen 11–30",
+      "en": "Numbers 11–30"
+     },
+     "words": [
+      [
+       "eleven",
+       "elf",
+       "eleven"
+      ],
+      [
+       "twelve",
+       "zwölf",
+       "twelve"
+      ],
+      [
+       "thirteen",
+       "dreizehn",
+       "thirteen"
+      ],
+      [
+       "fourteen",
+       "vierzehn",
+       "fourteen"
+      ],
+      [
+       "fifteen",
+       "fünfzehn",
+       "fifteen"
+      ],
+      [
+       "sixteen",
+       "sechzehn",
+       "sixteen"
+      ],
+      [
+       "seventeen",
+       "siebzehn",
+       "seventeen"
+      ],
+      [
+       "eighteen",
+       "achtzehn",
+       "eighteen"
+      ],
+      [
+       "nineteen",
+       "neunzehn",
+       "nineteen"
+      ],
+      [
+       "twenty",
+       "zwanzig",
+       "twenty"
+      ],
+      [
+       "twenty-one",
+       "einundzwanzig",
+       "twenty-one"
+      ],
+      [
+       "thirty",
+       "dreißig",
+       "thirty"
+      ]
+     ]
+    },
+    {
+     "id": "v12",
+     "type": "vocab",
+     "title": {
+      "de": "Wie spät ist es?",
+      "en": "What time is it?"
+     },
+     "words": [
+      [
+       "wetin be di time?",
+       "wie spät ist es?",
+       "what time is it?"
+      ],
+      [
+       "hour",
+       "die Stunde / die Uhr",
+       "the hour / o'clock"
+      ],
+      [
+       "minute",
+       "die Minute",
+       "the minute"
+      ],
+      [
+       "half",
+       "halb",
+       "half"
+      ],
+      [
+       "now now",
+       "jetzt sofort",
+       "right now"
+      ],
+      [
+       "later",
+       "später",
+       "later"
+      ],
+      [
+       "before",
+       "vorher",
+       "before"
+      ],
+      [
+       "early",
+       "früh",
+       "early"
+      ],
+      [
+       "late",
+       "spät",
+       "late"
+      ],
+      [
+       "morning",
+       "der Morgen",
+       "the morning"
+      ],
+      [
+       "afternoon",
+       "der Nachmittag",
+       "the afternoon"
+      ],
+      [
+       "evening",
+       "der Abend",
+       "the evening"
+      ],
+      [
+       "night",
+       "die Nacht",
+       "the night"
+      ]
+     ]
+    },
+    {
+     "id": "v13",
+     "type": "vocab",
+     "title": {
+      "de": "Welcher Tag ist heute?",
+      "en": "What day is it today?"
+     },
+     "words": [
+      [
+       "wetin be today?",
+       "welcher Tag ist heute?",
+       "what day is it today?"
+      ],
+      [
+       "today",
+       "heute",
+       "today"
+      ],
+      [
+       "tomorrow",
+       "morgen",
+       "tomorrow"
+      ],
+      [
+       "yesterday",
+       "gestern",
+       "yesterday"
+      ],
+      [
+       "Monday",
+       "Montag",
+       "Monday"
+      ],
+      [
+       "Tuesday",
+       "Dienstag",
+       "Tuesday"
+      ],
+      [
+       "Wednesday",
+       "Mittwoch",
+       "Wednesday"
+      ],
+      [
+       "Thursday",
+       "Donnerstag",
+       "Thursday"
+      ],
+      [
+       "Friday",
+       "Freitag",
+       "Friday"
+      ],
+      [
+       "Saturday",
+       "Samstag",
+       "Saturday"
+      ],
+      [
+       "Sunday",
+       "Sonntag",
+       "Sunday"
+      ],
+      [
+       "day",
+       "der Tag",
+       "the day"
+      ],
+      [
+       "week",
+       "die Woche",
+       "the week"
+      ]
+     ]
+    },
+    {
+     "id": "v14",
+     "type": "vocab",
+     "title": {
+      "de": "Sich vorstellen",
+      "en": "Introducing yourself"
+     },
+     "words": [
+      [
+       "my name na …",
+       "ich heiße …",
+       "my name is …"
+      ],
+      [
+       "wetin be your name?",
+       "wie heißen Sie?",
+       "what's your name?"
+      ],
+      [
+       "I happy to meet you",
+       "freut mich",
+       "nice to meet you"
+      ],
+      [
+       "name",
+       "der Name",
+       "the name"
+      ],
+      [
+       "I come from …",
+       "ich komme aus …",
+       "I'm from …"
+      ],
+      [
+       "wia you come from?",
+       "woher kommen Sie?",
+       "where are you from?"
+      ],
+      [
+       "I dey stay for …",
+       "ich wohne in …",
+       "I live in …"
+      ],
+      [
+       "I sabi small Pidgin",
+       "ich spreche ein bisschen Nigerianisches Pidgin",
+       "I speak a little Nigerian Pidgin"
+      ],
+      [
+       "Germany",
+       "Deutschland",
+       "Germany"
+      ],
+      [
+       "German",
+       "Deutsch (die Sprache)",
+       "German (the language)"
+      ],
+      [
+       "English",
+       "Englisch (die Sprache)",
+       "English (the language)"
+      ],
+      [
+       "Pidgin",
+       "Nigerianisches Pidgin (die Sprache)",
+       "Nigerian Pidgin (the language)"
+      ]
+     ]
+    },
+    {
+     "id": "v15",
+     "type": "vocab",
+     "title": {
+      "de": "Im Café: bestellen",
+      "en": "At the café: ordering"
+     },
+     "words": [
+      [
+       "coffee",
+       "der Kaffee",
+       "the coffee"
+      ],
+      [
+       "tea",
+       "der Tee",
+       "the tea"
+      ],
+      [
+       "wata",
+       "das Wasser",
+       "the water"
+      ],
+      [
+       "beer",
+       "das Bier",
+       "the beer"
+      ],
+      [
+       "wine",
+       "der Wein",
+       "the wine"
+      ],
+      [
+       "juice",
+       "der Saft",
+       "the juice"
+      ],
+      [
+       "milk",
+       "die Milch",
+       "the milk"
+      ],
+      [
+       "sugar",
+       "der Zucker",
+       "the sugar"
+      ],
+      [
+       "bread",
+       "das Brot",
+       "the bread"
+      ],
+      [
+       "add one more",
+       "noch eins, bitte",
+       "one more, please"
+      ],
+      [
+       "abeg bring di bill",
+       "die Rechnung, bitte",
+       "the bill, please"
+      ]
+     ]
+    },
+    {
+     "id": "v16",
+     "type": "vocab",
+     "title": {
+      "de": "Bezahlen: Was kostet das?",
+      "en": "Paying: how much is it?"
+     },
+     "words": [
+      [
+       "how much be dis one?",
+       "wie viel kostet das?",
+       "how much is it?"
+      ],
+      [
+       "moni",
+       "das Geld",
+       "the money"
+      ],
+      [
+       "naira",
+       "die Naira",
+       "the naira"
+      ],
+      [
+       "card",
+       "die Karte (Bankkarte)",
+       "the (bank) card"
+      ],
+      [
+       "I fit pay with card?",
+       "kann ich mit Karte zahlen?",
+       "can I pay by card?"
+      ],
+      [
+       "cash",
+       "bar / das Bargeld",
+       "cash"
+      ],
+      [
+       "price",
+       "der Preis",
+       "the price"
+      ],
+      [
+       "cost",
+       "teuer",
+       "expensive"
+      ],
+      [
+       "cheap",
+       "billig",
+       "cheap"
+      ],
+      [
+       "e cost too much",
+       "das ist zu teuer",
+       "that's too expensive"
+      ],
+      [
+       "bag",
+       "die Tüte",
+       "the bag"
+      ],
+      [
+       "receipt",
+       "die Quittung",
+       "the receipt"
+      ]
+     ]
+    },
+    {
+     "id": "v17",
+     "type": "vocab",
+     "title": {
+      "de": "Unterwegs: Fahrkarten & Verkehrsmittel",
+      "en": "Getting around: tickets & transport"
+     },
+     "words": [
+      [
+       "ticket",
+       "die Fahrkarte / das Ticket",
+       "the ticket"
+      ],
+      [
+       "ticket go …",
+       "eine Fahrkarte nach …",
+       "a ticket to …"
+      ],
+      [
+       "wen … go comot?",
+       "wann fährt … ab?",
+       "what time does … leave?"
+      ],
+      [
+       "danfo",
+       "der Kleinbus (Lagos)",
+       "the minibus (Lagos)"
+      ],
+      [
+       "train",
+       "der Zug",
+       "the train"
+      ],
+      [
+       "bus stop",
+       "die Haltestelle",
+       "the stop"
+      ],
+      [
+       "station",
+       "der Bahnhof",
+       "the station"
+      ],
+      [
+       "taxi",
+       "das Taxi",
+       "the taxi"
+      ],
+      [
+       "airport",
+       "der Flughafen",
+       "the airport"
+      ],
+      [
+       "moto",
+       "das Auto",
+       "the car"
+      ],
+      [
+       "plane",
+       "das Flugzeug",
+       "the plane"
+      ]
+     ]
+    },
+    {
+     "id": "v18",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Orte in der Stadt",
+      "en": "Important places in town"
+     },
+     "words": [
+      [
+       "chemist",
+       "die Apotheke",
+       "the pharmacy"
+      ],
+      [
+       "supermarket",
+       "der Supermarkt",
+       "the supermarket"
+      ],
+      [
+       "ATM",
+       "der Geldautomat",
+       "the cash machine / ATM"
+      ],
+      [
+       "buka",
+       "das einfache Restaurant (Buka)",
+       "the local eatery (buka)"
+      ],
+      [
+       "bank",
+       "die Bank",
+       "the bank"
+      ],
+      [
+       "shop",
+       "der Laden",
+       "the shop"
+      ],
+      [
+       "market",
+       "der Markt",
+       "the market"
+      ],
+      [
+       "hospital",
+       "das Krankenhaus",
+       "the hospital"
+      ],
+      [
+       "hotel",
+       "das Hotel",
+       "the hotel"
+      ],
+      [
+       "open",
+       "geöffnet / offen",
+       "open"
+      ],
+      [
+       "close",
+       "geschlossen",
+       "closed"
+      ],
+      [
+       "road",
+       "die Straße",
+       "the street"
+      ],
+      [
+       "town",
+       "die Stadt",
+       "the city / town"
+      ]
+     ]
+    },
+    {
+     "id": "v19",
+     "type": "vocab",
+     "title": {
+      "de": "Im Restaurant",
+      "en": "At the restaurant"
+     },
+     "words": [
+      [
+       "table for two people",
+       "einen Tisch für zwei, bitte",
+       "a table for two, please"
+      ],
+      [
+       "menu",
+       "die Speisekarte",
+       "the menu"
+      ],
+      [
+       "waiter",
+       "der Kellner",
+       "the waiter"
+      ],
+      [
+       "food",
+       "das Essen",
+       "the food"
+      ],
+      [
+       "meat",
+       "das Fleisch",
+       "the meat"
+      ],
+      [
+       "fish",
+       "der Fisch",
+       "the fish"
+      ],
+      [
+       "I no dey chop meat",
+       "ich esse kein Fleisch",
+       "I don't eat meat"
+      ],
+      [
+       "e sweet well well",
+       "lecker",
+       "delicious"
+      ],
+      [
+       "bill",
+       "die Rechnung",
+       "the bill"
+      ],
+      [
+       "enjoy your food",
+       "guten Appetit",
+       "enjoy your meal"
+      ],
+      [
+       "cheers!",
+       "Prost!",
+       "cheers!"
+      ],
+      [
+       "night food",
+       "das Abendessen",
+       "the dinner"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u4",
+   "title": {
+    "de": "Einfache Grammatik",
+    "en": "Simple grammar"
+   },
+   "lessons": [
+    {
+     "id": "g04",
+     "type": "grammar",
+     "title": {
+      "de": "don (schon) & go (werden)",
+      "en": "don (already) & go (will)"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Verben ändern sich nicht. don vor dem Verb heißt „schon / ist passiert“, go heißt „wird“."
+       },
+       {
+        "ex": [
+         [
+          "I don chop.",
+          "Ich habe schon gegessen."
+         ],
+         [
+          "Di bus don comot.",
+          "Der Bus ist schon weg."
+         ],
+         [
+          "I go come tomorrow.",
+          "Ich komme morgen."
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "Verbs don't change. don before the verb means “already / has happened”, go means “will”."
+       },
+       {
+        "ex": [
+         [
+          "I don chop.",
+          "I've already eaten."
+         ],
+         [
+          "Di bus don comot.",
+          "The bus has left."
+         ],
+         [
+          "I go come tomorrow.",
+          "I'll come tomorrow."
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "I ___ chop.",
+       "don",
+       {
+        "de": "Ich habe schon gegessen.",
+        "en": "I've already eaten."
+       },
+       [
+        "don",
+        "go",
+        "dey"
+       ]
+      ],
+      [
+       "I ___ come tomorrow.",
+       "go",
+       {
+        "de": "Ich komme morgen.",
+        "en": "I'll come tomorrow."
+       },
+       [
+        "don",
+        "go",
+        "na"
+       ]
+      ],
+      [
+       "Di bus ___ comot.",
+       "don",
+       {
+        "de": "Der Bus ist weg.",
+        "en": "The bus has left."
+       },
+       [
+        "don",
+        "go"
+       ]
+      ],
+      [
+       "We ___ see later.",
+       "go",
+       {
+        "de": "Wir sehen uns später.",
+        "en": "See you later."
+       },
+       [
+        "don",
+        "go"
+       ]
+      ],
+      [
+       "I ___ lost.",
+       "don",
+       {
+        "de": "Ich habe mich verlaufen.",
+        "en": "I'm lost."
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g05",
+     "type": "grammar",
+     "title": {
+      "de": "Mehrzahl: dem & una",
+      "en": "Plural: dem & una"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Die Mehrzahl zeigt man mit dem nach dem Nomen – oder gar nicht, wenn eine Zahl dabei ist."
+       },
+       {
+        "ex": [
+         [
+          "di pikin dem",
+          "die Kinder"
+         ],
+         [
+          "two ticket",
+          "zwei Fahrkarten"
+         ],
+         [
+          "Una welcome!",
+          "Willkommen (euch allen)!"
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "Plural is shown with dem after the noun – or not at all if there's a number."
+       },
+       {
+        "ex": [
+         [
+          "di pikin dem",
+          "the children"
+         ],
+         [
+          "two ticket",
+          "two tickets"
+         ],
+         [
+          "Una welcome!",
+          "Welcome (all of you)!"
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "di pikin ___",
+       "dem",
+       {
+        "de": "die Kinder",
+        "en": "the children"
+       },
+       [
+        "dem",
+        "s",
+        "una"
+       ]
+      ],
+      [
+       "two ___",
+       "ticket",
+       {
+        "de": "zwei Fahrkarten",
+        "en": "two tickets"
+       },
+       [
+        "ticket",
+        "ticket dem"
+       ]
+      ],
+      [
+       "___ welcome!",
+       "Una",
+       {
+        "de": "Willkommen (euch allen)!",
+        "en": "Welcome, all of you!"
+       },
+       [
+        "Una",
+        "Dem"
+       ]
+      ],
+      [
+       "___ dey come.",
+       "Dem",
+       {
+        "de": "Sie kommen.",
+        "en": "They're coming."
+       },
+       [
+        "Dem",
+        "Una"
+       ]
+      ],
+      [
+       "my paddy ___",
+       "dem",
+       {
+        "de": "meine Freunde",
+        "en": "my friends"
+       },
+       null
+      ]
+     ]
+    }
+   ],
+   "subtitle": {
+    "de": "don & go – Vergangenheit & Zukunft, Mehrzahl",
+    "en": "don & go – past & future, plural"
+   }
+  }
+ ]
+}

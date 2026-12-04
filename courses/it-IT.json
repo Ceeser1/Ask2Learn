@@ -1,0 +1,2538 @@
+{
+ "id": "it-IT",
+ "language": "it",
+ "tag": "IT",
+ "name": {
+  "de": "Italienisch",
+  "en": "Italian"
+ },
+ "short": {
+  "de": "Italienisch",
+  "en": "Italian"
+ },
+ "variant": {
+  "de": "Italienisch, wie man es in Italien spricht",
+  "en": "Italian as spoken in Italy"
+ },
+ "level": "A1",
+ "coverage": {
+  "de": "A1 Teile 1–4 – wird erweitert",
+  "en": "A1 parts 1–4 – more coming"
+ },
+ "natives": [
+  "de",
+  "en"
+ ],
+ "accents": "àèéìòù",
+ "articles": [
+  "il",
+  "lo",
+  "la",
+  "l",
+  "i",
+  "gli",
+  "le",
+  "un",
+  "uno",
+  "una"
+ ],
+ "equivalents": {},
+ "units": [
+  {
+   "id": "u1",
+   "title": {
+    "de": "Grundwortschatz",
+    "en": "Core words"
+   },
+   "subtitle": {
+    "de": "Die Wörter, die du überall brauchst",
+    "en": "The words you need everywhere"
+   },
+   "lessons": [
+    {
+     "id": "v01",
+     "type": "vocab",
+     "title": {
+      "de": "Begrüßen & Höflichkeit",
+      "en": "Greetings & politeness"
+     },
+     "notes": [
+      {
+       "de": "buongiorno sagt man bis zum frühen Nachmittag, danach buonasera. ciao nur unter Freunden.",
+       "en": "buongiorno is used until early afternoon, then buonasera. ciao only among friends."
+      }
+     ],
+     "words": [
+      [
+       "ciao",
+       "hallo / tschüss (locker)",
+       "hi / bye (casual)"
+      ],
+      [
+       "grazie",
+       "danke",
+       "thank you"
+      ],
+      [
+       "per favore",
+       "bitte",
+       "please"
+      ],
+      [
+       "scusi",
+       "Entschuldigung",
+       "sorry / excuse me"
+      ],
+      [
+       "prego",
+       "gern geschehen",
+       "you're welcome"
+      ],
+      [
+       "buongiorno",
+       "guten Morgen / guten Tag",
+       "good morning / good day"
+      ],
+      [
+       "buonasera",
+       "guten Abend",
+       "good evening"
+      ],
+      [
+       "come sta?",
+       "wie geht's?",
+       "how are you?"
+      ],
+      [
+       "bene, grazie",
+       "gut, danke",
+       "fine, thanks"
+      ],
+      [
+       "arrivederci",
+       "tschüss / auf Wiedersehen",
+       "bye / goodbye"
+      ],
+      [
+       "a dopo",
+       "bis später",
+       "see you later"
+      ],
+      [
+       "buonanotte",
+       "gute Nacht",
+       "good night"
+      ]
+     ]
+    },
+    {
+     "id": "v02",
+     "type": "vocab",
+     "title": {
+      "de": "Kleine Wörter",
+      "en": "Small words"
+     },
+     "words": [
+      [
+       "sì",
+       "ja",
+       "yes"
+      ],
+      [
+       "no",
+       "nein",
+       "no"
+      ],
+      [
+       "non",
+       "nicht",
+       "not"
+      ],
+      [
+       "e",
+       "und",
+       "and"
+      ],
+      [
+       "ma",
+       "aber",
+       "but"
+      ],
+      [
+       "o",
+       "oder",
+       "or"
+      ],
+      [
+       "con",
+       "mit",
+       "with"
+      ],
+      [
+       "molto",
+       "sehr",
+       "very"
+      ],
+      [
+       "qui",
+       "hier",
+       "here"
+      ],
+      [
+       "lì",
+       "dort",
+       "there"
+      ],
+      [
+       "anche",
+       "auch",
+       "also / too"
+      ],
+      [
+       "forse",
+       "vielleicht",
+       "maybe"
+      ]
+     ]
+    },
+    {
+     "id": "v03",
+     "type": "vocab",
+     "title": {
+      "de": "Personen",
+      "en": "People"
+     },
+     "notes": [
+      {
+       "de": "Lei (großgeschrieben) ist die höfliche Form „Sie“. Das Verb steht dabei in der 3. Person: Come sta? (Wie geht es Ihnen?)",
+       "en": "Lei (capitalised) is the polite “you”. The verb is in the 3rd person: Come sta? (How are you?)"
+      }
+     ],
+     "words": [
+      [
+       "io",
+       "ich",
+       "I"
+      ],
+      [
+       "tu",
+       "du",
+       "you (informal)"
+      ],
+      [
+       "Lei",
+       "Sie (höflich)",
+       "you (polite)"
+      ],
+      [
+       "lui",
+       "er",
+       "he"
+      ],
+      [
+       "lei",
+       "sie (eine Person)",
+       "she"
+      ],
+      [
+       "noi",
+       "wir",
+       "we"
+      ],
+      [
+       "voi",
+       "ihr",
+       "you (plural)"
+      ],
+      [
+       "loro",
+       "sie (mehrere)",
+       "they"
+      ],
+      [
+       "la persona",
+       "die Person",
+       "the person"
+      ],
+      [
+       "l'uomo",
+       "der Mann",
+       "the man"
+      ],
+      [
+       "la donna",
+       "die Frau",
+       "the woman"
+      ],
+      [
+       "l'amico / l'amica",
+       "der Freund / die Freundin",
+       "the friend"
+      ]
+     ]
+    },
+    {
+     "id": "v04",
+     "type": "vocab",
+     "title": {
+      "de": "Fragewörter",
+      "en": "Question words"
+     },
+     "notes": [
+      {
+       "de": "perché heißt „warum“ und „weil“: Perché? – Perché è tardi. (Warum? – Weil es spät ist.)",
+       "en": "perché means both “why” and “because”: Perché? – Perché è tardi. (Why? – Because it's late.)"
+      }
+     ],
+     "words": [
+      [
+       "dove",
+       "wo",
+       "where"
+      ],
+      [
+       "che cosa",
+       "was",
+       "what"
+      ],
+      [
+       "chi",
+       "wer",
+       "who"
+      ],
+      [
+       "quando",
+       "wann",
+       "when"
+      ],
+      [
+       "come",
+       "wie",
+       "how"
+      ],
+      [
+       "quanto",
+       "wie viel",
+       "how much"
+      ],
+      [
+       "quale",
+       "welche(r, s)",
+       "which"
+      ],
+      [
+       "perché",
+       "warum / weil",
+       "why / because"
+      ],
+      [
+       "di dove",
+       "woher",
+       "where from"
+      ],
+      [
+       "a che ora",
+       "um wie viel Uhr",
+       "at what time"
+      ]
+     ]
+    },
+    {
+     "id": "v05",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Verben 1",
+      "en": "Key verbs 1"
+     },
+     "words": [
+      [
+       "essere",
+       "sein",
+       "to be"
+      ],
+      [
+       "avere",
+       "haben",
+       "to have"
+      ],
+      [
+       "volere",
+       "wollen",
+       "to want"
+      ],
+      [
+       "potere",
+       "können",
+       "can / to be able to"
+      ],
+      [
+       "andare",
+       "gehen",
+       "to go"
+      ],
+      [
+       "venire",
+       "kommen",
+       "to come"
+      ],
+      [
+       "parlare",
+       "sprechen",
+       "to speak"
+      ],
+      [
+       "mangiare",
+       "essen",
+       "to eat"
+      ],
+      [
+       "bere",
+       "trinken",
+       "to drink"
+      ],
+      [
+       "fare",
+       "machen / tun",
+       "to do / to make"
+      ],
+      [
+       "abitare",
+       "wohnen",
+       "to live (reside)"
+      ],
+      [
+       "dare",
+       "geben",
+       "to give"
+      ]
+     ]
+    },
+    {
+     "id": "v06",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Verben 2",
+      "en": "Key verbs 2"
+     },
+     "words": [
+      [
+       "capire",
+       "verstehen",
+       "to understand"
+      ],
+      [
+       "sapere",
+       "wissen",
+       "to know"
+      ],
+      [
+       "avere bisogno di",
+       "brauchen",
+       "to need"
+      ],
+      [
+       "pagare",
+       "bezahlen",
+       "to pay"
+      ],
+      [
+       "comprare",
+       "kaufen",
+       "to buy"
+      ],
+      [
+       "piacere",
+       "gefallen (mi piace = mir gefällt)",
+       "to be pleasing (mi piace = I like)"
+      ],
+      [
+       "vedere",
+       "sehen",
+       "to see"
+      ],
+      [
+       "lavorare",
+       "arbeiten",
+       "to work"
+      ],
+      [
+       "leggere",
+       "lesen",
+       "to read"
+      ],
+      [
+       "scrivere",
+       "schreiben",
+       "to write"
+      ],
+      [
+       "sentire",
+       "hören",
+       "to hear"
+      ],
+      [
+       "dormire",
+       "schlafen",
+       "to sleep"
+      ]
+     ]
+    },
+    {
+     "id": "v07",
+     "type": "vocab",
+     "title": {
+      "de": "Zahlen 0–10",
+      "en": "Numbers 0–10"
+     },
+     "words": [
+      [
+       "zero",
+       "null",
+       "zero"
+      ],
+      [
+       "uno",
+       "eins",
+       "one"
+      ],
+      [
+       "due",
+       "zwei",
+       "two"
+      ],
+      [
+       "tre",
+       "drei",
+       "three"
+      ],
+      [
+       "quattro",
+       "vier",
+       "four"
+      ],
+      [
+       "cinque",
+       "fünf",
+       "five"
+      ],
+      [
+       "sei",
+       "sechs",
+       "six"
+      ],
+      [
+       "sette",
+       "sieben",
+       "seven"
+      ],
+      [
+       "otto",
+       "acht",
+       "eight"
+      ],
+      [
+       "nove",
+       "neun",
+       "nine"
+      ],
+      [
+       "dieci",
+       "zehn",
+       "ten"
+      ],
+      [
+       "il numero",
+       "die Zahl / die Nummer",
+       "the number"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u2",
+   "title": {
+    "de": "Erste Grammatik",
+    "en": "First grammar"
+   },
+   "lessons": [
+    {
+     "id": "g01",
+     "type": "grammar",
+     "title": {
+      "de": "Artikel: il, la, un, una",
+      "en": "Articles: il, la, un, una"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Nomen sind männlich (meist auf -o) oder weiblich (meist auf -a). Der Artikel richtet sich danach – und nach dem ersten Laut des Wortes."
+       },
+       {
+        "table": [
+         [
+          "",
+          "männlich",
+          "weiblich"
+         ],
+         [
+          "der/die/das",
+          "il (l' vor Vokal, lo vor s+Konsonant, z)",
+          "la (l' vor Vokal)"
+         ],
+         [
+          "ein / eine",
+          "un (uno vor s+Konsonant, z)",
+          "una (un' vor Vokal)"
+         ],
+         [
+          "Mehrzahl",
+          "i (gli)",
+          "le"
+         ]
+        ]
+       },
+       {
+        "ex": [
+         [
+          "il treno → i treni",
+          "der Zug → die Züge"
+         ],
+         [
+          "la camera → le camere",
+          "das Zimmer → die Zimmer"
+         ],
+         [
+          "l'albergo, lo zucchero",
+          "das Hotel, der Zucker"
+         ]
+        ]
+       },
+       {
+        "tip": "Mehrzahl: -o wird zu -i, -a wird zu -e, -e wird zu -i."
+       }
+      ],
+      "en": [
+       {
+        "p": "Nouns are masculine (mostly ending in -o) or feminine (mostly in -a). The article depends on that – and on the word's first sound."
+       },
+       {
+        "table": [
+         [
+          "",
+          "masculine",
+          "feminine"
+         ],
+         [
+          "the",
+          "il (l' vor Vokal, lo vor s+Konsonant, z)",
+          "la (l' vor Vokal)"
+         ],
+         [
+          "a / an",
+          "un (uno vor s+Konsonant, z)",
+          "una (un' vor Vokal)"
+         ],
+         [
+          "plural",
+          "i (gli)",
+          "le"
+         ]
+        ]
+       },
+       {
+        "ex": [
+         [
+          "il treno → i treni",
+          "the train → the trains"
+         ],
+         [
+          "la camera → le camere",
+          "the room → the rooms"
+         ],
+         [
+          "l'albergo, lo zucchero",
+          "the hotel, the sugar"
+         ]
+        ]
+       },
+       {
+        "tip": "Plural: -o becomes -i, -a becomes -e, -e becomes -i."
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "___ treno",
+       "il",
+       {
+        "de": "der Zug",
+        "en": "the train"
+       },
+       [
+        "il",
+        "la",
+        "lo"
+       ]
+      ],
+      [
+       "___ stazione",
+       "la",
+       {
+        "de": "der Bahnhof",
+        "en": "the station"
+       },
+       [
+        "il",
+        "la",
+        "lo"
+       ]
+      ],
+      [
+       "___ zucchero",
+       "lo",
+       {
+        "de": "der Zucker",
+        "en": "the sugar"
+       },
+       [
+        "il",
+        "la",
+        "lo"
+       ]
+      ],
+      [
+       "___ acqua",
+       "l'",
+       {
+        "de": "das Wasser",
+        "en": "the water"
+       },
+       [
+        "la",
+        "l'",
+        "il"
+       ]
+      ],
+      [
+       "___ biglietti",
+       "i",
+       {
+        "de": "die Fahrkarten",
+        "en": "the tickets"
+       },
+       [
+        "i",
+        "le",
+        "il"
+       ]
+      ],
+      [
+       "___ caffè, per favore",
+       "un",
+       {
+        "de": "einen Kaffee, bitte",
+        "en": "a coffee, please"
+       },
+       null
+      ],
+      [
+       "___ pizza",
+       "una",
+       {
+        "de": "eine Pizza",
+        "en": "a pizza"
+       },
+       null
+      ],
+      [
+       "___ camere",
+       "le",
+       {
+        "de": "die Zimmer",
+        "en": "the rooms"
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g02",
+     "type": "grammar",
+     "title": {
+      "de": "essere & avere (sein & haben)",
+      "en": "essere & avere (to be & to have)"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Die beiden wichtigsten Verben sind unregelmäßig. Das Pronomen lässt man meist weg – die Endung zeigt die Person."
+       },
+       {
+        "table": [
+         [
+          "Person",
+          "essere",
+          "avere"
+         ],
+         [
+          "io",
+          "sono",
+          "ho"
+         ],
+         [
+          "tu",
+          "sei",
+          "hai"
+         ],
+         [
+          "lui / lei / Lei",
+          "è",
+          "ha"
+         ],
+         [
+          "noi",
+          "siamo",
+          "abbiamo"
+         ],
+         [
+          "voi",
+          "siete",
+          "avete"
+         ],
+         [
+          "loro",
+          "sono",
+          "hanno"
+         ]
+        ]
+       },
+       {
+        "ex": [
+         [
+          "Sono tedesco.",
+          "Ich bin Deutscher."
+         ],
+         [
+          "Ha una camera?",
+          "Haben Sie ein Zimmer?"
+         ],
+         [
+          "Ho fame.",
+          "Ich habe Hunger."
+         ]
+        ]
+       },
+       {
+        "tip": "Das h in ho, hai, ha, hanno ist stumm: ho klingt wie „o“."
+       }
+      ],
+      "en": [
+       {
+        "p": "The two most important verbs are irregular. The pronoun is usually left out – the ending shows the person."
+       },
+       {
+        "table": [
+         [
+          "Person",
+          "essere",
+          "avere"
+         ],
+         [
+          "io",
+          "sono",
+          "ho"
+         ],
+         [
+          "tu",
+          "sei",
+          "hai"
+         ],
+         [
+          "lui / lei / Lei",
+          "è",
+          "ha"
+         ],
+         [
+          "noi",
+          "siamo",
+          "abbiamo"
+         ],
+         [
+          "voi",
+          "siete",
+          "avete"
+         ],
+         [
+          "loro",
+          "sono",
+          "hanno"
+         ]
+        ]
+       },
+       {
+        "ex": [
+         [
+          "Sono tedesco.",
+          "I'm German."
+         ],
+         [
+          "Ha una camera?",
+          "Do you have a room?"
+         ],
+         [
+          "Ho fame.",
+          "I'm hungry."
+         ]
+        ]
+       },
+       {
+        "tip": "The h in ho, hai, ha, hanno is silent: ho sounds like “o”."
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "___ tedesco.",
+       "Sono",
+       {
+        "de": "Ich bin Deutscher.",
+        "en": "I'm German."
+       },
+       [
+        "Sono",
+        "Sei",
+        "È"
+       ]
+      ],
+      [
+       "Lei ___ italiana?",
+       "è",
+       {
+        "de": "Sind Sie Italienerin?",
+        "en": "Are you Italian?"
+       },
+       [
+        "è",
+        "sei",
+        "sono"
+       ]
+      ],
+      [
+       "___ una camera?",
+       "Ha",
+       {
+        "de": "Haben Sie ein Zimmer?",
+        "en": "Do you have a room?"
+       },
+       [
+        "Ha",
+        "Ho",
+        "Hanno"
+       ]
+      ],
+      [
+       "Noi ___ in vacanza.",
+       "siamo",
+       {
+        "de": "Wir sind im Urlaub.",
+        "en": "We're on holiday."
+       },
+       [
+        "siamo",
+        "siete",
+        "sono"
+       ]
+      ],
+      [
+       "___ fame.",
+       "Ho",
+       {
+        "de": "Ich habe Hunger.",
+        "en": "I'm hungry."
+       },
+       [
+        "Ho",
+        "Ha",
+        "Hai"
+       ]
+      ],
+      [
+       "Tu ___ stanco?",
+       "sei",
+       {
+        "de": "Bist du müde?",
+        "en": "Are you tired?"
+       },
+       null
+      ],
+      [
+       "Loro ___ due figli.",
+       "hanno",
+       {
+        "de": "Sie haben zwei Kinder.",
+        "en": "They have two children."
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g03",
+     "type": "grammar",
+     "title": {
+      "de": "Verneinung mit non",
+      "en": "Negation with non"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Verneinen ist einfach: non steht direkt vor dem Verb."
+       },
+       {
+        "ex": [
+         [
+          "Non capisco.",
+          "Ich verstehe nicht."
+         ],
+         [
+          "Non è lontano.",
+          "Es ist nicht weit."
+         ],
+         [
+          "Non ho tempo.",
+          "Ich habe keine Zeit."
+         ]
+        ]
+       },
+       {
+        "tip": "Doppelte Verneinung ist richtig: Non ho niente. (Ich habe nichts.)"
+       }
+      ],
+      "en": [
+       {
+        "p": "Negating is easy: non goes right before the verb."
+       },
+       {
+        "ex": [
+         [
+          "Non capisco.",
+          "I don't understand."
+         ],
+         [
+          "Non è lontano.",
+          "It isn't far."
+         ],
+         [
+          "Non ho tempo.",
+          "I don't have time."
+         ]
+        ]
+       },
+       {
+        "tip": "Double negatives are correct: Non ho niente. (I have nothing.)"
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "___ capisco.",
+       "Non",
+       {
+        "de": "Ich verstehe nicht.",
+        "en": "I don't understand."
+       },
+       [
+        "Non",
+        "No",
+        "Niente"
+       ]
+      ],
+      [
+       "Non ___ lontano.",
+       "è",
+       {
+        "de": "Es ist nicht weit.",
+        "en": "It isn't far."
+       },
+       [
+        "è",
+        "ho",
+        "sono"
+       ]
+      ],
+      [
+       "Non ___ tempo.",
+       "ho",
+       {
+        "de": "Ich habe keine Zeit.",
+        "en": "I don't have time."
+       },
+       [
+        "ho",
+        "sono",
+        "è"
+       ]
+      ],
+      [
+       "Lui ___ parla tedesco.",
+       "non",
+       {
+        "de": "Er spricht kein Deutsch.",
+        "en": "He doesn't speak German."
+       },
+       [
+        "non",
+        "no"
+       ]
+      ],
+      [
+       "___, grazie.",
+       "No",
+       {
+        "de": "Nein, danke.",
+        "en": "No, thank you."
+       },
+       [
+        "No",
+        "Non"
+       ]
+      ],
+      [
+       "Non lo ___.",
+       "so",
+       {
+        "de": "Ich weiß es nicht.",
+        "en": "I don't know."
+       },
+       null
+      ],
+      [
+       "Il museo ___ è aperto.",
+       "non",
+       {
+        "de": "Das Museum ist nicht geöffnet.",
+        "en": "The museum isn't open."
+       },
+       null
+      ]
+     ]
+    }
+   ],
+   "subtitle": {
+    "de": "Artikel, essere & avere, Verneinung",
+    "en": "articles, essere & avere, negation"
+   }
+  },
+  {
+   "id": "u3",
+   "title": {
+    "de": "Einfache Bitten & Fragen",
+    "en": "Simple requests & questions"
+   },
+   "subtitle": {
+    "de": "Wo bin ich? Wo ist …? Können Sie bitte …? Uhrzeit, Datum, bestellen, bezahlen, Fahrkarten",
+    "en": "Where am I? Where is …? Can you please …? Time, date, ordering, paying, tickets"
+   },
+   "lessons": [
+    {
+     "id": "v08",
+     "type": "vocab",
+     "title": {
+      "de": "Wo bin ich? Wo ist …?",
+      "en": "Where am I? Where is …?"
+     },
+     "words": [
+      [
+       "dove sono?",
+       "wo bin ich?",
+       "where am I?"
+      ],
+      [
+       "mi sono perso / persa",
+       "ich habe mich verlaufen",
+       "I'm lost"
+      ],
+      [
+       "dov'è il bagno?",
+       "wo ist die Toilette?",
+       "where is the toilet?"
+      ],
+      [
+       "il bagno",
+       "die Toilette",
+       "the toilet"
+      ],
+      [
+       "dov'è …?",
+       "wo ist …?",
+       "where is …?"
+      ],
+      [
+       "è lontano?",
+       "ist es weit?",
+       "is it far?"
+      ],
+      [
+       "a sinistra",
+       "links",
+       "(on the) left"
+      ],
+      [
+       "a destra",
+       "rechts",
+       "(on the) right"
+      ],
+      [
+       "dritto",
+       "geradeaus",
+       "straight ahead"
+      ],
+      [
+       "vicino",
+       "nah / in der Nähe",
+       "near / close by"
+      ],
+      [
+       "lontano",
+       "weit weg",
+       "far away"
+      ],
+      [
+       "la mappa",
+       "die Landkarte / der Stadtplan",
+       "the map"
+      ]
+     ]
+    },
+    {
+     "id": "v09",
+     "type": "vocab",
+     "title": {
+      "de": "Können Sie bitte …? Einfache Bitten",
+      "en": "Can you please …? Simple requests"
+     },
+     "words": [
+      [
+       "mi può aiutare?",
+       "können Sie mir helfen?",
+       "can you help me?"
+      ],
+      [
+       "aiuto!",
+       "Hilfe!",
+       "help!"
+      ],
+      [
+       "mi può dire …?",
+       "können Sie mir sagen …?",
+       "can you tell me …?"
+      ],
+      [
+       "me lo può mostrare?",
+       "können Sie es mir zeigen?",
+       "can you show me?"
+      ],
+      [
+       "me lo può scrivere?",
+       "können Sie das aufschreiben?",
+       "can you write it down?"
+      ],
+      [
+       "posso …?",
+       "darf ich …?",
+       "may I …?"
+      ],
+      [
+       "ha …?",
+       "haben Sie …?",
+       "do you have …?"
+      ],
+      [
+       "vorrei …",
+       "ich hätte gern …",
+       "I'd like …"
+      ],
+      [
+       "ho bisogno di …",
+       "ich brauche …",
+       "I need …"
+      ],
+      [
+       "un momento, per favore",
+       "einen Moment, bitte",
+       "one moment, please"
+      ],
+      [
+       "permesso",
+       "Entschuldigung, darf ich mal?",
+       "excuse me (may I get past?)"
+      ]
+     ]
+    },
+    {
+     "id": "v10",
+     "type": "vocab",
+     "title": {
+      "de": "Wenn du nicht verstehst",
+      "en": "When you don't understand"
+     },
+     "words": [
+      [
+       "non capisco",
+       "ich verstehe nicht",
+       "I don't understand"
+      ],
+      [
+       "può ripetere?",
+       "können Sie das wiederholen?",
+       "can you repeat that?"
+      ],
+      [
+       "più piano, per favore",
+       "langsamer, bitte",
+       "slower, please"
+      ],
+      [
+       "parla inglese?",
+       "sprechen Sie Englisch?",
+       "do you speak English?"
+      ],
+      [
+       "non lo so",
+       "ich weiß nicht",
+       "I don't know"
+      ],
+      [
+       "come si dice … in italiano?",
+       "wie sagt man … auf Italienisch?",
+       "how do you say … in Italian?"
+      ],
+      [
+       "che cosa significa …?",
+       "was bedeutet …?",
+       "what does … mean?"
+      ],
+      [
+       "la parola",
+       "das Wort",
+       "the word"
+      ],
+      [
+       "va bene",
+       "in Ordnung / okay",
+       "OK / all right"
+      ],
+      [
+       "certo",
+       "klar / natürlich",
+       "sure / of course"
+      ],
+      [
+       "nessun problema",
+       "kein Problem",
+       "no problem"
+      ]
+     ]
+    },
+    {
+     "id": "v11",
+     "type": "vocab",
+     "title": {
+      "de": "Zahlen 11–30",
+      "en": "Numbers 11–30"
+     },
+     "words": [
+      [
+       "undici",
+       "elf",
+       "eleven"
+      ],
+      [
+       "dodici",
+       "zwölf",
+       "twelve"
+      ],
+      [
+       "tredici",
+       "dreizehn",
+       "thirteen"
+      ],
+      [
+       "quattordici",
+       "vierzehn",
+       "fourteen"
+      ],
+      [
+       "quindici",
+       "fünfzehn",
+       "fifteen"
+      ],
+      [
+       "sedici",
+       "sechzehn",
+       "sixteen"
+      ],
+      [
+       "diciassette",
+       "siebzehn",
+       "seventeen"
+      ],
+      [
+       "diciotto",
+       "achtzehn",
+       "eighteen"
+      ],
+      [
+       "diciannove",
+       "neunzehn",
+       "nineteen"
+      ],
+      [
+       "venti",
+       "zwanzig",
+       "twenty"
+      ],
+      [
+       "ventuno",
+       "einundzwanzig",
+       "twenty-one"
+      ],
+      [
+       "trenta",
+       "dreißig",
+       "thirty"
+      ]
+     ]
+    },
+    {
+     "id": "v12",
+     "type": "vocab",
+     "title": {
+      "de": "Wie spät ist es?",
+      "en": "What time is it?"
+     },
+     "words": [
+      [
+       "che ore sono?",
+       "wie spät ist es?",
+       "what time is it?"
+      ],
+      [
+       "l'ora",
+       "die Stunde / die Uhr",
+       "the hour / o'clock"
+      ],
+      [
+       "il minuto",
+       "die Minute",
+       "the minute"
+      ],
+      [
+       "e mezza",
+       "halb (… Uhr dreißig)",
+       "half past"
+      ],
+      [
+       "adesso",
+       "jetzt",
+       "now"
+      ],
+      [
+       "più tardi",
+       "später",
+       "later"
+      ],
+      [
+       "prima",
+       "vorher",
+       "before"
+      ],
+      [
+       "presto",
+       "früh",
+       "early"
+      ],
+      [
+       "tardi",
+       "spät",
+       "late"
+      ],
+      [
+       "la mattina",
+       "der Morgen",
+       "the morning"
+      ],
+      [
+       "il pomeriggio",
+       "der Nachmittag",
+       "the afternoon"
+      ],
+      [
+       "la sera",
+       "der Abend",
+       "the evening"
+      ],
+      [
+       "la notte",
+       "die Nacht",
+       "the night"
+      ]
+     ]
+    },
+    {
+     "id": "v13",
+     "type": "vocab",
+     "title": {
+      "de": "Welcher Tag ist heute?",
+      "en": "What day is it today?"
+     },
+     "words": [
+      [
+       "che giorno è oggi?",
+       "welcher Tag ist heute?",
+       "what day is it today?"
+      ],
+      [
+       "oggi",
+       "heute",
+       "today"
+      ],
+      [
+       "domani",
+       "morgen",
+       "tomorrow"
+      ],
+      [
+       "ieri",
+       "gestern",
+       "yesterday"
+      ],
+      [
+       "lunedì",
+       "Montag",
+       "Monday"
+      ],
+      [
+       "martedì",
+       "Dienstag",
+       "Tuesday"
+      ],
+      [
+       "mercoledì",
+       "Mittwoch",
+       "Wednesday"
+      ],
+      [
+       "giovedì",
+       "Donnerstag",
+       "Thursday"
+      ],
+      [
+       "venerdì",
+       "Freitag",
+       "Friday"
+      ],
+      [
+       "sabato",
+       "Samstag",
+       "Saturday"
+      ],
+      [
+       "domenica",
+       "Sonntag",
+       "Sunday"
+      ],
+      [
+       "il giorno",
+       "der Tag",
+       "the day"
+      ],
+      [
+       "la settimana",
+       "die Woche",
+       "the week"
+      ]
+     ]
+    },
+    {
+     "id": "v14",
+     "type": "vocab",
+     "title": {
+      "de": "Sich vorstellen",
+      "en": "Introducing yourself"
+     },
+     "words": [
+      [
+       "mi chiamo …",
+       "ich heiße …",
+       "my name is …"
+      ],
+      [
+       "come si chiama?",
+       "wie heißen Sie?",
+       "what's your name?"
+      ],
+      [
+       "piacere di conoscerla",
+       "freut mich",
+       "nice to meet you"
+      ],
+      [
+       "il nome",
+       "der Name",
+       "the name"
+      ],
+      [
+       "sono di …",
+       "ich komme aus …",
+       "I'm from …"
+      ],
+      [
+       "di dov'è?",
+       "woher kommen Sie?",
+       "where are you from?"
+      ],
+      [
+       "abito a …",
+       "ich wohne in …",
+       "I live in …"
+      ],
+      [
+       "parlo un po' d'italiano",
+       "ich spreche ein bisschen Italienisch",
+       "I speak a little Italian"
+      ],
+      [
+       "la Germania",
+       "Deutschland",
+       "Germany"
+      ],
+      [
+       "il tedesco",
+       "Deutsch (die Sprache)",
+       "German (the language)"
+      ],
+      [
+       "l'inglese",
+       "Englisch (die Sprache)",
+       "English (the language)"
+      ],
+      [
+       "l'italiano",
+       "Italienisch (die Sprache)",
+       "Italian (the language)"
+      ]
+     ]
+    },
+    {
+     "id": "v15",
+     "type": "vocab",
+     "title": {
+      "de": "Im Café: bestellen",
+      "en": "At the café: ordering"
+     },
+     "notes": [
+      {
+       "de": "un caffè ist in Italien immer ein Espresso – meist im Stehen an der Bar getrunken.",
+       "en": "In Italy un caffè is always an espresso – usually drunk standing at the bar."
+      }
+     ],
+     "words": [
+      [
+       "il caffè",
+       "der Kaffee",
+       "the coffee"
+      ],
+      [
+       "il tè",
+       "der Tee",
+       "the tea"
+      ],
+      [
+       "l'acqua",
+       "das Wasser",
+       "the water"
+      ],
+      [
+       "la birra",
+       "das Bier",
+       "the beer"
+      ],
+      [
+       "il vino",
+       "der Wein",
+       "the wine"
+      ],
+      [
+       "il succo",
+       "der Saft",
+       "the juice"
+      ],
+      [
+       "il latte",
+       "die Milch",
+       "the milk"
+      ],
+      [
+       "lo zucchero",
+       "der Zucker",
+       "the sugar"
+      ],
+      [
+       "il pane",
+       "das Brot",
+       "the bread"
+      ],
+      [
+       "un altro, per favore",
+       "noch eins, bitte",
+       "one more, please"
+      ],
+      [
+       "il conto, per favore",
+       "die Rechnung, bitte",
+       "the bill, please"
+      ]
+     ]
+    },
+    {
+     "id": "v16",
+     "type": "vocab",
+     "title": {
+      "de": "Bezahlen: Was kostet das?",
+      "en": "Paying: how much is it?"
+     },
+     "words": [
+      [
+       "quanto costa?",
+       "wie viel kostet das?",
+       "how much is it?"
+      ],
+      [
+       "i soldi",
+       "das Geld",
+       "the money"
+      ],
+      [
+       "l'euro",
+       "der Euro",
+       "the euro"
+      ],
+      [
+       "la carta",
+       "die Karte (Bankkarte)",
+       "the (bank) card"
+      ],
+      [
+       "posso pagare con la carta?",
+       "kann ich mit Karte zahlen?",
+       "can I pay by card?"
+      ],
+      [
+       "in contanti",
+       "bar",
+       "in cash"
+      ],
+      [
+       "il prezzo",
+       "der Preis",
+       "the price"
+      ],
+      [
+       "caro",
+       "teuer",
+       "expensive"
+      ],
+      [
+       "economico",
+       "billig",
+       "cheap"
+      ],
+      [
+       "è troppo caro",
+       "das ist zu teuer",
+       "that's too expensive"
+      ],
+      [
+       "la busta",
+       "die Tüte",
+       "the bag"
+      ],
+      [
+       "lo scontrino",
+       "die Quittung",
+       "the receipt"
+      ]
+     ]
+    },
+    {
+     "id": "v17",
+     "type": "vocab",
+     "title": {
+      "de": "Unterwegs: Fahrkarten & Verkehrsmittel",
+      "en": "Getting around: tickets & transport"
+     },
+     "words": [
+      [
+       "il biglietto",
+       "die Fahrkarte / das Ticket",
+       "the ticket"
+      ],
+      [
+       "un biglietto per …",
+       "eine Fahrkarte nach …",
+       "a ticket to …"
+      ],
+      [
+       "a che ora parte …?",
+       "wann fährt … ab?",
+       "what time does … leave?"
+      ],
+      [
+       "l'autobus",
+       "der Bus",
+       "the bus"
+      ],
+      [
+       "il treno",
+       "der Zug",
+       "the train"
+      ],
+      [
+       "la metropolitana",
+       "die U-Bahn",
+       "the underground / metro"
+      ],
+      [
+       "la fermata",
+       "die Haltestelle",
+       "the stop"
+      ],
+      [
+       "la stazione",
+       "der Bahnhof",
+       "the station"
+      ],
+      [
+       "il taxi",
+       "das Taxi",
+       "the taxi"
+      ],
+      [
+       "l'aeroporto",
+       "der Flughafen",
+       "the airport"
+      ],
+      [
+       "la macchina",
+       "das Auto",
+       "the car"
+      ],
+      [
+       "l'aereo",
+       "das Flugzeug",
+       "the plane"
+      ]
+     ]
+    },
+    {
+     "id": "v18",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Orte in der Stadt",
+      "en": "Important places in town"
+     },
+     "words": [
+      [
+       "la farmacia",
+       "die Apotheke",
+       "the pharmacy"
+      ],
+      [
+       "il supermercato",
+       "der Supermarkt",
+       "the supermarket"
+      ],
+      [
+       "il bancomat",
+       "der Geldautomat",
+       "the cash machine / ATM"
+      ],
+      [
+       "il ristorante",
+       "das Restaurant",
+       "the restaurant"
+      ],
+      [
+       "la banca",
+       "die Bank",
+       "the bank"
+      ],
+      [
+       "il negozio",
+       "der Laden",
+       "the shop"
+      ],
+      [
+       "il mercato",
+       "der Markt",
+       "the market"
+      ],
+      [
+       "l'ospedale",
+       "das Krankenhaus",
+       "the hospital"
+      ],
+      [
+       "l'albergo",
+       "das Hotel",
+       "the hotel"
+      ],
+      [
+       "aperto",
+       "geöffnet / offen",
+       "open"
+      ],
+      [
+       "chiuso",
+       "geschlossen",
+       "closed"
+      ],
+      [
+       "la strada",
+       "die Straße",
+       "the street"
+      ],
+      [
+       "la città",
+       "die Stadt",
+       "the city / town"
+      ]
+     ]
+    },
+    {
+     "id": "v19",
+     "type": "vocab",
+     "title": {
+      "de": "Im Restaurant",
+      "en": "At the restaurant"
+     },
+     "words": [
+      [
+       "un tavolo per due, per favore",
+       "einen Tisch für zwei, bitte",
+       "a table for two, please"
+      ],
+      [
+       "il menù",
+       "die Speisekarte",
+       "the menu"
+      ],
+      [
+       "il cameriere",
+       "der Kellner",
+       "the waiter"
+      ],
+      [
+       "il cibo",
+       "das Essen",
+       "the food"
+      ],
+      [
+       "la carne",
+       "das Fleisch",
+       "the meat"
+      ],
+      [
+       "il pesce",
+       "der Fisch",
+       "the fish"
+      ],
+      [
+       "sono vegetariano / vegetariana",
+       "ich bin Vegetarier / Vegetarierin",
+       "I'm vegetarian (man / woman)"
+      ],
+      [
+       "buonissimo",
+       "lecker",
+       "delicious"
+      ],
+      [
+       "il conto",
+       "die Rechnung",
+       "the bill"
+      ],
+      [
+       "buon appetito",
+       "guten Appetit",
+       "enjoy your meal"
+      ],
+      [
+       "cin cin!",
+       "Prost!",
+       "cheers!"
+      ],
+      [
+       "la cena",
+       "das Abendessen",
+       "the dinner"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u4",
+   "title": {
+    "de": "Einfache Grammatik",
+    "en": "Simple grammar"
+   },
+   "lessons": [
+    {
+     "id": "g04",
+     "type": "grammar",
+     "title": {
+      "de": "Verben auf -are",
+      "en": "Verbs ending in -are"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Die meisten Verben enden auf -are und gehen alle gleich:"
+       },
+       {
+        "table": [
+         [
+          "Person",
+          "parlare",
+          "abitare"
+         ],
+         [
+          "io",
+          "parlo",
+          "abito"
+         ],
+         [
+          "tu",
+          "parli",
+          "abiti"
+         ],
+         [
+          "lui / lei / Lei",
+          "parla",
+          "abita"
+         ],
+         [
+          "noi",
+          "parliamo",
+          "abitiamo"
+         ],
+         [
+          "voi",
+          "parlate",
+          "abitate"
+         ],
+         [
+          "loro",
+          "parlano",
+          "abitano"
+         ]
+        ]
+       },
+       {
+        "ex": [
+         [
+          "Parlo un po' d'italiano.",
+          "Ich spreche ein bisschen Italienisch."
+         ],
+         [
+          "Dove abita?",
+          "Wo wohnen Sie?"
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "Most verbs end in -are and all work the same way:"
+       },
+       {
+        "table": [
+         [
+          "Person",
+          "parlare",
+          "abitare"
+         ],
+         [
+          "io",
+          "parlo",
+          "abito"
+         ],
+         [
+          "tu",
+          "parli",
+          "abiti"
+         ],
+         [
+          "lui / lei / Lei",
+          "parla",
+          "abita"
+         ],
+         [
+          "noi",
+          "parliamo",
+          "abitiamo"
+         ],
+         [
+          "voi",
+          "parlate",
+          "abitate"
+         ],
+         [
+          "loro",
+          "parlano",
+          "abitano"
+         ]
+        ]
+       },
+       {
+        "ex": [
+         [
+          "Parlo un po' d'italiano.",
+          "I speak a little Italian."
+         ],
+         [
+          "Dove abita?",
+          "Where do you live?"
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "___ un po' d'italiano.",
+       "Parlo",
+       {
+        "de": "Ich spreche ein bisschen Italienisch.",
+        "en": "I speak a little Italian."
+       },
+       [
+        "Parlo",
+        "Parla",
+        "Parli"
+       ]
+      ],
+      [
+       "Dove ___ (Lei)?",
+       "abita",
+       {
+        "de": "Wo wohnen Sie?",
+        "en": "Where do you live?"
+       },
+       [
+        "abito",
+        "abita",
+        "abitano"
+       ]
+      ],
+      [
+       "Noi ___ a Berlino.",
+       "abitiamo",
+       {
+        "de": "Wir wohnen in Berlin.",
+        "en": "We live in Berlin."
+       },
+       [
+        "abitiamo",
+        "abitate",
+        "abitano"
+       ]
+      ],
+      [
+       "Tu ___ inglese?",
+       "parli",
+       {
+        "de": "Sprichst du Englisch?",
+        "en": "Do you speak English?"
+       },
+       [
+        "parlo",
+        "parli",
+        "parla"
+       ]
+      ],
+      [
+       "Loro ___ molto.",
+       "lavorano",
+       {
+        "de": "Sie arbeiten viel.",
+        "en": "They work a lot."
+       },
+       [
+        "lavora",
+        "lavorate",
+        "lavorano"
+       ]
+      ],
+      [
+       "Io ___ a Monaco.",
+       "lavoro",
+       {
+        "de": "Ich arbeite in München.",
+        "en": "I work in Munich."
+       },
+       null
+      ],
+      [
+       "Voi ___ tedesco?",
+       "parlate",
+       {
+        "de": "Sprecht ihr Deutsch?",
+        "en": "Do you (all) speak German?"
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g05",
+     "type": "grammar",
+     "title": {
+      "de": "Fragen stellen",
+      "en": "Asking questions"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Ja/Nein-Fragen macht nur die Stimme – die Wortstellung bleibt gleich: Parla inglese. → Parla inglese?"
+       },
+       {
+        "ex": [
+         [
+          "Dov'è la stazione?",
+          "Wo ist der Bahnhof?"
+         ],
+         [
+          "Quanto costa?",
+          "Was kostet das?"
+         ],
+         [
+          "A che ora parte il treno?",
+          "Um wie viel Uhr fährt der Zug?"
+         ]
+        ]
+       },
+       {
+        "tip": "dove + è wird zu dov'è."
+       }
+      ],
+      "en": [
+       {
+        "p": "Yes/no questions are made only with intonation – the word order stays the same: Parla inglese. → Parla inglese?"
+       },
+       {
+        "ex": [
+         [
+          "Dov'è la stazione?",
+          "Where is the station?"
+         ],
+         [
+          "Quanto costa?",
+          "How much is it?"
+         ],
+         [
+          "A che ora parte il treno?",
+          "What time does the train leave?"
+         ]
+        ]
+       },
+       {
+        "tip": "dove + è becomes dov'è."
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "___ la stazione?",
+       "Dov'è",
+       {
+        "de": "Wo ist der Bahnhof?",
+        "en": "Where is the station?"
+       },
+       [
+        "Dov'è",
+        "Quando",
+        "Chi"
+       ]
+      ],
+      [
+       "___ costa?",
+       "Quanto",
+       {
+        "de": "Was kostet das?",
+        "en": "How much is it?"
+       },
+       [
+        "Quanto",
+        "Come",
+        "Dove"
+       ]
+      ],
+      [
+       "Come si ___?",
+       "chiama",
+       {
+        "de": "Wie heißen Sie?",
+        "en": "What's your name?"
+       },
+       [
+        "chiama",
+        "chiamo",
+        "chiami"
+       ]
+      ],
+      [
+       "A che ___ parte il treno?",
+       "ora",
+       {
+        "de": "Um wie viel Uhr fährt der Zug?",
+        "en": "What time does the train leave?"
+       },
+       [
+        "ora",
+        "quando",
+        "tempo"
+       ]
+      ],
+      [
+       "___ è?",
+       "Chi",
+       {
+        "de": "Wer ist das?",
+        "en": "Who is it?"
+       },
+       [
+        "Chi",
+        "Che",
+        "Come"
+       ]
+      ],
+      [
+       "___ sta?",
+       "Come",
+       {
+        "de": "Wie geht es Ihnen?",
+        "en": "How are you?"
+       },
+       null
+      ],
+      [
+       "___ arriva?",
+       "Quando",
+       {
+        "de": "Wann kommen Sie an?",
+        "en": "When are you arriving?"
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g06",
+     "type": "grammar",
+     "title": {
+      "de": "andare (gehen) & fare (machen)",
+      "en": "andare (to go) & fare (to do)"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Zwei unregelmäßige Verben, die du ständig brauchst:"
+       },
+       {
+        "table": [
+         [
+          "Person",
+          "andare",
+          "fare"
+         ],
+         [
+          "io",
+          "vado",
+          "faccio"
+         ],
+         [
+          "tu",
+          "vai",
+          "fai"
+         ],
+         [
+          "lui / lei / Lei",
+          "va",
+          "fa"
+         ],
+         [
+          "noi",
+          "andiamo",
+          "facciamo"
+         ],
+         [
+          "voi",
+          "andate",
+          "fate"
+         ],
+         [
+          "loro",
+          "vanno",
+          "fanno"
+         ]
+        ]
+       },
+       {
+        "tip": "andare a + Stadt, andare in + Land: Vado a Roma. Vado in Italia."
+       }
+      ],
+      "en": [
+       {
+        "p": "Two irregular verbs you'll need all the time:"
+       },
+       {
+        "table": [
+         [
+          "Person",
+          "andare",
+          "fare"
+         ],
+         [
+          "io",
+          "vado",
+          "faccio"
+         ],
+         [
+          "tu",
+          "vai",
+          "fai"
+         ],
+         [
+          "lui / lei / Lei",
+          "va",
+          "fa"
+         ],
+         [
+          "noi",
+          "andiamo",
+          "facciamo"
+         ],
+         [
+          "voi",
+          "andate",
+          "fate"
+         ],
+         [
+          "loro",
+          "vanno",
+          "fanno"
+         ]
+        ]
+       },
+       {
+        "tip": "andare a + city, andare in + country: Vado a Roma. Vado in Italia."
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "___ a Roma domani.",
+       "Vado",
+       {
+        "de": "Ich fahre morgen nach Rom.",
+        "en": "I'm going to Rome tomorrow."
+       },
+       [
+        "Vado",
+        "Va",
+        "Vanno"
+       ]
+      ],
+      [
+       "Dove ___ (tu)?",
+       "vai",
+       {
+        "de": "Wohin gehst du?",
+        "en": "Where are you going?"
+       },
+       [
+        "vai",
+        "va",
+        "vado"
+       ]
+      ],
+      [
+       "Che cosa ___ stasera?",
+       "fai",
+       {
+        "de": "Was machst du heute Abend?",
+        "en": "What are you doing tonight?"
+       },
+       [
+        "fai",
+        "fa",
+        "fanno"
+       ]
+      ],
+      [
+       "Noi ___ al ristorante.",
+       "andiamo",
+       {
+        "de": "Wir gehen ins Restaurant.",
+        "en": "We're going to the restaurant."
+       },
+       [
+        "andiamo",
+        "andate",
+        "vanno"
+       ]
+      ],
+      [
+       "Vado ___ Italia.",
+       "in",
+       {
+        "de": "Ich fahre nach Italien.",
+        "en": "I'm going to Italy."
+       },
+       [
+        "in",
+        "a"
+       ]
+      ],
+      [
+       "Loro ___ a Milano.",
+       "vanno",
+       {
+        "de": "Sie fahren nach Mailand.",
+        "en": "They're going to Milan."
+       },
+       null
+      ],
+      [
+       "Oggi ___ caldo.",
+       "fa",
+       {
+        "de": "Heute ist es warm.",
+        "en": "It's warm today."
+       },
+       null
+      ]
+     ]
+    }
+   ],
+   "subtitle": {
+    "de": "Verben auf -are, Fragen, andare & fare",
+    "en": "-are verbs, questions, andare & fare"
+   }
+  }
+ ]
+}

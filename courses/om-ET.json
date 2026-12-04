@@ -1,0 +1,2096 @@
+{
+ "id": "om-ET",
+ "language": "om",
+ "tag": "OM",
+ "name": {
+  "de": "Oromo (Afaan Oromoo)",
+  "en": "Oromo (Afaan Oromoo)"
+ },
+ "short": {
+  "de": "Oromo",
+  "en": "Oromo"
+ },
+ "variant": {
+  "de": "Afaan Oromoo (Äthiopien), in lateinischer Schrift (Qubee)",
+  "en": "Afaan Oromoo (Ethiopia), in Latin script (Qubee)"
+ },
+ "level": "A1",
+ "coverage": {
+  "de": "A1 Teile 1–4 – wird erweitert",
+  "en": "A1 parts 1–4 – more coming"
+ },
+ "natives": [
+  "de",
+  "en"
+ ],
+ "accents": "",
+ "articles": [],
+ "equivalents": {},
+ "units": [
+  {
+   "id": "u1",
+   "title": {
+    "de": "Grundwortschatz",
+    "en": "Core words"
+   },
+   "subtitle": {
+    "de": "Die Wörter, die du überall brauchst",
+    "en": "The words you need everywhere"
+   },
+   "lessons": [
+    {
+     "id": "v01",
+     "type": "vocab",
+     "title": {
+      "de": "Begrüßen & Höflichkeit",
+      "en": "Greetings & politeness"
+     },
+     "notes": [
+      {
+       "de": "Begrüßungen sind ausführlich: Man fragt nach Familie, Gesundheit und Arbeit. Die übliche Antwort ist nagaa (Frieden / alles gut).",
+       "en": "Greetings are long: you ask about family, health and work. The usual answer is nagaa (peace / all good)."
+      }
+     ],
+     "words": [
+      [
+       "akkam",
+       "hallo / wie geht's?",
+       "hello / how are you?"
+      ],
+      [
+       "galatoomi",
+       "danke",
+       "thank you"
+      ],
+      [
+       "maaloo",
+       "bitte",
+       "please"
+      ],
+      [
+       "dhiifama",
+       "Entschuldigung",
+       "sorry / excuse me"
+      ],
+      [
+       "homaa miti",
+       "keine Ursache",
+       "it's nothing"
+      ],
+      [
+       "akkam bulte?",
+       "guten Morgen (wie hast du die Nacht verbracht?)",
+       "good morning (how did you spend the night?)"
+      ],
+      [
+       "akkam ooltee?",
+       "guten Tag (wie war dein Tag?)",
+       "good afternoon (how was your day?)"
+      ],
+      [
+       "akkam jirta?",
+       "wie geht's?",
+       "how are you?"
+      ],
+      [
+       "nagaa, galatoomi",
+       "gut, danke",
+       "fine, thanks"
+      ],
+      [
+       "nagaatti",
+       "auf Wiedersehen (wörtlich: in Frieden)",
+       "goodbye (literally: in peace)"
+      ],
+      [
+       "booda wal agarra",
+       "bis später",
+       "see you later"
+      ],
+      [
+       "nagaa",
+       "Frieden / alles gut (Gruß und Antwort)",
+       "peace / all good (greeting and answer)"
+      ]
+     ]
+    },
+    {
+     "id": "v02",
+     "type": "vocab",
+     "title": {
+      "de": "Kleine Wörter",
+      "en": "Small words"
+     },
+     "words": [
+      [
+       "eeyyee",
+       "ja",
+       "yes"
+      ],
+      [
+       "lakki",
+       "nein",
+       "no"
+      ],
+      [
+       "miti",
+       "nicht / ist nicht",
+       "not / is not"
+      ],
+      [
+       "fi",
+       "und",
+       "and"
+      ],
+      [
+       "garuu",
+       "aber",
+       "but"
+      ],
+      [
+       "yookaan",
+       "oder",
+       "or"
+      ],
+      [
+       "wajjin",
+       "mit",
+       "with"
+      ],
+      [
+       "baay'ee",
+       "sehr",
+       "very"
+      ],
+      [
+       "as",
+       "hier",
+       "here"
+      ],
+      [
+       "achi",
+       "dort",
+       "there"
+      ],
+      [
+       "illee",
+       "auch",
+       "also / too"
+      ],
+      [
+       "tarii",
+       "vielleicht",
+       "maybe"
+      ]
+     ]
+    },
+    {
+     "id": "v03",
+     "type": "vocab",
+     "title": {
+      "de": "Personen",
+      "en": "People"
+     },
+     "words": [
+      [
+       "ani",
+       "ich",
+       "I"
+      ],
+      [
+       "ati",
+       "du",
+       "you (informal)"
+      ],
+      [
+       "isin",
+       "Sie (höflich) / ihr",
+       "you (polite or plural)"
+      ],
+      [
+       "inni",
+       "er",
+       "he"
+      ],
+      [
+       "isheen",
+       "sie (eine Person)",
+       "she"
+      ],
+      [
+       "nuti",
+       "wir",
+       "we"
+      ],
+      [
+       "isaan",
+       "sie (mehrere)",
+       "they"
+      ],
+      [
+       "nama",
+       "die Person",
+       "the person"
+      ],
+      [
+       "dhiira",
+       "der Mann",
+       "the man"
+      ],
+      [
+       "dubartii",
+       "die Frau",
+       "the woman"
+      ],
+      [
+       "hiriyaa",
+       "der Freund / die Freundin",
+       "the friend"
+      ]
+     ]
+    },
+    {
+     "id": "v04",
+     "type": "vocab",
+     "title": {
+      "de": "Fragewörter",
+      "en": "Question words"
+     },
+     "words": [
+      [
+       "eessa",
+       "wo",
+       "where"
+      ],
+      [
+       "maal",
+       "was",
+       "what"
+      ],
+      [
+       "eenyu",
+       "wer",
+       "who"
+      ],
+      [
+       "yoom",
+       "wann",
+       "when"
+      ],
+      [
+       "akkamitti",
+       "wie",
+       "how"
+      ],
+      [
+       "meeqa",
+       "wie viel",
+       "how much"
+      ],
+      [
+       "kam",
+       "welche(r, s)",
+       "which"
+      ],
+      [
+       "maaliif",
+       "warum",
+       "why"
+      ],
+      [
+       "sababni isaa",
+       "weil",
+       "because"
+      ],
+      [
+       "eessaa",
+       "woher",
+       "where from"
+      ],
+      [
+       "eessatti",
+       "wohin",
+       "where to"
+      ],
+      [
+       "sa'aa meeqatti",
+       "um wie viel Uhr",
+       "at what time"
+      ]
+     ]
+    },
+    {
+     "id": "v05",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Verben 1",
+      "en": "Key verbs 1"
+     },
+     "words": [
+      [
+       "ta'uu",
+       "sein",
+       "to be"
+      ],
+      [
+       "qabaachuu",
+       "haben",
+       "to have"
+      ],
+      [
+       "barbaaduu",
+       "wollen",
+       "to want"
+      ],
+      [
+       "danda'uu",
+       "können",
+       "can / to be able to"
+      ],
+      [
+       "deemuu",
+       "gehen",
+       "to go"
+      ],
+      [
+       "dhufuu",
+       "kommen",
+       "to come"
+      ],
+      [
+       "dubbachuu",
+       "sprechen",
+       "to speak"
+      ],
+      [
+       "nyaachuu",
+       "essen",
+       "to eat"
+      ],
+      [
+       "dhuguu",
+       "trinken",
+       "to drink"
+      ],
+      [
+       "gochuu",
+       "machen / tun",
+       "to do / to make"
+      ],
+      [
+       "jiraachuu",
+       "wohnen",
+       "to live (reside)"
+      ],
+      [
+       "kennuu",
+       "geben",
+       "to give"
+      ]
+     ]
+    },
+    {
+     "id": "v06",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Verben 2",
+      "en": "Key verbs 2"
+     },
+     "words": [
+      [
+       "hubachuu",
+       "verstehen",
+       "to understand"
+      ],
+      [
+       "beekuu",
+       "wissen",
+       "to know"
+      ],
+      [
+       "barbaachisuu",
+       "nötig sein",
+       "to be needed"
+      ],
+      [
+       "kaffaluu",
+       "bezahlen",
+       "to pay"
+      ],
+      [
+       "bituu",
+       "kaufen",
+       "to buy"
+      ],
+      [
+       "jaallachuu",
+       "mögen",
+       "to like"
+      ],
+      [
+       "arguu",
+       "sehen",
+       "to see"
+      ],
+      [
+       "hojjechuu",
+       "arbeiten",
+       "to work"
+      ],
+      [
+       "dubbisuu",
+       "lesen",
+       "to read"
+      ],
+      [
+       "barreessuu",
+       "schreiben",
+       "to write"
+      ],
+      [
+       "dhaga'uu",
+       "hören",
+       "to hear"
+      ],
+      [
+       "rafuu",
+       "schlafen",
+       "to sleep"
+      ]
+     ]
+    },
+    {
+     "id": "v07",
+     "type": "vocab",
+     "title": {
+      "de": "Zahlen 0–10",
+      "en": "Numbers 0–10"
+     },
+     "notes": [
+      {
+       "de": "Qubee liest sich lautgetreu, mit ein paar Besonderheiten: x ist ein gepresstes t, q ein gepresstes k, dh ein gepresstes d, c = tsch (gepresst), ch = tsch. Doppelte Buchstaben werden länger gesprochen.",
+       "en": "Qubee is read as written, with a few special letters: x is an ejective t, q an ejective k, dh an implosive d, c an ejective ch, ch = ch. Double letters are pronounced longer."
+      }
+     ],
+     "words": [
+      [
+       "duwwaa",
+       "null",
+       "zero"
+      ],
+      [
+       "tokko",
+       "eins",
+       "one"
+      ],
+      [
+       "lama",
+       "zwei",
+       "two"
+      ],
+      [
+       "sadii",
+       "drei",
+       "three"
+      ],
+      [
+       "afur",
+       "vier",
+       "four"
+      ],
+      [
+       "shan",
+       "fünf",
+       "five"
+      ],
+      [
+       "jaha",
+       "sechs",
+       "six"
+      ],
+      [
+       "torba",
+       "sieben",
+       "seven"
+      ],
+      [
+       "saddeet",
+       "acht",
+       "eight"
+      ],
+      [
+       "sagal",
+       "neun",
+       "nine"
+      ],
+      [
+       "kudhan",
+       "zehn",
+       "ten"
+      ],
+      [
+       "lakkoofsa",
+       "die Zahl / die Nummer",
+       "the number"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u2",
+   "title": {
+    "de": "Erste Grammatik",
+    "en": "First grammar"
+   },
+   "lessons": [
+    {
+     "id": "g01",
+     "type": "grammar",
+     "title": {
+      "de": "Ich bin …: -dha",
+      "en": "I am …: -dha"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "„Sein“ ist meist eine Endung am Wortende: -dha nach langen Vokalen, sonst -i. Das Verb steht immer am Ende."
+       },
+       {
+        "ex": [
+         [
+          "Ani barsiisaadha.",
+          "Ich bin Lehrer(in)."
+         ],
+         [
+          "Ani Jarmanii irraayi.",
+          "Ich komme aus Deutschland."
+         ],
+         [
+          "Kun qaalii dha.",
+          "Das ist teuer."
+         ]
+        ]
+       },
+       {
+        "tip": "Verneinung: miti (ist nicht): Kun qaalii miti. (Das ist nicht teuer.)"
+       }
+      ],
+      "en": [
+       {
+        "p": "“To be” is mostly an ending: -dha after long vowels, otherwise -i. The verb always comes at the end."
+       },
+       {
+        "ex": [
+         [
+          "Ani barsiisaadha.",
+          "I'm a teacher."
+         ],
+         [
+          "Ani Jarmanii irraayi.",
+          "I'm from Germany."
+         ],
+         [
+          "Kun qaalii dha.",
+          "This is expensive."
+         ]
+        ]
+       },
+       {
+        "tip": "Negative: miti (is not): Kun qaalii miti. (This isn't expensive.)"
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "Ani barsiisaa___.",
+       "dha",
+       {
+        "de": "Ich bin Lehrer(in).",
+        "en": "I'm a teacher."
+       },
+       [
+        "dha",
+        "miti",
+        "fi"
+       ]
+      ],
+      [
+       "Kun qaalii ___.",
+       "dha",
+       {
+        "de": "Das ist teuer.",
+        "en": "This is expensive."
+       },
+       [
+        "dha",
+        "eessa"
+       ]
+      ],
+      [
+       "Kun qaalii ___.",
+       "miti",
+       {
+        "de": "Das ist nicht teuer.",
+        "en": "This isn't expensive."
+       },
+       [
+        "miti",
+        "dha"
+       ]
+      ],
+      [
+       "Maqaan koo Caaltuu ___.",
+       "dha",
+       {
+        "de": "Ich heiße Caaltuu.",
+        "en": "My name is Caaltuu."
+       },
+       [
+        "dha",
+        "miti"
+       ]
+      ],
+      [
+       "Rakkoo hin ___.",
+       "qabu",
+       {
+        "de": "Kein Problem.",
+        "en": "No problem."
+       },
+       [
+        "qabu",
+        "dha"
+       ]
+      ],
+      [
+       "Inni hiriyaa koo ___.",
+       "dha",
+       {
+        "de": "Er ist mein Freund.",
+        "en": "He's my friend."
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g02",
+     "type": "grammar",
+     "title": {
+      "de": "Personen beim Verb",
+      "en": "Persons on the verb"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Das Verb steht am Satzende und bekommt eine Endung für die Person. Im Präsens zum Beispiel deemuu (gehen):"
+       },
+       {
+        "table": [
+         [
+          "Person",
+          "Präsens"
+         ],
+         [
+          "ani",
+          "nan deema"
+         ],
+         [
+          "ati",
+          "ni deemta"
+         ],
+         [
+          "inni",
+          "ni deema"
+         ],
+         [
+          "isheen",
+          "ni deemti"
+         ],
+         [
+          "nuti",
+          "ni deemna"
+         ],
+         [
+          "isin",
+          "ni deemtu"
+         ],
+         [
+          "isaan",
+          "ni deemu"
+         ]
+        ]
+       },
+       {
+        "tip": "ni / nan steht im Aussagesatz vor dem Verb, bei „ich“ nan."
+       }
+      ],
+      "en": [
+       {
+        "p": "The verb comes last and takes a person ending. In the present, for example deemuu (to go):"
+       },
+       {
+        "table": [
+         [
+          "Person",
+          "Present"
+         ],
+         [
+          "ani",
+          "nan deema"
+         ],
+         [
+          "ati",
+          "ni deemta"
+         ],
+         [
+          "inni",
+          "ni deema"
+         ],
+         [
+          "isheen",
+          "ni deemti"
+         ],
+         [
+          "nuti",
+          "ni deemna"
+         ],
+         [
+          "isin",
+          "ni deemtu"
+         ],
+         [
+          "isaan",
+          "ni deemu"
+         ]
+        ]
+       },
+       {
+        "tip": "ni / nan goes before the verb in statements – nan for “I”."
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "Ani gabaa ___ deema.",
+       "nan",
+       {
+        "de": "Ich gehe zum Markt.",
+        "en": "I'm going to the market."
+       },
+       [
+        "nan",
+        "ni",
+        "hin"
+       ]
+      ],
+      [
+       "Inni ni ___.",
+       "deema",
+       {
+        "de": "Er geht.",
+        "en": "He's going."
+       },
+       [
+        "deema",
+        "deemti",
+        "deemna"
+       ]
+      ],
+      [
+       "Isheen ni ___.",
+       "deemti",
+       {
+        "de": "Sie geht.",
+        "en": "She's going."
+       },
+       [
+        "deema",
+        "deemti"
+       ]
+      ],
+      [
+       "Nuti ni ___.",
+       "deemna",
+       {
+        "de": "Wir gehen.",
+        "en": "We're going."
+       },
+       [
+        "deemna",
+        "deemu"
+       ]
+      ],
+      [
+       "Afaan Oromoo xiqqoo ___ dubbadha.",
+       "nan",
+       {
+        "de": "Ich spreche ein bisschen Oromo.",
+        "en": "I speak a little Oromo."
+       },
+       [
+        "nan",
+        "ni"
+       ]
+      ],
+      [
+       "Buna nan ___.",
+       "dhuga",
+       {
+        "de": "Ich trinke Kaffee.",
+        "en": "I drink coffee."
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g03",
+     "type": "grammar",
+     "title": {
+      "de": "Verneinung & Fragen",
+      "en": "Negation & questions"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "hin vor dem Verb verneint. Fragen macht man mit der Stimme oder mit -ree / -aa am Verb."
+       },
+       {
+        "ex": [
+         [
+          "Hin beeku.",
+          "Ich weiß nicht."
+         ],
+         [
+          "Hin hubanne.",
+          "Ich habe nicht verstanden."
+         ],
+         [
+          "Bishaan qabdaa?",
+          "Hast du Wasser?"
+         ],
+         [
+          "Mana fincaanii eessa?",
+          "Wo ist die Toilette?"
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "hin before the verb negates. Questions use intonation or -ree / -aa on the verb."
+       },
+       {
+        "ex": [
+         [
+          "Hin beeku.",
+          "I don't know."
+         ],
+         [
+          "Hin hubanne.",
+          "I didn't understand."
+         ],
+         [
+          "Bishaan qabdaa?",
+          "Do you have water?"
+         ],
+         [
+          "Mana fincaanii eessa?",
+          "Where is the toilet?"
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "___ beeku.",
+       "Hin",
+       {
+        "de": "Ich weiß nicht.",
+        "en": "I don't know."
+       },
+       [
+        "Hin",
+        "Nan",
+        "Ni"
+       ]
+      ],
+      [
+       "___ hubanne.",
+       "Hin",
+       {
+        "de": "Ich habe nicht verstanden.",
+        "en": "I didn't understand."
+       },
+       [
+        "Hin",
+        "Nan"
+       ]
+      ],
+      [
+       "Mana fincaanii ___?",
+       "eessa",
+       {
+        "de": "Wo ist die Toilette?",
+        "en": "Where is the toilet?"
+       },
+       [
+        "eessa",
+        "maal",
+        "yoom"
+       ]
+      ],
+      [
+       "Kun ___?",
+       "meeqa",
+       {
+        "de": "Was kostet das?",
+        "en": "How much is this?"
+       },
+       [
+        "meeqa",
+        "eessa"
+       ]
+      ],
+      [
+       "Maqaan kee ___?",
+       "eenyu",
+       {
+        "de": "Wie heißt du?",
+        "en": "What's your name?"
+       },
+       [
+        "eenyu",
+        "maal"
+       ]
+      ],
+      [
+       "Ani foon ___ nyaadhu.",
+       "hin",
+       {
+        "de": "Ich esse kein Fleisch.",
+        "en": "I don't eat meat."
+       },
+       null
+      ]
+     ]
+    }
+   ],
+   "subtitle": {
+    "de": "Ich bin …, Personen beim Verb, Verneinung & Fragen",
+    "en": "I am …, persons on the verb, negation & questions"
+   }
+  },
+  {
+   "id": "u3",
+   "title": {
+    "de": "Einfache Bitten & Fragen",
+    "en": "Simple requests & questions"
+   },
+   "subtitle": {
+    "de": "Wo bin ich? Wo ist …? Können Sie bitte …? Uhrzeit, Datum, bestellen, bezahlen, Fahrkarten",
+    "en": "Where am I? Where is …? Can you please …? Time, date, ordering, paying, tickets"
+   },
+   "lessons": [
+    {
+     "id": "v08",
+     "type": "vocab",
+     "title": {
+      "de": "Wo bin ich? Wo ist …?",
+      "en": "Where am I? Where is …?"
+     },
+     "words": [
+      [
+       "ani eessan jira?",
+       "wo bin ich?",
+       "where am I?"
+      ],
+      [
+       "karaa na jalaa bade",
+       "ich habe mich verlaufen",
+       "I'm lost"
+      ],
+      [
+       "mana fincaanii eessa?",
+       "wo ist die Toilette?",
+       "where is the toilet?"
+      ],
+      [
+       "mana fincaanii",
+       "die Toilette",
+       "the toilet"
+      ],
+      [
+       "… eessa?",
+       "wo ist …?",
+       "where is …?"
+      ],
+      [
+       "fagoodha?",
+       "ist es weit?",
+       "is it far?"
+      ],
+      [
+       "bitaa",
+       "links",
+       "(on the) left"
+      ],
+      [
+       "mirga",
+       "rechts",
+       "(on the) right"
+      ],
+      [
+       "kallattiin",
+       "geradeaus",
+       "straight ahead"
+      ],
+      [
+       "dhiyoo",
+       "nah / in der Nähe",
+       "near / close by"
+      ],
+      [
+       "fagoo",
+       "weit weg",
+       "far away"
+      ],
+      [
+       "kaartaa",
+       "die Landkarte / der Stadtplan",
+       "the map"
+      ]
+     ]
+    },
+    {
+     "id": "v09",
+     "type": "vocab",
+     "title": {
+      "de": "Können Sie bitte …? Einfache Bitten",
+      "en": "Can you please …? Simple requests"
+     },
+     "words": [
+      [
+       "na gargaaruu dandeessaa?",
+       "können Sie mir helfen?",
+       "can you help me?"
+      ],
+      [
+       "gargaarsa!",
+       "Hilfe!",
+       "help!"
+      ],
+      [
+       "natti himi …",
+       "sag mir …",
+       "tell me …"
+      ],
+      [
+       "natti agarsiisi",
+       "zeig es mir",
+       "show me"
+      ],
+      [
+       "naaf barreessi",
+       "schreib es mir auf",
+       "write it down for me"
+      ],
+      [
+       "… nan danda'aa?",
+       "darf ich …?",
+       "may I …?"
+      ],
+      [
+       "… qabdaa?",
+       "haben Sie …?",
+       "do you have …?"
+      ],
+      [
+       "… nan barbaada",
+       "ich hätte gern …",
+       "I'd like …"
+      ],
+      [
+       "… na barbaachisa",
+       "ich brauche …",
+       "I need …"
+      ],
+      [
+       "xiqqoo eegi",
+       "einen Moment, bitte",
+       "one moment, please"
+      ],
+      [
+       "dhiifama, na darbi",
+       "Entschuldigung, darf ich mal?",
+       "excuse me (may I get past?)"
+      ]
+     ]
+    },
+    {
+     "id": "v10",
+     "type": "vocab",
+     "title": {
+      "de": "Wenn du nicht verstehst",
+      "en": "When you don't understand"
+     },
+     "words": [
+      [
+       "hin hubanne",
+       "ich verstehe nicht",
+       "I don't understand"
+      ],
+      [
+       "irra deebi'i",
+       "wiederhole bitte",
+       "please repeat"
+      ],
+      [
+       "suuta dubbadhu",
+       "sprich langsam",
+       "speak slowly"
+      ],
+      [
+       "Afaan Ingiliffaa dubbattaa?",
+       "sprechen Sie Englisch?",
+       "do you speak English?"
+      ],
+      [
+       "hin beeku",
+       "ich weiß nicht",
+       "I don't know"
+      ],
+      [
+       "… Afaan Oromootiin akkamitti jedhama?",
+       "wie sagt man … auf Oromo?",
+       "how do you say … in Oromo?"
+      ],
+      [
+       "… jechuun maal jechuudha?",
+       "was bedeutet …?",
+       "what does … mean?"
+      ],
+      [
+       "jecha",
+       "das Wort",
+       "the word"
+      ],
+      [
+       "tole",
+       "in Ordnung / okay",
+       "OK / all right"
+      ],
+      [
+       "dhugumaan",
+       "klar / natürlich",
+       "sure / of course"
+      ],
+      [
+       "rakkoo hin qabu",
+       "kein Problem",
+       "no problem"
+      ]
+     ]
+    },
+    {
+     "id": "v11",
+     "type": "vocab",
+     "title": {
+      "de": "Zahlen 11–30",
+      "en": "Numbers 11–30"
+     },
+     "words": [
+      [
+       "kudha tokko",
+       "elf",
+       "eleven"
+      ],
+      [
+       "kudha lama",
+       "zwölf",
+       "twelve"
+      ],
+      [
+       "kudha sadii",
+       "dreizehn",
+       "thirteen"
+      ],
+      [
+       "kudha afur",
+       "vierzehn",
+       "fourteen"
+      ],
+      [
+       "kudha shan",
+       "fünfzehn",
+       "fifteen"
+      ],
+      [
+       "kudha jaha",
+       "sechzehn",
+       "sixteen"
+      ],
+      [
+       "kudha torba",
+       "siebzehn",
+       "seventeen"
+      ],
+      [
+       "kudha saddeet",
+       "achtzehn",
+       "eighteen"
+      ],
+      [
+       "kudha sagal",
+       "neunzehn",
+       "nineteen"
+      ],
+      [
+       "digdama",
+       "zwanzig",
+       "twenty"
+      ],
+      [
+       "digdamii tokko",
+       "einundzwanzig",
+       "twenty-one"
+      ],
+      [
+       "soddoma",
+       "dreißig",
+       "thirty"
+      ]
+     ]
+    },
+    {
+     "id": "v12",
+     "type": "vocab",
+     "title": {
+      "de": "Wie spät ist es?",
+      "en": "What time is it?"
+     },
+     "words": [
+      [
+       "sa'aan meeqa?",
+       "wie spät ist es?",
+       "what time is it?"
+      ],
+      [
+       "sa'aa",
+       "die Stunde / die Uhr",
+       "the hour / o'clock"
+      ],
+      [
+       "daqiiqaa",
+       "die Minute",
+       "the minute"
+      ],
+      [
+       "walakkaa",
+       "halb",
+       "half"
+      ],
+      [
+       "amma",
+       "jetzt",
+       "now"
+      ],
+      [
+       "booda",
+       "später",
+       "later"
+      ],
+      [
+       "dura",
+       "vorher",
+       "before"
+      ],
+      [
+       "dafee",
+       "früh",
+       "early"
+      ],
+      [
+       "turee",
+       "spät",
+       "late"
+      ],
+      [
+       "ganama",
+       "der Morgen",
+       "the morning"
+      ],
+      [
+       "waaree booda",
+       "der Nachmittag",
+       "the afternoon"
+      ],
+      [
+       "galgala",
+       "der Abend",
+       "the evening"
+      ],
+      [
+       "halkan",
+       "die Nacht",
+       "the night"
+      ]
+     ]
+    },
+    {
+     "id": "v13",
+     "type": "vocab",
+     "title": {
+      "de": "Welcher Tag ist heute?",
+      "en": "What day is it today?"
+     },
+     "words": [
+      [
+       "har'a guyyaa maali?",
+       "welcher Tag ist heute?",
+       "what day is it today?"
+      ],
+      [
+       "har'a",
+       "heute",
+       "today"
+      ],
+      [
+       "boru",
+       "morgen",
+       "tomorrow"
+      ],
+      [
+       "kaleessa",
+       "gestern",
+       "yesterday"
+      ],
+      [
+       "Wiixata",
+       "Montag",
+       "Monday"
+      ],
+      [
+       "Kibxata",
+       "Dienstag",
+       "Tuesday"
+      ],
+      [
+       "Roobii",
+       "Mittwoch",
+       "Wednesday"
+      ],
+      [
+       "Kamiisa",
+       "Donnerstag",
+       "Thursday"
+      ],
+      [
+       "Jimaata",
+       "Freitag",
+       "Friday"
+      ],
+      [
+       "Sanbata Xiqqaa",
+       "Samstag",
+       "Saturday"
+      ],
+      [
+       "Dilbata",
+       "Sonntag",
+       "Sunday"
+      ],
+      [
+       "guyyaa",
+       "der Tag",
+       "the day"
+      ],
+      [
+       "torban",
+       "die Woche",
+       "the week"
+      ]
+     ]
+    },
+    {
+     "id": "v14",
+     "type": "vocab",
+     "title": {
+      "de": "Sich vorstellen",
+      "en": "Introducing yourself"
+     },
+     "words": [
+      [
+       "maqaan koo … dha",
+       "ich heiße …",
+       "my name is …"
+      ],
+      [
+       "maqaan kee eenyu?",
+       "wie heißen Sie?",
+       "what's your name?"
+      ],
+      [
+       "si beekuu kootti gammadeera",
+       "freut mich",
+       "nice to meet you"
+      ],
+      [
+       "maqaa",
+       "der Name",
+       "the name"
+      ],
+      [
+       "ani … irraa dhufe",
+       "ich komme aus …",
+       "I'm from …"
+      ],
+      [
+       "eessaa dhufte?",
+       "woher kommen Sie?",
+       "where are you from?"
+      ],
+      [
+       "ani … keessa jiraadha",
+       "ich wohne in …",
+       "I live in …"
+      ],
+      [
+       "Afaan Oromoo xiqqoo nan dubbadha",
+       "ich spreche ein bisschen Oromo",
+       "I speak a little Oromo"
+      ],
+      [
+       "Jarmanii",
+       "Deutschland",
+       "Germany"
+      ],
+      [
+       "Afaan Jarmanii",
+       "Deutsch (die Sprache)",
+       "German (the language)"
+      ],
+      [
+       "Afaan Ingiliffaa",
+       "Englisch (die Sprache)",
+       "English (the language)"
+      ],
+      [
+       "Afaan Oromoo",
+       "Oromo (die Sprache)",
+       "Oromo (the language)"
+      ]
+     ]
+    },
+    {
+     "id": "v15",
+     "type": "vocab",
+     "title": {
+      "de": "Im Café: bestellen",
+      "en": "At the café: ordering"
+     },
+     "notes": [
+      {
+       "de": "Kaffee kommt ursprünglich aus der Oromo-Region. Die Kaffeezeremonie (buna) mit drei Runden ist ein wichtiges soziales Ritual.",
+       "en": "Coffee originally comes from the Oromo region. The coffee ceremony (buna) with three rounds is an important social ritual."
+      }
+     ],
+     "words": [
+      [
+       "buna",
+       "der Kaffee",
+       "the coffee"
+      ],
+      [
+       "shaayii",
+       "der Tee",
+       "the tea"
+      ],
+      [
+       "bishaan",
+       "das Wasser",
+       "the water"
+      ],
+      [
+       "biiraa",
+       "das Bier",
+       "the beer"
+      ],
+      [
+       "daadhii wayinii",
+       "der Wein",
+       "the wine"
+      ],
+      [
+       "cuunfaa",
+       "der Saft",
+       "the juice"
+      ],
+      [
+       "aannan",
+       "die Milch",
+       "the milk"
+      ],
+      [
+       "sukkaara",
+       "der Zucker",
+       "the sugar"
+      ],
+      [
+       "daabboo",
+       "das Brot",
+       "the bread"
+      ],
+      [
+       "tokko dabalaa",
+       "noch eins, bitte",
+       "one more, please"
+      ],
+      [
+       "herrega naaf fidi",
+       "die Rechnung, bitte",
+       "the bill, please"
+      ],
+      [
+       "buna dhuguu",
+       "Kaffee trinken (eine wichtige Zeremonie)",
+       "to drink coffee (an important ceremony)"
+      ]
+     ]
+    },
+    {
+     "id": "v16",
+     "type": "vocab",
+     "title": {
+      "de": "Bezahlen: Was kostet das?",
+      "en": "Paying: how much is it?"
+     },
+     "words": [
+      [
+       "kun meeqa?",
+       "wie viel kostet das?",
+       "how much is it?"
+      ],
+      [
+       "maallaqa",
+       "das Geld",
+       "the money"
+      ],
+      [
+       "qarshii",
+       "der Birr",
+       "the birr"
+      ],
+      [
+       "kaardii",
+       "die Karte (Bankkarte)",
+       "the (bank) card"
+      ],
+      [
+       "kaardiin kaffaluu nan danda'aa?",
+       "kann ich mit Karte zahlen?",
+       "can I pay by card?"
+      ],
+      [
+       "maallaqa harkaa",
+       "bar / das Bargeld",
+       "cash"
+      ],
+      [
+       "gatii",
+       "der Preis",
+       "the price"
+      ],
+      [
+       "qaalii",
+       "teuer",
+       "expensive"
+      ],
+      [
+       "rakasa",
+       "billig",
+       "cheap"
+      ],
+      [
+       "baay'ee qaalii dha",
+       "das ist zu teuer",
+       "that's too expensive"
+      ],
+      [
+       "korojoo",
+       "die Tüte",
+       "the bag"
+      ],
+      [
+       "nagahee",
+       "die Quittung",
+       "the receipt"
+      ]
+     ]
+    },
+    {
+     "id": "v17",
+     "type": "vocab",
+     "title": {
+      "de": "Unterwegs: Fahrkarten & Verkehrsmittel",
+      "en": "Getting around: tickets & transport"
+     },
+     "words": [
+      [
+       "tikeetii",
+       "die Fahrkarte / das Ticket",
+       "the ticket"
+      ],
+      [
+       "tikeetii gara …",
+       "eine Fahrkarte nach …",
+       "a ticket to …"
+      ],
+      [
+       "… yoom ka'a?",
+       "wann fährt … ab?",
+       "what time does … leave?"
+      ],
+      [
+       "awtobusii",
+       "der Bus",
+       "the bus"
+      ],
+      [
+       "baaburii",
+       "der Zug",
+       "the train"
+      ],
+      [
+       "buufata awtobusii",
+       "die Haltestelle",
+       "the stop"
+      ],
+      [
+       "buufata baaburii",
+       "der Bahnhof",
+       "the station"
+      ],
+      [
+       "taaksii",
+       "das Taxi",
+       "the taxi"
+      ],
+      [
+       "buufata xiyyaaraa",
+       "der Flughafen",
+       "the airport"
+      ],
+      [
+       "konkolaataa",
+       "das Auto",
+       "the car"
+      ],
+      [
+       "xiyyaara",
+       "das Flugzeug",
+       "the plane"
+      ]
+     ]
+    },
+    {
+     "id": "v18",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Orte in der Stadt",
+      "en": "Important places in town"
+     },
+     "words": [
+      [
+       "mana qorichaa",
+       "die Apotheke",
+       "the pharmacy"
+      ],
+      [
+       "suphermaarkeetii",
+       "der Supermarkt",
+       "the supermarket"
+      ],
+      [
+       "ATM",
+       "der Geldautomat",
+       "the cash machine / ATM"
+      ],
+      [
+       "mana nyaataa",
+       "das Restaurant",
+       "the restaurant"
+      ],
+      [
+       "baankii",
+       "die Bank",
+       "the bank"
+      ],
+      [
+       "suuqii",
+       "der Laden",
+       "the shop"
+      ],
+      [
+       "gabaa",
+       "der Markt",
+       "the market"
+      ],
+      [
+       "hospitaala",
+       "das Krankenhaus",
+       "the hospital"
+      ],
+      [
+       "hoteela",
+       "das Hotel",
+       "the hotel"
+      ],
+      [
+       "banaa",
+       "geöffnet / offen",
+       "open"
+      ],
+      [
+       "cufaa",
+       "geschlossen",
+       "closed"
+      ],
+      [
+       "daandii",
+       "die Straße",
+       "the street"
+      ],
+      [
+       "magaalaa",
+       "die Stadt",
+       "the city / town"
+      ]
+     ]
+    },
+    {
+     "id": "v19",
+     "type": "vocab",
+     "title": {
+      "de": "Im Restaurant",
+      "en": "At the restaurant"
+     },
+     "words": [
+      [
+       "minjaala nama lamaa",
+       "einen Tisch für zwei, bitte",
+       "a table for two, please"
+      ],
+      [
+       "tarree nyaataa",
+       "die Speisekarte",
+       "the menu"
+      ],
+      [
+       "tajaajilaa",
+       "der Kellner",
+       "the waiter"
+      ],
+      [
+       "nyaata",
+       "das Essen",
+       "the food"
+      ],
+      [
+       "foon",
+       "das Fleisch",
+       "the meat"
+      ],
+      [
+       "qurxummii",
+       "der Fisch",
+       "the fish"
+      ],
+      [
+       "ani foon hin nyaadhu",
+       "ich esse kein Fleisch",
+       "I don't eat meat"
+      ],
+      [
+       "mi'aawaa",
+       "lecker",
+       "delicious"
+      ],
+      [
+       "herrega",
+       "die Rechnung",
+       "the bill"
+      ],
+      [
+       "nyaata gaarii",
+       "guten Appetit",
+       "enjoy your meal"
+      ],
+      [
+       "irbaata",
+       "das Abendessen",
+       "the dinner"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u4",
+   "title": {
+    "de": "Einfache Grammatik",
+    "en": "Simple grammar"
+   },
+   "lessons": [
+    {
+     "id": "g04",
+     "type": "grammar",
+     "title": {
+      "de": "Männlich & weiblich",
+      "en": "Masculine & feminine"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Oromo unterscheidet er (inni) und sie (isheen) – auch beim Verb. Weibliche Formen haben oft ein -t-:"
+       },
+       {
+        "ex": [
+         [
+          "Inni ni dhufa.",
+          "Er kommt."
+         ],
+         [
+          "Isheen ni dhufti.",
+          "Sie kommt."
+         ],
+         [
+          "Inni barsiisaa dha. / Isheen barsiistuu dha.",
+          "Er ist Lehrer. / Sie ist Lehrerin."
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "Oromo distinguishes he (inni) and she (isheen) – also on the verb. Feminine forms often have a -t-:"
+       },
+       {
+        "ex": [
+         [
+          "Inni ni dhufa.",
+          "He's coming."
+         ],
+         [
+          "Isheen ni dhufti.",
+          "She's coming."
+         ],
+         [
+          "Inni barsiisaa dha. / Isheen barsiistuu dha.",
+          "He's a teacher. / She's a teacher."
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "Isheen ni ___.",
+       "dhufti",
+       {
+        "de": "Sie kommt.",
+        "en": "She's coming."
+       },
+       [
+        "dhufa",
+        "dhufti"
+       ]
+      ],
+      [
+       "Inni ni ___.",
+       "dhufa",
+       {
+        "de": "Er kommt.",
+        "en": "He's coming."
+       },
+       [
+        "dhufa",
+        "dhufti"
+       ]
+      ],
+      [
+       "___ barsiistuu dha.",
+       "Isheen",
+       {
+        "de": "Sie ist Lehrerin.",
+        "en": "She's a teacher."
+       },
+       [
+        "Inni",
+        "Isheen"
+       ]
+      ],
+      [
+       "___ hiriyaa koo dha.",
+       "Inni",
+       {
+        "de": "Er ist mein Freund.",
+        "en": "He's my friend."
+       },
+       [
+        "Inni",
+        "Isheen"
+       ]
+      ],
+      [
+       "Isheen buna ni ___.",
+       "dhugdi",
+       {
+        "de": "Sie trinkt Kaffee.",
+        "en": "She drinks coffee."
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g05",
+     "type": "grammar",
+     "title": {
+      "de": "Wo, wohin, woher",
+      "en": "Where, to, from"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Orte bekommen Endungen oder Wörter danach:"
+       },
+       {
+        "table": [
+         [
+          "Form",
+          "Bedeutung",
+          "Beispiel"
+         ],
+         [
+          "-tti",
+          "nach / in",
+          "Finfinneetti – nach Addis Abeba"
+         ],
+         [
+          "irraa",
+          "aus / von",
+          "Jarmanii irraa – aus Deutschland"
+         ],
+         [
+          "keessa",
+          "in (drinnen)",
+          "mana keessa – im Haus"
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "Places take endings or words after them:"
+       },
+       {
+        "table": [
+         [
+          "Form",
+          "Meaning",
+          "Example"
+         ],
+         [
+          "-tti",
+          "to / in",
+          "Finfinneetti – to Addis Ababa"
+         ],
+         [
+          "irraa",
+          "from",
+          "Jarmanii irraa – from Germany"
+         ],
+         [
+          "keessa",
+          "in (inside)",
+          "mana keessa – in the house"
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "Finfinnee___ deema.",
+       "tti",
+       {
+        "de": "Ich fahre nach Addis Abeba.",
+        "en": "I'm going to Addis Ababa."
+       },
+       [
+        "tti",
+        "irraa",
+        "keessa"
+       ]
+      ],
+      [
+       "Ani Jarmanii ___ dhufe.",
+       "irraa",
+       {
+        "de": "Ich komme aus Deutschland.",
+        "en": "I'm from Germany."
+       },
+       [
+        "tti",
+        "irraa",
+        "keessa"
+       ]
+      ],
+      [
+       "Ani hoteela ___ jira.",
+       "keessa",
+       {
+        "de": "Ich bin im Hotel.",
+        "en": "I'm in the hotel."
+       },
+       [
+        "tti",
+        "irraa",
+        "keessa"
+       ]
+      ],
+      [
+       "Gabaa___ deemna.",
+       "tti",
+       {
+        "de": "Wir gehen zum Markt.",
+        "en": "We're going to the market."
+       },
+       [
+        "tti",
+        "irraa"
+       ]
+      ],
+      [
+       "Eessaa ___?",
+       "dhufte",
+       {
+        "de": "Woher kommst du?",
+        "en": "Where are you from?"
+       },
+       null
+      ]
+     ]
+    }
+   ],
+   "subtitle": {
+    "de": "Männlich & weiblich, Orte mit -tti / irraa / keessa",
+    "en": "masculine & feminine, places with -tti / irraa / keessa"
+   }
+  }
+ ]
+}

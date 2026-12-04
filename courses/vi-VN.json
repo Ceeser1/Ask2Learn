@@ -1,0 +1,2279 @@
+{
+ "id": "vi-VN",
+ "language": "vi",
+ "tag": "VI",
+ "name": {
+  "de": "Vietnamesisch",
+  "en": "Vietnamese"
+ },
+ "short": {
+  "de": "Vietnamesisch",
+  "en": "Vietnamese"
+ },
+ "variant": {
+  "de": "Vietnamesisch (Hanoi-Aussprache)",
+  "en": "Vietnamese (Hanoi pronunciation)"
+ },
+ "level": "A1",
+ "coverage": {
+  "de": "A1 Teile 1–4 – wird erweitert",
+  "en": "A1 parts 1–4 – more coming"
+ },
+ "natives": [
+  "de",
+  "en"
+ ],
+ "accents": "ăâđêôơưàáảãạèéẻẽẹìíỉĩịòóỏõọùúủũụỳýỷỹỵ",
+ "articles": [],
+ "equivalents": {
+  "đ": "d"
+ },
+ "units": [
+  {
+   "id": "u1",
+   "title": {
+    "de": "Grundwortschatz",
+    "en": "Core words"
+   },
+   "subtitle": {
+    "de": "Die Wörter, die du überall brauchst",
+    "en": "The words you need everywhere"
+   },
+   "lessons": [
+    {
+     "id": "v01",
+     "type": "vocab",
+     "title": {
+      "de": "Begrüßen & Höflichkeit",
+      "en": "Greetings & politeness"
+     },
+     "notes": [
+      {
+       "de": "Es gibt keine eigenen Grüße für Morgen oder Abend: chào passt immer. Freundlicher ist chào + Anrede: chào anh (zu einem Mann), chào chị (zu einer Frau).",
+       "en": "There are no separate greetings for morning or evening: chào always works. Friendlier is chào + a form of address: chào anh (to a man), chào chị (to a woman)."
+      }
+     ],
+     "words": [
+      [
+       "xin chào",
+       "hallo",
+       "hello"
+      ],
+      [
+       "cảm ơn",
+       "danke",
+       "thank you"
+      ],
+      [
+       "làm ơn",
+       "bitte (bei einer Bitte)",
+       "please (when asking)"
+      ],
+      [
+       "xin lỗi",
+       "Entschuldigung",
+       "sorry / excuse me"
+      ],
+      [
+       "không có gì",
+       "gern geschehen",
+       "you're welcome"
+      ],
+      [
+       "bạn có khỏe không?",
+       "wie geht's?",
+       "how are you?"
+      ],
+      [
+       "tôi khỏe, cảm ơn",
+       "gut, danke",
+       "fine, thanks"
+      ],
+      [
+       "tạm biệt",
+       "tschüss / auf Wiedersehen",
+       "bye / goodbye"
+      ],
+      [
+       "hẹn gặp lại",
+       "bis später",
+       "see you later"
+      ],
+      [
+       "chào anh / chào chị",
+       "hallo (zu einem Mann / einer Frau)",
+       "hello (to a man / a woman)"
+      ]
+     ]
+    },
+    {
+     "id": "v02",
+     "type": "vocab",
+     "title": {
+      "de": "Kleine Wörter",
+      "en": "Small words"
+     },
+     "words": [
+      [
+       "vâng",
+       "ja (höflich)",
+       "yes (polite)"
+      ],
+      [
+       "không",
+       "nein / nicht",
+       "no / not"
+      ],
+      [
+       "và",
+       "und",
+       "and"
+      ],
+      [
+       "nhưng",
+       "aber",
+       "but"
+      ],
+      [
+       "hoặc",
+       "oder",
+       "or"
+      ],
+      [
+       "với",
+       "mit",
+       "with"
+      ],
+      [
+       "rất",
+       "sehr",
+       "very"
+      ],
+      [
+       "ở đây",
+       "hier",
+       "here"
+      ],
+      [
+       "ở đó",
+       "dort",
+       "there"
+      ],
+      [
+       "cũng",
+       "auch",
+       "also / too"
+      ],
+      [
+       "có lẽ",
+       "vielleicht",
+       "maybe"
+      ]
+     ]
+    },
+    {
+     "id": "v03",
+     "type": "vocab",
+     "title": {
+      "de": "Personen",
+      "en": "People"
+     },
+     "notes": [
+      {
+       "de": "„Du“ und „ich“ hängen vom Alter ab, wie in einer Familie: anh (älterer Bruder), chị (ältere Schwester), em (Jüngere). bạn ist neutral unter Gleichaltrigen.",
+       "en": "“You” and “I” depend on age, like in a family: anh (older brother), chị (older sister), em (younger person). bạn is neutral among peers."
+      }
+     ],
+     "words": [
+      [
+       "tôi",
+       "ich",
+       "I"
+      ],
+      [
+       "bạn",
+       "du (zu Gleichaltrigen)",
+       "you (to people your age)"
+      ],
+      [
+       "anh / chị",
+       "Sie (zu einem Mann / einer Frau, etwas älter)",
+       "you (to a slightly older man / woman)"
+      ],
+      [
+       "anh ấy",
+       "er",
+       "he"
+      ],
+      [
+       "chị ấy",
+       "sie (eine Person)",
+       "she"
+      ],
+      [
+       "chúng tôi",
+       "wir",
+       "we"
+      ],
+      [
+       "các bạn",
+       "ihr",
+       "you (plural)"
+      ],
+      [
+       "họ",
+       "sie (mehrere)",
+       "they"
+      ],
+      [
+       "người",
+       "die Person",
+       "the person"
+      ],
+      [
+       "đàn ông",
+       "der Mann",
+       "the man"
+      ],
+      [
+       "phụ nữ",
+       "die Frau",
+       "the woman"
+      ],
+      [
+       "bạn bè",
+       "der Freund / die Freundin",
+       "the friend"
+      ],
+      [
+       "em",
+       "du (zu Jüngeren) / ich (zu Älteren)",
+       "you (to someone younger) / I (to someone older)"
+      ]
+     ]
+    },
+    {
+     "id": "v04",
+     "type": "vocab",
+     "title": {
+      "de": "Fragewörter",
+      "en": "Question words"
+     },
+     "words": [
+      [
+       "ở đâu",
+       "wo",
+       "where"
+      ],
+      [
+       "cái gì",
+       "was",
+       "what"
+      ],
+      [
+       "ai",
+       "wer",
+       "who"
+      ],
+      [
+       "khi nào",
+       "wann",
+       "when"
+      ],
+      [
+       "thế nào",
+       "wie",
+       "how"
+      ],
+      [
+       "bao nhiêu",
+       "wie viel",
+       "how much"
+      ],
+      [
+       "nào",
+       "welche(r, s)",
+       "which"
+      ],
+      [
+       "tại sao",
+       "warum",
+       "why"
+      ],
+      [
+       "vì",
+       "weil",
+       "because"
+      ],
+      [
+       "từ đâu",
+       "woher",
+       "where from"
+      ],
+      [
+       "đi đâu",
+       "wohin",
+       "where to"
+      ],
+      [
+       "mấy giờ",
+       "um wie viel Uhr",
+       "at what time"
+      ]
+     ]
+    },
+    {
+     "id": "v05",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Verben 1",
+      "en": "Key verbs 1"
+     },
+     "words": [
+      [
+       "là",
+       "sein (zwischen zwei Nomen)",
+       "to be (between two nouns)"
+      ],
+      [
+       "có",
+       "haben / es gibt",
+       "to have / there is"
+      ],
+      [
+       "muốn",
+       "wollen",
+       "to want"
+      ],
+      [
+       "có thể",
+       "können",
+       "can / to be able to"
+      ],
+      [
+       "đi",
+       "gehen",
+       "to go"
+      ],
+      [
+       "đến",
+       "kommen",
+       "to come"
+      ],
+      [
+       "nói",
+       "sprechen",
+       "to speak"
+      ],
+      [
+       "ăn",
+       "essen",
+       "to eat"
+      ],
+      [
+       "uống",
+       "trinken",
+       "to drink"
+      ],
+      [
+       "làm",
+       "machen / tun",
+       "to do / to make"
+      ],
+      [
+       "sống",
+       "wohnen",
+       "to live (reside)"
+      ],
+      [
+       "cho",
+       "geben",
+       "to give"
+      ]
+     ]
+    },
+    {
+     "id": "v06",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Verben 2",
+      "en": "Key verbs 2"
+     },
+     "words": [
+      [
+       "hiểu",
+       "verstehen",
+       "to understand"
+      ],
+      [
+       "biết",
+       "wissen",
+       "to know"
+      ],
+      [
+       "cần",
+       "brauchen",
+       "to need"
+      ],
+      [
+       "trả tiền",
+       "bezahlen",
+       "to pay"
+      ],
+      [
+       "mua",
+       "kaufen",
+       "to buy"
+      ],
+      [
+       "thích",
+       "mögen",
+       "to like"
+      ],
+      [
+       "thấy",
+       "sehen",
+       "to see"
+      ],
+      [
+       "làm việc",
+       "arbeiten",
+       "to work"
+      ],
+      [
+       "đọc",
+       "lesen",
+       "to read"
+      ],
+      [
+       "viết",
+       "schreiben",
+       "to write"
+      ],
+      [
+       "nghe",
+       "hören",
+       "to hear"
+      ],
+      [
+       "ngủ",
+       "schlafen",
+       "to sleep"
+      ]
+     ]
+    },
+    {
+     "id": "v07",
+     "type": "vocab",
+     "title": {
+      "de": "Zahlen 0–10",
+      "en": "Numbers 0–10"
+     },
+     "notes": [
+      {
+       "de": "Vietnamesisch hat sechs Töne, die in der Schrift markiert sind: ma (Geist), má (Mutter), mà (aber), mả (Grab), mã (Pferd), mạ (Reissetzling). Beim Tippen darfst du sie weglassen – das zählt als „fast richtig“.",
+       "en": "Vietnamese has six tones, marked in writing: ma (ghost), má (mother), mà (but), mả (grave), mã (horse), mạ (rice seedling). You may leave them out when typing – that counts as “almost correct”."
+      }
+     ],
+     "words": [
+      [
+       "số không",
+       "null",
+       "zero"
+      ],
+      [
+       "một",
+       "eins",
+       "one"
+      ],
+      [
+       "hai",
+       "zwei",
+       "two"
+      ],
+      [
+       "ba",
+       "drei",
+       "three"
+      ],
+      [
+       "bốn",
+       "vier",
+       "four"
+      ],
+      [
+       "năm",
+       "fünf",
+       "five"
+      ],
+      [
+       "sáu",
+       "sechs",
+       "six"
+      ],
+      [
+       "bảy",
+       "sieben",
+       "seven"
+      ],
+      [
+       "tám",
+       "acht",
+       "eight"
+      ],
+      [
+       "chín",
+       "neun",
+       "nine"
+      ],
+      [
+       "mười",
+       "zehn",
+       "ten"
+      ],
+      [
+       "số",
+       "die Zahl / die Nummer",
+       "the number"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u2",
+   "title": {
+    "de": "Erste Grammatik",
+    "en": "First grammar"
+   },
+   "lessons": [
+    {
+     "id": "g01",
+     "type": "grammar",
+     "title": {
+      "de": "Die sechs Töne",
+      "en": "The six tones"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Vietnamesisch schreibt man mit lateinischen Buchstaben. Die Zeichen über und unter den Vokalen zeigen den Ton – und der Ton ändert die Bedeutung."
+       },
+       {
+        "table": [
+         [
+          "Zeichen",
+          "Ton",
+          "Beispiel"
+         ],
+         [
+          "a",
+          "mittel, gleichbleibend",
+          "ma – Geist"
+         ],
+         [
+          "á",
+          "hoch, steigend",
+          "má – Mutter"
+         ],
+         [
+          "à",
+          "tief, fallend",
+          "mà – aber"
+         ],
+         [
+          "ả",
+          "fallend, dann steigend",
+          "mả – Grab"
+         ],
+         [
+          "ã",
+          "steigend mit Knick",
+          "mã – Pferd"
+         ],
+         [
+          "ạ",
+          "kurz, tief, abgehackt",
+          "mạ – Reissetzling"
+         ]
+        ]
+       },
+       {
+        "tip": "Dazu kommen Buchstaben mit Zusatzzeichen: ă, â, ê, ô, ơ, ư sind eigene Vokale, đ ist ein normales d, aber d spricht man im Norden wie „s“ in „Rose“."
+       }
+      ],
+      "en": [
+       {
+        "p": "Vietnamese is written in Latin letters. The marks above and below the vowels show the tone – and the tone changes the meaning."
+       },
+       {
+        "table": [
+         [
+          "Mark",
+          "Tone",
+          "Example"
+         ],
+         [
+          "a",
+          "mid, level",
+          "ma – ghost"
+         ],
+         [
+          "á",
+          "high, rising",
+          "má – mother"
+         ],
+         [
+          "à",
+          "low, falling",
+          "mà – but"
+         ],
+         [
+          "ả",
+          "dipping, then rising",
+          "mả – grave"
+         ],
+         [
+          "ã",
+          "rising with a break",
+          "mã – horse"
+         ],
+         [
+          "ạ",
+          "short, low, cut off",
+          "mạ – rice seedling"
+         ]
+        ]
+       },
+       {
+        "tip": "On top of that, some letters carry extra marks: ă, â, ê, ô, ơ, ư are separate vowels, đ is a normal d, but d itself is said like “z” in the north."
+       }
+      ]
+     },
+     "exercises": [
+      [
+       {
+        "de": "Welches Wort heißt „Mutter“?",
+        "en": "Which word means “mother”?"
+       },
+       "má",
+       "",
+       [
+        "ma",
+        "má",
+        "mà"
+       ]
+      ],
+      [
+       {
+        "de": "Welches Wort heißt „aber“?",
+        "en": "Which word means “but”?"
+       },
+       "mà",
+       "",
+       [
+        "mà",
+        "mả",
+        "mạ"
+       ]
+      ],
+      [
+       {
+        "de": "Welcher Ton ist á?",
+        "en": "Which tone is á?"
+       },
+       {
+        "de": "hoch, steigend",
+        "en": "high, rising"
+       },
+       "",
+       [
+        {
+         "de": "hoch, steigend",
+         "en": "high, rising"
+        },
+        {
+         "de": "tief, fallend",
+         "en": "low, falling"
+        },
+        {
+         "de": "kurz, abgehackt",
+         "en": "short, cut off"
+        }
+       ]
+      ],
+      [
+       {
+        "de": "Welcher Ton ist ạ?",
+        "en": "Which tone is ạ?"
+       },
+       {
+        "de": "kurz, tief, abgehackt",
+        "en": "short, low, cut off"
+       },
+       "",
+       [
+        {
+         "de": "mittel, gleichbleibend",
+         "en": "mid, level"
+        },
+        {
+         "de": "kurz, tief, abgehackt",
+         "en": "short, low, cut off"
+        },
+        {
+         "de": "hoch, steigend",
+         "en": "high, rising"
+        }
+       ]
+      ],
+      [
+       {
+        "de": "Wie spricht man đ aus?",
+        "en": "How is đ pronounced?"
+       },
+       {
+        "de": "wie ein normales d",
+        "en": "like a normal d"
+       },
+       "",
+       [
+        {
+         "de": "wie ein normales d",
+         "en": "like a normal d"
+        },
+        {
+         "de": "wie ein s",
+         "en": "like an s"
+        },
+        {
+         "de": "gar nicht",
+         "en": "not at all"
+        }
+       ]
+      ]
+     ]
+    },
+    {
+     "id": "g02",
+     "type": "grammar",
+     "title": {
+      "de": "là & Verben ohne Endungen",
+      "en": "là & verbs without endings"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Verben ändern sich nie. là („sein“) steht nur zwischen zwei Nomen. Vor Adjektiven fällt „sein“ weg."
+       },
+       {
+        "ex": [
+         [
+          "Tôi là người Đức.",
+          "Ich bin Deutsche(r)."
+         ],
+         [
+          "Cái này đắt.",
+          "Das hier (ist) teuer."
+         ],
+         [
+          "Họ ăn phở.",
+          "Sie essen Phở."
+         ]
+        ]
+       },
+       {
+        "tip": "Adjektive stehen nach dem Nomen: khách sạn tốt = Hotel gut = ein gutes Hotel."
+       }
+      ],
+      "en": [
+       {
+        "p": "Verbs never change. là (“to be”) only goes between two nouns. Before adjectives “to be” is left out."
+       },
+       {
+        "ex": [
+         [
+          "Tôi là người Đức.",
+          "I'm German."
+         ],
+         [
+          "Cái này đắt.",
+          "This (is) expensive."
+         ],
+         [
+          "Họ ăn phở.",
+          "They eat phở."
+         ]
+        ]
+       },
+       {
+        "tip": "Adjectives come after the noun: khách sạn tốt = hotel good = a good hotel."
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "Tôi ___ người Đức.",
+       "là",
+       {
+        "de": "Ich bin Deutsche(r).",
+        "en": "I'm German."
+       },
+       [
+        "là",
+        "có",
+        "rất"
+       ]
+      ],
+      [
+       "Cái này ___ đắt.",
+       "rất",
+       {
+        "de": "Das hier ist sehr teuer.",
+        "en": "This is very expensive."
+       },
+       [
+        "là",
+        "rất"
+       ]
+      ],
+      [
+       "Anh ấy ___ bác sĩ.",
+       "là",
+       {
+        "de": "Er ist Arzt.",
+        "en": "He is a doctor."
+       },
+       [
+        "là",
+        "rất",
+        "có"
+       ]
+      ],
+      [
+       {
+        "de": "ein gutes Hotel",
+        "en": "a good hotel"
+       },
+       "khách sạn tốt",
+       "",
+       [
+        "khách sạn tốt",
+        "tốt khách sạn"
+       ],
+       {
+        "de": "Wähle die richtige Reihenfolge",
+        "en": "Choose the right word order"
+       }
+      ],
+      [
+       "Chúng tôi ___ phở.",
+       "ăn",
+       {
+        "de": "Wir essen Phở.",
+        "en": "We eat phở."
+       },
+       [
+        "ăn",
+        "là"
+       ]
+      ],
+      [
+       "Đây ___ bạn tôi.",
+       "là",
+       {
+        "de": "Das ist mein Freund.",
+        "en": "This is my friend."
+       },
+       null
+      ],
+      [
+       "Tôi ___ cà phê.",
+       "uống",
+       {
+        "de": "Ich trinke Kaffee.",
+        "en": "I drink coffee."
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g03",
+     "type": "grammar",
+     "title": {
+      "de": "Verneinung & Fragen",
+      "en": "Negation & questions"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "không vor dem Verb verneint. Eine Ja/Nein-Frage rahmt das Verb ein: có … không?"
+       },
+       {
+        "ex": [
+         [
+          "Tôi không hiểu.",
+          "Ich verstehe nicht."
+         ],
+         [
+          "Bạn có nói tiếng Anh không?",
+          "Sprichst du Englisch?"
+         ],
+         [
+          "– Có. / – Không.",
+          "– Ja. / – Nein."
+         ]
+        ]
+       },
+       {
+        "tip": "Bei là verneint man mit không phải là: Tôi không phải là người Anh. (Ich bin kein Engländer.)"
+       }
+      ],
+      "en": [
+       {
+        "p": "không before the verb negates. A yes/no question wraps the verb: có … không?"
+       },
+       {
+        "ex": [
+         [
+          "Tôi không hiểu.",
+          "I don't understand."
+         ],
+         [
+          "Bạn có nói tiếng Anh không?",
+          "Do you speak English?"
+         ],
+         [
+          "– Có. / – Không.",
+          "– Yes. / – No."
+         ]
+        ]
+       },
+       {
+        "tip": "With là you negate with không phải là: Tôi không phải là người Anh. (I'm not English.)"
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "Tôi ___ hiểu.",
+       "không",
+       {
+        "de": "Ich verstehe nicht.",
+        "en": "I don't understand."
+       },
+       [
+        "không",
+        "có",
+        "là"
+       ]
+      ],
+      [
+       "Bạn có nói tiếng Anh ___?",
+       "không",
+       {
+        "de": "Sprichst du Englisch?",
+        "en": "Do you speak English?"
+       },
+       [
+        "không",
+        "có",
+        "gì"
+       ]
+      ],
+      [
+       "Có xa ___?",
+       "không",
+       {
+        "de": "Ist es weit?",
+        "en": "Is it far?"
+       },
+       [
+        "không",
+        "là",
+        "rất"
+       ]
+      ],
+      [
+       "Tôi không phải ___ người Anh.",
+       "là",
+       {
+        "de": "Ich bin kein Engländer.",
+        "en": "I'm not English."
+       },
+       [
+        "là",
+        "có",
+        "không"
+       ]
+      ],
+      [
+       "Bạn ___ khỏe không?",
+       "có",
+       {
+        "de": "Geht es dir gut?",
+        "en": "Are you well?"
+       },
+       [
+        "có",
+        "là",
+        "rất"
+       ]
+      ],
+      [
+       "Tôi ___ biết.",
+       "không",
+       {
+        "de": "Ich weiß nicht.",
+        "en": "I don't know."
+       },
+       null
+      ],
+      [
+       "Bạn có muốn uống bia ___?",
+       "không",
+       {
+        "de": "Möchtest du Bier trinken?",
+        "en": "Would you like a beer?"
+       },
+       null
+      ]
+     ]
+    }
+   ],
+   "subtitle": {
+    "de": "Die sechs Töne, là & keine Konjugation, không & có … không?",
+    "en": "the six tones, là & no conjugation, không & có … không?"
+   }
+  },
+  {
+   "id": "u3",
+   "title": {
+    "de": "Einfache Bitten & Fragen",
+    "en": "Simple requests & questions"
+   },
+   "subtitle": {
+    "de": "Wo bin ich? Wo ist …? Können Sie bitte …? Uhrzeit, Datum, bestellen, bezahlen, Fahrkarten",
+    "en": "Where am I? Where is …? Can you please …? Time, date, ordering, paying, tickets"
+   },
+   "lessons": [
+    {
+     "id": "v08",
+     "type": "vocab",
+     "title": {
+      "de": "Wo bin ich? Wo ist …?",
+      "en": "Where am I? Where is …?"
+     },
+     "words": [
+      [
+       "tôi đang ở đâu?",
+       "wo bin ich?",
+       "where am I?"
+      ],
+      [
+       "tôi bị lạc",
+       "ich habe mich verlaufen",
+       "I'm lost"
+      ],
+      [
+       "nhà vệ sinh ở đâu?",
+       "wo ist die Toilette?",
+       "where is the toilet?"
+      ],
+      [
+       "nhà vệ sinh",
+       "die Toilette",
+       "the toilet"
+      ],
+      [
+       "… ở đâu?",
+       "wo ist …?",
+       "where is …?"
+      ],
+      [
+       "có xa không?",
+       "ist es weit?",
+       "is it far?"
+      ],
+      [
+       "bên trái",
+       "links",
+       "(on the) left"
+      ],
+      [
+       "bên phải",
+       "rechts",
+       "(on the) right"
+      ],
+      [
+       "đi thẳng",
+       "geradeaus gehen",
+       "go straight ahead"
+      ],
+      [
+       "gần",
+       "nah / in der Nähe",
+       "near / close by"
+      ],
+      [
+       "xa",
+       "weit weg",
+       "far away"
+      ],
+      [
+       "bản đồ",
+       "die Landkarte / der Stadtplan",
+       "the map"
+      ]
+     ]
+    },
+    {
+     "id": "v09",
+     "type": "vocab",
+     "title": {
+      "de": "Können Sie bitte …? Einfache Bitten",
+      "en": "Can you please …? Simple requests"
+     },
+     "words": [
+      [
+       "bạn giúp tôi được không?",
+       "können Sie mir helfen?",
+       "can you help me?"
+      ],
+      [
+       "cứu tôi với!",
+       "Hilfe!",
+       "help!"
+      ],
+      [
+       "cho tôi hỏi …",
+       "darf ich fragen …?",
+       "may I ask …?"
+      ],
+      [
+       "chỉ cho tôi được không?",
+       "können Sie es mir zeigen?",
+       "can you show me?"
+      ],
+      [
+       "viết ra giúp tôi được không?",
+       "können Sie das aufschreiben?",
+       "can you write it down?"
+      ],
+      [
+       "tôi có thể … không?",
+       "darf ich …?",
+       "may I …?"
+      ],
+      [
+       "có … không?",
+       "haben Sie …?",
+       "do you have …?"
+      ],
+      [
+       "cho tôi …",
+       "ich hätte gern … (wörtlich: gib mir …)",
+       "I'd like … (literally: give me …)"
+      ],
+      [
+       "tôi cần …",
+       "ich brauche …",
+       "I need …"
+      ],
+      [
+       "đợi một chút",
+       "einen Moment, bitte",
+       "one moment, please"
+      ],
+      [
+       "xin lỗi, cho tôi qua",
+       "Entschuldigung, darf ich mal?",
+       "excuse me (may I get past?)"
+      ]
+     ]
+    },
+    {
+     "id": "v10",
+     "type": "vocab",
+     "title": {
+      "de": "Wenn du nicht verstehst",
+      "en": "When you don't understand"
+     },
+     "words": [
+      [
+       "tôi không hiểu",
+       "ich verstehe nicht",
+       "I don't understand"
+      ],
+      [
+       "bạn nói lại được không?",
+       "können Sie das wiederholen?",
+       "can you repeat that?"
+      ],
+      [
+       "nói chậm thôi",
+       "bitte langsamer sprechen",
+       "please speak slowly"
+      ],
+      [
+       "bạn nói tiếng Anh được không?",
+       "sprechen Sie Englisch?",
+       "do you speak English?"
+      ],
+      [
+       "tôi không biết",
+       "ich weiß nicht",
+       "I don't know"
+      ],
+      [
+       "… tiếng Việt nói thế nào?",
+       "wie sagt man … auf Vietnamesisch?",
+       "how do you say … in Vietnamese?"
+      ],
+      [
+       "… nghĩa là gì?",
+       "was bedeutet …?",
+       "what does … mean?"
+      ],
+      [
+       "từ",
+       "das Wort",
+       "the word"
+      ],
+      [
+       "được",
+       "in Ordnung / okay",
+       "OK / all right"
+      ],
+      [
+       "tất nhiên",
+       "klar / natürlich",
+       "sure / of course"
+      ],
+      [
+       "không sao",
+       "kein Problem",
+       "no problem"
+      ]
+     ]
+    },
+    {
+     "id": "v11",
+     "type": "vocab",
+     "title": {
+      "de": "Zahlen 11–30",
+      "en": "Numbers 11–30"
+     },
+     "words": [
+      [
+       "mười một",
+       "elf",
+       "eleven"
+      ],
+      [
+       "mười hai",
+       "zwölf",
+       "twelve"
+      ],
+      [
+       "mười ba",
+       "dreizehn",
+       "thirteen"
+      ],
+      [
+       "mười bốn",
+       "vierzehn",
+       "fourteen"
+      ],
+      [
+       "mười lăm",
+       "fünfzehn",
+       "fifteen"
+      ],
+      [
+       "mười sáu",
+       "sechzehn",
+       "sixteen"
+      ],
+      [
+       "mười bảy",
+       "siebzehn",
+       "seventeen"
+      ],
+      [
+       "mười tám",
+       "achtzehn",
+       "eighteen"
+      ],
+      [
+       "mười chín",
+       "neunzehn",
+       "nineteen"
+      ],
+      [
+       "hai mươi",
+       "zwanzig",
+       "twenty"
+      ],
+      [
+       "hai mươi mốt",
+       "einundzwanzig",
+       "twenty-one"
+      ],
+      [
+       "ba mươi",
+       "dreißig",
+       "thirty"
+      ]
+     ]
+    },
+    {
+     "id": "v12",
+     "type": "vocab",
+     "title": {
+      "de": "Wie spät ist es?",
+      "en": "What time is it?"
+     },
+     "words": [
+      [
+       "mấy giờ rồi?",
+       "wie spät ist es?",
+       "what time is it?"
+      ],
+      [
+       "giờ",
+       "die Stunde / die Uhr",
+       "the hour / o'clock"
+      ],
+      [
+       "phút",
+       "die Minute",
+       "the minute"
+      ],
+      [
+       "rưỡi",
+       "… und eine halbe (ba giờ rưỡi = 3:30)",
+       "half past (ba giờ rưỡi = 3:30)"
+      ],
+      [
+       "bây giờ",
+       "jetzt",
+       "now"
+      ],
+      [
+       "lát nữa",
+       "später",
+       "later"
+      ],
+      [
+       "trước",
+       "vorher",
+       "before"
+      ],
+      [
+       "sớm",
+       "früh",
+       "early"
+      ],
+      [
+       "muộn",
+       "spät",
+       "late"
+      ],
+      [
+       "buổi sáng",
+       "der Morgen",
+       "the morning"
+      ],
+      [
+       "buổi chiều",
+       "der Nachmittag",
+       "the afternoon"
+      ],
+      [
+       "buổi tối",
+       "der Abend",
+       "the evening"
+      ],
+      [
+       "ban đêm",
+       "die Nacht",
+       "the night"
+      ]
+     ]
+    },
+    {
+     "id": "v13",
+     "type": "vocab",
+     "title": {
+      "de": "Welcher Tag ist heute?",
+      "en": "What day is it today?"
+     },
+     "words": [
+      [
+       "hôm nay là thứ mấy?",
+       "welcher Tag ist heute?",
+       "what day is it today?"
+      ],
+      [
+       "hôm nay",
+       "heute",
+       "today"
+      ],
+      [
+       "ngày mai",
+       "morgen",
+       "tomorrow"
+      ],
+      [
+       "hôm qua",
+       "gestern",
+       "yesterday"
+      ],
+      [
+       "thứ hai",
+       "Montag",
+       "Monday"
+      ],
+      [
+       "thứ ba",
+       "Dienstag",
+       "Tuesday"
+      ],
+      [
+       "thứ tư",
+       "Mittwoch",
+       "Wednesday"
+      ],
+      [
+       "thứ năm",
+       "Donnerstag",
+       "Thursday"
+      ],
+      [
+       "thứ sáu",
+       "Freitag",
+       "Friday"
+      ],
+      [
+       "thứ bảy",
+       "Samstag",
+       "Saturday"
+      ],
+      [
+       "chủ nhật",
+       "Sonntag",
+       "Sunday"
+      ],
+      [
+       "ngày",
+       "der Tag",
+       "the day"
+      ],
+      [
+       "tuần",
+       "die Woche",
+       "the week"
+      ]
+     ]
+    },
+    {
+     "id": "v14",
+     "type": "vocab",
+     "title": {
+      "de": "Sich vorstellen",
+      "en": "Introducing yourself"
+     },
+     "words": [
+      [
+       "tôi tên là …",
+       "ich heiße …",
+       "my name is …"
+      ],
+      [
+       "bạn tên là gì?",
+       "wie heißen Sie?",
+       "what's your name?"
+      ],
+      [
+       "rất vui được gặp bạn",
+       "freut mich",
+       "nice to meet you"
+      ],
+      [
+       "tên",
+       "der Name",
+       "the name"
+      ],
+      [
+       "tôi đến từ …",
+       "ich komme aus …",
+       "I'm from …"
+      ],
+      [
+       "bạn từ đâu đến?",
+       "woher kommen Sie?",
+       "where are you from?"
+      ],
+      [
+       "tôi sống ở …",
+       "ich wohne in …",
+       "I live in …"
+      ],
+      [
+       "tôi nói được một chút tiếng Việt",
+       "ich spreche ein bisschen Vietnamesisch",
+       "I speak a little Vietnamese"
+      ],
+      [
+       "nước Đức",
+       "Deutschland",
+       "Germany"
+      ],
+      [
+       "tiếng Đức",
+       "Deutsch (die Sprache)",
+       "German (the language)"
+      ],
+      [
+       "tiếng Anh",
+       "Englisch (die Sprache)",
+       "English (the language)"
+      ],
+      [
+       "tiếng Việt",
+       "Vietnamesisch (die Sprache)",
+       "Vietnamese (the language)"
+      ]
+     ]
+    },
+    {
+     "id": "v15",
+     "type": "vocab",
+     "title": {
+      "de": "Im Café: bestellen",
+      "en": "At the café: ordering"
+     },
+     "words": [
+      [
+       "cà phê",
+       "der Kaffee",
+       "the coffee"
+      ],
+      [
+       "trà",
+       "der Tee",
+       "the tea"
+      ],
+      [
+       "nước",
+       "das Wasser",
+       "the water"
+      ],
+      [
+       "bia",
+       "das Bier",
+       "the beer"
+      ],
+      [
+       "rượu vang",
+       "der Wein",
+       "the wine"
+      ],
+      [
+       "nước ép",
+       "der Saft",
+       "the juice"
+      ],
+      [
+       "sữa",
+       "die Milch",
+       "the milk"
+      ],
+      [
+       "đường",
+       "der Zucker",
+       "the sugar"
+      ],
+      [
+       "bánh mì",
+       "das Brot",
+       "the bread"
+      ],
+      [
+       "thêm một cái nữa",
+       "noch eins, bitte",
+       "one more, please"
+      ],
+      [
+       "tính tiền!",
+       "zahlen, bitte!",
+       "the bill, please!"
+      ]
+     ]
+    },
+    {
+     "id": "v16",
+     "type": "vocab",
+     "title": {
+      "de": "Bezahlen: Was kostet das?",
+      "en": "Paying: how much is it?"
+     },
+     "words": [
+      [
+       "bao nhiêu tiền?",
+       "wie viel kostet das?",
+       "how much is it?"
+      ],
+      [
+       "tiền",
+       "das Geld",
+       "the money"
+      ],
+      [
+       "đồng",
+       "der Đồng",
+       "the đồng"
+      ],
+      [
+       "thẻ",
+       "die Karte (Bankkarte)",
+       "the (bank) card"
+      ],
+      [
+       "trả bằng thẻ được không?",
+       "kann ich mit Karte zahlen?",
+       "can I pay by card?"
+      ],
+      [
+       "tiền mặt",
+       "bar / das Bargeld",
+       "cash"
+      ],
+      [
+       "giá",
+       "der Preis",
+       "the price"
+      ],
+      [
+       "đắt",
+       "teuer",
+       "expensive"
+      ],
+      [
+       "rẻ",
+       "billig",
+       "cheap"
+      ],
+      [
+       "đắt quá",
+       "das ist zu teuer",
+       "that's too expensive"
+      ],
+      [
+       "túi",
+       "die Tüte",
+       "the bag"
+      ],
+      [
+       "hóa đơn",
+       "die Quittung",
+       "the receipt"
+      ]
+     ]
+    },
+    {
+     "id": "v17",
+     "type": "vocab",
+     "title": {
+      "de": "Unterwegs: Fahrkarten & Verkehrsmittel",
+      "en": "Getting around: tickets & transport"
+     },
+     "words": [
+      [
+       "vé",
+       "die Fahrkarte / das Ticket",
+       "the ticket"
+      ],
+      [
+       "một vé đi …",
+       "eine Fahrkarte nach …",
+       "a ticket to …"
+      ],
+      [
+       "mấy giờ … chạy?",
+       "wann fährt … ab?",
+       "what time does … leave?"
+      ],
+      [
+       "xe buýt",
+       "der Bus",
+       "the bus"
+      ],
+      [
+       "tàu hỏa",
+       "der Zug",
+       "the train"
+      ],
+      [
+       "tàu điện ngầm",
+       "die U-Bahn",
+       "the underground / metro"
+      ],
+      [
+       "trạm xe buýt",
+       "die Haltestelle",
+       "the stop"
+      ],
+      [
+       "ga",
+       "der Bahnhof",
+       "the station"
+      ],
+      [
+       "tắc xi",
+       "das Taxi",
+       "the taxi"
+      ],
+      [
+       "sân bay",
+       "der Flughafen",
+       "the airport"
+      ],
+      [
+       "ô tô",
+       "das Auto",
+       "the car"
+      ],
+      [
+       "máy bay",
+       "das Flugzeug",
+       "the plane"
+      ]
+     ]
+    },
+    {
+     "id": "v18",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Orte in der Stadt",
+      "en": "Important places in town"
+     },
+     "words": [
+      [
+       "hiệu thuốc",
+       "die Apotheke",
+       "the pharmacy"
+      ],
+      [
+       "siêu thị",
+       "der Supermarkt",
+       "the supermarket"
+      ],
+      [
+       "cây ATM",
+       "der Geldautomat",
+       "the cash machine / ATM"
+      ],
+      [
+       "nhà hàng",
+       "das Restaurant",
+       "the restaurant"
+      ],
+      [
+       "ngân hàng",
+       "die Bank",
+       "the bank"
+      ],
+      [
+       "cửa hàng",
+       "der Laden",
+       "the shop"
+      ],
+      [
+       "chợ",
+       "der Markt",
+       "the market"
+      ],
+      [
+       "bệnh viện",
+       "das Krankenhaus",
+       "the hospital"
+      ],
+      [
+       "khách sạn",
+       "das Hotel",
+       "the hotel"
+      ],
+      [
+       "mở cửa",
+       "geöffnet / offen",
+       "open"
+      ],
+      [
+       "đóng cửa",
+       "geschlossen",
+       "closed"
+      ],
+      [
+       "phố",
+       "die Straße (in der Stadt)",
+       "the street (in town)"
+      ],
+      [
+       "thành phố",
+       "die Stadt",
+       "the city / town"
+      ]
+     ]
+    },
+    {
+     "id": "v19",
+     "type": "vocab",
+     "title": {
+      "de": "Im Restaurant",
+      "en": "At the restaurant"
+     },
+     "words": [
+      [
+       "bàn cho hai người",
+       "einen Tisch für zwei, bitte",
+       "a table for two, please"
+      ],
+      [
+       "thực đơn",
+       "die Speisekarte",
+       "the menu"
+      ],
+      [
+       "phục vụ",
+       "der Kellner",
+       "the waiter"
+      ],
+      [
+       "đồ ăn",
+       "das Essen",
+       "the food"
+      ],
+      [
+       "thịt",
+       "das Fleisch",
+       "the meat"
+      ],
+      [
+       "cá",
+       "der Fisch",
+       "the fish"
+      ],
+      [
+       "tôi ăn chay",
+       "vegetarisch",
+       "vegetarian"
+      ],
+      [
+       "ngon",
+       "lecker",
+       "delicious"
+      ],
+      [
+       "chúc ngon miệng",
+       "guten Appetit",
+       "enjoy your meal"
+      ],
+      [
+       "dô!",
+       "Prost!",
+       "cheers!"
+      ],
+      [
+       "bữa tối",
+       "das Abendessen",
+       "the dinner"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u4",
+   "title": {
+    "de": "Einfache Grammatik",
+    "en": "Simple grammar"
+   },
+   "lessons": [
+    {
+     "id": "g04",
+     "type": "grammar",
+     "title": {
+      "de": "Zeit: đã, đang, sẽ",
+      "en": "Time: đã, đang, sẽ"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Statt Zeitformen gibt es kleine Wörter vor dem Verb – oft lässt man sie weg, wenn die Zeit klar ist."
+       },
+       {
+        "table": [
+         [
+          "Wort",
+          "Bedeutung",
+          "Beispiel"
+         ],
+         [
+          "đã",
+          "schon / vorbei",
+          "Tôi đã ăn."
+         ],
+         [
+          "đang",
+          "gerade (dabei)",
+          "Tôi đang ăn."
+         ],
+         [
+          "sẽ",
+          "werden (Zukunft)",
+          "Tôi sẽ ăn."
+         ],
+         [
+          "chưa",
+          "noch nicht",
+          "Tôi chưa ăn."
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "Instead of tenses there are small words before the verb – often left out when the time is clear."
+       },
+       {
+        "table": [
+         [
+          "Word",
+          "Meaning",
+          "Example"
+         ],
+         [
+          "đã",
+          "already / past",
+          "Tôi đã ăn."
+         ],
+         [
+          "đang",
+          "right now",
+          "Tôi đang ăn."
+         ],
+         [
+          "sẽ",
+          "will (future)",
+          "Tôi sẽ ăn."
+         ],
+         [
+          "chưa",
+          "not yet",
+          "Tôi chưa ăn."
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "Tôi ___ ăn rồi.",
+       "đã",
+       {
+        "de": "Ich habe schon gegessen.",
+        "en": "I've already eaten."
+       },
+       [
+        "đã",
+        "đang",
+        "sẽ"
+       ]
+      ],
+      [
+       "Anh ấy ___ ngủ.",
+       "đang",
+       {
+        "de": "Er schläft gerade.",
+        "en": "He's sleeping right now."
+       },
+       [
+        "đã",
+        "đang",
+        "sẽ"
+       ]
+      ],
+      [
+       "Ngày mai tôi ___ đi Huế.",
+       "sẽ",
+       {
+        "de": "Morgen fahre ich nach Huế.",
+        "en": "Tomorrow I'll go to Huế."
+       },
+       [
+        "đã",
+        "đang",
+        "sẽ"
+       ]
+      ],
+      [
+       "Tôi ___ ăn.",
+       "chưa",
+       {
+        "de": "Ich habe noch nicht gegessen.",
+        "en": "I haven't eaten yet."
+       },
+       [
+        "chưa",
+        "không",
+        "đang"
+       ]
+      ],
+      [
+       "Xe buýt ___ đến.",
+       "đang",
+       {
+        "de": "Der Bus kommt gerade.",
+        "en": "The bus is coming."
+       },
+       [
+        "đang",
+        "chưa"
+       ]
+      ],
+      [
+       "Chúng tôi ___ đi Hà Nội.",
+       "sẽ",
+       {
+        "de": "Wir werden nach Hanoi fahren.",
+        "en": "We'll go to Hanoi."
+       },
+       null
+      ],
+      [
+       "Tôi ___ hiểu rồi.",
+       "đã",
+       {
+        "de": "Ich habe verstanden.",
+        "en": "I've understood."
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g05",
+     "type": "grammar",
+     "title": {
+      "de": "Anreden: anh, chị, em",
+      "en": "Forms of address: anh, chị, em"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Statt „du“ und „Sie“ benutzt man Familienwörter – je nach Alter und Geschlecht der Person:"
+       },
+       {
+        "table": [
+         [
+          "Wort",
+          "für"
+         ],
+         [
+          "anh",
+          "Mann, etwas älter als du"
+         ],
+         [
+          "chị",
+          "Frau, etwas älter als du"
+         ],
+         [
+          "em",
+          "jemand Jüngeres"
+         ],
+         [
+          "ông / bà",
+          "älterer Herr / ältere Dame"
+         ],
+         [
+          "bạn",
+          "Gleichaltrige, neutral"
+         ]
+        ]
+       },
+       {
+        "ex": [
+         [
+          "Chào anh!",
+          "Hallo! (zu einem jungen Mann)"
+         ],
+         [
+          "Chị ơi!",
+          "Entschuldigung! (eine Kellnerin rufen)"
+         ],
+         [
+          "Em ơi, tính tiền!",
+          "Zahlen, bitte! (zu jüngerem Personal)"
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "Instead of a single “you”, Vietnamese uses family words – depending on the person's age and gender:"
+       },
+       {
+        "table": [
+         [
+          "Word",
+          "for"
+         ],
+         [
+          "anh",
+          "a man slightly older than you"
+         ],
+         [
+          "chị",
+          "a woman slightly older than you"
+         ],
+         [
+          "em",
+          "someone younger"
+         ],
+         [
+          "ông / bà",
+          "an elderly man / woman"
+         ],
+         [
+          "bạn",
+          "peers, neutral"
+         ]
+        ]
+       },
+       {
+        "ex": [
+         [
+          "Chào anh!",
+          "Hello! (to a young man)"
+         ],
+         [
+          "Chị ơi!",
+          "Excuse me! (calling a waitress)"
+         ],
+         [
+          "Em ơi, tính tiền!",
+          "The bill, please! (to younger staff)"
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       {
+        "de": "Hallo! (zu einem etwas älteren Mann)",
+        "en": "Hello! (to a slightly older man)"
+       },
+       "Chào anh!",
+       "",
+       [
+        "Chào anh!",
+        "Chào chị!",
+        "Chào em!"
+       ],
+       {
+        "de": "Wähle die passende Begrüßung",
+        "en": "Choose the right greeting"
+       }
+      ],
+      [
+       {
+        "de": "Hallo! (zu einer etwas älteren Frau)",
+        "en": "Hello! (to a slightly older woman)"
+       },
+       "Chào chị!",
+       "",
+       [
+        "Chào anh!",
+        "Chào chị!",
+        "Chào ông!"
+       ],
+       {
+        "de": "Wähle die passende Begrüßung",
+        "en": "Choose the right greeting"
+       }
+      ],
+      [
+       {
+        "de": "Hallo! (zu einer älteren Dame)",
+        "en": "Hello! (to an elderly lady)"
+       },
+       "Chào bà!",
+       "",
+       [
+        "Chào bà!",
+        "Chào em!",
+        "Chào bạn!"
+       ],
+       {
+        "de": "Wähle die passende Begrüßung",
+        "en": "Choose the right greeting"
+       }
+      ],
+      [
+       {
+        "de": "Zahlen, bitte! (zu einer jungen Kellnerin)",
+        "en": "The bill, please! (to a young waitress)"
+       },
+       "Em ơi, tính tiền!",
+       "",
+       [
+        "Em ơi, tính tiền!",
+        "Ông ơi, tính tiền!"
+       ],
+       {
+        "de": "Wähle den passenden Satz",
+        "en": "Choose the right sentence"
+       }
+      ],
+      [
+       {
+        "de": "Chào ___! (zu Gleichaltrigen)",
+        "en": "Chào ___! (to someone your age)"
+       },
+       "bạn",
+       {
+        "de": "Hallo!",
+        "en": "Hello!"
+       },
+       [
+        "bạn",
+        "ông",
+        "bà"
+       ]
+      ],
+      [
+       {
+        "de": "Cảm ơn ___! (zu einem etwas älteren Mann)",
+        "en": "Cảm ơn ___! (to a slightly older man)"
+       },
+       "anh",
+       {
+        "de": "Danke!",
+        "en": "Thank you!"
+       },
+       null
+      ]
+     ]
+    }
+   ],
+   "subtitle": {
+    "de": "Zeit mit đã / đang / sẽ, Anreden nach Alter",
+    "en": "time with đã / đang / sẽ, forms of address by age"
+   }
+  }
+ ]
+}

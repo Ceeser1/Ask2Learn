@@ -1,0 +1,2075 @@
+{
+ "id": "su-ID",
+ "language": "su",
+ "tag": "SU",
+ "name": {
+  "de": "Sundanesisch",
+  "en": "Sundanese"
+ },
+ "short": {
+  "de": "Sundanesisch",
+  "en": "Sundanese"
+ },
+ "variant": {
+  "de": "Sundanesisch (Westjava), mit höflichen Formen",
+  "en": "Sundanese (West Java), with polite forms"
+ },
+ "level": "A1",
+ "coverage": {
+  "de": "A1 Teile 1–4 – wird erweitert",
+  "en": "A1 parts 1–4 – more coming"
+ },
+ "natives": [
+  "de",
+  "en"
+ ],
+ "accents": "é",
+ "articles": [],
+ "equivalents": {},
+ "units": [
+  {
+   "id": "u1",
+   "title": {
+    "de": "Grundwortschatz",
+    "en": "Core words"
+   },
+   "subtitle": {
+    "de": "Die Wörter, die du überall brauchst",
+    "en": "The words you need everywhere"
+   },
+   "lessons": [
+    {
+     "id": "v01",
+     "type": "vocab",
+     "title": {
+      "de": "Begrüßen & Höflichkeit",
+      "en": "Greetings & politeness"
+     },
+     "notes": [
+      {
+       "de": "Wie im Javanischen gibt es eine vertraute (loma) und eine höfliche Sprachebene (lemes). Hier stehen meist die höflichen Formen – die passen bei Fremden immer.",
+       "en": "As in Javanese there's a familiar (loma) and a polite speech level (lemes). This course mostly uses the polite forms – always right with strangers."
+      }
+     ],
+     "words": [
+      [
+       "sampurasun",
+       "hallo (traditioneller Gruß; Antwort: rampés)",
+       "hello (traditional greeting; answer: rampés)"
+      ],
+      [
+       "hatur nuhun",
+       "danke",
+       "thank you"
+      ],
+      [
+       "mangga",
+       "bitte (beim Anbieten)",
+       "please (offering: go ahead)"
+      ],
+      [
+       "hapunten",
+       "Entschuldigung",
+       "sorry / excuse me"
+      ],
+      [
+       "sami-sami",
+       "gern geschehen",
+       "you're welcome"
+      ],
+      [
+       "wilujeng énjing",
+       "guten Morgen",
+       "good morning"
+      ],
+      [
+       "wilujeng siang",
+       "guten Tag",
+       "good afternoon / good day"
+      ],
+      [
+       "wilujeng wengi",
+       "guten Abend",
+       "good evening"
+      ],
+      [
+       "kumaha damang?",
+       "wie geht es Ihnen? (höflich)",
+       "how are you? (polite)"
+      ],
+      [
+       "damang, hatur nuhun",
+       "gut, danke",
+       "fine, thanks"
+      ],
+      [
+       "wilujeng angkat",
+       "gute Reise (zu dem, der geht)",
+       "safe travels (to the one leaving)"
+      ],
+      [
+       "dugi ka pendak deui",
+       "bis später",
+       "see you later"
+      ]
+     ]
+    },
+    {
+     "id": "v02",
+     "type": "vocab",
+     "title": {
+      "de": "Kleine Wörter",
+      "en": "Small words"
+     },
+     "words": [
+      [
+       "muhun",
+       "ja (höflich)",
+       "yes (polite)"
+      ],
+      [
+       "henteu",
+       "nein / nicht",
+       "no / not"
+      ],
+      [
+       "jeung",
+       "und / mit",
+       "and / with"
+      ],
+      [
+       "tapi",
+       "aber",
+       "but"
+      ],
+      [
+       "atawa",
+       "oder",
+       "or"
+      ],
+      [
+       "pisan",
+       "sehr (nach dem Wort)",
+       "very (after the word)"
+      ],
+      [
+       "di dieu",
+       "hier",
+       "here"
+      ],
+      [
+       "di ditu",
+       "dort",
+       "there"
+      ],
+      [
+       "ogé",
+       "auch",
+       "also / too"
+      ],
+      [
+       "meureun",
+       "vielleicht",
+       "maybe"
+      ]
+     ]
+    },
+    {
+     "id": "v03",
+     "type": "vocab",
+     "title": {
+      "de": "Personen",
+      "en": "People"
+     },
+     "notes": [
+      {
+       "de": "abdi ist das höfliche „ich“. Fast alle Sundanesen sprechen auch Indonesisch.",
+       "en": "abdi is the polite “I”. Almost all Sundanese people also speak Indonesian."
+      }
+     ],
+     "words": [
+      [
+       "abdi",
+       "ich (höflich)",
+       "I (polite)"
+      ],
+      [
+       "manéh",
+       "du (vertraut)",
+       "you (casual)"
+      ],
+      [
+       "anjeun",
+       "du / Sie (neutral-höflich)",
+       "you (neutral, polite)"
+      ],
+      [
+       "anjeunna",
+       "er / sie (höflich)",
+       "he / she (polite)"
+      ],
+      [
+       "urang",
+       "wir",
+       "we"
+      ],
+      [
+       "aranjeunna",
+       "sie (mehrere)",
+       "they"
+      ],
+      [
+       "jalma",
+       "die Person",
+       "the person"
+      ],
+      [
+       "lalaki",
+       "der Mann",
+       "the man"
+      ],
+      [
+       "awéwé",
+       "die Frau",
+       "the woman"
+      ],
+      [
+       "babaturan",
+       "der Freund / die Freundin",
+       "the friend"
+      ]
+     ]
+    },
+    {
+     "id": "v04",
+     "type": "vocab",
+     "title": {
+      "de": "Fragewörter",
+      "en": "Question words"
+     },
+     "words": [
+      [
+       "dimana",
+       "wo",
+       "where"
+      ],
+      [
+       "naon",
+       "was",
+       "what"
+      ],
+      [
+       "saha",
+       "wer",
+       "who"
+      ],
+      [
+       "iraha",
+       "wann",
+       "when"
+      ],
+      [
+       "kumaha",
+       "wie",
+       "how"
+      ],
+      [
+       "sabaraha",
+       "wie viel",
+       "how much"
+      ],
+      [
+       "nu mana",
+       "welche(r, s)",
+       "which"
+      ],
+      [
+       "naha",
+       "warum",
+       "why"
+      ],
+      [
+       "sabab",
+       "weil",
+       "because"
+      ],
+      [
+       "ti mana",
+       "woher",
+       "where from"
+      ],
+      [
+       "ka mana",
+       "wohin",
+       "where to"
+      ],
+      [
+       "jam sabaraha",
+       "um wie viel Uhr",
+       "at what time"
+      ]
+     ]
+    },
+    {
+     "id": "v05",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Verben 1",
+      "en": "Key verbs 1"
+     },
+     "words": [
+      [
+       "boga",
+       "haben",
+       "to have"
+      ],
+      [
+       "hayang",
+       "wollen",
+       "to want"
+      ],
+      [
+       "bisa",
+       "können",
+       "can / to be able to"
+      ],
+      [
+       "indit",
+       "gehen",
+       "to go"
+      ],
+      [
+       "datang",
+       "kommen",
+       "to come"
+      ],
+      [
+       "nyarios",
+       "sprechen (höflich)",
+       "to speak (polite)"
+      ],
+      [
+       "dahar",
+       "essen (höflich, über andere)",
+       "to eat (polite, about others)"
+      ],
+      [
+       "nginum",
+       "trinken",
+       "to drink"
+      ],
+      [
+       "nyieun",
+       "machen / tun",
+       "to do / to make"
+      ],
+      [
+       "cicing",
+       "wohnen",
+       "to live (reside)"
+      ],
+      [
+       "méré",
+       "geben",
+       "to give"
+      ]
+     ]
+    },
+    {
+     "id": "v06",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Verben 2",
+      "en": "Key verbs 2"
+     },
+     "words": [
+      [
+       "ngarti",
+       "verstehen",
+       "to understand"
+      ],
+      [
+       "terang",
+       "wissen",
+       "to know"
+      ],
+      [
+       "butuh",
+       "brauchen",
+       "to need"
+      ],
+      [
+       "mayar",
+       "bezahlen",
+       "to pay"
+      ],
+      [
+       "meuli",
+       "kaufen",
+       "to buy"
+      ],
+      [
+       "resep",
+       "mögen",
+       "to like"
+      ],
+      [
+       "ningali",
+       "sehen",
+       "to see"
+      ],
+      [
+       "digawé",
+       "arbeiten",
+       "to work"
+      ],
+      [
+       "maca",
+       "lesen",
+       "to read"
+      ],
+      [
+       "nulis",
+       "schreiben",
+       "to write"
+      ],
+      [
+       "ngadéngé",
+       "hören",
+       "to hear"
+      ],
+      [
+       "saré",
+       "schlafen",
+       "to sleep"
+      ]
+     ]
+    },
+    {
+     "id": "v07",
+     "type": "vocab",
+     "title": {
+      "de": "Zahlen 0–10",
+      "en": "Numbers 0–10"
+     },
+     "notes": [
+      {
+       "de": "eu ist ein eigener Vokal (ein dumpfes ö ohne runde Lippen), é ein geschlossenes e, e ohne Strich ein kurzes, dumpfes e.",
+       "en": "eu is a separate vowel (like a dull “uh” with spread lips), é a closed e, plain e a short, dull e."
+      }
+     ],
+     "words": [
+      [
+       "nol",
+       "null",
+       "zero"
+      ],
+      [
+       "hiji",
+       "eins",
+       "one"
+      ],
+      [
+       "dua",
+       "zwei",
+       "two"
+      ],
+      [
+       "tilu",
+       "drei",
+       "three"
+      ],
+      [
+       "opat",
+       "vier",
+       "four"
+      ],
+      [
+       "lima",
+       "fünf",
+       "five"
+      ],
+      [
+       "genep",
+       "sechs",
+       "six"
+      ],
+      [
+       "tujuh",
+       "sieben",
+       "seven"
+      ],
+      [
+       "dalapan",
+       "acht",
+       "eight"
+      ],
+      [
+       "salapan",
+       "neun",
+       "nine"
+      ],
+      [
+       "sapuluh",
+       "zehn",
+       "ten"
+      ],
+      [
+       "nomer",
+       "die Zahl / die Nummer",
+       "the number"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u2",
+   "title": {
+    "de": "Erste Grammatik",
+    "en": "First grammar"
+   },
+   "lessons": [
+    {
+     "id": "g01",
+     "type": "grammar",
+     "title": {
+      "de": "Vertraut & höflich",
+      "en": "Familiar & polite"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Viele Wörter gibt es vertraut (loma) und höflich (lemes). Mit Älteren und Fremden nimmt man lemes."
+       },
+       {
+        "table": [
+         [
+          "Bedeutung",
+          "loma",
+          "lemes"
+         ],
+         [
+          "ja",
+          "enya",
+          "muhun"
+         ],
+         [
+          "ich",
+          "aing",
+          "abdi"
+         ],
+         [
+          "essen",
+          "dahar",
+          "tuang"
+         ],
+         [
+          "wollen",
+          "hayang",
+          "hoyong"
+         ],
+         [
+          "können",
+          "bisa",
+          "tiasa"
+         ]
+        ]
+       },
+       {
+        "tip": "aing ist sehr vertraut, fast grob – benutze es nicht mit Fremden. abdi passt immer."
+       }
+      ],
+      "en": [
+       {
+        "p": "Many words come in a familiar (loma) and a polite (lemes) form. With elders and strangers you use lemes."
+       },
+       {
+        "table": [
+         [
+          "Meaning",
+          "loma",
+          "lemes"
+         ],
+         [
+          "yes",
+          "enya",
+          "muhun"
+         ],
+         [
+          "I",
+          "aing",
+          "abdi"
+         ],
+         [
+          "to eat",
+          "dahar",
+          "tuang"
+         ],
+         [
+          "to want",
+          "hayang",
+          "hoyong"
+         ],
+         [
+          "can",
+          "bisa",
+          "tiasa"
+         ]
+        ]
+       },
+       {
+        "tip": "aing is very familiar, almost rude – don't use it with strangers. abdi always works."
+       }
+      ]
+     },
+     "exercises": [
+      [
+       {
+        "de": "ich (höflich)",
+        "en": "I (polite)"
+       },
+       "abdi",
+       "",
+       [
+        "abdi",
+        "aing"
+       ]
+      ],
+      [
+       {
+        "de": "ja (höflich)",
+        "en": "yes (polite)"
+       },
+       "muhun",
+       "",
+       [
+        "muhun",
+        "enya"
+       ]
+      ],
+      [
+       {
+        "de": "können (höflich)",
+        "en": "can (polite)"
+       },
+       "tiasa",
+       "",
+       [
+        "tiasa",
+        "bisa"
+       ]
+      ],
+      [
+       {
+        "de": "wollen (höflich)",
+        "en": "to want (polite)"
+       },
+       "hoyong",
+       "",
+       [
+        "hoyong",
+        "hayang"
+       ]
+      ],
+      [
+       "Abdi ___ kopi.",
+       "hoyong",
+       {
+        "de": "Ich möchte Kaffee. (höflich)",
+        "en": "I'd like coffee. (polite)"
+       },
+       [
+        "hoyong",
+        "aing"
+       ]
+      ],
+      [
+       "___ tiasa basa Sunda saeutik.",
+       "Abdi",
+       {
+        "de": "Ich spreche ein bisschen Sundanesisch.",
+        "en": "I speak a little Sundanese."
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g02",
+     "type": "grammar",
+     "title": {
+      "de": "Verneinung mit teu",
+      "en": "Negation with teu"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "teu (lang: henteu) steht vor dem Verb oder Adjektiv. Verben ändern sich nie."
+       },
+       {
+        "ex": [
+         [
+          "Abdi teu ngartos.",
+          "Ich verstehe nicht."
+         ],
+         [
+          "Abdi teu terang.",
+          "Ich weiß nicht."
+         ],
+         [
+          "Teu nanaon.",
+          "Kein Problem."
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "teu (long: henteu) goes before the verb or adjective. Verbs never change."
+       },
+       {
+        "ex": [
+         [
+          "Abdi teu ngartos.",
+          "I don't understand."
+         ],
+         [
+          "Abdi teu terang.",
+          "I don't know."
+         ],
+         [
+          "Teu nanaon.",
+          "No problem."
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "Abdi ___ ngartos.",
+       "teu",
+       {
+        "de": "Ich verstehe nicht.",
+        "en": "I don't understand."
+       },
+       [
+        "teu",
+        "aya",
+        "naon"
+       ]
+      ],
+      [
+       "Abdi teu ___.",
+       "terang",
+       {
+        "de": "Ich weiß nicht.",
+        "en": "I don't know."
+       },
+       [
+        "terang",
+        "tuang"
+       ]
+      ],
+      [
+       "___ nanaon.",
+       "Teu",
+       {
+        "de": "Kein Problem.",
+        "en": "No problem."
+       },
+       [
+        "Teu",
+        "Aya"
+       ]
+      ],
+      [
+       "Abdi teu tuang ___.",
+       "daging",
+       {
+        "de": "Ich esse kein Fleisch.",
+        "en": "I don't eat meat."
+       },
+       [
+        "daging",
+        "cai"
+       ]
+      ],
+      [
+       "Tebih ___?",
+       "teu",
+       {
+        "de": "Ist es weit?",
+        "en": "Is it far?"
+       },
+       [
+        "teu",
+        "naon"
+       ]
+      ],
+      [
+       "Ieu ___ awis.",
+       "teu",
+       {
+        "de": "Das ist nicht teuer.",
+        "en": "This isn't expensive."
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g03",
+     "type": "grammar",
+     "title": {
+      "de": "Fragen",
+      "en": "Questions"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Ja/Nein-Fragen macht die Stimme, oft mit … teu? (oder nicht?) am Ende. Fragewörter stehen meist am Ende."
+       },
+       {
+        "ex": [
+         [
+          "WC di mana?",
+          "Wo ist die Toilette?"
+         ],
+         [
+          "Ieu sabaraha?",
+          "Was kostet das?"
+         ],
+         [
+          "Aya kamar?",
+          "Gibt es ein Zimmer?"
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "Yes/no questions use intonation, often with … teu? (or not?) at the end. Question words usually go at the end."
+       },
+       {
+        "ex": [
+         [
+          "WC di mana?",
+          "Where is the toilet?"
+         ],
+         [
+          "Ieu sabaraha?",
+          "How much is this?"
+         ],
+         [
+          "Aya kamar?",
+          "Is there a room?"
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "WC ___?",
+       "di mana",
+       {
+        "de": "Wo ist die Toilette?",
+        "en": "Where is the toilet?"
+       },
+       [
+        "di mana",
+        "saha",
+        "iraha"
+       ]
+      ],
+      [
+       "Ieu ___?",
+       "sabaraha",
+       {
+        "de": "Was kostet das?",
+        "en": "How much is this?"
+       },
+       [
+        "sabaraha",
+        "saha"
+       ]
+      ],
+      [
+       "___ namina?",
+       "Saha",
+       {
+        "de": "Wie heißen Sie?",
+        "en": "What's your name?"
+       },
+       [
+        "Saha",
+        "Naon"
+       ]
+      ],
+      [
+       "Ieu ___?",
+       "naon",
+       {
+        "de": "Was ist das?",
+        "en": "What's this?"
+       },
+       [
+        "naon",
+        "saha"
+       ]
+      ],
+      [
+       "___ kamar?",
+       "Aya",
+       {
+        "de": "Gibt es ein Zimmer?",
+        "en": "Is there a room?"
+       },
+       [
+        "Aya",
+        "Teu"
+       ]
+      ],
+      [
+       "Karéta angkat jam ___?",
+       "sabaraha",
+       {
+        "de": "Um wie viel Uhr fährt der Zug?",
+        "en": "What time does the train leave?"
+       },
+       null
+      ]
+     ]
+    }
+   ],
+   "subtitle": {
+    "de": "Höflichkeit, Verneinung mit teu, Fragen",
+    "en": "politeness, negation with teu, questions"
+   }
+  },
+  {
+   "id": "u3",
+   "title": {
+    "de": "Einfache Bitten & Fragen",
+    "en": "Simple requests & questions"
+   },
+   "subtitle": {
+    "de": "Wo bin ich? Wo ist …? Können Sie bitte …? Uhrzeit, Datum, bestellen, bezahlen, Fahrkarten",
+    "en": "Where am I? Where is …? Can you please …? Time, date, ordering, paying, tickets"
+   },
+   "lessons": [
+    {
+     "id": "v08",
+     "type": "vocab",
+     "title": {
+      "de": "Wo bin ich? Wo ist …?",
+      "en": "Where am I? Where is …?"
+     },
+     "words": [
+      [
+       "abdi di mana?",
+       "wo bin ich?",
+       "where am I?"
+      ],
+      [
+       "abdi nyasar",
+       "ich habe mich verlaufen",
+       "I'm lost"
+      ],
+      [
+       "WC di mana?",
+       "wo ist die Toilette?",
+       "where is the toilet?"
+      ],
+      [
+       "WC",
+       "die Toilette",
+       "the toilet"
+      ],
+      [
+       "… di mana?",
+       "wo ist …?",
+       "where is …?"
+      ],
+      [
+       "tebih teu?",
+       "ist es weit?",
+       "is it far?"
+      ],
+      [
+       "kénca",
+       "links",
+       "(on the) left"
+      ],
+      [
+       "katuhu",
+       "rechts",
+       "(on the) right"
+      ],
+      [
+       "lempeng",
+       "geradeaus",
+       "straight ahead"
+      ],
+      [
+       "caket",
+       "nah / in der Nähe",
+       "near / close by"
+      ],
+      [
+       "tebih",
+       "weit weg",
+       "far away"
+      ],
+      [
+       "peta",
+       "die Landkarte / der Stadtplan",
+       "the map"
+      ]
+     ]
+    },
+    {
+     "id": "v09",
+     "type": "vocab",
+     "title": {
+      "de": "Können Sie bitte …? Einfache Bitten",
+      "en": "Can you please …? Simple requests"
+     },
+     "words": [
+      [
+       "tiasa ngabantos abdi?",
+       "können Sie mir helfen?",
+       "can you help me?"
+      ],
+      [
+       "tulung!",
+       "Hilfe!",
+       "help!"
+      ],
+      [
+       "tiasa wartosan …?",
+       "können Sie mir sagen …?",
+       "can you tell me …?"
+      ],
+      [
+       "tiasa nunjukkeun?",
+       "können Sie es mir zeigen?",
+       "can you show me?"
+      ],
+      [
+       "tiasa diserat?",
+       "können Sie das aufschreiben?",
+       "can you write it down?"
+      ],
+      [
+       "kénging abdi …?",
+       "darf ich …?",
+       "may I …?"
+      ],
+      [
+       "aya …?",
+       "gibt es …? / haben Sie …?",
+       "is there …? / do you have …?"
+      ],
+      [
+       "abdi hoyong …",
+       "ich hätte gern …",
+       "I'd like …"
+      ],
+      [
+       "abdi peryogi …",
+       "ich brauche …",
+       "I need …"
+      ],
+      [
+       "antosan sakedap",
+       "einen Moment, bitte",
+       "one moment, please"
+      ],
+      [
+       "punten",
+       "Entschuldigung, darf ich? (auch beim Ankommen)",
+       "excuse me, may I? (also when arriving)"
+      ]
+     ]
+    },
+    {
+     "id": "v10",
+     "type": "vocab",
+     "title": {
+      "de": "Wenn du nicht verstehst",
+      "en": "When you don't understand"
+     },
+     "words": [
+      [
+       "abdi teu ngartos",
+       "ich verstehe nicht",
+       "I don't understand"
+      ],
+      [
+       "tiasa diulang?",
+       "können Sie das wiederholen?",
+       "can you repeat that?"
+      ],
+      [
+       "lalaunan",
+       "langsam, bitte",
+       "slowly, please"
+      ],
+      [
+       "tiasa basa Inggris?",
+       "sprechen Sie Englisch?",
+       "do you speak English?"
+      ],
+      [
+       "abdi teu terang",
+       "ich weiß nicht",
+       "I don't know"
+      ],
+      [
+       "basa Sundana … naon?",
+       "wie sagt man … auf Sundanesisch?",
+       "how do you say … in Sundanese?"
+      ],
+      [
+       "… hartosna naon?",
+       "was bedeutet …?",
+       "what does … mean?"
+      ],
+      [
+       "kecap",
+       "das Wort",
+       "the word"
+      ],
+      [
+       "sok",
+       "na gut / bitte sehr",
+       "go ahead / all right"
+      ],
+      [
+       "tangtos",
+       "klar / natürlich",
+       "sure / of course"
+      ],
+      [
+       "teu nanaon",
+       "kein Problem",
+       "no problem"
+      ]
+     ]
+    },
+    {
+     "id": "v11",
+     "type": "vocab",
+     "title": {
+      "de": "Zahlen 11–30",
+      "en": "Numbers 11–30"
+     },
+     "words": [
+      [
+       "sabelas",
+       "elf",
+       "eleven"
+      ],
+      [
+       "dua belas",
+       "zwölf",
+       "twelve"
+      ],
+      [
+       "tilu belas",
+       "dreizehn",
+       "thirteen"
+      ],
+      [
+       "opat belas",
+       "vierzehn",
+       "fourteen"
+      ],
+      [
+       "lima belas",
+       "fünfzehn",
+       "fifteen"
+      ],
+      [
+       "genep belas",
+       "sechzehn",
+       "sixteen"
+      ],
+      [
+       "tujuh belas",
+       "siebzehn",
+       "seventeen"
+      ],
+      [
+       "dalapan belas",
+       "achtzehn",
+       "eighteen"
+      ],
+      [
+       "salapan belas",
+       "neunzehn",
+       "nineteen"
+      ],
+      [
+       "dua puluh",
+       "zwanzig",
+       "twenty"
+      ],
+      [
+       "dua puluh hiji",
+       "einundzwanzig",
+       "twenty-one"
+      ],
+      [
+       "tilu puluh",
+       "dreißig",
+       "thirty"
+      ]
+     ]
+    },
+    {
+     "id": "v12",
+     "type": "vocab",
+     "title": {
+      "de": "Wie spät ist es?",
+      "en": "What time is it?"
+     },
+     "words": [
+      [
+       "ayeuna jam sabaraha?",
+       "wie spät ist es?",
+       "what time is it?"
+      ],
+      [
+       "jam",
+       "die Uhr / die Stunde",
+       "o'clock / the hour"
+      ],
+      [
+       "menit",
+       "die Minute",
+       "the minute"
+      ],
+      [
+       "satengah",
+       "halb",
+       "half"
+      ],
+      [
+       "ayeuna",
+       "jetzt",
+       "now"
+      ],
+      [
+       "engké",
+       "später",
+       "later"
+      ],
+      [
+       "samemeh",
+       "vorher",
+       "before"
+      ],
+      [
+       "telat",
+       "spät",
+       "late"
+      ],
+      [
+       "isuk",
+       "der Morgen",
+       "the morning"
+      ],
+      [
+       "sonten",
+       "der Nachmittag",
+       "the afternoon"
+      ],
+      [
+       "wengi",
+       "der Abend / die Nacht",
+       "the evening / the night"
+      ]
+     ]
+    },
+    {
+     "id": "v13",
+     "type": "vocab",
+     "title": {
+      "de": "Welcher Tag ist heute?",
+      "en": "What day is it today?"
+     },
+     "notes": [
+      {
+       "de": "énjing heißt „morgen“ (der nächste Tag) und in Grüßen auch „Morgen“ (die Tageszeit): wilujeng énjing.",
+       "en": "énjing means “tomorrow” and in greetings also “morning”: wilujeng énjing."
+      }
+     ],
+     "words": [
+      [
+       "dinten naon ayeuna?",
+       "welcher Tag ist heute?",
+       "what day is it today?"
+      ],
+      [
+       "dinten ieu",
+       "heute",
+       "today"
+      ],
+      [
+       "énjing",
+       "morgen",
+       "tomorrow"
+      ],
+      [
+       "kamari",
+       "gestern",
+       "yesterday"
+      ],
+      [
+       "Senén",
+       "Montag",
+       "Monday"
+      ],
+      [
+       "Salasa",
+       "Dienstag",
+       "Tuesday"
+      ],
+      [
+       "Rebo",
+       "Mittwoch",
+       "Wednesday"
+      ],
+      [
+       "Kemis",
+       "Donnerstag",
+       "Thursday"
+      ],
+      [
+       "Jumaah",
+       "Freitag",
+       "Friday"
+      ],
+      [
+       "Saptu",
+       "Samstag",
+       "Saturday"
+      ],
+      [
+       "Minggu",
+       "Sonntag",
+       "Sunday"
+      ],
+      [
+       "dinten",
+       "der Tag",
+       "the day"
+      ],
+      [
+       "minggu",
+       "die Woche",
+       "the week"
+      ]
+     ]
+    },
+    {
+     "id": "v14",
+     "type": "vocab",
+     "title": {
+      "de": "Sich vorstellen",
+      "en": "Introducing yourself"
+     },
+     "words": [
+      [
+       "nami abdi …",
+       "ich heiße …",
+       "my name is …"
+      ],
+      [
+       "saha namina?",
+       "wie heißen Sie?",
+       "what's your name?"
+      ],
+      [
+       "bungah tiasa tepang",
+       "freut mich",
+       "nice to meet you"
+      ],
+      [
+       "nami",
+       "der Name",
+       "the name"
+      ],
+      [
+       "abdi ti …",
+       "ich komme aus …",
+       "I'm from …"
+      ],
+      [
+       "anjeun ti mana?",
+       "woher kommen Sie?",
+       "where are you from?"
+      ],
+      [
+       "abdi cicing di …",
+       "ich wohne in …",
+       "I live in …"
+      ],
+      [
+       "abdi tiasa basa Sunda saeutik",
+       "ich spreche ein bisschen Sundanesisch",
+       "I speak a little Sundanese"
+      ],
+      [
+       "Jérman",
+       "Deutschland",
+       "Germany"
+      ],
+      [
+       "basa Jérman",
+       "Deutsch (die Sprache)",
+       "German (the language)"
+      ],
+      [
+       "basa Inggris",
+       "Englisch (die Sprache)",
+       "English (the language)"
+      ],
+      [
+       "basa Sunda",
+       "Sundanesisch (die Sprache)",
+       "Sundanese (the language)"
+      ]
+     ]
+    },
+    {
+     "id": "v15",
+     "type": "vocab",
+     "title": {
+      "de": "Im Café: bestellen",
+      "en": "At the café: ordering"
+     },
+     "words": [
+      [
+       "kopi",
+       "der Kaffee",
+       "the coffee"
+      ],
+      [
+       "entéh",
+       "der Tee",
+       "the tea"
+      ],
+      [
+       "cai",
+       "das Wasser",
+       "the water"
+      ],
+      [
+       "bir",
+       "das Bier",
+       "the beer"
+      ],
+      [
+       "anggur",
+       "der Wein",
+       "the wine"
+      ],
+      [
+       "jus",
+       "der Saft",
+       "the juice"
+      ],
+      [
+       "susu",
+       "die Milch",
+       "the milk"
+      ],
+      [
+       "gula",
+       "der Zucker",
+       "the sugar"
+      ],
+      [
+       "roti",
+       "das Brot",
+       "the bread"
+      ],
+      [
+       "hiji deui",
+       "noch eins, bitte",
+       "one more, please"
+      ],
+      [
+       "nyuhunkeun bon",
+       "die Rechnung, bitte",
+       "the bill, please"
+      ]
+     ]
+    },
+    {
+     "id": "v16",
+     "type": "vocab",
+     "title": {
+      "de": "Bezahlen: Was kostet das?",
+      "en": "Paying: how much is it?"
+     },
+     "words": [
+      [
+       "sabaraha hargana?",
+       "wie viel kostet das?",
+       "how much is it?"
+      ],
+      [
+       "artos",
+       "das Geld",
+       "the money"
+      ],
+      [
+       "rupiah",
+       "die Rupiah",
+       "the rupiah"
+      ],
+      [
+       "kartu",
+       "die Karte (Bankkarte)",
+       "the (bank) card"
+      ],
+      [
+       "tiasa mayar nganggo kartu?",
+       "kann ich mit Karte zahlen?",
+       "can I pay by card?"
+      ],
+      [
+       "kontan",
+       "bar / das Bargeld",
+       "cash"
+      ],
+      [
+       "harga",
+       "der Preis",
+       "the price"
+      ],
+      [
+       "awis",
+       "teuer",
+       "expensive"
+      ],
+      [
+       "mirah",
+       "billig",
+       "cheap"
+      ],
+      [
+       "kamahalan",
+       "das ist zu teuer",
+       "that's too expensive"
+      ],
+      [
+       "kantong",
+       "die Tüte",
+       "the bag"
+      ],
+      [
+       "struk",
+       "die Quittung",
+       "the receipt"
+      ]
+     ]
+    },
+    {
+     "id": "v17",
+     "type": "vocab",
+     "title": {
+      "de": "Unterwegs: Fahrkarten & Verkehrsmittel",
+      "en": "Getting around: tickets & transport"
+     },
+     "words": [
+      [
+       "karcis",
+       "die Fahrkarte / das Ticket",
+       "the ticket"
+      ],
+      [
+       "karcis ka …",
+       "eine Fahrkarte nach …",
+       "a ticket to …"
+      ],
+      [
+       "… angkat jam sabaraha?",
+       "wann fährt … ab?",
+       "what time does … leave?"
+      ],
+      [
+       "bis",
+       "der Bus",
+       "the bus"
+      ],
+      [
+       "karéta",
+       "der Zug",
+       "the train"
+      ],
+      [
+       "halte",
+       "die Haltestelle",
+       "the stop"
+      ],
+      [
+       "stasion",
+       "der Bahnhof",
+       "the station"
+      ],
+      [
+       "taksi",
+       "das Taxi",
+       "the taxi"
+      ],
+      [
+       "bandara",
+       "der Flughafen",
+       "the airport"
+      ],
+      [
+       "mobil",
+       "das Auto",
+       "the car"
+      ],
+      [
+       "kapal udara",
+       "das Flugzeug",
+       "the plane"
+      ]
+     ]
+    },
+    {
+     "id": "v18",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Orte in der Stadt",
+      "en": "Important places in town"
+     },
+     "words": [
+      [
+       "apoték",
+       "die Apotheke",
+       "the pharmacy"
+      ],
+      [
+       "supermarket",
+       "der Supermarkt",
+       "the supermarket"
+      ],
+      [
+       "ATM",
+       "der Geldautomat",
+       "the cash machine / ATM"
+      ],
+      [
+       "rumah makan",
+       "das Restaurant",
+       "the restaurant"
+      ],
+      [
+       "bank",
+       "die Bank",
+       "the bank"
+      ],
+      [
+       "toko",
+       "der Laden",
+       "the shop"
+      ],
+      [
+       "pasar",
+       "der Markt",
+       "the market"
+      ],
+      [
+       "rumah sakit",
+       "das Krankenhaus",
+       "the hospital"
+      ],
+      [
+       "hotél",
+       "das Hotel",
+       "the hotel"
+      ],
+      [
+       "buka",
+       "geöffnet / offen",
+       "open"
+      ],
+      [
+       "tutup",
+       "geschlossen",
+       "closed"
+      ],
+      [
+       "jalan",
+       "die Straße",
+       "the street"
+      ],
+      [
+       "kota",
+       "die Stadt",
+       "the city / town"
+      ]
+     ]
+    },
+    {
+     "id": "v19",
+     "type": "vocab",
+     "title": {
+      "de": "Im Restaurant",
+      "en": "At the restaurant"
+     },
+     "words": [
+      [
+       "méja kanggo dua urang",
+       "einen Tisch für zwei, bitte",
+       "a table for two, please"
+      ],
+      [
+       "menu",
+       "die Speisekarte",
+       "the menu"
+      ],
+      [
+       "palayan",
+       "der Kellner",
+       "the waiter"
+      ],
+      [
+       "tuangeun",
+       "das Essen",
+       "the food"
+      ],
+      [
+       "daging",
+       "das Fleisch",
+       "the meat"
+      ],
+      [
+       "lauk",
+       "der Fisch",
+       "the fish"
+      ],
+      [
+       "abdi teu tuang daging",
+       "ich esse kein Fleisch",
+       "I don't eat meat"
+      ],
+      [
+       "raos",
+       "lecker",
+       "delicious"
+      ],
+      [
+       "bon",
+       "die Rechnung",
+       "the bill"
+      ],
+      [
+       "mangga tuang",
+       "bitte, greifen Sie zu",
+       "please, help yourself"
+      ],
+      [
+       "tuang wengi",
+       "das Abendessen",
+       "the dinner"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u4",
+   "title": {
+    "de": "Einfache Grammatik",
+    "en": "Simple grammar"
+   },
+   "lessons": [
+    {
+     "id": "g04",
+     "type": "grammar",
+     "title": {
+      "de": "Zeit: tos, nuju, badé",
+      "en": "Time: tos, nuju, badé"
+     },
+     "explanation": {
+      "de": [
+       {
+        "table": [
+         [
+          "Wort",
+          "Bedeutung",
+          "Beispiel"
+         ],
+         [
+          "tos",
+          "schon",
+          "Abdi tos tuang."
+         ],
+         [
+          "nuju",
+          "gerade",
+          "Abdi nuju tuang."
+         ],
+         [
+          "badé",
+          "werden / vorhaben",
+          "Abdi badé tuang."
+         ],
+         [
+          "teu acan",
+          "noch nicht",
+          "Abdi teu acan tuang."
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "table": [
+         [
+          "Word",
+          "Meaning",
+          "Example"
+         ],
+         [
+          "tos",
+          "already",
+          "Abdi tos tuang."
+         ],
+         [
+          "nuju",
+          "right now",
+          "Abdi nuju tuang."
+         ],
+         [
+          "badé",
+          "going to",
+          "Abdi badé tuang."
+         ],
+         [
+          "teu acan",
+          "not yet",
+          "Abdi teu acan tuang."
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "Abdi ___ tuang.",
+       "tos",
+       {
+        "de": "Ich habe schon gegessen.",
+        "en": "I've already eaten."
+       },
+       [
+        "tos",
+        "nuju",
+        "badé"
+       ]
+      ],
+      [
+       "Abdi ___ tuang.",
+       "nuju",
+       {
+        "de": "Ich esse gerade.",
+        "en": "I'm eating right now."
+       },
+       [
+        "tos",
+        "nuju",
+        "badé"
+       ]
+      ],
+      [
+       "Énjing abdi ___ angkat.",
+       "badé",
+       {
+        "de": "Morgen werde ich abreisen.",
+        "en": "Tomorrow I'll leave."
+       },
+       [
+        "tos",
+        "nuju",
+        "badé"
+       ]
+      ],
+      [
+       "Abdi teu ___ tuang.",
+       "acan",
+       {
+        "de": "Ich habe noch nicht gegessen.",
+        "en": "I haven't eaten yet."
+       },
+       [
+        "acan",
+        "tos"
+       ]
+      ],
+      [
+       "Karéta ___ angkat.",
+       "tos",
+       {
+        "de": "Der Zug ist schon abgefahren.",
+        "en": "The train has already left."
+       },
+       [
+        "tos",
+        "badé"
+       ]
+      ],
+      [
+       "Abdi ___ ka pasar.",
+       "badé",
+       {
+        "de": "Ich will zum Markt.",
+        "en": "I'm going to the market."
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g05",
+     "type": "grammar",
+     "title": {
+      "de": "Orte: di, ka, ti",
+      "en": "Places: di, ka, ti"
+     },
+     "explanation": {
+      "de": [
+       {
+        "table": [
+         [
+          "Wort",
+          "Bedeutung",
+          "Beispiel"
+         ],
+         [
+          "di",
+          "in, an (wo?)",
+          "di Bandung"
+         ],
+         [
+          "ka",
+          "nach, zu (wohin?)",
+          "ka pasar"
+         ],
+         [
+          "ti",
+          "aus, von (woher?)",
+          "ti Jérman"
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "table": [
+         [
+          "Word",
+          "Meaning",
+          "Example"
+         ],
+         [
+          "di",
+          "in, at (where?)",
+          "di Bandung"
+         ],
+         [
+          "ka",
+          "to (where to?)",
+          "ka pasar"
+         ],
+         [
+          "ti",
+          "from (where from?)",
+          "ti Jérman"
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "Abdi cicing ___ Bandung.",
+       "di",
+       {
+        "de": "Ich wohne in Bandung.",
+        "en": "I live in Bandung."
+       },
+       [
+        "di",
+        "ka",
+        "ti"
+       ]
+      ],
+      [
+       "Abdi badé ___ pasar.",
+       "ka",
+       {
+        "de": "Ich will zum Markt.",
+        "en": "I'm going to the market."
+       },
+       [
+        "di",
+        "ka",
+        "ti"
+       ]
+      ],
+      [
+       "Abdi ___ Jérman.",
+       "ti",
+       {
+        "de": "Ich komme aus Deutschland.",
+        "en": "I'm from Germany."
+       },
+       [
+        "di",
+        "ka",
+        "ti"
+       ]
+      ],
+      [
+       "Badé ___ mana?",
+       "ka",
+       {
+        "de": "Wohin möchten Sie?",
+        "en": "Where are you going?"
+       },
+       [
+        "ka",
+        "di"
+       ]
+      ],
+      [
+       "Anjeunna aya ___ hotél.",
+       "di",
+       {
+        "de": "Er/Sie ist im Hotel.",
+        "en": "He/She is at the hotel."
+       },
+       null
+      ]
+     ]
+    }
+   ],
+   "subtitle": {
+    "de": "Zeit mit tos / nuju / badé, Orte mit di / ka / ti",
+    "en": "time with tos / nuju / badé, places with di / ka / ti"
+   }
+  }
+ ]
+}

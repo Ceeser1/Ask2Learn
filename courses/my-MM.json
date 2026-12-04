@@ -1,0 +1,3296 @@
+{
+ "id": "my-MM",
+ "language": "my",
+ "tag": "MY",
+ "name": {
+  "de": "Birmanisch (Burmesisch)",
+  "en": "Burmese"
+ },
+ "short": {
+  "de": "Birmanisch",
+  "en": "Burmese"
+ },
+ "variant": {
+  "de": "Birmanisch (Myanmar) in birmanischer Schrift, mit vereinfachter Umschrift",
+  "en": "Burmese (Myanmar) in Burmese script, with simplified romanization"
+ },
+ "level": "A1",
+ "coverage": {
+  "de": "A1 Teile 1–4 – wird erweitert",
+  "en": "A1 parts 1–4 – more coming"
+ },
+ "natives": [
+  "de",
+  "en"
+ ],
+ "romanization": {
+  "de": "Umschrift",
+  "en": "romanization"
+ },
+ "accents": "",
+ "articles": [],
+ "equivalents": {},
+ "units": [
+  {
+   "id": "u0",
+   "title": {
+    "de": "Die Schrift: Birmanisch",
+    "en": "The script: Burmese"
+   },
+   "subtitle": {
+    "de": "Runde Buchstaben aus Kreisen und Bögen",
+    "en": "Round letters made of circles and arcs"
+   },
+   "lessons": [
+    {
+     "id": "s01",
+     "type": "grammar",
+     "title": {
+      "de": "So funktioniert die birmanische Schrift",
+      "en": "How Burmese script works"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Birmanisch schreibt man von links nach rechts in runden Buchstaben – früher schrieb man auf Palmblätter, die gerade Linien zerrissen hätten. Jeder Konsonant enthält ein kurzes „a“: က = ka."
+       },
+       {
+        "p": "Vokal- und Tonzeichen stehen vor, nach, über oder unter dem Konsonanten: ကာ (kā), ကိ (ki), ကု (ku), ကေ (kei). Wörter werden nicht durch Leerzeichen getrennt."
+       },
+       {
+        "ex": [
+         [
+          [
+           "မြန်မာ",
+           "myanma"
+          ],
+          "Birmanisch / Myanmar"
+         ],
+         [
+          [
+           "မင်္ဂလာပါ",
+           "mingalaba"
+          ],
+          "hallo"
+         ],
+         [
+          [
+           "ရေ",
+           "yei"
+          ],
+          "Wasser"
+         ]
+        ]
+       },
+       {
+        "tip": "Birmanisch hat Töne. Die Umschrift hier ist vereinfacht und zeigt die Töne nicht – für den Anfang reicht sie, um verstanden zu werden."
+       }
+      ],
+      "en": [
+       {
+        "p": "Burmese is written from left to right in round letters – it used to be written on palm leaves, which straight lines would have torn. Every consonant contains a short “a”: က = ka."
+       },
+       {
+        "p": "Vowel and tone signs go before, after, above or below the consonant: ကာ (kā), ကိ (ki), ကု (ku), ကေ (kei). Words aren't separated by spaces."
+       },
+       {
+        "ex": [
+         [
+          [
+           "မြန်မာ",
+           "myanma"
+          ],
+          "Burmese / Myanmar"
+         ],
+         [
+          [
+           "မင်္ဂလာပါ",
+           "mingalaba"
+          ],
+          "hello"
+         ],
+         [
+          [
+           "ရေ",
+           "yei"
+          ],
+          "water"
+         ]
+        ]
+       },
+       {
+        "tip": "Burmese is tonal. The romanization here is simplified and doesn't show tones – it's enough to be understood at first."
+       }
+      ]
+     },
+     "exercises": [
+      [
+       {
+        "de": "Warum sind birmanische Buchstaben rund?",
+        "en": "Why are Burmese letters round?"
+       },
+       {
+        "de": "Gerade Linien hätten Palmblätter zerrissen",
+        "en": "Straight lines would have torn palm leaves"
+       },
+       "",
+       [
+        {
+         "de": "Gerade Linien hätten Palmblätter zerrissen",
+         "en": "Straight lines would have torn palm leaves"
+        },
+        {
+         "de": "Man schreibt von rechts nach links",
+         "en": "It's written right to left"
+        }
+       ]
+      ],
+      [
+       {
+        "de": "Wie spricht man က allein?",
+        "en": "How do you say က on its own?"
+       },
+       "ka",
+       "",
+       [
+        "k",
+        "ka",
+        "ki"
+       ]
+      ],
+      [
+       "ကိ",
+       "ki",
+       "",
+       [
+        "ka",
+        "ki",
+        "ku"
+       ],
+       {
+        "de": "Wie spricht man das aus?",
+        "en": "How is this pronounced?"
+       }
+      ],
+      [
+       "ကု",
+       "ku",
+       "",
+       [
+        "ka",
+        "ki",
+        "ku"
+       ],
+       {
+        "de": "Wie spricht man das aus?",
+        "en": "How is this pronounced?"
+       }
+      ],
+      [
+       "ရေ",
+       [
+        "ရေ",
+        "yei"
+       ],
+       "",
+       null,
+       {
+        "de": "Schreib es in Umschrift (heißt: Wasser)",
+        "en": "Write it in romanization (means: water)"
+       }
+      ]
+     ]
+    },
+    {
+     "id": "s02",
+     "type": "vocab",
+     "letters": true,
+     "title": {
+      "de": "Wichtige Konsonanten",
+      "en": "Important consonants"
+     },
+     "notes": [
+      {
+       "de": "Jeder Buchstabe enthält schon ein „a“. Ein paar sehen sich ähnlich – achte auf die kleinen Unterschiede.",
+       "en": "Each letter already contains an “a”. Some look alike – watch the small differences."
+      }
+     ],
+     "words": [
+      [
+       [
+        "က",
+        "ka"
+       ],
+       "k (unbehaucht)",
+       "k (unaspirated)"
+      ],
+      [
+       [
+        "ခ",
+        "kha"
+       ],
+       "k mit Hauch",
+       "k with a puff of air"
+      ],
+      [
+       [
+        "ဂ",
+        "ga"
+       ],
+       "g",
+       "g"
+      ],
+      [
+       [
+        "င",
+        "nga"
+       ],
+       "ng (auch am Anfang)",
+       "ng (also at the start)"
+      ],
+      [
+       [
+        "စ",
+        "sa"
+       ],
+       "s",
+       "s"
+      ],
+      [
+       [
+        "ဆ",
+        "hsa"
+       ],
+       "s mit Hauch",
+       "s with a puff of air"
+      ],
+      [
+       [
+        "တ",
+        "ta"
+       ],
+       "t (unbehaucht)",
+       "t (unaspirated)"
+      ],
+      [
+       [
+        "ထ",
+        "hta"
+       ],
+       "t mit Hauch",
+       "t with a puff of air"
+      ],
+      [
+       [
+        "ဒ",
+        "da"
+       ],
+       "d",
+       "d"
+      ],
+      [
+       [
+        "န",
+        "na"
+       ],
+       "n",
+       "n"
+      ],
+      [
+       [
+        "ပ",
+        "pa"
+       ],
+       "p (unbehaucht)",
+       "p (unaspirated)"
+      ],
+      [
+       [
+        "ဖ",
+        "hpa"
+       ],
+       "p mit Hauch",
+       "p with a puff of air"
+      ],
+      [
+       [
+        "ဗ",
+        "ba"
+       ],
+       "b",
+       "b"
+      ],
+      [
+       [
+        "မ",
+        "ma"
+       ],
+       "m",
+       "m"
+      ],
+      [
+       [
+        "ယ",
+        "ya"
+       ],
+       "j",
+       "y"
+      ],
+      [
+       [
+        "ရ",
+        "ya"
+       ],
+       "j (geschrieben r)",
+       "y (written r)"
+      ],
+      [
+       [
+        "လ",
+        "la"
+       ],
+       "l",
+       "l"
+      ],
+      [
+       [
+        "ဝ",
+        "wa"
+       ],
+       "w",
+       "w"
+      ],
+      [
+       [
+        "သ",
+        "tha"
+       ],
+       "wie englisches th",
+       "th as in “thin”"
+      ],
+      [
+       [
+        "ဟ",
+        "ha"
+       ],
+       "h",
+       "h"
+      ],
+      [
+       [
+        "အ",
+        "a"
+       ],
+       "stummer Vokalträger",
+       "silent vowel carrier"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u1",
+   "title": {
+    "de": "Grundwortschatz",
+    "en": "Core words"
+   },
+   "subtitle": {
+    "de": "Die Wörter, die du überall brauchst",
+    "en": "The words you need everywhere"
+   },
+   "lessons": [
+    {
+     "id": "v01",
+     "type": "vocab",
+     "title": {
+      "de": "Begrüßen & Höflichkeit",
+      "en": "Greetings & politeness"
+     },
+     "notes": [
+      {
+       "de": "မင်္ဂလာပါ passt zu jeder Tageszeit. Höfliche Sätze enden oft mit ပါ (ba) – das macht sie freundlicher.",
+       "en": "မင်္ဂလာပါ works at any time of day. Polite sentences often contain ပါ (ba) – it makes them friendlier."
+      }
+     ],
+     "words": [
+      [
+       [
+        "မင်္ဂလာပါ",
+        "mingalaba"
+       ],
+       "hallo",
+       "hello"
+      ],
+      [
+       [
+        "ကျေးဇူးတင်ပါတယ်",
+        "kyeizu tin ba de"
+       ],
+       "danke",
+       "thank you"
+      ],
+      [
+       [
+        "ကျေးဇူးပြုပြီး",
+        "kyeizu pyu pi"
+       ],
+       "bitte (förmlich)",
+       "please (formal)"
+      ],
+      [
+       [
+        "တောင်းပန်ပါတယ်",
+        "taung ban ba de"
+       ],
+       "Entschuldigung",
+       "sorry / excuse me"
+      ],
+      [
+       [
+        "ရပါတယ်",
+        "ya ba de"
+       ],
+       "keine Ursache / ist schon gut",
+       "you're welcome / it's fine"
+      ],
+      [
+       [
+        "နေကောင်းလား?",
+        "nei kaung la?"
+       ],
+       "wie geht's?",
+       "how are you?"
+      ],
+      [
+       [
+        "နေကောင်းပါတယ်၊ ကျေးဇူးတင်ပါတယ်",
+        "nei kaung ba de, kyeizu tin ba de"
+       ],
+       "gut, danke",
+       "fine, thanks"
+      ],
+      [
+       [
+        "သွားမယ်နော်",
+        "thwa me naw"
+       ],
+       "ich gehe dann (tschüss)",
+       "I'm off then (bye)"
+      ],
+      [
+       [
+        "နောက်မှတွေ့မယ်",
+        "nauk hma twei me"
+       ],
+       "bis später",
+       "see you later"
+      ]
+     ]
+    },
+    {
+     "id": "v02",
+     "type": "vocab",
+     "title": {
+      "de": "Kleine Wörter",
+      "en": "Small words"
+     },
+     "words": [
+      [
+       [
+        "ဟုတ်ကဲ့",
+        "hokke"
+       ],
+       "ja (höflich)",
+       "yes (polite)"
+      ],
+      [
+       [
+        "မဟုတ်ဘူး",
+        "ma hok bu"
+       ],
+       "nein (stimmt nicht)",
+       "no (that's not right)"
+      ],
+      [
+       [
+        "နဲ့",
+        "ne"
+       ],
+       "und / mit",
+       "and / with"
+      ],
+      [
+       [
+        "ဒါပေမဲ့",
+        "da bei me"
+       ],
+       "aber",
+       "but"
+      ],
+      [
+       [
+        "ဒါမှမဟုတ်",
+        "da hma ma hok"
+       ],
+       "oder",
+       "or"
+      ],
+      [
+       [
+        "အရမ်း",
+        "ayan"
+       ],
+       "sehr",
+       "very"
+      ],
+      [
+       [
+        "ဒီမှာ",
+        "di hma"
+       ],
+       "hier",
+       "here"
+      ],
+      [
+       [
+        "ဟိုမှာ",
+        "ho hma"
+       ],
+       "dort",
+       "there"
+      ],
+      [
+       [
+        "လည်း",
+        "le"
+       ],
+       "auch (nach dem Wort)",
+       "also / too (after the word)"
+      ],
+      [
+       [
+        "ဖြစ်နိုင်တယ်",
+        "hpyit naing de"
+       ],
+       "vielleicht / es ist möglich",
+       "maybe / it's possible"
+      ]
+     ]
+    },
+    {
+     "id": "v03",
+     "type": "vocab",
+     "title": {
+      "de": "Personen",
+      "en": "People"
+     },
+     "notes": [
+      {
+       "de": "„Ich“ hängt vom Geschlecht ab: ကျွန်တော် (kyanaw) für Männer, ကျွန်မ (kyama) für Frauen. Oft lässt man das Pronomen ganz weg.",
+       "en": "“I” depends on gender: ကျွန်တော် (kyanaw) for men, ကျွန်မ (kyama) for women. Often the pronoun is left out."
+      }
+     ],
+     "words": [
+      [
+       [
+        "ကျွန်တော်",
+        "kyanaw"
+       ],
+       "ich (Mann)",
+       "I (man)"
+      ],
+      [
+       [
+        "ခင်ဗျား",
+        "khin bya"
+       ],
+       "Sie / du (höflich, von einem Mann gesagt)",
+       "you (polite, said by a man)"
+      ],
+      [
+       [
+        "သူ",
+        "thu"
+       ],
+       "er / sie",
+       "he / she"
+      ],
+      [
+       [
+        "ကျွန်တော်တို့",
+        "kyanaw do"
+       ],
+       "wir",
+       "we"
+      ],
+      [
+       [
+        "သူတို့",
+        "thu do"
+       ],
+       "sie (mehrere)",
+       "they"
+      ],
+      [
+       [
+        "လူ",
+        "lu"
+       ],
+       "die Person",
+       "the person"
+      ],
+      [
+       [
+        "ယောက်ျား",
+        "yaukkya"
+       ],
+       "der Mann",
+       "the man"
+      ],
+      [
+       [
+        "မိန်းမ",
+        "meinma"
+       ],
+       "die Frau",
+       "the woman"
+      ],
+      [
+       [
+        "သူငယ်ချင်း",
+        "thangechin"
+       ],
+       "der Freund / die Freundin",
+       "the friend"
+      ],
+      [
+       [
+        "ကျွန်မ",
+        "kyama"
+       ],
+       "ich (Frau)",
+       "I (woman)"
+      ]
+     ]
+    },
+    {
+     "id": "v04",
+     "type": "vocab",
+     "title": {
+      "de": "Fragewörter",
+      "en": "Question words"
+     },
+     "words": [
+      [
+       [
+        "ဘယ်မှာ",
+        "be hma"
+       ],
+       "wo",
+       "where"
+      ],
+      [
+       [
+        "ဘာ",
+        "ba"
+       ],
+       "was",
+       "what"
+      ],
+      [
+       [
+        "ဘယ်သူ",
+        "be thu"
+       ],
+       "wer",
+       "who"
+      ],
+      [
+       [
+        "ဘယ်တော့",
+        "be daw"
+       ],
+       "wann",
+       "when"
+      ],
+      [
+       [
+        "ဘယ်လို",
+        "be lo"
+       ],
+       "wie",
+       "how"
+      ],
+      [
+       [
+        "ဘယ်လောက်",
+        "be lauk"
+       ],
+       "wie viel",
+       "how much"
+      ],
+      [
+       [
+        "ဘယ်ဟာ",
+        "be ha"
+       ],
+       "welche(r, s)",
+       "which"
+      ],
+      [
+       [
+        "ဘာဖြစ်လို့",
+        "ba hpyit lo"
+       ],
+       "warum",
+       "why"
+      ],
+      [
+       [
+        "ဘယ်ကနေ",
+        "be ka nei"
+       ],
+       "woher",
+       "where from"
+      ],
+      [
+       [
+        "ဘယ်ကို",
+        "be go"
+       ],
+       "wohin",
+       "where to"
+      ],
+      [
+       [
+        "ဘယ်အချိန်",
+        "be achein"
+       ],
+       "wann / um welche Zeit",
+       "when / at what time"
+      ]
+     ]
+    },
+    {
+     "id": "v05",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Verben 1",
+      "en": "Key verbs 1"
+     },
+     "words": [
+      [
+       [
+        "ဖြစ်",
+        "hpyit"
+       ],
+       "sein",
+       "to be"
+      ],
+      [
+       [
+        "ရှိ",
+        "shi"
+       ],
+       "haben / es gibt",
+       "to have / there is"
+      ],
+      [
+       [
+        "လိုချင်",
+        "lo chin"
+       ],
+       "haben wollen",
+       "to want (a thing)"
+      ],
+      [
+       [
+        "နိုင်",
+        "naing"
+       ],
+       "können (steht nach dem Verb)",
+       "can (goes after the verb)"
+      ],
+      [
+       [
+        "သွား",
+        "thwa"
+       ],
+       "gehen",
+       "to go"
+      ],
+      [
+       [
+        "လာ",
+        "la"
+       ],
+       "kommen",
+       "to come"
+      ],
+      [
+       [
+        "ပြော",
+        "pyaw"
+       ],
+       "sprechen",
+       "to speak"
+      ],
+      [
+       [
+        "စား",
+        "sa"
+       ],
+       "essen",
+       "to eat"
+      ],
+      [
+       [
+        "သောက်",
+        "thauk"
+       ],
+       "trinken",
+       "to drink"
+      ],
+      [
+       [
+        "လုပ်",
+        "lok"
+       ],
+       "machen / tun",
+       "to do / to make"
+      ],
+      [
+       [
+        "နေ",
+        "nei"
+       ],
+       "wohnen",
+       "to live (reside)"
+      ],
+      [
+       [
+        "ပေး",
+        "pei"
+       ],
+       "geben",
+       "to give"
+      ]
+     ]
+    },
+    {
+     "id": "v06",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Verben 2",
+      "en": "Key verbs 2"
+     },
+     "words": [
+      [
+       [
+        "နားလည်",
+        "na le"
+       ],
+       "verstehen",
+       "to understand"
+      ],
+      [
+       [
+        "သိ",
+        "thi"
+       ],
+       "wissen",
+       "to know"
+      ],
+      [
+       [
+        "လို",
+        "lo"
+       ],
+       "brauchen / fehlen",
+       "to need / to lack"
+      ],
+      [
+       [
+        "ပိုက်ဆံပေး",
+        "paik hsan pei"
+       ],
+       "bezahlen",
+       "to pay"
+      ],
+      [
+       [
+        "ဝယ်",
+        "we"
+       ],
+       "kaufen",
+       "to buy"
+      ],
+      [
+       [
+        "ကြိုက်",
+        "kyaik"
+       ],
+       "mögen",
+       "to like"
+      ],
+      [
+       [
+        "မြင်",
+        "myin"
+       ],
+       "sehen",
+       "to see"
+      ],
+      [
+       [
+        "အလုပ်လုပ်",
+        "alok lok"
+       ],
+       "arbeiten",
+       "to work"
+      ],
+      [
+       [
+        "ဖတ်",
+        "hpat"
+       ],
+       "lesen",
+       "to read"
+      ],
+      [
+       [
+        "ရေး",
+        "yei"
+       ],
+       "schreiben",
+       "to write"
+      ],
+      [
+       [
+        "ကြား",
+        "kya"
+       ],
+       "hören",
+       "to hear"
+      ],
+      [
+       [
+        "အိပ်",
+        "eik"
+       ],
+       "schlafen",
+       "to sleep"
+      ]
+     ]
+    },
+    {
+     "id": "v07",
+     "type": "vocab",
+     "title": {
+      "de": "Zahlen 0–10",
+      "en": "Numbers 0–10"
+     },
+     "notes": [
+      {
+       "de": "ငါး (nga) heißt „fünf“ und auch „Fisch“.",
+       "en": "ငါး (nga) means “five” and also “fish”."
+      }
+     ],
+     "words": [
+      [
+       [
+        "သုည",
+        "thoun nya"
+       ],
+       "null",
+       "zero"
+      ],
+      [
+       [
+        "တစ်",
+        "tit"
+       ],
+       "eins",
+       "one"
+      ],
+      [
+       [
+        "နှစ်",
+        "hnit"
+       ],
+       "zwei",
+       "two"
+      ],
+      [
+       [
+        "သုံး",
+        "thoun"
+       ],
+       "drei",
+       "three"
+      ],
+      [
+       [
+        "လေး",
+        "lei"
+       ],
+       "vier",
+       "four"
+      ],
+      [
+       [
+        "ငါး",
+        "nga"
+       ],
+       "fünf (auch: der Fisch)",
+       "five (also: fish)"
+      ],
+      [
+       [
+        "ခြောက်",
+        "chauk"
+       ],
+       "sechs",
+       "six"
+      ],
+      [
+       [
+        "ခုနစ်",
+        "khun nit"
+       ],
+       "sieben",
+       "seven"
+      ],
+      [
+       [
+        "ရှစ်",
+        "shit"
+       ],
+       "acht",
+       "eight"
+      ],
+      [
+       [
+        "ကိုး",
+        "ko"
+       ],
+       "neun",
+       "nine"
+      ],
+      [
+       [
+        "ဆယ်",
+        "hse"
+       ],
+       "zehn",
+       "ten"
+      ],
+      [
+       [
+        "နံပါတ်",
+        "nanbat"
+       ],
+       "die Zahl / die Nummer",
+       "the number"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u2",
+   "title": {
+    "de": "Erste Grammatik",
+    "en": "First grammar"
+   },
+   "lessons": [
+    {
+     "id": "g01",
+     "type": "grammar",
+     "title": {
+      "de": "Das Verb am Ende: -တယ်",
+      "en": "The verb last: -တယ်"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Das Verb steht am Satzende und bekommt im Aussagesatz meist -တယ် (de / te). Verben ändern sich nicht nach der Person."
+       },
+       {
+        "ex": [
+         [
+          [
+           "ကျွန်တော် ကော်ဖီ သောက်တယ်။",
+           "kyanaw kawhpi thauk te."
+          ],
+          "Ich trinke Kaffee."
+         ],
+         [
+          [
+           "သူ ရန်ကုန်မှာ နေတယ်။",
+           "thu yangon hma nei de."
+          ],
+          "Er/Sie wohnt in Yangon."
+         ]
+        ]
+       },
+       {
+        "tip": "Der Satz endet mit ။ – dem birmanischen Punkt."
+       }
+      ],
+      "en": [
+       {
+        "p": "The verb comes last and usually takes -တယ် (de / te) in statements. Verbs don't change for the person."
+       },
+       {
+        "ex": [
+         [
+          [
+           "ကျွန်တော် ကော်ဖီ သောက်တယ်။",
+           "kyanaw kawhpi thauk te."
+          ],
+          "I drink coffee."
+         ],
+         [
+          [
+           "သူ ရန်ကုန်မှာ နေတယ်။",
+           "thu yangon hma nei de."
+          ],
+          "He/She lives in Yangon."
+         ]
+        ]
+       },
+       {
+        "tip": "The sentence ends with ။ – the Burmese full stop."
+       }
+      ]
+     },
+     "exercises": [
+      [
+       [
+        "ကျွန်တော် ကော်ဖီ သောက်___။",
+        "kyanaw kawhpi thauk ___."
+       ],
+       [
+        "တယ်",
+        "te"
+       ],
+       {
+        "de": "Ich trinke Kaffee.",
+        "en": "I drink coffee."
+       },
+       [
+        [
+         "တယ်",
+         "te"
+        ],
+        [
+         "လား",
+         "la"
+        ],
+        [
+         "ဘူး",
+         "bu"
+        ]
+       ]
+      ],
+      [
+       {
+        "de": "Ich trinke Tee.",
+        "en": "I drink tea."
+       },
+       [
+        "ကျွန်တော် လက်ဖက်ရည် သောက်တယ်။",
+        "kyanaw lahpet yei thauk te."
+       ],
+       "",
+       [
+        [
+         "ကျွန်တော် လက်ဖက်ရည် သောက်တယ်။",
+         "kyanaw lahpet yei thauk te."
+        ],
+        [
+         "ကျွန်တော် သောက်တယ် လက်ဖက်ရည်။",
+         "kyanaw thauk te lahpet yei."
+        ]
+       ],
+       {
+        "de": "Wähle den richtigen Satz",
+        "en": "Choose the correct sentence"
+       }
+      ],
+      [
+       [
+        "သူ ရန်ကုန်မှာ နေ___။",
+        "thu yangon hma nei ___."
+       ],
+       [
+        "တယ်",
+        "de"
+       ],
+       {
+        "de": "Er/Sie wohnt in Yangon.",
+        "en": "He/She lives in Yangon."
+       },
+       [
+        [
+         "တယ်",
+         "de"
+        ],
+        [
+         "လဲ",
+         "le"
+        ]
+       ]
+      ],
+      [
+       [
+        "ကျွန်တော် နားလည်___။",
+        "kyanaw na le ___."
+       ],
+       [
+        "တယ်",
+        "de"
+       ],
+       {
+        "de": "Ich verstehe.",
+        "en": "I understand."
+       },
+       [
+        [
+         "တယ်",
+         "de"
+        ],
+        [
+         "ဘူး",
+         "bu"
+        ]
+       ]
+      ],
+      [
+       [
+        "ရ___။",
+        "ya ___."
+       ],
+       [
+        "တယ်",
+        "de"
+       ],
+       {
+        "de": "In Ordnung.",
+        "en": "OK."
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g02",
+     "type": "grammar",
+     "title": {
+      "de": "Verneinung: မ- … -ဘူး",
+      "en": "Negation: မ- … -ဘူး"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Verneint wird das Verb eingerahmt: မ (ma) davor, ဘူး (bu) dahinter."
+       },
+       {
+        "ex": [
+         [
+          [
+           "နားမလည်ဘူး။",
+           "na ma le bu."
+          ],
+          "Ich verstehe nicht."
+         ],
+         [
+          [
+           "မသိဘူး။",
+           "ma thi bu."
+          ],
+          "Ich weiß nicht."
+         ],
+         [
+          [
+           "အသား မစားဘူး။",
+           "atha ma sa bu."
+          ],
+          "Ich esse kein Fleisch."
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "Negation wraps the verb: မ (ma) in front, ဘူး (bu) after."
+       },
+       {
+        "ex": [
+         [
+          [
+           "နားမလည်ဘူး။",
+           "na ma le bu."
+          ],
+          "I don't understand."
+         ],
+         [
+          [
+           "မသိဘူး။",
+           "ma thi bu."
+          ],
+          "I don't know."
+         ],
+         [
+          [
+           "အသား မစားဘူး။",
+           "atha ma sa bu."
+          ],
+          "I don't eat meat."
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       [
+        "___သိဘူး။",
+        "___thi bu."
+       ],
+       [
+        "မ",
+        "ma"
+       ],
+       {
+        "de": "Ich weiß nicht.",
+        "en": "I don't know."
+       },
+       [
+        [
+         "မ",
+         "ma"
+        ],
+        [
+         "တယ်",
+         "te"
+        ]
+       ]
+      ],
+      [
+       [
+        "နားမလည်___။",
+        "na ma le ___."
+       ],
+       [
+        "ဘူး",
+        "bu"
+       ],
+       {
+        "de": "Ich verstehe nicht.",
+        "en": "I don't understand."
+       },
+       [
+        [
+         "ဘူး",
+         "bu"
+        ],
+        [
+         "တယ်",
+         "de"
+        ]
+       ]
+      ],
+      [
+       [
+        "အသား ___စားဘူး။",
+        "atha ___sa bu."
+       ],
+       [
+        "မ",
+        "ma"
+       ],
+       {
+        "de": "Ich esse kein Fleisch.",
+        "en": "I don't eat meat."
+       },
+       [
+        [
+         "မ",
+         "ma"
+        ],
+        [
+         "ပါ",
+         "ba"
+        ]
+       ]
+      ],
+      [
+       [
+        "ပြဿနာမရှိ___။",
+        "pyatthana ma shi ___."
+       ],
+       [
+        "ဘူး",
+        "bu"
+       ],
+       {
+        "de": "Kein Problem.",
+        "en": "No problem."
+       },
+       [
+        [
+         "ဘူး",
+         "bu"
+        ],
+        [
+         "လား",
+         "la"
+        ]
+       ]
+      ],
+      [
+       [
+        "ဝေး___ဘူး။",
+        "wei ___bu."
+       ],
+       [
+        "မ",
+        "ma"
+       ],
+       {
+        "de": "Es ist nicht weit. (wörtlich: nicht weit)",
+        "en": "It's not far."
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g03",
+     "type": "grammar",
+     "title": {
+      "de": "Fragen: -လား & -လဲ",
+      "en": "Questions: -လား & -လဲ"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Ja/Nein-Fragen enden auf လား (la). Fragen mit Fragewort enden auf လဲ (le)."
+       },
+       {
+        "ex": [
+         [
+          [
+           "ဝေးလား?",
+           "wei la?"
+          ],
+          "Ist es weit?"
+         ],
+         [
+          [
+           "အိမ်သာ ဘယ်မှာလဲ?",
+           "ein tha be hma le?"
+          ],
+          "Wo ist die Toilette?"
+         ],
+         [
+          [
+           "ဘယ်လောက်လဲ?",
+           "be lauk le?"
+          ],
+          "Wie viel kostet das?"
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "Yes/no questions end in လား (la). Questions with a question word end in လဲ (le)."
+       },
+       {
+        "ex": [
+         [
+          [
+           "ဝေးလား?",
+           "wei la?"
+          ],
+          "Is it far?"
+         ],
+         [
+          [
+           "အိမ်သာ ဘယ်မှာလဲ?",
+           "ein tha be hma le?"
+          ],
+          "Where is the toilet?"
+         ],
+         [
+          [
+           "ဘယ်လောက်လဲ?",
+           "be lauk le?"
+          ],
+          "How much is it?"
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       [
+        "ဝေး___?",
+        "wei ___?"
+       ],
+       [
+        "လား",
+        "la"
+       ],
+       {
+        "de": "Ist es weit?",
+        "en": "Is it far?"
+       },
+       [
+        [
+         "လား",
+         "la"
+        ],
+        [
+         "လဲ",
+         "le"
+        ]
+       ]
+      ],
+      [
+       [
+        "အိမ်သာ ဘယ်မှာ___?",
+        "ein tha be hma ___?"
+       ],
+       [
+        "လဲ",
+        "le"
+       ],
+       {
+        "de": "Wo ist die Toilette?",
+        "en": "Where is the toilet?"
+       },
+       [
+        [
+         "လား",
+         "la"
+        ],
+        [
+         "လဲ",
+         "le"
+        ]
+       ]
+      ],
+      [
+       [
+        "နေကောင်း___?",
+        "nei kaung ___?"
+       ],
+       [
+        "လား",
+        "la"
+       ],
+       {
+        "de": "Wie geht's? (Geht es gut?)",
+        "en": "Are you well?"
+       },
+       [
+        [
+         "လား",
+         "la"
+        ],
+        [
+         "လဲ",
+         "le"
+        ]
+       ]
+      ],
+      [
+       [
+        "ဒါ ဘာ___?",
+        "da ba ___?"
+       ],
+       [
+        "လဲ",
+        "le"
+       ],
+       {
+        "de": "Was ist das?",
+        "en": "What is this?"
+       },
+       [
+        [
+         "လား",
+         "la"
+        ],
+        [
+         "လဲ",
+         "le"
+        ]
+       ]
+      ],
+      [
+       [
+        "ဘယ်လောက်___?",
+        "be lauk ___?"
+       ],
+       [
+        "လဲ",
+        "le"
+       ],
+       {
+        "de": "Wie viel kostet das?",
+        "en": "How much is it?"
+       },
+       null
+      ]
+     ]
+    }
+   ],
+   "subtitle": {
+    "de": "Verb am Ende mit -တယ်, Verneinung မ-…-ဘူး, Fragen -လား / -လဲ",
+    "en": "verb last with -တယ်, negation မ-…-ဘူး, questions -လား / -လဲ"
+   }
+  },
+  {
+   "id": "u3",
+   "title": {
+    "de": "Einfache Bitten & Fragen",
+    "en": "Simple requests & questions"
+   },
+   "subtitle": {
+    "de": "Wo bin ich? Wo ist …? Können Sie bitte …? Uhrzeit, Datum, bestellen, bezahlen, Fahrkarten",
+    "en": "Where am I? Where is …? Can you please …? Time, date, ordering, paying, tickets"
+   },
+   "lessons": [
+    {
+     "id": "v08",
+     "type": "vocab",
+     "title": {
+      "de": "Wo bin ich? Wo ist …?",
+      "en": "Where am I? Where is …?"
+     },
+     "words": [
+      [
+       [
+        "ကျွန်တော် ဘယ်မှာလဲ?",
+        "kyanaw be hma le?"
+       ],
+       "wo bin ich?",
+       "where am I?"
+      ],
+      [
+       [
+        "လမ်းပျောက်သွားပြီ",
+        "lan pyauk thwa bi"
+       ],
+       "ich habe mich verlaufen",
+       "I'm lost"
+      ],
+      [
+       [
+        "အိမ်သာ ဘယ်မှာလဲ?",
+        "ein tha be hma le?"
+       ],
+       "wo ist die Toilette?",
+       "where is the toilet?"
+      ],
+      [
+       [
+        "အိမ်သာ",
+        "ein tha"
+       ],
+       "die Toilette",
+       "the toilet"
+      ],
+      [
+       [
+        "… ဘယ်မှာလဲ?",
+        "… be hma le?"
+       ],
+       "wo ist …?",
+       "where is …?"
+      ],
+      [
+       [
+        "ဝေးလား?",
+        "wei la?"
+       ],
+       "ist es weit?",
+       "is it far?"
+      ],
+      [
+       [
+        "ဘယ်ဘက်",
+        "be bek"
+       ],
+       "links",
+       "(on the) left"
+      ],
+      [
+       [
+        "ညာဘက်",
+        "nya bek"
+       ],
+       "rechts",
+       "(on the) right"
+      ],
+      [
+       [
+        "တည့်တည့်",
+        "te de"
+       ],
+       "geradeaus",
+       "straight ahead"
+      ],
+      [
+       [
+        "နီး",
+        "ni"
+       ],
+       "nah / in der Nähe",
+       "near / close by"
+      ],
+      [
+       [
+        "ဝေး",
+        "wei"
+       ],
+       "weit weg",
+       "far away"
+      ],
+      [
+       [
+        "မြေပုံ",
+        "myei boun"
+       ],
+       "die Landkarte / der Stadtplan",
+       "the map"
+      ]
+     ]
+    },
+    {
+     "id": "v09",
+     "type": "vocab",
+     "title": {
+      "de": "Können Sie bitte …? Einfache Bitten",
+      "en": "Can you please …? Simple requests"
+     },
+     "words": [
+      [
+       [
+        "ကူညီပေးပါ",
+        "ku nyi pei ba"
+       ],
+       "bitte helfen Sie mir",
+       "please help me"
+      ],
+      [
+       [
+        "ကယ်ပါ!",
+        "ke ba!"
+       ],
+       "Hilfe!",
+       "help!"
+      ],
+      [
+       [
+        "ပြောပြပေးပါ",
+        "pyaw pya pei ba"
+       ],
+       "bitte sagen Sie es mir",
+       "please tell me"
+      ],
+      [
+       [
+        "ပြပေးပါ",
+        "pya pei ba"
+       ],
+       "bitte zeigen Sie es mir",
+       "please show me"
+      ],
+      [
+       [
+        "ရေးပေးပါ",
+        "yei pei ba"
+       ],
+       "bitte schreiben Sie es auf",
+       "please write it down"
+      ],
+      [
+       [
+        "… လို့ရလား?",
+        "… lo ya la?"
+       ],
+       "darf ich …?",
+       "may I …?"
+      ],
+      [
+       [
+        "… ရှိလား?",
+        "… shi la?"
+       ],
+       "haben Sie …?",
+       "do you have …?"
+      ],
+      [
+       [
+        "… ပေးပါ",
+        "… pei ba"
+       ],
+       "… bitte (geben Sie mir …)",
+       "… please (give me …)"
+      ],
+      [
+       [
+        "… လိုတယ်",
+        "… lo de"
+       ],
+       "ich brauche …",
+       "I need …"
+      ],
+      [
+       [
+        "ခဏလေး",
+        "khana lei"
+       ],
+       "einen Moment, bitte",
+       "one moment, please"
+      ],
+      [
+       [
+        "တဆိတ်လောက်",
+        "ta hseik lauk"
+       ],
+       "Entschuldigung, darf ich mal?",
+       "excuse me (may I get past?)"
+      ]
+     ]
+    },
+    {
+     "id": "v10",
+     "type": "vocab",
+     "title": {
+      "de": "Wenn du nicht verstehst",
+      "en": "When you don't understand"
+     },
+     "words": [
+      [
+       [
+        "နားမလည်ဘူး",
+        "na ma le bu"
+       ],
+       "ich verstehe nicht",
+       "I don't understand"
+      ],
+      [
+       [
+        "ထပ်ပြောပေးပါ",
+        "htat pyaw pei ba"
+       ],
+       "bitte noch einmal sagen",
+       "please say it again"
+      ],
+      [
+       [
+        "ဖြည်းဖြည်းပြောပါ",
+        "hpyei hpyei pyaw ba"
+       ],
+       "bitte langsam sprechen",
+       "please speak slowly"
+      ],
+      [
+       [
+        "အင်္ဂလိပ်လို ပြောတတ်လား?",
+        "ingalei lo pyaw tat la?"
+       ],
+       "sprechen Sie Englisch?",
+       "do you speak English?"
+      ],
+      [
+       [
+        "မသိဘူး",
+        "ma thi bu"
+       ],
+       "ich weiß nicht",
+       "I don't know"
+      ],
+      [
+       [
+        "… ကို မြန်မာလို ဘယ်လိုပြောလဲ?",
+        "… go myanma lo be lo pyaw le?"
+       ],
+       "wie sagt man … auf Birmanisch?",
+       "how do you say … in Burmese?"
+      ],
+      [
+       [
+        "… ဆိုတာ ဘာလဲ?",
+        "… hso da ba le?"
+       ],
+       "was bedeutet …?",
+       "what does … mean?"
+      ],
+      [
+       [
+        "စကားလုံး",
+        "zaga loun"
+       ],
+       "das Wort",
+       "the word"
+      ],
+      [
+       [
+        "ရတယ်",
+        "ya de"
+       ],
+       "in Ordnung / okay",
+       "OK / all right"
+      ],
+      [
+       [
+        "သေချာတာပေါ့",
+        "thei cha da paw"
+       ],
+       "klar / natürlich",
+       "sure / of course"
+      ],
+      [
+       [
+        "ပြဿနာမရှိဘူး",
+        "pyatthana ma shi bu"
+       ],
+       "kein Problem",
+       "no problem"
+      ]
+     ]
+    },
+    {
+     "id": "v11",
+     "type": "vocab",
+     "title": {
+      "de": "Zahlen 11–30",
+      "en": "Numbers 11–30"
+     },
+     "words": [
+      [
+       [
+        "ဆယ့်တစ်",
+        "hse tit"
+       ],
+       "elf",
+       "eleven"
+      ],
+      [
+       [
+        "ဆယ့်နှစ်",
+        "hse hnit"
+       ],
+       "zwölf",
+       "twelve"
+      ],
+      [
+       [
+        "ဆယ့်သုံး",
+        "hse thoun"
+       ],
+       "dreizehn",
+       "thirteen"
+      ],
+      [
+       [
+        "ဆယ့်လေး",
+        "hse lei"
+       ],
+       "vierzehn",
+       "fourteen"
+      ],
+      [
+       [
+        "ဆယ့်ငါး",
+        "hse nga"
+       ],
+       "fünfzehn",
+       "fifteen"
+      ],
+      [
+       [
+        "ဆယ့်ခြောက်",
+        "hse chauk"
+       ],
+       "sechzehn",
+       "sixteen"
+      ],
+      [
+       [
+        "ဆယ့်ခုနစ်",
+        "hse khun nit"
+       ],
+       "siebzehn",
+       "seventeen"
+      ],
+      [
+       [
+        "ဆယ့်ရှစ်",
+        "hse shit"
+       ],
+       "achtzehn",
+       "eighteen"
+      ],
+      [
+       [
+        "ဆယ့်ကိုး",
+        "hse ko"
+       ],
+       "neunzehn",
+       "nineteen"
+      ],
+      [
+       [
+        "နှစ်ဆယ်",
+        "hnit hse"
+       ],
+       "zwanzig",
+       "twenty"
+      ],
+      [
+       [
+        "နှစ်ဆယ့်တစ်",
+        "hnit hse tit"
+       ],
+       "einundzwanzig",
+       "twenty-one"
+      ],
+      [
+       [
+        "သုံးဆယ်",
+        "thoun hse"
+       ],
+       "dreißig",
+       "thirty"
+      ]
+     ]
+    },
+    {
+     "id": "v12",
+     "type": "vocab",
+     "title": {
+      "de": "Wie spät ist es?",
+      "en": "What time is it?"
+     },
+     "words": [
+      [
+       [
+        "ဘယ်နှစ်နာရီရှိပြီလဲ?",
+        "be hnit nayi shi bi le?"
+       ],
+       "wie spät ist es?",
+       "what time is it?"
+      ],
+      [
+       [
+        "နာရီ",
+        "nayi"
+       ],
+       "die Stunde / die Uhr",
+       "the hour / the clock"
+      ],
+      [
+       [
+        "မိနစ်",
+        "minit"
+       ],
+       "die Minute",
+       "the minute"
+      ],
+      [
+       [
+        "ခွဲ",
+        "khwe"
+       ],
+       "halb",
+       "half"
+      ],
+      [
+       [
+        "အခု",
+        "akhu"
+       ],
+       "jetzt",
+       "now"
+      ],
+      [
+       [
+        "နောက်မှ",
+        "nauk hma"
+       ],
+       "später",
+       "later"
+      ],
+      [
+       [
+        "အရင်",
+        "ayin"
+       ],
+       "vorher",
+       "before"
+      ],
+      [
+       [
+        "စောစော",
+        "saw saw"
+       ],
+       "früh",
+       "early"
+      ],
+      [
+       [
+        "နောက်ကျ",
+        "nauk kya"
+       ],
+       "spät",
+       "late"
+      ],
+      [
+       [
+        "မနက်",
+        "ma net"
+       ],
+       "der Morgen",
+       "the morning"
+      ],
+      [
+       [
+        "နေ့လယ်",
+        "nei le"
+       ],
+       "der Nachmittag",
+       "the afternoon"
+      ],
+      [
+       [
+        "ညနေ",
+        "nya nei"
+       ],
+       "der Abend",
+       "the evening"
+      ],
+      [
+       [
+        "ည",
+        "nya"
+       ],
+       "die Nacht",
+       "the night"
+      ]
+     ]
+    },
+    {
+     "id": "v13",
+     "type": "vocab",
+     "title": {
+      "de": "Welcher Tag ist heute?",
+      "en": "What day is it today?"
+     },
+     "words": [
+      [
+       [
+        "ဒီနေ့ ဘာနေ့လဲ?",
+        "di nei ba nei le?"
+       ],
+       "welcher Tag ist heute?",
+       "what day is it today?"
+      ],
+      [
+       [
+        "ဒီနေ့",
+        "di nei"
+       ],
+       "heute",
+       "today"
+      ],
+      [
+       [
+        "မနက်ဖြန်",
+        "ma net hpyan"
+       ],
+       "morgen",
+       "tomorrow"
+      ],
+      [
+       [
+        "မနေ့က",
+        "ma nei ka"
+       ],
+       "gestern",
+       "yesterday"
+      ],
+      [
+       [
+        "တနင်္လာ",
+        "ta ninla"
+       ],
+       "Montag",
+       "Monday"
+      ],
+      [
+       [
+        "အင်္ဂါ",
+        "inga"
+       ],
+       "Dienstag",
+       "Tuesday"
+      ],
+      [
+       [
+        "ဗုဒ္ဓဟူး",
+        "bouddahu"
+       ],
+       "Mittwoch",
+       "Wednesday"
+      ],
+      [
+       [
+        "ကြာသပတေး",
+        "kyatha bade"
+       ],
+       "Donnerstag",
+       "Thursday"
+      ],
+      [
+       [
+        "သောကြာ",
+        "thaukkya"
+       ],
+       "Freitag",
+       "Friday"
+      ],
+      [
+       [
+        "စနေ",
+        "sanei"
+       ],
+       "Samstag",
+       "Saturday"
+      ],
+      [
+       [
+        "တနင်္ဂနွေ",
+        "ta ninga nwei"
+       ],
+       "Sonntag",
+       "Sunday"
+      ],
+      [
+       [
+        "နေ့",
+        "nei"
+       ],
+       "der Tag",
+       "the day"
+      ],
+      [
+       [
+        "ပတ်",
+        "pat"
+       ],
+       "die Woche",
+       "the week"
+      ]
+     ]
+    },
+    {
+     "id": "v14",
+     "type": "vocab",
+     "title": {
+      "de": "Sich vorstellen",
+      "en": "Introducing yourself"
+     },
+     "words": [
+      [
+       [
+        "ကျွန်တော့်နာမည် … ပါ",
+        "kyanaw nan me … ba"
+       ],
+       "ich heiße …",
+       "my name is …"
+      ],
+      [
+       [
+        "နာမည် ဘယ်လိုခေါ်လဲ?",
+        "nan me be lo khaw le?"
+       ],
+       "wie heißen Sie?",
+       "what's your name?"
+      ],
+      [
+       [
+        "တွေ့ရတာ ဝမ်းသာပါတယ်",
+        "twei ya da wun tha ba de"
+       ],
+       "freut mich",
+       "nice to meet you"
+      ],
+      [
+       [
+        "နာမည်",
+        "nan me"
+       ],
+       "der Name",
+       "the name"
+      ],
+      [
+       [
+        "ကျွန်တော် … က လာတာပါ",
+        "kyanaw … ka la da ba"
+       ],
+       "ich komme aus …",
+       "I'm from …"
+      ],
+      [
+       [
+        "ဘယ်ကလာတာလဲ?",
+        "be ka la da le?"
+       ],
+       "woher kommen Sie?",
+       "where are you from?"
+      ],
+      [
+       [
+        "ကျွန်တော် … မှာ နေတယ်",
+        "kyanaw … hma nei de"
+       ],
+       "ich wohne in …",
+       "I live in …"
+      ],
+      [
+       [
+        "မြန်မာလို နည်းနည်း ပြောတတ်တယ်",
+        "myanma lo ne ne pyaw tat te"
+       ],
+       "ich spreche ein bisschen Birmanisch",
+       "I speak a little Burmese"
+      ],
+      [
+       [
+        "ဂျာမနီ",
+        "gya ma ni"
+       ],
+       "Deutschland",
+       "Germany"
+      ],
+      [
+       [
+        "ဂျာမန်",
+        "gya man"
+       ],
+       "Deutsch (die Sprache)",
+       "German (the language)"
+      ],
+      [
+       [
+        "အင်္ဂလိပ်",
+        "ingalei"
+       ],
+       "Englisch (die Sprache)",
+       "English (the language)"
+      ],
+      [
+       [
+        "မြန်မာ",
+        "myanma"
+       ],
+       "Birmanisch (die Sprache)",
+       "Burmese (the language)"
+      ]
+     ]
+    },
+    {
+     "id": "v15",
+     "type": "vocab",
+     "title": {
+      "de": "Im Café: bestellen",
+      "en": "At the café: ordering"
+     },
+     "words": [
+      [
+       [
+        "ကော်ဖီ",
+        "kawhpi"
+       ],
+       "der Kaffee",
+       "the coffee"
+      ],
+      [
+       [
+        "လက်ဖက်ရည်",
+        "lahpet yei"
+       ],
+       "der Tee",
+       "the tea"
+      ],
+      [
+       [
+        "ရေ",
+        "yei"
+       ],
+       "das Wasser",
+       "the water"
+      ],
+      [
+       [
+        "ဘီယာ",
+        "biya"
+       ],
+       "das Bier",
+       "the beer"
+      ],
+      [
+       [
+        "ဝိုင်",
+        "waing"
+       ],
+       "der Wein",
+       "the wine"
+      ],
+      [
+       [
+        "ဖျော်ရည်",
+        "hpyaw yei"
+       ],
+       "der Saft",
+       "the juice"
+      ],
+      [
+       [
+        "နို့",
+        "no"
+       ],
+       "die Milch",
+       "the milk"
+      ],
+      [
+       [
+        "သကြား",
+        "dhagya"
+       ],
+       "der Zucker",
+       "the sugar"
+      ],
+      [
+       [
+        "ပေါင်မုန့်",
+        "paung moun"
+       ],
+       "das Brot",
+       "the bread"
+      ],
+      [
+       [
+        "နောက်တစ်ခု",
+        "nauk ta khu"
+       ],
+       "noch eins, bitte",
+       "one more, please"
+      ],
+      [
+       [
+        "ဘေလ်ပေးပါ",
+        "bei pei ba"
+       ],
+       "die Rechnung, bitte",
+       "the bill, please"
+      ]
+     ]
+    },
+    {
+     "id": "v16",
+     "type": "vocab",
+     "title": {
+      "de": "Bezahlen: Was kostet das?",
+      "en": "Paying: how much is it?"
+     },
+     "words": [
+      [
+       [
+        "ဘယ်လောက်လဲ?",
+        "be lauk le?"
+       ],
+       "wie viel kostet das?",
+       "how much is it?"
+      ],
+      [
+       [
+        "ပိုက်ဆံ",
+        "paik hsan"
+       ],
+       "das Geld",
+       "the money"
+      ],
+      [
+       [
+        "ကျပ်",
+        "kyat"
+       ],
+       "der Kyat",
+       "the kyat"
+      ],
+      [
+       [
+        "ကတ်",
+        "kat"
+       ],
+       "die Karte (Bankkarte)",
+       "the (bank) card"
+      ],
+      [
+       [
+        "ကတ်နဲ့ ပေးလို့ရလား?",
+        "kat ne pei lo ya la?"
+       ],
+       "kann ich mit Karte zahlen?",
+       "can I pay by card?"
+      ],
+      [
+       [
+        "ငွေသား",
+        "ngwei tha"
+       ],
+       "bar / das Bargeld",
+       "cash"
+      ],
+      [
+       [
+        "ဈေးနှုန်း",
+        "zei hnoun"
+       ],
+       "der Preis",
+       "the price"
+      ],
+      [
+       [
+        "ဈေးကြီးတယ်",
+        "zei kyi de"
+       ],
+       "es ist teuer",
+       "it's expensive"
+      ],
+      [
+       [
+        "ဈေးပေါတယ်",
+        "zei paw de"
+       ],
+       "es ist billig",
+       "it's cheap"
+      ],
+      [
+       [
+        "ဈေးအရမ်းကြီးတယ်",
+        "zei ayan kyi de"
+       ],
+       "das ist zu teuer",
+       "that's too expensive"
+      ],
+      [
+       [
+        "အိတ်",
+        "eik"
+       ],
+       "die Tüte",
+       "the bag"
+      ],
+      [
+       [
+        "ပြေစာ",
+        "pyei sa"
+       ],
+       "die Quittung",
+       "the receipt"
+      ]
+     ]
+    },
+    {
+     "id": "v17",
+     "type": "vocab",
+     "title": {
+      "de": "Unterwegs: Fahrkarten & Verkehrsmittel",
+      "en": "Getting around: tickets & transport"
+     },
+     "words": [
+      [
+       [
+        "လက်မှတ်",
+        "let hmat"
+       ],
+       "die Fahrkarte / das Ticket",
+       "the ticket"
+      ],
+      [
+       [
+        "… ကို လက်မှတ်တစ်စောင်",
+        "… go let hmat ta saung"
+       ],
+       "eine Fahrkarte nach …",
+       "a ticket to …"
+      ],
+      [
+       [
+        "… ဘယ်အချိန်ထွက်မလဲ?",
+        "… be achein htwet ma le?"
+       ],
+       "wann fährt … ab?",
+       "what time does … leave?"
+      ],
+      [
+       [
+        "ဘတ်စ်ကား",
+        "bat sa ka"
+       ],
+       "der Bus",
+       "the bus"
+      ],
+      [
+       [
+        "ရထား",
+        "yahta"
+       ],
+       "der Zug",
+       "the train"
+      ],
+      [
+       [
+        "ဘတ်စ်ကားမှတ်တိုင်",
+        "bat sa ka hmat taing"
+       ],
+       "die Haltestelle",
+       "the stop"
+      ],
+      [
+       [
+        "ဘူတာ",
+        "buda"
+       ],
+       "der Bahnhof",
+       "the station"
+      ],
+      [
+       [
+        "တက္ကစီ",
+        "te ksi"
+       ],
+       "das Taxi",
+       "the taxi"
+      ],
+      [
+       [
+        "လေဆိပ်",
+        "lei zeik"
+       ],
+       "der Flughafen",
+       "the airport"
+      ],
+      [
+       [
+        "ကား",
+        "ka"
+       ],
+       "das Auto",
+       "the car"
+      ],
+      [
+       [
+        "လေယာဉ်",
+        "lei yin"
+       ],
+       "das Flugzeug",
+       "the plane"
+      ]
+     ]
+    },
+    {
+     "id": "v18",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Orte in der Stadt",
+      "en": "Important places in town"
+     },
+     "words": [
+      [
+       [
+        "ဆေးဆိုင်",
+        "hsei zaing"
+       ],
+       "die Apotheke",
+       "the pharmacy"
+      ],
+      [
+       [
+        "စူပါမားကတ်",
+        "supa ma kat"
+       ],
+       "der Supermarkt",
+       "the supermarket"
+      ],
+      [
+       [
+        "ATM",
+        "ATM"
+       ],
+       "der Geldautomat",
+       "the cash machine / ATM"
+      ],
+      [
+       [
+        "စားသောက်ဆိုင်",
+        "sa thauk hsaing"
+       ],
+       "das Restaurant",
+       "the restaurant"
+      ],
+      [
+       [
+        "ဘဏ်",
+        "ban"
+       ],
+       "die Bank",
+       "the bank"
+      ],
+      [
+       [
+        "ဆိုင်",
+        "hsaing"
+       ],
+       "der Laden",
+       "the shop"
+      ],
+      [
+       [
+        "ဈေး",
+        "zei"
+       ],
+       "der Markt",
+       "the market"
+      ],
+      [
+       [
+        "ဆေးရုံ",
+        "hsei youn"
+       ],
+       "das Krankenhaus",
+       "the hospital"
+      ],
+      [
+       [
+        "ဟိုတယ်",
+        "ho te"
+       ],
+       "das Hotel",
+       "the hotel"
+      ],
+      [
+       [
+        "ဖွင့်တယ်",
+        "hpwint de"
+       ],
+       "geöffnet / offen",
+       "open"
+      ],
+      [
+       [
+        "ပိတ်တယ်",
+        "peik te"
+       ],
+       "geschlossen",
+       "closed"
+      ],
+      [
+       [
+        "လမ်း",
+        "lan"
+       ],
+       "die Straße",
+       "the street"
+      ],
+      [
+       [
+        "မြို့",
+        "myo"
+       ],
+       "die Stadt",
+       "the city / town"
+      ]
+     ]
+    },
+    {
+     "id": "v19",
+     "type": "vocab",
+     "title": {
+      "de": "Im Restaurant",
+      "en": "At the restaurant"
+     },
+     "words": [
+      [
+       [
+        "နှစ်ယောက်စာ စားပွဲ",
+        "hnit yauk sa zabwe"
+       ],
+       "einen Tisch für zwei, bitte",
+       "a table for two, please"
+      ],
+      [
+       [
+        "မီနူး",
+        "minu"
+       ],
+       "die Speisekarte",
+       "the menu"
+      ],
+      [
+       [
+        "စားပွဲထိုး",
+        "zabwe hto"
+       ],
+       "der Kellner",
+       "the waiter"
+      ],
+      [
+       [
+        "အစားအစာ",
+        "asa asa"
+       ],
+       "das Essen",
+       "the food"
+      ],
+      [
+       [
+        "အသား",
+        "atha"
+       ],
+       "das Fleisch",
+       "the meat"
+      ],
+      [
+       [
+        "သက်သတ်လွတ် စားတယ်",
+        "thet that lut sa de"
+       ],
+       "ich esse vegetarisch",
+       "I eat vegetarian"
+      ],
+      [
+       [
+        "စားလို့ကောင်းတယ်",
+        "sa lo kaung de"
+       ],
+       "lecker",
+       "delicious"
+      ],
+      [
+       [
+        "ဘေလ်",
+        "bei"
+       ],
+       "die Rechnung",
+       "the bill"
+      ],
+      [
+       [
+        "ညစာ",
+        "nya sa"
+       ],
+       "das Abendessen",
+       "the dinner"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u4",
+   "title": {
+    "de": "Einfache Grammatik",
+    "en": "Simple grammar"
+   },
+   "lessons": [
+    {
+     "id": "g04",
+     "type": "grammar",
+     "title": {
+      "de": "Höflich mit ပါ",
+      "en": "Polite with ပါ"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "ပါ (ba / pa) nach dem Verb macht einen Satz höflich – vor allem Bitten: ပေးပါ (bitte geben Sie), ပြောပါ (bitte sagen Sie)."
+       },
+       {
+        "ex": [
+         [
+          [
+           "ရေ ပေးပါ။",
+           "yei pei ba."
+          ],
+          "Wasser, bitte."
+         ],
+         [
+          [
+           "ဖြည်းဖြည်းပြောပါ။",
+           "hpyei hpyei pyaw ba."
+          ],
+          "Bitte langsam sprechen."
+         ],
+         [
+          [
+           "ကျေးဇူးတင်ပါတယ်။",
+           "kyeizu tin ba de."
+          ],
+          "Danke."
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "ပါ (ba / pa) after the verb makes a sentence polite – especially requests: ပေးပါ (please give), ပြောပါ (please say)."
+       },
+       {
+        "ex": [
+         [
+          [
+           "ရေ ပေးပါ။",
+           "yei pei ba."
+          ],
+          "Water, please."
+         ],
+         [
+          [
+           "ဖြည်းဖြည်းပြောပါ။",
+           "hpyei hpyei pyaw ba."
+          ],
+          "Please speak slowly."
+         ],
+         [
+          [
+           "ကျေးဇူးတင်ပါတယ်။",
+           "kyeizu tin ba de."
+          ],
+          "Thank you."
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       [
+        "ရေ ပေး___။",
+        "yei pei ___."
+       ],
+       [
+        "ပါ",
+        "ba"
+       ],
+       {
+        "de": "Wasser, bitte.",
+        "en": "Water, please."
+       },
+       [
+        [
+         "ပါ",
+         "ba"
+        ],
+        [
+         "လား",
+         "la"
+        ],
+        [
+         "ဘူး",
+         "bu"
+        ]
+       ]
+      ],
+      [
+       [
+        "ဘေလ် ___ပါ။",
+        "bei ___ba."
+       ],
+       [
+        "ပေး",
+        "pei"
+       ],
+       {
+        "de": "Die Rechnung, bitte.",
+        "en": "The bill, please."
+       },
+       [
+        [
+         "ပေး",
+         "pei"
+        ],
+        [
+         "စား",
+         "sa"
+        ]
+       ]
+      ],
+      [
+       [
+        "ကူညီ___ပါ။",
+        "ku nyi ___ba."
+       ],
+       [
+        "ပေး",
+        "pei"
+       ],
+       {
+        "de": "Bitte helfen Sie mir.",
+        "en": "Please help me."
+       },
+       [
+        [
+         "ပေး",
+         "pei"
+        ],
+        [
+         "ပြော",
+         "pyaw"
+        ]
+       ]
+      ],
+      [
+       [
+        "ကျေးဇူးတင်___တယ်။",
+        "kyeizu tin ___de."
+       ],
+       [
+        "ပါ",
+        "ba"
+       ],
+       {
+        "de": "Danke.",
+        "en": "Thank you."
+       },
+       [
+        [
+         "ပါ",
+         "ba"
+        ],
+        [
+         "မ",
+         "ma"
+        ]
+       ]
+      ],
+      [
+       [
+        "ထပ်ပြောပေး___။",
+        "htat pyaw pei ___."
+       ],
+       [
+        "ပါ",
+        "ba"
+       ],
+       {
+        "de": "Bitte noch einmal sagen.",
+        "en": "Please say it again."
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g05",
+     "type": "grammar",
+     "title": {
+      "de": "Vergangenheit & Zukunft",
+      "en": "Past & future"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "ခဲ့ (khe) vor -တယ် zeigt Vergangenheit, -မယ် (me) statt -တယ် zeigt die Zukunft. ပြီ (bi) heißt „schon“."
+       },
+       {
+        "ex": [
+         [
+          [
+           "မနေ့က ရောက်ခဲ့တယ်။",
+           "ma nei ka yauk khe de."
+          ],
+          "Ich bin gestern angekommen."
+         ],
+         [
+          [
+           "မနက်ဖြန် သွားမယ်။",
+           "ma net hpyan thwa me."
+          ],
+          "Morgen fahre ich."
+         ],
+         [
+          [
+           "စားပြီးပြီ။",
+           "sa pi bi."
+          ],
+          "Ich habe schon gegessen."
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "ခဲ့ (khe) before -တယ် shows the past, -မယ် (me) instead of -တယ် shows the future. ပြီ (bi) means “already”."
+       },
+       {
+        "ex": [
+         [
+          [
+           "မနေ့က ရောက်ခဲ့တယ်။",
+           "ma nei ka yauk khe de."
+          ],
+          "I arrived yesterday."
+         ],
+         [
+          [
+           "မနက်ဖြန် သွားမယ်။",
+           "ma net hpyan thwa me."
+          ],
+          "I'll go tomorrow."
+         ],
+         [
+          [
+           "စားပြီးပြီ။",
+           "sa pi bi."
+          ],
+          "I've already eaten."
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       [
+        "မနက်ဖြန် သွား___။",
+        "ma net hpyan thwa ___."
+       ],
+       [
+        "မယ်",
+        "me"
+       ],
+       {
+        "de": "Morgen fahre ich.",
+        "en": "I'll go tomorrow."
+       },
+       [
+        [
+         "မယ်",
+         "me"
+        ],
+        [
+         "ခဲ့တယ်",
+         "khe de"
+        ]
+       ]
+      ],
+      [
+       [
+        "မနေ့က ရောက်___။",
+        "ma nei ka yauk ___."
+       ],
+       [
+        "ခဲ့တယ်",
+        "khe de"
+       ],
+       {
+        "de": "Ich bin gestern angekommen.",
+        "en": "I arrived yesterday."
+       },
+       [
+        [
+         "မယ်",
+         "me"
+        ],
+        [
+         "ခဲ့တယ်",
+         "khe de"
+        ]
+       ]
+      ],
+      [
+       [
+        "စားပြီး___။",
+        "sa pi ___."
+       ],
+       [
+        "ပြီ",
+        "bi"
+       ],
+       {
+        "de": "Ich habe schon gegessen.",
+        "en": "I've already eaten."
+       },
+       [
+        [
+         "ပြီ",
+         "bi"
+        ],
+        [
+         "မယ်",
+         "me"
+        ]
+       ]
+      ],
+      [
+       [
+        "နောက်မှတွေ့___။",
+        "nauk hma twei ___."
+       ],
+       [
+        "မယ်",
+        "me"
+       ],
+       {
+        "de": "Bis später.",
+        "en": "See you later."
+       },
+       [
+        [
+         "မယ်",
+         "me"
+        ],
+        [
+         "ဘူး",
+         "bu"
+        ]
+       ]
+      ],
+      [
+       [
+        "ကျွန်တော် ဘတ်စ်ကားနဲ့ သွား___။",
+        "kyanaw bat sa ka ne thwa ___."
+       ],
+       [
+        "မယ်",
+        "me"
+       ],
+       {
+        "de": "Ich werde mit dem Bus fahren.",
+        "en": "I'll go by bus."
+       },
+       null
+      ]
+     ]
+    }
+   ],
+   "subtitle": {
+    "de": "Höflichkeit mit ပါ, Vergangenheit & Zukunft",
+    "en": "politeness with ပါ, past & future"
+   }
+  }
+ ]
+}

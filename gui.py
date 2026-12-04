@@ -11,7 +11,7 @@ from types import SimpleNamespace
 import i18n
 from appconfig import LEARNING, THEMES
 from i18n import loc, quote, t, tl
-from quiz import DAILY_SIZE, check_typed, level_name
+from quiz import DAILY_SIZE, check_typed, level_name, shown
 
 # Colors and fonts come from themes.json (brand palette from the A2L logo, a light and a dark theme).
 FONT = THEMES["font"]
@@ -616,7 +616,7 @@ class MainWindow:
             for b in buttons:
                 b.disable()
             self.app.on_answer(q, i)
-            pair = t("fmt.pair", a=quote(q.word), b=quote(q.translation))
+            pair = t("fmt.pair", a=quote(q.shown or q.word), b=quote(q.translation))
             if ok:
                 result.config(text=t("fmt.verdict", verdict=t("notif.right"), pair=pair), fg=C["good"])
                 self.later(1500, leave)
@@ -997,7 +997,7 @@ class MainWindow:
                                                           pady=(self.px(16 if i > 1 else 2), self.px(4)))
                 i += 1
             for e in sec.words:
-                self.label(inn, e["word"], 11, "bold").grid(row=i, column=0, sticky="w", pady=pad)
+                self.label(inn, e["shown"], 11, "bold").grid(row=i, column=0, sticky="w", pady=pad)
                 self.label(inn, e["translation"], 11).grid(row=i, column=1, sticky="w", pady=pad)
                 self.level_pill(inn, tr.level(e["word"])).grid(row=i, column=2, sticky="w", pady=pad)
                 i += 1
@@ -1012,7 +1012,8 @@ class MainWindow:
         o, inn = self.card(body)
         o.pack(fill="x")
         inn.columnconfigure(0, weight=1)
-        self.label(inn, t("grammar.intro", a=n_choice, b=lesson.size - n_choice), 10,
+        self.label(inn, t("grammar.intro", a=n_choice, b=lesson.size - n_choice) if 0 < n_choice < lesson.size
+                   else t("grammar.intro_one", n=lesson.size), 10,
                    wraplength=self.px(520)).grid(row=0, column=0, sticky="w")
         self.label(inn, self._lesson_status_line(lesson), 9, color="muted").grid(
             row=1, column=0, sticky="w", pady=(self.px(6), 0))
@@ -1056,14 +1057,15 @@ class MainWindow:
                 for c, cell in enumerate(row):
                     head = r == 0
                     bg = C["accent_soft"] if head else (C["cell"] if c == 0 else C["card"])
-                    tk.Label(grid, text=cell, bg=bg, fg=C["accent"] if head else C["text"],
+                    tk.Label(grid, text=shown(*cell) if isinstance(cell, list) else cell, bg=bg, fg=C["accent"] if head else C["text"],
                              font=font(10, "bold" if head or c == 0 else "normal"), anchor="w",
                              justify="left", padx=self.px(12), pady=self.px(5)).grid(
                         row=r, column=c, sticky="nsew", padx=(0, 1), pady=(0, 1))
         elif kind == "ex":
             grid = tk.Frame(parent, bg=parent["bg"])
             grid.pack(anchor="w", fill="x", pady=(gap, 0))
-            for r, (pt, de) in enumerate(value):
+            for r, (pt, de) in enumerate(value):   # pt may be [script, romanization]
+                pt = shown(*pt) if isinstance(pt, list) else pt
                 self.label(grid, pt, 11, "bold", color="accent").grid(row=r, column=0, sticky="w",
                                                                     padx=(self.px(4), self.px(20)), pady=self.px(2))
                 self.label(grid, de, 10, color="muted").grid(row=r, column=1, sticky="w")
@@ -1103,7 +1105,7 @@ class MainWindow:
             if lesson.multi:
                 text = i18n.sep(text, self._section_name(lesson, lesson.sections[e["section"] - 1]))
             counter.config(text=text)
-            word.config(text=e["word"])
+            word.config(text=e["shown"])
             trans.config(text=e["translation"] if state.flipped else " ")
             hint.config(text="" if state.flipped else t("cards.hint"))
             next_b.config(text=t("cards.start") if state.i == len(entries) - 1 else t("cards.next"))
@@ -1203,7 +1205,9 @@ class MainWindow:
         ask = t("fmt.retry", ask=card.ask, again=t("pr.again")) if card.retry else card.ask
         pr.ask.config(text=ask.upper())
         n = len(card.shown)
-        pr.shown.config(text=card.shown, font=font(26 if n <= 24 else 20 if n <= 48 else 16, "bold"))
+        # Arabic, Persian, Urdu …: a right-to-left mark lets a leading gap ("___كتاب") sit on the right
+        rtl = any("֐" <= ch <= "ࣿ" for ch in card.shown)
+        pr.shown.config(text=("‏" + card.shown) if rtl else card.shown, font=font(26 if n <= 24 else 20 if n <= 48 else 16, "bold"))
         pr.hint.config(text=card.hint)
         if card.kind == "choice":
             self._build_choices(card)
@@ -1282,8 +1286,9 @@ class MainWindow:
             return
         card = pr.card
         result = check_typed(pr.entry.get(), card.expected, card.strict)
-        if result in ("accent", "close") and not card.strict:
-            # vocabulary: a missing accent or a small typo is almost right; show the exact spelling
+        if result == "close" or (result == "accent" and (not card.strict or card.romanized)):
+            # vocabulary: a missing accent or a small typo is almost right; show the exact spelling.
+            # Romanized answers (Pinyin, …): wrong tone marks are almost right too.
             self._answered(True, t("pr.close", s=quote(card.expected)), head=t("pr.almost"))
         elif result == "accent":
             # grammar: the accents are part of the answer
@@ -1469,7 +1474,7 @@ class MainWindow:
             block(t("rev.none"), t("rev.next", when=fmt_when(nxt)) if nxt else t("rev.none_sub"))
 
         if hard:
-            words = ", ".join(e["word"] for e in hard[:5]) + (" …" if len(hard) > 5 else "")
+            words = ", ".join(e["shown"] for e in hard[:5]) + (" …" if len(hard) > 5 else "")
             block(t("rev.hard"), t("rev.hard_sub", list=words), t("rev.practise", n=len(hard)),
                   lambda: self.start(tr.practice_session(hard, t("rev.hard")), ("review",)), "secondary")
         if seen:
@@ -1526,11 +1531,11 @@ class MainWindow:
                 lvl = tr.level(e["word"])
                 if want is not None and lvl != want:
                     continue
-                if q and q not in e["word"].lower() and q not in e["translation"].lower():
+                if q and not any(q in e[k].lower() for k in ("word", "rom", "translation")):
                     continue
                 lesson = tr.lesson_of(e["word"])
                 score = t("fmt.of", a=p["right"], b=p["wrong"]) if p else t("mark.none")
-                tree.insert("", "end", values=(e["word"], e["translation"],
+                tree.insert("", "end", values=(e["shown"], e["translation"],
                                                t("fmt.lesson", n=lesson.number, title=lesson.title) if lesson else "",
                                                level_name(lvl), score), tags=(f"l{lvl}",))
 

@@ -10,12 +10,24 @@ On top of the nagging there's a proper course: lessons that build on each other,
 
 ## Languages
 
-| You speak | You learn | Course |
-|---|---|---|
-| Deutsch, English | Portuguese (Portugal) 🇵🇹 | A1 complete: 72 lessons in 8 parts, 589 words and phrases, 22 grammar lessons |
-| Deutsch, English | Spanish (Spain) 🇪🇸 | A1 parts 1–7: 34 lessons, 319 words and phrases, 8 grammar lessons (more coming) |
+50 courses: the 50 most spoken languages in the world. You learn one at a time and can switch whenever you like. Every course is explained in German or English.
+
+| You learn | Course |
+|---|---|
+| Portuguese (Portugal) 🇵🇹 | A1 complete: 72 lessons in 8 parts, 589 words and phrases, 22 grammar lessons |
+| Spanish (Spain) 🇪🇸 | A1 parts 1–7: 34 lessons, 319 words and phrases, 8 grammar lessons |
+| 48 more languages | A1 parts 1–4: core words, first grammar, simple requests & questions, simple grammar. About 25 lessons, 215–235 words and phrases and 5–9 grammar lessons each |
+
+The 48 languages with parts 1–4, in their own script:
+
+- **Latin alphabet**: Azerbaijani, Dutch, English (UK, explained in German), French, German (explained in English), Hausa, Igbo, Indonesian, Italian, Javanese, Malay, Nigerian Pidgin, Oromo, Polish, Romanian, Sundanese, Swahili, Tagalog, Turkish, Uzbek, Vietnamese, Yoruba, Zulu
+- **Their own script**, plus a romanization: Amharic, Arabic (Modern Standard), Bengali, Burmese, Cantonese (Jyutping), Chinese (Mandarin, Pinyin), Egyptian Arabic, Gujarati, Hindi, Japanese (rōmaji), Kannada, Korean, Malayalam, Marathi, Nepali, Odia, Pashto, Persian, Punjabi (Gurmukhi), Russian, Tamil, Telugu, Thai, Ukrainian, Urdu
+
+**Languages with their own script** start with a script introduction: how the script works (direction, how vowels are written, special signs), then the letters themselves as vocabulary lessons. Every word is shown in its script with the romanization next to it, e.g. *ধন্যবাদ (dhonnobad)*. You type in the romanization. A missing tone mark or accent counts as *almost correct*, and the app then shows the exact spelling.
 
 European variants on purpose: *comboio*, *autocarro*, *estou a ler* for Portuguese; *coche*, *vosotros*, *zumo* for Spanish. Where Portugal or Spain differs from Brazil or Latin America, the lesson says so.
+
+The courses beyond Portuguese and Spanish were written without native-speaker review. Corrections are welcome. For languages with several common spellings (Burmese, Pashto, the Indian scripts), the romanization is deliberately simple.
 
 On first start you pick your native language (your system language is preselected) and the language you want to learn. You can switch at any time; progress is kept per language.
 
@@ -94,6 +106,13 @@ Debug the fullscreen/idle detection with `.venv\Scripts\python.exe main.py --che
 - Grammar lessons: `"explanation"` per native language (blocks of `h`, `p`, `table`, `ex`, `tip`), and `"exercises"` as `[sentence with ___, answer, translation, options or null, optional instruction]`. `null` options make it a typing exercise. Answers may list alternatives as `"a / b"`.
 - Sections: every lesson has at least one. Without `"sections"` the whole lesson is a single section. To split a lesson, replace `"words"` (or `"explanation"` + `"exercises"`) with `"sections": [{"title": {…}, "words": […]}, …]` (or `{"title", "explanation", "exercises"}` for grammar). There's no upper limit, so harder languages can split a lesson into as many sections as they need.
 
+**The 48 courses with parts 1–4 are generated** from `course_src/` by `.venv\Scripts\python.exe tools\build_courses.py [ids]` (no ids: all of them). Edit the source, not `courses/<id>.json`:
+
+- `course_src/_shared.json`: the lesson plan for parts 1 and 3, as concepts (`["where_toilet", "wo ist die Toilette?", "where is the toilet?"]`). Every course uses the same concepts, so all languages teach the same things in the same order.
+- `course_src/<id>.json`: one language. Its header, `"words"` (the concept → the word in this language; `null` leaves a concept out, `{"w": …, "de": …, "en": …}` overrides the translation), `"extra"` (additional words per lesson), `"notes"` (tips per lesson) and the grammar lessons of parts 2 and 4 (`"u2"`, `"u4"`).
+- Non-Latin scripts: write every word as `["script", "romanization"]`, add `"romanization"` (the name of the system, e.g. Pinyin) and a `"script"` block with the script introduction. Letter lessons go in it as vocabulary lessons; they are practised without the romanization hint, since that's the answer. Several languages sharing a script share one intro: `"script": "@devanagari"` uses `course_src/_script_devanagari.json`.
+- The builder checks what would break a lesson: duplicate words, options that don't contain the answer, romanizations that don't match, empty translations. A letter that's also a word (Nepali म = I) is left out of the letter lesson, with a note.
+
 **Structure every course from the point of use.** Courses have eight parts, vocabulary and grammar taking turns, ending at A1:
 
 1. Core vocabulary: greetings and politeness, small words, pronouns, question words, key verbs, numbers 0–10
@@ -129,5 +148,6 @@ The tray and window icon is a placeholder ("A2L"). Put a square `assets/logo.png
 | `notifications.py` | Windows toast notifications |
 | `presence.py` | Fullscreen / idle detection, single instance |
 | `courses/` | Course content |
+| `course_src/`, `tools/build_courses.py` | Sources and generator of the courses with parts 1–4 |
 | `lang/` | Interface texts, one file per language |
 | `app.json`, `themes.json`, `config.json` | Adjustable app values, colors, setting defaults |

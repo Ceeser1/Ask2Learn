@@ -1,0 +1,2282 @@
+{
+ "id": "pl-PL",
+ "language": "pl",
+ "tag": "PL",
+ "name": {
+  "de": "Polnisch",
+  "en": "Polish"
+ },
+ "short": {
+  "de": "Polnisch",
+  "en": "Polish"
+ },
+ "variant": {
+  "de": "Polnisch",
+  "en": "Polish"
+ },
+ "level": "A1",
+ "coverage": {
+  "de": "A1 Teile 1–4 – wird erweitert",
+  "en": "A1 parts 1–4 – more coming"
+ },
+ "natives": [
+  "de",
+  "en"
+ ],
+ "accents": "ąćęłńóśźż",
+ "articles": [],
+ "equivalents": {},
+ "units": [
+  {
+   "id": "u1",
+   "title": {
+    "de": "Grundwortschatz",
+    "en": "Core words"
+   },
+   "subtitle": {
+    "de": "Die Wörter, die du überall brauchst",
+    "en": "The words you need everywhere"
+   },
+   "lessons": [
+    {
+     "id": "v01",
+     "type": "vocab",
+     "title": {
+      "de": "Begrüßen & Höflichkeit",
+      "en": "Greetings & politeness"
+     },
+     "notes": [
+      {
+       "de": "dzień dobry passt von morgens bis abends. cześć nur bei Freunden. proszę heißt „bitte“ – beim Bitten, beim Anbieten und als „Wie bitte?“.",
+       "en": "dzień dobry works from morning to evening. cześć only with friends. proszę means “please” – when asking, when offering and as “pardon?”."
+      }
+     ],
+     "words": [
+      [
+       "dzień dobry",
+       "guten Tag / guten Morgen",
+       "hello / good morning (polite)"
+      ],
+      [
+       "dziękuję",
+       "danke",
+       "thank you"
+      ],
+      [
+       "proszę",
+       "bitte / bitte schön",
+       "please / here you are"
+      ],
+      [
+       "przepraszam",
+       "Entschuldigung",
+       "sorry / excuse me"
+      ],
+      [
+       "nie ma za co",
+       "gern geschehen",
+       "you're welcome"
+      ],
+      [
+       "dobry wieczór",
+       "guten Abend",
+       "good evening"
+      ],
+      [
+       "jak się masz?",
+       "wie geht's?",
+       "how are you?"
+      ],
+      [
+       "dobrze, dziękuję",
+       "gut, danke",
+       "fine, thanks"
+      ],
+      [
+       "do widzenia",
+       "tschüss / auf Wiedersehen",
+       "bye / goodbye"
+      ],
+      [
+       "na razie",
+       "bis dann / tschüss",
+       "see you / bye"
+      ],
+      [
+       "cześć",
+       "hallo / tschüss (locker)",
+       "hi / bye (casual)"
+      ]
+     ]
+    },
+    {
+     "id": "v02",
+     "type": "vocab",
+     "title": {
+      "de": "Kleine Wörter",
+      "en": "Small words"
+     },
+     "words": [
+      [
+       "tak",
+       "ja",
+       "yes"
+      ],
+      [
+       "nie",
+       "nein / nicht",
+       "no / not"
+      ],
+      [
+       "i",
+       "und",
+       "and"
+      ],
+      [
+       "ale",
+       "aber",
+       "but"
+      ],
+      [
+       "albo",
+       "oder",
+       "or"
+      ],
+      [
+       "z",
+       "mit",
+       "with"
+      ],
+      [
+       "bardzo",
+       "sehr",
+       "very"
+      ],
+      [
+       "tutaj",
+       "hier",
+       "here"
+      ],
+      [
+       "tam",
+       "dort",
+       "there"
+      ],
+      [
+       "też",
+       "auch",
+       "also / too"
+      ],
+      [
+       "może",
+       "vielleicht",
+       "maybe"
+      ]
+     ]
+    },
+    {
+     "id": "v03",
+     "type": "vocab",
+     "title": {
+      "de": "Personen",
+      "en": "People"
+     },
+     "notes": [
+      {
+       "de": "Höflich spricht man Leute mit pan (Herr) oder pani (Frau) an – das Verb steht dann in der 3. Person: Czy pan mówi po angielsku? (Sprechen Sie Englisch?)",
+       "en": "Politely, you address people as pan (sir) or pani (madam) – with the verb in the 3rd person: Czy pan mówi po angielsku? (Do you speak English?)"
+      }
+     ],
+     "words": [
+      [
+       "ja",
+       "ich",
+       "I"
+      ],
+      [
+       "ty",
+       "du",
+       "you (informal)"
+      ],
+      [
+       "pan / pani",
+       "Sie (zu einem Mann / einer Frau)",
+       "you (polite, to a man / woman)"
+      ],
+      [
+       "on",
+       "er",
+       "he"
+      ],
+      [
+       "ona",
+       "sie (eine Person)",
+       "she"
+      ],
+      [
+       "my",
+       "wir",
+       "we"
+      ],
+      [
+       "wy",
+       "ihr",
+       "you (plural)"
+      ],
+      [
+       "oni",
+       "sie (mehrere)",
+       "they"
+      ],
+      [
+       "osoba",
+       "die Person",
+       "the person"
+      ],
+      [
+       "mężczyzna",
+       "der Mann",
+       "the man"
+      ],
+      [
+       "kobieta",
+       "die Frau",
+       "the woman"
+      ],
+      [
+       "przyjaciel / przyjaciółka",
+       "der Freund / die Freundin",
+       "the friend"
+      ]
+     ]
+    },
+    {
+     "id": "v04",
+     "type": "vocab",
+     "title": {
+      "de": "Fragewörter",
+      "en": "Question words"
+     },
+     "words": [
+      [
+       "gdzie",
+       "wo",
+       "where"
+      ],
+      [
+       "co",
+       "was",
+       "what"
+      ],
+      [
+       "kto",
+       "wer",
+       "who"
+      ],
+      [
+       "kiedy",
+       "wann",
+       "when"
+      ],
+      [
+       "jak",
+       "wie",
+       "how"
+      ],
+      [
+       "ile",
+       "wie viel",
+       "how much"
+      ],
+      [
+       "który",
+       "welche(r, s)",
+       "which"
+      ],
+      [
+       "dlaczego",
+       "warum",
+       "why"
+      ],
+      [
+       "bo",
+       "weil",
+       "because"
+      ],
+      [
+       "skąd",
+       "woher",
+       "where from"
+      ],
+      [
+       "dokąd",
+       "wohin",
+       "where to"
+      ],
+      [
+       "o której",
+       "um wie viel Uhr",
+       "at what time"
+      ]
+     ]
+    },
+    {
+     "id": "v05",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Verben 1",
+      "en": "Key verbs 1"
+     },
+     "words": [
+      [
+       "być",
+       "sein",
+       "to be"
+      ],
+      [
+       "mieć",
+       "haben",
+       "to have"
+      ],
+      [
+       "chcieć",
+       "wollen",
+       "to want"
+      ],
+      [
+       "móc",
+       "können",
+       "can / to be able to"
+      ],
+      [
+       "iść",
+       "gehen (zu Fuß)",
+       "to go (on foot)"
+      ],
+      [
+       "przychodzić",
+       "kommen",
+       "to come"
+      ],
+      [
+       "mówić",
+       "sprechen",
+       "to speak"
+      ],
+      [
+       "jeść",
+       "essen",
+       "to eat"
+      ],
+      [
+       "pić",
+       "trinken",
+       "to drink"
+      ],
+      [
+       "robić",
+       "machen / tun",
+       "to do / to make"
+      ],
+      [
+       "mieszkać",
+       "wohnen",
+       "to live (reside)"
+      ],
+      [
+       "dawać",
+       "geben",
+       "to give"
+      ]
+     ]
+    },
+    {
+     "id": "v06",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Verben 2",
+      "en": "Key verbs 2"
+     },
+     "words": [
+      [
+       "rozumieć",
+       "verstehen",
+       "to understand"
+      ],
+      [
+       "wiedzieć",
+       "wissen",
+       "to know"
+      ],
+      [
+       "potrzebować",
+       "brauchen",
+       "to need"
+      ],
+      [
+       "płacić",
+       "bezahlen",
+       "to pay"
+      ],
+      [
+       "kupować",
+       "kaufen",
+       "to buy"
+      ],
+      [
+       "lubić",
+       "mögen",
+       "to like"
+      ],
+      [
+       "widzieć",
+       "sehen",
+       "to see"
+      ],
+      [
+       "pracować",
+       "arbeiten",
+       "to work"
+      ],
+      [
+       "czytać",
+       "lesen",
+       "to read"
+      ],
+      [
+       "pisać",
+       "schreiben",
+       "to write"
+      ],
+      [
+       "słyszeć",
+       "hören",
+       "to hear"
+      ],
+      [
+       "spać",
+       "schlafen",
+       "to sleep"
+      ]
+     ]
+    },
+    {
+     "id": "v07",
+     "type": "vocab",
+     "title": {
+      "de": "Zahlen 0–10",
+      "en": "Numbers 0–10"
+     },
+     "notes": [
+      {
+       "de": "Aussprache: ł = englisches w, w = deutsches w, sz = sch, cz = tsch, rz / ż = stimmhaftes sch, ę / ą = nasal.",
+       "en": "Pronunciation: ł = English w, w = v, sz = sh, cz = ch, rz / ż = s as in “pleasure”, ę / ą = nasal."
+      }
+     ],
+     "words": [
+      [
+       "zero",
+       "null",
+       "zero"
+      ],
+      [
+       "jeden",
+       "eins",
+       "one"
+      ],
+      [
+       "dwa",
+       "zwei",
+       "two"
+      ],
+      [
+       "trzy",
+       "drei",
+       "three"
+      ],
+      [
+       "cztery",
+       "vier",
+       "four"
+      ],
+      [
+       "pięć",
+       "fünf",
+       "five"
+      ],
+      [
+       "sześć",
+       "sechs",
+       "six"
+      ],
+      [
+       "siedem",
+       "sieben",
+       "seven"
+      ],
+      [
+       "osiem",
+       "acht",
+       "eight"
+      ],
+      [
+       "dziewięć",
+       "neun",
+       "nine"
+      ],
+      [
+       "dziesięć",
+       "zehn",
+       "ten"
+      ],
+      [
+       "numer",
+       "die Zahl / die Nummer",
+       "the number"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u2",
+   "title": {
+    "de": "Erste Grammatik",
+    "en": "First grammar"
+   },
+   "lessons": [
+    {
+     "id": "g01",
+     "type": "grammar",
+     "title": {
+      "de": "być (sein) – ohne Artikel",
+      "en": "być (to be) – without articles"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Polnisch hat keine Artikel. Das Pronomen lässt man meist weg, weil die Verbendung die Person zeigt."
+       },
+       {
+        "table": [
+         [
+          "Person",
+          "być"
+         ],
+         [
+          "ja",
+          "jestem"
+         ],
+         [
+          "ty",
+          "jesteś"
+         ],
+         [
+          "on / ona / pan / pani",
+          "jest"
+         ],
+         [
+          "my",
+          "jesteśmy"
+         ],
+         [
+          "wy",
+          "jesteście"
+         ],
+         [
+          "oni",
+          "są"
+         ]
+        ]
+       },
+       {
+        "ex": [
+         [
+          "Jestem z Niemiec.",
+          "Ich komme aus Deutschland."
+         ],
+         [
+          "To jest dworzec.",
+          "Das ist der Bahnhof."
+         ],
+         [
+          "Gdzie jest toaleta?",
+          "Wo ist die Toilette?"
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "Polish has no articles. The pronoun is usually dropped because the verb ending shows the person."
+       },
+       {
+        "table": [
+         [
+          "Person",
+          "być"
+         ],
+         [
+          "ja",
+          "jestem"
+         ],
+         [
+          "ty",
+          "jesteś"
+         ],
+         [
+          "on / ona / pan / pani",
+          "jest"
+         ],
+         [
+          "my",
+          "jesteśmy"
+         ],
+         [
+          "wy",
+          "jesteście"
+         ],
+         [
+          "oni",
+          "są"
+         ]
+        ]
+       },
+       {
+        "ex": [
+         [
+          "Jestem z Niemiec.",
+          "I'm from Germany."
+         ],
+         [
+          "To jest dworzec.",
+          "This is the station."
+         ],
+         [
+          "Gdzie jest toaleta?",
+          "Where is the toilet?"
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "___ z Niemiec.",
+       "Jestem",
+       {
+        "de": "Ich komme aus Deutschland.",
+        "en": "I'm from Germany."
+       },
+       [
+        "Jestem",
+        "Jest",
+        "Są"
+       ]
+      ],
+      [
+       "Gdzie ___ toaleta?",
+       "jest",
+       {
+        "de": "Wo ist die Toilette?",
+        "en": "Where is the toilet?"
+       },
+       [
+        "jest",
+        "jestem",
+        "są"
+       ]
+      ],
+      [
+       "My ___ turystami.",
+       "jesteśmy",
+       {
+        "de": "Wir sind Touristen.",
+        "en": "We're tourists."
+       },
+       [
+        "jesteśmy",
+        "jesteście",
+        "są"
+       ]
+      ],
+      [
+       "Ty ___ zmęczony?",
+       "jesteś",
+       {
+        "de": "Bist du müde?",
+        "en": "Are you tired?"
+       },
+       [
+        "jesteś",
+        "jest",
+        "jestem"
+       ]
+      ],
+      [
+       "Oni ___ w hotelu.",
+       "są",
+       {
+        "de": "Sie sind im Hotel.",
+        "en": "They're at the hotel."
+       },
+       [
+        "są",
+        "jest",
+        "jesteście"
+       ]
+      ],
+      [
+       "To ___ mój bilet.",
+       "jest",
+       {
+        "de": "Das ist meine Fahrkarte.",
+        "en": "This is my ticket."
+       },
+       null
+      ],
+      [
+       "___ w Krakowie.",
+       "Jestem",
+       {
+        "de": "Ich bin in Krakau.",
+        "en": "I'm in Kraków."
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g02",
+     "type": "grammar",
+     "title": {
+      "de": "Drei Geschlechter",
+      "en": "Three genders"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Das Geschlecht erkennt man meist an der Endung:"
+       },
+       {
+        "table": [
+         [
+          "Geschlecht",
+          "Endung",
+          "Beispiel",
+          "mein"
+         ],
+         [
+          "männlich",
+          "Konsonant",
+          "bilet",
+          "mój"
+         ],
+         [
+          "weiblich",
+          "-a",
+          "kawa",
+          "moja"
+         ],
+         [
+          "sächlich",
+          "-o, -e",
+          "piwo",
+          "moje"
+         ]
+        ]
+       },
+       {
+        "ex": [
+         [
+          "mój bilet",
+          "meine Fahrkarte"
+         ],
+         [
+          "moja walizka",
+          "mein Koffer"
+         ],
+         [
+          "moje miasto",
+          "meine Stadt"
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "You can usually tell the gender from the ending:"
+       },
+       {
+        "table": [
+         [
+          "Gender",
+          "Ending",
+          "Example",
+          "my"
+         ],
+         [
+          "masculine",
+          "consonant",
+          "bilet",
+          "mój"
+         ],
+         [
+          "feminine",
+          "-a",
+          "kawa",
+          "moja"
+         ],
+         [
+          "neuter",
+          "-o, -e",
+          "piwo",
+          "moje"
+         ]
+        ]
+       },
+       {
+        "ex": [
+         [
+          "mój bilet",
+          "my ticket"
+         ],
+         [
+          "moja walizka",
+          "my suitcase"
+         ],
+         [
+          "moje miasto",
+          "my town"
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "___ bilet",
+       "mój",
+       {
+        "de": "meine Fahrkarte",
+        "en": "my ticket"
+       },
+       [
+        "mój",
+        "moja",
+        "moje"
+       ]
+      ],
+      [
+       "___ walizka",
+       "moja",
+       {
+        "de": "mein Koffer",
+        "en": "my suitcase"
+       },
+       [
+        "mój",
+        "moja",
+        "moje"
+       ]
+      ],
+      [
+       "___ miasto",
+       "moje",
+       {
+        "de": "meine Stadt",
+        "en": "my town"
+       },
+       [
+        "mój",
+        "moja",
+        "moje"
+       ]
+      ],
+      [
+       "___ kawa",
+       "moja",
+       {
+        "de": "mein Kaffee",
+        "en": "my coffee"
+       },
+       [
+        "mój",
+        "moja",
+        "moje"
+       ]
+      ],
+      [
+       "___ paszport",
+       "mój",
+       {
+        "de": "mein Pass",
+        "en": "my passport"
+       },
+       [
+        "mój",
+        "moja",
+        "moje"
+       ]
+      ],
+      [
+       "To jest ___ żona.",
+       "moja",
+       {
+        "de": "Das ist meine Frau.",
+        "en": "This is my wife."
+       },
+       null
+      ],
+      [
+       "To jest ___ piwo.",
+       "moje",
+       {
+        "de": "Das ist mein Bier.",
+        "en": "This is my beer."
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g03",
+     "type": "grammar",
+     "title": {
+      "de": "Verneinung & Fragen: nie & czy",
+      "en": "Negation & questions: nie & czy"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "nie steht vor dem Verb. Ja/Nein-Fragen beginnen oft mit czy – im Gespräch reicht auch die Stimme."
+       },
+       {
+        "ex": [
+         [
+          "Nie rozumiem.",
+          "Ich verstehe nicht."
+         ],
+         [
+          "To nie jest daleko.",
+          "Das ist nicht weit."
+         ],
+         [
+          "Czy mówi pan po niemiecku?",
+          "Sprechen Sie Deutsch?"
+         ]
+        ]
+       },
+       {
+        "tip": "Nach Verneinung steht das Objekt im Genitiv: Mam czas → Nie mam czasu (Ich habe keine Zeit)."
+       }
+      ],
+      "en": [
+       {
+        "p": "nie goes before the verb. Yes/no questions often start with czy – in speech, intonation is also enough."
+       },
+       {
+        "ex": [
+         [
+          "Nie rozumiem.",
+          "I don't understand."
+         ],
+         [
+          "To nie jest daleko.",
+          "It isn't far."
+         ],
+         [
+          "Czy mówi pan po niemiecku?",
+          "Do you speak German?"
+         ]
+        ]
+       },
+       {
+        "tip": "After a negation the object goes into the genitive: Mam czas → Nie mam czasu (I don't have time)."
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "___ rozumiem.",
+       "Nie",
+       {
+        "de": "Ich verstehe nicht.",
+        "en": "I don't understand."
+       },
+       [
+        "Nie",
+        "Czy",
+        "Tak"
+       ]
+      ],
+      [
+       "___ mówi pan po angielsku?",
+       "Czy",
+       {
+        "de": "Sprechen Sie Englisch?",
+        "en": "Do you speak English?"
+       },
+       [
+        "Czy",
+        "Nie",
+        "Co"
+       ]
+      ],
+      [
+       "To ___ jest daleko.",
+       "nie",
+       {
+        "de": "Das ist nicht weit.",
+        "en": "It isn't far."
+       },
+       [
+        "nie",
+        "czy"
+       ]
+      ],
+      [
+       "___ ma pan pokój?",
+       "Czy",
+       {
+        "de": "Haben Sie ein Zimmer?",
+        "en": "Do you have a room?"
+       },
+       [
+        "Czy",
+        "Co",
+        "Kto"
+       ]
+      ],
+      [
+       "Nie mam ___.",
+       "czasu",
+       {
+        "de": "Ich habe keine Zeit.",
+        "en": "I don't have time."
+       },
+       [
+        "czas",
+        "czasu"
+       ]
+      ],
+      [
+       "___ wiem.",
+       "Nie",
+       {
+        "de": "Ich weiß nicht.",
+        "en": "I don't know."
+       },
+       null
+      ],
+      [
+       "___ to daleko?",
+       "Czy",
+       {
+        "de": "Ist das weit?",
+        "en": "Is it far?"
+       },
+       null
+      ]
+     ]
+    }
+   ],
+   "subtitle": {
+    "de": "być, kein Artikel, drei Geschlechter, nie & czy",
+    "en": "być, no articles, three genders, nie & czy"
+   }
+  },
+  {
+   "id": "u3",
+   "title": {
+    "de": "Einfache Bitten & Fragen",
+    "en": "Simple requests & questions"
+   },
+   "subtitle": {
+    "de": "Wo bin ich? Wo ist …? Können Sie bitte …? Uhrzeit, Datum, bestellen, bezahlen, Fahrkarten",
+    "en": "Where am I? Where is …? Can you please …? Time, date, ordering, paying, tickets"
+   },
+   "lessons": [
+    {
+     "id": "v08",
+     "type": "vocab",
+     "title": {
+      "de": "Wo bin ich? Wo ist …?",
+      "en": "Where am I? Where is …?"
+     },
+     "words": [
+      [
+       "gdzie jestem?",
+       "wo bin ich?",
+       "where am I?"
+      ],
+      [
+       "zgubiłem się / zgubiłam się",
+       "ich habe mich verlaufen (Mann / Frau)",
+       "I'm lost (man / woman)"
+      ],
+      [
+       "gdzie jest toaleta?",
+       "wo ist die Toilette?",
+       "where is the toilet?"
+      ],
+      [
+       "toaleta",
+       "die Toilette",
+       "the toilet"
+      ],
+      [
+       "gdzie jest …?",
+       "wo ist …?",
+       "where is …?"
+      ],
+      [
+       "czy to daleko?",
+       "ist es weit?",
+       "is it far?"
+      ],
+      [
+       "w lewo",
+       "links",
+       "(on the) left"
+      ],
+      [
+       "w prawo",
+       "rechts",
+       "(on the) right"
+      ],
+      [
+       "prosto",
+       "geradeaus",
+       "straight ahead"
+      ],
+      [
+       "blisko",
+       "nah / in der Nähe",
+       "near / close by"
+      ],
+      [
+       "daleko",
+       "weit weg",
+       "far away"
+      ],
+      [
+       "mapa",
+       "die Landkarte / der Stadtplan",
+       "the map"
+      ]
+     ]
+    },
+    {
+     "id": "v09",
+     "type": "vocab",
+     "title": {
+      "de": "Können Sie bitte …? Einfache Bitten",
+      "en": "Can you please …? Simple requests"
+     },
+     "words": [
+      [
+       "czy może mi pan pomóc?",
+       "können Sie mir helfen?",
+       "can you help me?"
+      ],
+      [
+       "pomocy!",
+       "Hilfe!",
+       "help!"
+      ],
+      [
+       "czy może mi pan powiedzieć …?",
+       "können Sie mir sagen …?",
+       "can you tell me …?"
+      ],
+      [
+       "czy może mi pan pokazać?",
+       "können Sie es mir zeigen?",
+       "can you show me?"
+      ],
+      [
+       "czy może pan to zapisać?",
+       "können Sie das aufschreiben?",
+       "can you write it down?"
+      ],
+      [
+       "czy mogę …?",
+       "darf ich …?",
+       "may I …?"
+      ],
+      [
+       "czy ma pan …?",
+       "haben Sie …?",
+       "do you have …?"
+      ],
+      [
+       "poproszę …",
+       "ich hätte gern …",
+       "I'd like … (please)"
+      ],
+      [
+       "potrzebuję …",
+       "ich brauche …",
+       "I need …"
+      ],
+      [
+       "chwileczkę",
+       "einen Moment, bitte",
+       "one moment, please"
+      ],
+      [
+       "przepraszam, czy mogę przejść?",
+       "Entschuldigung, darf ich mal?",
+       "excuse me (may I get past?)"
+      ]
+     ]
+    },
+    {
+     "id": "v10",
+     "type": "vocab",
+     "title": {
+      "de": "Wenn du nicht verstehst",
+      "en": "When you don't understand"
+     },
+     "words": [
+      [
+       "nie rozumiem",
+       "ich verstehe nicht",
+       "I don't understand"
+      ],
+      [
+       "czy może pan powtórzyć?",
+       "können Sie das wiederholen?",
+       "can you repeat that?"
+      ],
+      [
+       "wolniej, proszę",
+       "langsamer, bitte",
+       "slower, please"
+      ],
+      [
+       "czy mówi pan po angielsku?",
+       "sprechen Sie Englisch?",
+       "do you speak English?"
+      ],
+      [
+       "nie wiem",
+       "ich weiß nicht",
+       "I don't know"
+      ],
+      [
+       "jak się mówi … po polsku?",
+       "wie sagt man … auf Polnisch?",
+       "how do you say … in Polish?"
+      ],
+      [
+       "co znaczy …?",
+       "was bedeutet …?",
+       "what does … mean?"
+      ],
+      [
+       "słowo",
+       "das Wort",
+       "the word"
+      ],
+      [
+       "w porządku",
+       "in Ordnung / okay",
+       "OK / all right"
+      ],
+      [
+       "oczywiście",
+       "klar / natürlich",
+       "sure / of course"
+      ],
+      [
+       "nie ma problemu",
+       "kein Problem",
+       "no problem"
+      ]
+     ]
+    },
+    {
+     "id": "v11",
+     "type": "vocab",
+     "title": {
+      "de": "Zahlen 11–30",
+      "en": "Numbers 11–30"
+     },
+     "words": [
+      [
+       "jedenaście",
+       "elf",
+       "eleven"
+      ],
+      [
+       "dwanaście",
+       "zwölf",
+       "twelve"
+      ],
+      [
+       "trzynaście",
+       "dreizehn",
+       "thirteen"
+      ],
+      [
+       "czternaście",
+       "vierzehn",
+       "fourteen"
+      ],
+      [
+       "piętnaście",
+       "fünfzehn",
+       "fifteen"
+      ],
+      [
+       "szesnaście",
+       "sechzehn",
+       "sixteen"
+      ],
+      [
+       "siedemnaście",
+       "siebzehn",
+       "seventeen"
+      ],
+      [
+       "osiemnaście",
+       "achtzehn",
+       "eighteen"
+      ],
+      [
+       "dziewiętnaście",
+       "neunzehn",
+       "nineteen"
+      ],
+      [
+       "dwadzieścia",
+       "zwanzig",
+       "twenty"
+      ],
+      [
+       "dwadzieścia jeden",
+       "einundzwanzig",
+       "twenty-one"
+      ],
+      [
+       "trzydzieści",
+       "dreißig",
+       "thirty"
+      ]
+     ]
+    },
+    {
+     "id": "v12",
+     "type": "vocab",
+     "title": {
+      "de": "Wie spät ist es?",
+      "en": "What time is it?"
+     },
+     "words": [
+      [
+       "która jest godzina?",
+       "wie spät ist es?",
+       "what time is it?"
+      ],
+      [
+       "godzina",
+       "die Stunde / die Uhr",
+       "the hour / o'clock"
+      ],
+      [
+       "minuta",
+       "die Minute",
+       "the minute"
+      ],
+      [
+       "wpół do",
+       "halb (wpół do trzeciej = 2:30, wie im Deutschen)",
+       "half to (wpół do trzeciej = 2:30)"
+      ],
+      [
+       "teraz",
+       "jetzt",
+       "now"
+      ],
+      [
+       "później",
+       "später",
+       "later"
+      ],
+      [
+       "przedtem",
+       "vorher",
+       "before"
+      ],
+      [
+       "wcześnie",
+       "früh",
+       "early"
+      ],
+      [
+       "późno",
+       "spät",
+       "late"
+      ],
+      [
+       "rano",
+       "der Morgen",
+       "the morning"
+      ],
+      [
+       "popołudnie",
+       "der Nachmittag",
+       "the afternoon"
+      ],
+      [
+       "wieczór",
+       "der Abend",
+       "the evening"
+      ],
+      [
+       "noc",
+       "die Nacht",
+       "the night"
+      ]
+     ]
+    },
+    {
+     "id": "v13",
+     "type": "vocab",
+     "title": {
+      "de": "Welcher Tag ist heute?",
+      "en": "What day is it today?"
+     },
+     "words": [
+      [
+       "jaki dziś jest dzień?",
+       "welcher Tag ist heute?",
+       "what day is it today?"
+      ],
+      [
+       "dzisiaj",
+       "heute",
+       "today"
+      ],
+      [
+       "jutro",
+       "morgen",
+       "tomorrow"
+      ],
+      [
+       "wczoraj",
+       "gestern",
+       "yesterday"
+      ],
+      [
+       "poniedziałek",
+       "Montag",
+       "Monday"
+      ],
+      [
+       "wtorek",
+       "Dienstag",
+       "Tuesday"
+      ],
+      [
+       "środa",
+       "Mittwoch",
+       "Wednesday"
+      ],
+      [
+       "czwartek",
+       "Donnerstag",
+       "Thursday"
+      ],
+      [
+       "piątek",
+       "Freitag",
+       "Friday"
+      ],
+      [
+       "sobota",
+       "Samstag",
+       "Saturday"
+      ],
+      [
+       "niedziela",
+       "Sonntag",
+       "Sunday"
+      ],
+      [
+       "dzień",
+       "der Tag",
+       "the day"
+      ],
+      [
+       "tydzień",
+       "die Woche",
+       "the week"
+      ]
+     ]
+    },
+    {
+     "id": "v14",
+     "type": "vocab",
+     "title": {
+      "de": "Sich vorstellen",
+      "en": "Introducing yourself"
+     },
+     "words": [
+      [
+       "nazywam się …",
+       "ich heiße …",
+       "my name is …"
+      ],
+      [
+       "jak się pan nazywa?",
+       "wie heißen Sie?",
+       "what's your name?"
+      ],
+      [
+       "miło mi",
+       "freut mich",
+       "nice to meet you"
+      ],
+      [
+       "imię",
+       "der Name",
+       "the name"
+      ],
+      [
+       "jestem z …",
+       "ich komme aus …",
+       "I'm from …"
+      ],
+      [
+       "skąd pan jest?",
+       "woher kommen Sie?",
+       "where are you from?"
+      ],
+      [
+       "mieszkam w …",
+       "ich wohne in …",
+       "I live in …"
+      ],
+      [
+       "mówię trochę po polsku",
+       "ich spreche ein bisschen Polnisch",
+       "I speak a little Polish"
+      ],
+      [
+       "Niemcy",
+       "Deutschland",
+       "Germany"
+      ],
+      [
+       "niemiecki",
+       "Deutsch (die Sprache)",
+       "German (the language)"
+      ],
+      [
+       "angielski",
+       "Englisch (die Sprache)",
+       "English (the language)"
+      ],
+      [
+       "polski",
+       "Polnisch (die Sprache)",
+       "Polish (the language)"
+      ]
+     ]
+    },
+    {
+     "id": "v15",
+     "type": "vocab",
+     "title": {
+      "de": "Im Café: bestellen",
+      "en": "At the café: ordering"
+     },
+     "words": [
+      [
+       "kawa",
+       "der Kaffee",
+       "the coffee"
+      ],
+      [
+       "herbata",
+       "der Tee",
+       "the tea"
+      ],
+      [
+       "woda",
+       "das Wasser",
+       "the water"
+      ],
+      [
+       "piwo",
+       "das Bier",
+       "the beer"
+      ],
+      [
+       "wino",
+       "der Wein",
+       "the wine"
+      ],
+      [
+       "sok",
+       "der Saft",
+       "the juice"
+      ],
+      [
+       "mleko",
+       "die Milch",
+       "the milk"
+      ],
+      [
+       "cukier",
+       "der Zucker",
+       "the sugar"
+      ],
+      [
+       "chleb",
+       "das Brot",
+       "the bread"
+      ],
+      [
+       "jeszcze jeden, proszę",
+       "noch eins, bitte",
+       "one more, please"
+      ],
+      [
+       "rachunek, proszę",
+       "die Rechnung, bitte",
+       "the bill, please"
+      ]
+     ]
+    },
+    {
+     "id": "v16",
+     "type": "vocab",
+     "title": {
+      "de": "Bezahlen: Was kostet das?",
+      "en": "Paying: how much is it?"
+     },
+     "words": [
+      [
+       "ile to kosztuje?",
+       "wie viel kostet das?",
+       "how much is it?"
+      ],
+      [
+       "pieniądze",
+       "das Geld",
+       "the money"
+      ],
+      [
+       "złoty",
+       "der Złoty",
+       "the złoty"
+      ],
+      [
+       "karta",
+       "die Karte (Bankkarte)",
+       "the (bank) card"
+      ],
+      [
+       "czy mogę zapłacić kartą?",
+       "kann ich mit Karte zahlen?",
+       "can I pay by card?"
+      ],
+      [
+       "gotówka",
+       "bar / das Bargeld",
+       "cash"
+      ],
+      [
+       "cena",
+       "der Preis",
+       "the price"
+      ],
+      [
+       "drogi",
+       "teuer",
+       "expensive"
+      ],
+      [
+       "tani",
+       "billig",
+       "cheap"
+      ],
+      [
+       "to za drogo",
+       "das ist zu teuer",
+       "that's too expensive"
+      ],
+      [
+       "torba",
+       "die Tüte",
+       "the bag"
+      ],
+      [
+       "paragon",
+       "die Quittung",
+       "the receipt"
+      ]
+     ]
+    },
+    {
+     "id": "v17",
+     "type": "vocab",
+     "title": {
+      "de": "Unterwegs: Fahrkarten & Verkehrsmittel",
+      "en": "Getting around: tickets & transport"
+     },
+     "words": [
+      [
+       "bilet",
+       "die Fahrkarte / das Ticket",
+       "the ticket"
+      ],
+      [
+       "bilet do …",
+       "eine Fahrkarte nach …",
+       "a ticket to …"
+      ],
+      [
+       "o której odjeżdża …?",
+       "wann fährt … ab?",
+       "what time does … leave?"
+      ],
+      [
+       "autobus",
+       "der Bus",
+       "the bus"
+      ],
+      [
+       "pociąg",
+       "der Zug",
+       "the train"
+      ],
+      [
+       "metro",
+       "die U-Bahn",
+       "the underground / metro"
+      ],
+      [
+       "przystanek",
+       "die Haltestelle",
+       "the stop"
+      ],
+      [
+       "dworzec",
+       "der Bahnhof",
+       "the station"
+      ],
+      [
+       "taksówka",
+       "das Taxi",
+       "the taxi"
+      ],
+      [
+       "lotnisko",
+       "der Flughafen",
+       "the airport"
+      ],
+      [
+       "samochód",
+       "das Auto",
+       "the car"
+      ],
+      [
+       "samolot",
+       "das Flugzeug",
+       "the plane"
+      ]
+     ]
+    },
+    {
+     "id": "v18",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Orte in der Stadt",
+      "en": "Important places in town"
+     },
+     "words": [
+      [
+       "apteka",
+       "die Apotheke",
+       "the pharmacy"
+      ],
+      [
+       "supermarket",
+       "der Supermarkt",
+       "the supermarket"
+      ],
+      [
+       "bankomat",
+       "der Geldautomat",
+       "the cash machine / ATM"
+      ],
+      [
+       "restauracja",
+       "das Restaurant",
+       "the restaurant"
+      ],
+      [
+       "bank",
+       "die Bank",
+       "the bank"
+      ],
+      [
+       "sklep",
+       "der Laden",
+       "the shop"
+      ],
+      [
+       "targ",
+       "der Markt",
+       "the market"
+      ],
+      [
+       "szpital",
+       "das Krankenhaus",
+       "the hospital"
+      ],
+      [
+       "hotel",
+       "das Hotel",
+       "the hotel"
+      ],
+      [
+       "otwarte",
+       "geöffnet / offen",
+       "open"
+      ],
+      [
+       "zamknięte",
+       "geschlossen",
+       "closed"
+      ],
+      [
+       "ulica",
+       "die Straße",
+       "the street"
+      ],
+      [
+       "miasto",
+       "die Stadt",
+       "the city / town"
+      ]
+     ]
+    },
+    {
+     "id": "v19",
+     "type": "vocab",
+     "title": {
+      "de": "Im Restaurant",
+      "en": "At the restaurant"
+     },
+     "words": [
+      [
+       "stolik dla dwóch osób, proszę",
+       "einen Tisch für zwei, bitte",
+       "a table for two, please"
+      ],
+      [
+       "menu",
+       "die Speisekarte",
+       "the menu"
+      ],
+      [
+       "kelner",
+       "der Kellner",
+       "the waiter"
+      ],
+      [
+       "jedzenie",
+       "das Essen",
+       "the food"
+      ],
+      [
+       "mięso",
+       "das Fleisch",
+       "the meat"
+      ],
+      [
+       "ryba",
+       "der Fisch",
+       "the fish"
+      ],
+      [
+       "jestem wegetarianinem / wegetarianką",
+       "ich bin Vegetarier / Vegetarierin",
+       "I'm vegetarian (man / woman)"
+      ],
+      [
+       "pyszne",
+       "lecker",
+       "delicious"
+      ],
+      [
+       "rachunek",
+       "die Rechnung",
+       "the bill"
+      ],
+      [
+       "smacznego",
+       "guten Appetit",
+       "enjoy your meal"
+      ],
+      [
+       "na zdrowie!",
+       "Prost!",
+       "cheers!"
+      ],
+      [
+       "kolacja",
+       "das Abendessen",
+       "the dinner"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u4",
+   "title": {
+    "de": "Einfache Grammatik",
+    "en": "Simple grammar"
+   },
+   "lessons": [
+    {
+     "id": "g04",
+     "type": "grammar",
+     "title": {
+      "de": "Das Präsens: mieszkać & mówić",
+      "en": "The present tense: mieszkać & mówić"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Zwei häufige Muster: Verben auf -ać (ich -am, du -asz) und Verben wie mówić (ich -ę, du -isz)."
+       },
+       {
+        "table": [
+         [
+          "Person",
+          "mieszkać",
+          "mówić"
+         ],
+         [
+          "ja",
+          "mieszkam",
+          "mówię"
+         ],
+         [
+          "ty",
+          "mieszkasz",
+          "mówisz"
+         ],
+         [
+          "on / ona / pan",
+          "mieszka",
+          "mówi"
+         ],
+         [
+          "my",
+          "mieszkamy",
+          "mówimy"
+         ],
+         [
+          "wy",
+          "mieszkacie",
+          "mówicie"
+         ],
+         [
+          "oni",
+          "mieszkają",
+          "mówią"
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "Two common patterns: verbs in -ać (I -am, you -asz) and verbs like mówić (I -ę, you -isz)."
+       },
+       {
+        "table": [
+         [
+          "Person",
+          "mieszkać",
+          "mówić"
+         ],
+         [
+          "ja",
+          "mieszkam",
+          "mówię"
+         ],
+         [
+          "ty",
+          "mieszkasz",
+          "mówisz"
+         ],
+         [
+          "on / ona / pan",
+          "mieszka",
+          "mówi"
+         ],
+         [
+          "my",
+          "mieszkamy",
+          "mówimy"
+         ],
+         [
+          "wy",
+          "mieszkacie",
+          "mówicie"
+         ],
+         [
+          "oni",
+          "mieszkają",
+          "mówią"
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "___ w Berlinie.",
+       "Mieszkam",
+       {
+        "de": "Ich wohne in Berlin.",
+        "en": "I live in Berlin."
+       },
+       [
+        "Mieszkam",
+        "Mieszkasz",
+        "Mieszka"
+       ]
+      ],
+      [
+       "___ trochę po polsku.",
+       "Mówię",
+       {
+        "de": "Ich spreche ein bisschen Polnisch.",
+        "en": "I speak a little Polish."
+       },
+       [
+        "Mówię",
+        "Mówi",
+        "Mówisz"
+       ]
+      ],
+      [
+       "Gdzie pan ___?",
+       "mieszka",
+       {
+        "de": "Wo wohnen Sie?",
+        "en": "Where do you live?"
+       },
+       [
+        "mieszkam",
+        "mieszka",
+        "mieszkają"
+       ]
+      ],
+      [
+       "Czy ty ___ po angielsku?",
+       "mówisz",
+       {
+        "de": "Sprichst du Englisch?",
+        "en": "Do you speak English?"
+       },
+       [
+        "mówię",
+        "mówisz",
+        "mówi"
+       ]
+      ],
+      [
+       "Oni ___ w Warszawie.",
+       "mieszkają",
+       {
+        "de": "Sie wohnen in Warschau.",
+        "en": "They live in Warsaw."
+       },
+       [
+        "mieszka",
+        "mieszkamy",
+        "mieszkają"
+       ]
+      ],
+      [
+       "My ___ po niemiecku.",
+       "mówimy",
+       {
+        "de": "Wir sprechen Deutsch.",
+        "en": "We speak German."
+       },
+       null
+      ],
+      [
+       "Ona ___ w Gdańsku.",
+       "mieszka",
+       {
+        "de": "Sie wohnt in Danzig.",
+        "en": "She lives in Gdańsk."
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g05",
+     "type": "grammar",
+     "title": {
+      "de": "Höflich: pan & pani",
+      "en": "Polite: pan & pani"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Statt „Sie“ sagt man pan (zu einem Mann) oder pani (zu einer Frau), und das Verb steht in der 3. Person – wie „Möchte der Herr …?“."
+       },
+       {
+        "ex": [
+         [
+          "Czy pan mówi po angielsku?",
+          "Sprechen Sie (Mann) Englisch?"
+         ],
+         [
+          "Czy pani może mi pomóc?",
+          "Können Sie (Frau) mir helfen?"
+         ],
+         [
+          "Państwo",
+          "Sie (Mehrzahl / gemischte Gruppe)"
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "Instead of a polite “you”, Polish uses pan (to a man) or pani (to a woman), with the verb in the 3rd person – like “Would the gentleman …?”."
+       },
+       {
+        "ex": [
+         [
+          "Czy pan mówi po angielsku?",
+          "Do you (man) speak English?"
+         ],
+         [
+          "Czy pani może mi pomóc?",
+          "Can you (woman) help me?"
+         ],
+         [
+          "Państwo",
+          "you (plural / mixed group)"
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       {
+        "de": "Czy ___ mówi po angielsku? (zu einem Mann)",
+        "en": "Czy ___ mówi po angielsku? (to a man)"
+       },
+       "pan",
+       {
+        "de": "Sprechen Sie Englisch?",
+        "en": "Do you speak English?"
+       },
+       [
+        "pan",
+        "pani",
+        "ty"
+       ]
+      ],
+      [
+       {
+        "de": "Czy ___ może mi pomóc? (zu einer Frau)",
+        "en": "Czy ___ może mi pomóc? (to a woman)"
+       },
+       "pani",
+       {
+        "de": "Können Sie mir helfen?",
+        "en": "Can you help me?"
+       },
+       [
+        "pan",
+        "pani",
+        "ty"
+       ]
+      ],
+      [
+       "Skąd pan ___?",
+       "jest",
+       {
+        "de": "Woher kommen Sie?",
+        "en": "Where are you from?"
+       },
+       [
+        "jest",
+        "jesteś",
+        "jestem"
+       ]
+      ],
+      [
+       "Czy pani ___ pokój?",
+       "ma",
+       {
+        "de": "Haben Sie ein Zimmer?",
+        "en": "Do you have a room?"
+       },
+       [
+        "ma",
+        "masz",
+        "mam"
+       ]
+      ],
+      [
+       "Jak się pan ___?",
+       "nazywa",
+       {
+        "de": "Wie heißen Sie?",
+        "en": "What's your name?"
+       },
+       [
+        "nazywa",
+        "nazywasz",
+        "nazywam"
+       ]
+      ],
+      [
+       "Czy pan ___ po niemiecku?",
+       "mówi",
+       {
+        "de": "Sprechen Sie Deutsch?",
+        "en": "Do you speak German?"
+       },
+       null
+      ],
+      [
+       "Gdzie pani ___?",
+       "mieszka",
+       {
+        "de": "Wo wohnen Sie?",
+        "en": "Where do you live?"
+       },
+       null
+      ]
+     ]
+    }
+   ],
+   "subtitle": {
+    "de": "Das Präsens, höflich mit pan & pani",
+    "en": "the present tense, polite pan & pani"
+   }
+  }
+ ]
+}

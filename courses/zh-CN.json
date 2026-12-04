@@ -1,0 +1,4926 @@
+{
+ "id": "zh-CN",
+ "language": "zh",
+ "tag": "ZH",
+ "name": {
+  "de": "Chinesisch (Mandarin)",
+  "en": "Chinese (Mandarin)"
+ },
+ "short": {
+  "de": "Chinesisch",
+  "en": "Chinese"
+ },
+ "variant": {
+  "de": "Hochchinesisch (Putonghua) in Kurzzeichen, mit Pinyin",
+  "en": "Standard Mandarin (Putonghua) in simplified characters, with Pinyin"
+ },
+ "level": "A1",
+ "coverage": {
+  "de": "A1 Teile 1–4 – wird erweitert",
+  "en": "A1 parts 1–4 – more coming"
+ },
+ "natives": [
+  "de",
+  "en"
+ ],
+ "romanization": {
+  "de": "Pinyin",
+  "en": "Pinyin"
+ },
+ "accents": "āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜü",
+ "articles": [],
+ "equivalents": {
+  "ü": "v"
+ },
+ "units": [
+  {
+   "id": "u0",
+   "title": {
+    "de": "Die Schrift: Zeichen, Pinyin & Töne",
+    "en": "The script: characters, Pinyin & tones"
+   },
+   "subtitle": {
+    "de": "Wie Chinesisch geschrieben wird und wie du es aussprichst",
+    "en": "How Chinese is written and how to pronounce it"
+   },
+   "lessons": [
+    {
+     "id": "s01",
+     "type": "grammar",
+     "title": {
+      "de": "Schriftzeichen und Pinyin",
+      "en": "Characters and Pinyin"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Chinesisch hat kein Alphabet. Jedes Schriftzeichen steht für eine Silbe und meist auch für eine Bedeutung: 人 (rén) = Mensch, 口 (kǒu) = Mund, 大 (dà) = groß. Für den Alltag braucht man etwa 2000–3000 Zeichen."
+       },
+       {
+        "p": "Pinyin ist die offizielle Umschrift in lateinischen Buchstaben. Chinesische Kinder lernen damit lesen, und so tippt man Chinesisch am Handy und am Computer: Man schreibt nǐ hǎo, und das Gerät schlägt 你好 vor."
+       },
+       {
+        "ex": [
+         [
+          [
+           "你好",
+           "nǐ hǎo"
+          ],
+          "hallo (wörtlich: du gut)"
+         ],
+         [
+          [
+           "中国",
+           "Zhōngguó"
+          ],
+          "China (wörtlich: Mitte-Land)"
+         ],
+         [
+          [
+           "大人",
+           "dàrén"
+          ],
+          "Erwachsener (wörtlich: großer Mensch)"
+         ]
+        ]
+       },
+       {
+        "tip": "In diesem Kurs siehst du immer Zeichen und Pinyin. Wenn du etwas tippen sollst, tippst du Pinyin – eine chinesische Tastatur brauchst du nicht."
+       },
+       {
+        "p": "Dieser Kurs nutzt Kurzzeichen (wie in China und Singapur). In Taiwan und Hongkong schreibt man Langzeichen: 你好 bleibt gleich, aber 谢谢 wird zu 謝謝."
+       }
+      ],
+      "en": [
+       {
+        "p": "Chinese has no alphabet. Each character stands for one syllable and usually also for a meaning: 人 (rén) = person, 口 (kǒu) = mouth, 大 (dà) = big. Everyday life needs about 2,000–3,000 characters."
+       },
+       {
+        "p": "Pinyin is the official spelling in Latin letters. Chinese children learn to read with it, and it's how people type Chinese on phones and computers: you type nǐ hǎo and the device suggests 你好."
+       },
+       {
+        "ex": [
+         [
+          [
+           "你好",
+           "nǐ hǎo"
+          ],
+          "hello (literally: you good)"
+         ],
+         [
+          [
+           "中国",
+           "Zhōngguó"
+          ],
+          "China (literally: middle country)"
+         ],
+         [
+          [
+           "大人",
+           "dàrén"
+          ],
+          "adult (literally: big person)"
+         ]
+        ]
+       },
+       {
+        "tip": "In this course you always see characters and Pinyin. When you have to type something, you type Pinyin – you don't need a Chinese keyboard."
+       },
+       {
+        "p": "This course uses simplified characters (as in China and Singapore). Taiwan and Hong Kong use traditional characters: 你好 stays the same, but 谢谢 becomes 謝謝."
+       }
+      ]
+     },
+     "exercises": [
+      [
+       {
+        "de": "Was ist Pinyin?",
+        "en": "What is Pinyin?"
+       },
+       {
+        "de": "die Umschrift in lateinischen Buchstaben",
+        "en": "the spelling in Latin letters"
+       },
+       "",
+       [
+        {
+         "de": "die Umschrift in lateinischen Buchstaben",
+         "en": "the spelling in Latin letters"
+        },
+        {
+         "de": "eine Sorte Schriftzeichen",
+         "en": "a kind of character"
+        },
+        {
+         "de": "ein chinesischer Dialekt",
+         "en": "a Chinese dialect"
+        }
+       ]
+      ],
+      [
+       "人",
+       "rén",
+       {
+        "de": "Mensch",
+        "en": "person"
+       },
+       [
+        "rén",
+        "dà",
+        "kǒu"
+       ],
+       {
+        "de": "Wie spricht man dieses Zeichen aus?",
+        "en": "How is this character pronounced?"
+       }
+      ],
+      [
+       "大",
+       "dà",
+       {
+        "de": "groß",
+        "en": "big"
+       },
+       [
+        "rén",
+        "dà",
+        "kǒu"
+       ],
+       {
+        "de": "Wie spricht man dieses Zeichen aus?",
+        "en": "How is this character pronounced?"
+       }
+      ],
+      [
+       "口",
+       "kǒu",
+       {
+        "de": "Mund",
+        "en": "mouth"
+       },
+       [
+        "rén",
+        "dà",
+        "kǒu"
+       ],
+       {
+        "de": "Wie spricht man dieses Zeichen aus?",
+        "en": "How is this character pronounced?"
+       }
+      ],
+      [
+       {
+        "de": "Wofür steht ein chinesisches Schriftzeichen?",
+        "en": "What does a Chinese character stand for?"
+       },
+       {
+        "de": "eine Silbe mit Bedeutung",
+        "en": "a syllable with a meaning"
+       },
+       "",
+       [
+        {
+         "de": "einen Buchstaben",
+         "en": "a letter"
+        },
+        {
+         "de": "eine Silbe mit Bedeutung",
+         "en": "a syllable with a meaning"
+        },
+        {
+         "de": "einen ganzen Satz",
+         "en": "a whole sentence"
+        }
+       ]
+      ],
+      [
+       "你好",
+       [
+        "你好",
+        "nǐ hǎo"
+       ],
+       "",
+       null,
+       {
+        "de": "Schreib es in Pinyin",
+        "en": "Write it in Pinyin"
+       }
+      ],
+      [
+       "中国",
+       [
+        "中国",
+        "Zhōngguó"
+       ],
+       "",
+       null,
+       {
+        "de": "Schreib es in Pinyin",
+        "en": "Write it in Pinyin"
+       }
+      ]
+     ]
+    },
+    {
+     "id": "s02",
+     "type": "grammar",
+     "title": {
+      "de": "Die vier Töne",
+      "en": "The four tones"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Jede Silbe hat einen Ton – eine Tonhöhenbewegung. Derselbe Laut mit einem anderen Ton ist ein anderes Wort. Pinyin zeigt den Ton mit einem Strich über dem Vokal."
+       },
+       {
+        "table": [
+         [
+          "Ton",
+          "Zeichen",
+          "So klingt er",
+          "Beispiel",
+          "heißt"
+         ],
+         [
+          "1. Ton",
+          "ā",
+          "hoch und gleichbleibend, wie beim Singen",
+          [
+           "妈",
+           "mā"
+          ],
+          "Mutter"
+         ],
+         [
+          "2. Ton",
+          "á",
+          "steigend, wie bei „Hä?“",
+          [
+           "麻",
+           "má"
+          ],
+          "Hanf"
+         ],
+         [
+          "3. Ton",
+          "ǎ",
+          "tief, fällt und steigt wieder",
+          [
+           "马",
+           "mǎ"
+          ],
+          "Pferd"
+         ],
+         [
+          "4. Ton",
+          "à",
+          "kurz und scharf fallend, wie bei „Nein!“",
+          [
+           "骂",
+           "mà"
+          ],
+          "schimpfen"
+         ],
+         [
+          "neutral",
+          "a",
+          "kurz und leicht, ohne Betonung",
+          [
+           "吗",
+           "ma"
+          ],
+          "Fragewort"
+         ]
+        ]
+       },
+       {
+        "tip": "Zwei dritte Töne hintereinander: Der erste wird zum zweiten Ton. 你好 schreibt man nǐ hǎo, spricht aber ní hǎo."
+       }
+      ],
+      "en": [
+       {
+        "p": "Every syllable has a tone – a movement of pitch. The same sound with a different tone is a different word. Pinyin shows the tone with a mark above the vowel."
+       },
+       {
+        "table": [
+         [
+          "Tone",
+          "Mark",
+          "How it sounds",
+          "Example",
+          "means"
+         ],
+         [
+          "1st tone",
+          "ā",
+          "high and level, like singing",
+          [
+           "妈",
+           "mā"
+          ],
+          "mother"
+         ],
+         [
+          "2nd tone",
+          "á",
+          "rising, like “What?”",
+          [
+           "麻",
+           "má"
+          ],
+          "hemp"
+         ],
+         [
+          "3rd tone",
+          "ǎ",
+          "low, dips and rises again",
+          [
+           "马",
+           "mǎ"
+          ],
+          "horse"
+         ],
+         [
+          "4th tone",
+          "à",
+          "short and sharply falling, like “No!”",
+          [
+           "骂",
+           "mà"
+          ],
+          "to scold"
+         ],
+         [
+          "neutral",
+          "a",
+          "short and light, unstressed",
+          [
+           "吗",
+           "ma"
+          ],
+          "question word"
+         ]
+        ]
+       },
+       {
+        "tip": "Two third tones in a row: the first becomes a second tone. 你好 is written nǐ hǎo but said ní hǎo."
+       }
+      ]
+     },
+     "exercises": [
+      [
+       {
+        "de": "Welcher Ton ist mā?",
+        "en": "Which tone is mā?"
+       },
+       {
+        "de": "1. Ton (hoch, gleichbleibend)",
+        "en": "1st tone (high, level)"
+       },
+       "",
+       [
+        {
+         "de": "1. Ton (hoch, gleichbleibend)",
+         "en": "1st tone (high, level)"
+        },
+        {
+         "de": "2. Ton (steigend)",
+         "en": "2nd tone (rising)"
+        },
+        {
+         "de": "4. Ton (fallend)",
+         "en": "4th tone (falling)"
+        }
+       ]
+      ],
+      [
+       {
+        "de": "Welcher Ton ist má?",
+        "en": "Which tone is má?"
+       },
+       {
+        "de": "2. Ton (steigend)",
+        "en": "2nd tone (rising)"
+       },
+       "",
+       [
+        {
+         "de": "1. Ton (hoch, gleichbleibend)",
+         "en": "1st tone (high, level)"
+        },
+        {
+         "de": "2. Ton (steigend)",
+         "en": "2nd tone (rising)"
+        },
+        {
+         "de": "3. Ton (fallend-steigend)",
+         "en": "3rd tone (dipping)"
+        }
+       ]
+      ],
+      [
+       {
+        "de": "Welcher Ton ist mǎ?",
+        "en": "Which tone is mǎ?"
+       },
+       {
+        "de": "3. Ton (fallend-steigend)",
+        "en": "3rd tone (dipping)"
+       },
+       "",
+       [
+        {
+         "de": "2. Ton (steigend)",
+         "en": "2nd tone (rising)"
+        },
+        {
+         "de": "3. Ton (fallend-steigend)",
+         "en": "3rd tone (dipping)"
+        },
+        {
+         "de": "4. Ton (fallend)",
+         "en": "4th tone (falling)"
+        }
+       ]
+      ],
+      [
+       {
+        "de": "Welcher Ton ist mà?",
+        "en": "Which tone is mà?"
+       },
+       {
+        "de": "4. Ton (fallend)",
+        "en": "4th tone (falling)"
+       },
+       "",
+       [
+        {
+         "de": "1. Ton (hoch, gleichbleibend)",
+         "en": "1st tone (high, level)"
+        },
+        {
+         "de": "3. Ton (fallend-steigend)",
+         "en": "3rd tone (dipping)"
+        },
+        {
+         "de": "4. Ton (fallend)",
+         "en": "4th tone (falling)"
+        }
+       ]
+      ],
+      [
+       {
+        "de": "Welches Wort heißt „Pferd“?",
+        "en": "Which word means “horse”?"
+       },
+       [
+        "马",
+        "mǎ"
+       ],
+       "",
+       [
+        [
+         "妈",
+         "mā"
+        ],
+        [
+         "马",
+         "mǎ"
+        ],
+        [
+         "骂",
+         "mà"
+        ]
+       ]
+      ],
+      [
+       {
+        "de": "Welches Wort heißt „Mutter“?",
+        "en": "Which word means “mother”?"
+       },
+       [
+        "妈",
+        "mā"
+       ],
+       "",
+       [
+        [
+         "妈",
+         "mā"
+        ],
+        [
+         "麻",
+         "má"
+        ],
+        [
+         "马",
+         "mǎ"
+        ]
+       ]
+      ],
+      [
+       {
+        "de": "Wie spricht man 你好 aus?",
+        "en": "How do you say 你好?"
+       },
+       "ní hǎo",
+       "",
+       [
+        "nǐ hǎo",
+        "ní hǎo",
+        "nì hào"
+       ]
+      ]
+     ]
+    },
+    {
+     "id": "s03",
+     "type": "vocab",
+     "letters": true,
+     "title": {
+      "de": "Pinyin-Laute, die anders klingen",
+      "en": "Pinyin sounds that sound different"
+     },
+     "notes": [
+      {
+       "de": "Die meisten Pinyin-Buchstaben klingen ungefähr wie im Deutschen bzw. Englischen. Diese hier nicht – lerne sie wie Vokabeln.",
+       "en": "Most Pinyin letters sound roughly as you'd expect. These don't – learn them like vocabulary."
+      }
+     ],
+     "words": [
+      [
+       "x",
+       "wie „ch“ in „ich“",
+       "like a soft “sh”, tongue behind the lower teeth"
+      ],
+      [
+       "q",
+       "wie „tch“ mit „ch“ wie in „ich“",
+       "like “ch” in “cheese”, tongue forward"
+      ],
+      [
+       "j",
+       "wie „dj“, weich",
+       "like “j” in “jeep”, tongue forward"
+      ],
+      [
+       "zh",
+       "wie „dsch“ in „Dschungel“",
+       "like “j” in “jungle”, tongue curled back"
+      ],
+      [
+       "ch",
+       "wie „tsch“ in „Matsch“",
+       "like “ch” in “church”, tongue curled back"
+      ],
+      [
+       "sh",
+       "wie „sch“ in „Schule“",
+       "like “sh” in “shoe”, tongue curled back"
+      ],
+      [
+       "z",
+       "wie „ds“ in „Rads“",
+       "like “ds” in “reads”"
+      ],
+      [
+       "c",
+       "wie „ts“ in „Katze“, behaucht",
+       "like “ts” in “cats”, with a puff of air"
+      ],
+      [
+       "r",
+       "wie ein weiches „sch“ mit „r“, ähnlich „s“ in „Garage“",
+       "like “r” in “run” with a buzz, close to “s” in “pleasure”"
+      ],
+      [
+       "ü",
+       "wie „ü“ in „Tür“ (getippt: v)",
+       "like French “u”: say “ee” with rounded lips (typed: v)"
+      ],
+      [
+       "h",
+       "wie „ch“ in „Bach“, rauer",
+       "like a rough “h”, as in Scottish “loch”"
+      ],
+      [
+       "e",
+       "wie ein dumpfes „ö“ ohne runde Lippen",
+       "like “u” in “duh”, said further back"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u1",
+   "title": {
+    "de": "Grundwortschatz",
+    "en": "Core words"
+   },
+   "subtitle": {
+    "de": "Die Wörter, die du überall brauchst",
+    "en": "The words you need everywhere"
+   },
+   "lessons": [
+    {
+     "id": "v01",
+     "type": "vocab",
+     "title": {
+      "de": "Begrüßen & Höflichkeit",
+      "en": "Greetings & politeness"
+     },
+     "notes": [
+      {
+       "de": "Chinesisch hat vier Töne (plus einen neutralen). Die Striche im Pinyin zeigen sie: mā (gleichbleibend hoch), má (steigend), mǎ (fallend-steigend), mà (fallend). Wenn du tippst, darfst du die Tonzeichen weglassen – es zählt dann als „fast richtig“.",
+       "en": "Chinese has four tones (plus a neutral one). The marks in Pinyin show them: mā (high and level), má (rising), mǎ (falling-rising), mà (falling). When you type, you may leave the tone marks out – it then counts as “almost correct”."
+      }
+     ],
+     "words": [
+      [
+       [
+        "你好",
+        "nǐ hǎo"
+       ],
+       "hallo",
+       "hello"
+      ],
+      [
+       [
+        "谢谢",
+        "xièxie"
+       ],
+       "danke",
+       "thank you"
+      ],
+      [
+       [
+        "请",
+        "qǐng"
+       ],
+       "bitte",
+       "please"
+      ],
+      [
+       [
+        "对不起",
+        "duìbuqǐ"
+       ],
+       "Entschuldigung (es tut mir leid)",
+       "sorry"
+      ],
+      [
+       [
+        "不客气",
+        "bú kèqi"
+       ],
+       "gern geschehen",
+       "you're welcome"
+      ],
+      [
+       [
+        "早上好",
+        "zǎoshang hǎo"
+       ],
+       "guten Morgen",
+       "good morning"
+      ],
+      [
+       [
+        "下午好",
+        "xiàwǔ hǎo"
+       ],
+       "guten Tag (nachmittags)",
+       "good afternoon"
+      ],
+      [
+       [
+        "晚上好",
+        "wǎnshang hǎo"
+       ],
+       "guten Abend",
+       "good evening"
+      ],
+      [
+       [
+        "你好吗？",
+        "nǐ hǎo ma?"
+       ],
+       "wie geht's?",
+       "how are you?"
+      ],
+      [
+       [
+        "很好，谢谢",
+        "hěn hǎo, xièxie"
+       ],
+       "gut, danke",
+       "fine, thanks"
+      ],
+      [
+       [
+        "再见",
+        "zàijiàn"
+       ],
+       "tschüss / auf Wiedersehen",
+       "bye / goodbye"
+      ],
+      [
+       [
+        "一会儿见",
+        "yíhuìr jiàn"
+       ],
+       "bis später",
+       "see you later"
+      ]
+     ]
+    },
+    {
+     "id": "v02",
+     "type": "vocab",
+     "title": {
+      "de": "Kleine Wörter",
+      "en": "Small words"
+     },
+     "notes": [
+      {
+       "de": "Ein einzelnes Wort für „ja“ und „nein“ gibt es kaum. Man antwortet mit dem Verb der Frage: 有吗？– 有 (ja) / 没有 (nein). 是吗？– 是 / 不是.",
+       "en": "There's hardly a single word for “yes” and “no”. You answer with the verb from the question: 有吗？– 有 (yes) / 没有 (no). 是吗？– 是 / 不是."
+      }
+     ],
+     "words": [
+      [
+       [
+        "对",
+        "duì"
+       ],
+       "ja / richtig",
+       "yes / right"
+      ],
+      [
+       [
+        "不是",
+        "bú shì"
+       ],
+       "nein (das ist nicht so)",
+       "no (that's not it)"
+      ],
+      [
+       [
+        "不",
+        "bù"
+       ],
+       "nicht",
+       "not"
+      ],
+      [
+       [
+        "和",
+        "hé"
+       ],
+       "und",
+       "and"
+      ],
+      [
+       [
+        "但是",
+        "dànshì"
+       ],
+       "aber",
+       "but"
+      ],
+      [
+       [
+        "或者",
+        "huòzhě"
+       ],
+       "oder",
+       "or"
+      ],
+      [
+       [
+        "跟",
+        "gēn"
+       ],
+       "mit",
+       "with"
+      ],
+      [
+       [
+        "很",
+        "hěn"
+       ],
+       "sehr",
+       "very"
+      ],
+      [
+       [
+        "这儿",
+        "zhèr"
+       ],
+       "hier",
+       "here"
+      ],
+      [
+       [
+        "那儿",
+        "nàr"
+       ],
+       "dort",
+       "there"
+      ],
+      [
+       [
+        "也",
+        "yě"
+       ],
+       "auch",
+       "also / too"
+      ],
+      [
+       [
+        "也许",
+        "yěxǔ"
+       ],
+       "vielleicht",
+       "maybe"
+      ]
+     ]
+    },
+    {
+     "id": "v03",
+     "type": "vocab",
+     "title": {
+      "de": "Personen",
+      "en": "People"
+     },
+     "notes": [
+      {
+       "de": "他 (er), 她 (sie) und 它 (es) klingen alle gleich: tā. Nur die Schrift unterscheidet sie.",
+       "en": "他 (he), 她 (she) and 它 (it) all sound the same: tā. Only the writing tells them apart."
+      }
+     ],
+     "words": [
+      [
+       [
+        "我",
+        "wǒ"
+       ],
+       "ich",
+       "I"
+      ],
+      [
+       [
+        "你",
+        "nǐ"
+       ],
+       "du",
+       "you (informal)"
+      ],
+      [
+       [
+        "您",
+        "nín"
+       ],
+       "Sie (höflich)",
+       "you (polite)"
+      ],
+      [
+       [
+        "他",
+        "tā"
+       ],
+       "er",
+       "he"
+      ],
+      [
+       [
+        "她",
+        "tā"
+       ],
+       "sie (eine Person)",
+       "she"
+      ],
+      [
+       [
+        "我们",
+        "wǒmen"
+       ],
+       "wir",
+       "we"
+      ],
+      [
+       [
+        "你们",
+        "nǐmen"
+       ],
+       "ihr",
+       "you (plural)"
+      ],
+      [
+       [
+        "他们",
+        "tāmen"
+       ],
+       "sie (mehrere)",
+       "they"
+      ],
+      [
+       [
+        "人",
+        "rén"
+       ],
+       "die Person",
+       "the person"
+      ],
+      [
+       [
+        "男人",
+        "nánrén"
+       ],
+       "der Mann",
+       "the man"
+      ],
+      [
+       [
+        "女人",
+        "nǚrén"
+       ],
+       "die Frau",
+       "the woman"
+      ],
+      [
+       [
+        "朋友",
+        "péngyou"
+       ],
+       "der Freund / die Freundin",
+       "the friend"
+      ],
+      [
+       [
+        "小姐",
+        "xiǎojiě"
+       ],
+       "junge Frau / Fräulein (Anrede)",
+       "miss (form of address)"
+      ]
+     ]
+    },
+    {
+     "id": "v04",
+     "type": "vocab",
+     "title": {
+      "de": "Fragewörter",
+      "en": "Question words"
+     },
+     "words": [
+      [
+       [
+        "哪儿",
+        "nǎr"
+       ],
+       "wo",
+       "where"
+      ],
+      [
+       [
+        "什么",
+        "shénme"
+       ],
+       "was",
+       "what"
+      ],
+      [
+       [
+        "谁",
+        "shéi"
+       ],
+       "wer",
+       "who"
+      ],
+      [
+       [
+        "什么时候",
+        "shénme shíhou"
+       ],
+       "wann",
+       "when"
+      ],
+      [
+       [
+        "怎么",
+        "zěnme"
+       ],
+       "wie",
+       "how"
+      ],
+      [
+       [
+        "多少",
+        "duōshao"
+       ],
+       "wie viel",
+       "how much"
+      ],
+      [
+       [
+        "哪个",
+        "nǎge"
+       ],
+       "welche(r, s)",
+       "which"
+      ],
+      [
+       [
+        "为什么",
+        "wèi shénme"
+       ],
+       "warum",
+       "why"
+      ],
+      [
+       [
+        "因为",
+        "yīnwèi"
+       ],
+       "weil",
+       "because"
+      ],
+      [
+       [
+        "从哪儿",
+        "cóng nǎr"
+       ],
+       "woher",
+       "where from"
+      ],
+      [
+       [
+        "去哪儿",
+        "qù nǎr"
+       ],
+       "wohin",
+       "where to"
+      ],
+      [
+       [
+        "几点",
+        "jǐ diǎn"
+       ],
+       "um wie viel Uhr",
+       "at what time"
+      ]
+     ]
+    },
+    {
+     "id": "v05",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Verben 1",
+      "en": "Key verbs 1"
+     },
+     "words": [
+      [
+       [
+        "是",
+        "shì"
+       ],
+       "sein",
+       "to be"
+      ],
+      [
+       [
+        "有",
+        "yǒu"
+       ],
+       "haben",
+       "to have"
+      ],
+      [
+       [
+        "要",
+        "yào"
+       ],
+       "wollen",
+       "to want"
+      ],
+      [
+       [
+        "能",
+        "néng"
+       ],
+       "können (möglich sein)",
+       "can (be able to)"
+      ],
+      [
+       [
+        "去",
+        "qù"
+       ],
+       "gehen",
+       "to go"
+      ],
+      [
+       [
+        "来",
+        "lái"
+       ],
+       "kommen",
+       "to come"
+      ],
+      [
+       [
+        "说",
+        "shuō"
+       ],
+       "sprechen",
+       "to speak"
+      ],
+      [
+       [
+        "吃",
+        "chī"
+       ],
+       "essen",
+       "to eat"
+      ],
+      [
+       [
+        "喝",
+        "hē"
+       ],
+       "trinken",
+       "to drink"
+      ],
+      [
+       [
+        "做",
+        "zuò"
+       ],
+       "machen / tun",
+       "to do / to make"
+      ],
+      [
+       [
+        "住",
+        "zhù"
+       ],
+       "wohnen",
+       "to live (reside)"
+      ],
+      [
+       [
+        "给",
+        "gěi"
+       ],
+       "geben",
+       "to give"
+      ]
+     ]
+    },
+    {
+     "id": "v06",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Verben 2",
+      "en": "Key verbs 2"
+     },
+     "words": [
+      [
+       [
+        "懂",
+        "dǒng"
+       ],
+       "verstehen",
+       "to understand"
+      ],
+      [
+       [
+        "知道",
+        "zhīdào"
+       ],
+       "wissen",
+       "to know"
+      ],
+      [
+       [
+        "需要",
+        "xūyào"
+       ],
+       "brauchen",
+       "to need"
+      ],
+      [
+       [
+        "付钱",
+        "fù qián"
+       ],
+       "bezahlen",
+       "to pay"
+      ],
+      [
+       [
+        "买",
+        "mǎi"
+       ],
+       "kaufen",
+       "to buy"
+      ],
+      [
+       [
+        "喜欢",
+        "xǐhuan"
+       ],
+       "mögen",
+       "to like"
+      ],
+      [
+       [
+        "看",
+        "kàn"
+       ],
+       "sehen / anschauen",
+       "to see / to look at"
+      ],
+      [
+       [
+        "工作",
+        "gōngzuò"
+       ],
+       "arbeiten",
+       "to work"
+      ],
+      [
+       [
+        "读",
+        "dú"
+       ],
+       "lesen",
+       "to read"
+      ],
+      [
+       [
+        "写",
+        "xiě"
+       ],
+       "schreiben",
+       "to write"
+      ],
+      [
+       [
+        "听",
+        "tīng"
+       ],
+       "hören",
+       "to hear"
+      ],
+      [
+       [
+        "睡觉",
+        "shuìjiào"
+       ],
+       "schlafen",
+       "to sleep"
+      ]
+     ]
+    },
+    {
+     "id": "v07",
+     "type": "vocab",
+     "title": {
+      "de": "Zahlen 0–10",
+      "en": "Numbers 0–10"
+     },
+     "notes": [
+      {
+       "de": "Für „zwei“ vor Zählwörtern sagt man 两 (liǎng): 两个人 (zwei Personen). 二 (èr) nimmt man beim Zählen und in Nummern.",
+       "en": "Before measure words, “two” is 两 (liǎng): 两个人 (two people). 二 (èr) is for counting and in numbers."
+      }
+     ],
+     "words": [
+      [
+       [
+        "零",
+        "líng"
+       ],
+       "null",
+       "zero"
+      ],
+      [
+       [
+        "一",
+        "yī"
+       ],
+       "eins",
+       "one"
+      ],
+      [
+       [
+        "二",
+        "èr"
+       ],
+       "zwei",
+       "two"
+      ],
+      [
+       [
+        "三",
+        "sān"
+       ],
+       "drei",
+       "three"
+      ],
+      [
+       [
+        "四",
+        "sì"
+       ],
+       "vier",
+       "four"
+      ],
+      [
+       [
+        "五",
+        "wǔ"
+       ],
+       "fünf",
+       "five"
+      ],
+      [
+       [
+        "六",
+        "liù"
+       ],
+       "sechs",
+       "six"
+      ],
+      [
+       [
+        "七",
+        "qī"
+       ],
+       "sieben",
+       "seven"
+      ],
+      [
+       [
+        "八",
+        "bā"
+       ],
+       "acht",
+       "eight"
+      ],
+      [
+       [
+        "九",
+        "jiǔ"
+       ],
+       "neun",
+       "nine"
+      ],
+      [
+       [
+        "十",
+        "shí"
+       ],
+       "zehn",
+       "ten"
+      ],
+      [
+       [
+        "数字",
+        "shùzì"
+       ],
+       "die Zahl / die Nummer",
+       "the number"
+      ],
+      [
+       [
+        "两",
+        "liǎng"
+       ],
+       "zwei (vor Zählwörtern)",
+       "two (before measure words)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u2",
+   "title": {
+    "de": "Erste Grammatik",
+    "en": "First grammar"
+   },
+   "lessons": [
+    {
+     "id": "g01",
+     "type": "grammar",
+     "title": {
+      "de": "是 – „sein“ zwischen zwei Nomen",
+      "en": "是 – “to be” between two nouns"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Chinesische Verben werden nie konjugiert: 是 bleibt immer 是, egal wer spricht. Die Reihenfolge ist wie im Deutschen: Subjekt – Verb – Objekt."
+       },
+       {
+        "ex": [
+         [
+          [
+           "我是学生。",
+           "Wǒ shì xuésheng."
+          ],
+          "Ich bin Student(in)."
+         ],
+         [
+          [
+           "他是德国人。",
+           "Tā shì Déguó rén."
+          ],
+          "Er ist Deutscher."
+         ],
+         [
+          [
+           "我们是朋友。",
+           "Wǒmen shì péngyou."
+          ],
+          "Wir sind Freunde."
+         ]
+        ]
+       },
+       {
+        "h": "Aber nicht vor Adjektiven"
+       },
+       {
+        "p": "Vor Adjektiven steht kein 是. Stattdessen steht dort meist 很 („sehr“), das aber oft gar nicht „sehr“ bedeutet – es macht den Satz nur vollständig."
+       },
+       {
+        "ex": [
+         [
+          [
+           "我很好。",
+           "Wǒ hěn hǎo."
+          ],
+          "Mir geht es gut."
+         ],
+         [
+          [
+           "咖啡很贵。",
+           "Kāfēi hěn guì."
+          ],
+          "Der Kaffee ist teuer."
+         ]
+        ]
+       },
+       {
+        "tip": "Falsch: 我是好. Richtig: 我很好."
+       }
+      ],
+      "en": [
+       {
+        "p": "Chinese verbs never change: 是 is always 是, whoever is speaking. The word order is like English: subject – verb – object."
+       },
+       {
+        "ex": [
+         [
+          [
+           "我是学生。",
+           "Wǒ shì xuésheng."
+          ],
+          "I am a student."
+         ],
+         [
+          [
+           "他是德国人。",
+           "Tā shì Déguó rén."
+          ],
+          "He is German."
+         ],
+         [
+          [
+           "我们是朋友。",
+           "Wǒmen shì péngyou."
+          ],
+          "We are friends."
+         ]
+        ]
+       },
+       {
+        "h": "But not before adjectives"
+       },
+       {
+        "p": "There's no 是 before adjectives. Instead you usually put 很 (“very”) there – which often doesn't really mean “very”, it just completes the sentence."
+       },
+       {
+        "ex": [
+         [
+          [
+           "我很好。",
+           "Wǒ hěn hǎo."
+          ],
+          "I'm fine."
+         ],
+         [
+          [
+           "咖啡很贵。",
+           "Kāfēi hěn guì."
+          ],
+          "The coffee is expensive."
+         ]
+        ]
+       },
+       {
+        "tip": "Wrong: 我是好. Right: 我很好."
+       }
+      ]
+     },
+     "exercises": [
+      [
+       [
+        "我___德国人。",
+        "Wǒ ___ Déguó rén."
+       ],
+       [
+        "是",
+        "shì"
+       ],
+       {
+        "de": "Ich bin Deutsche(r).",
+        "en": "I'm German."
+       },
+       [
+        [
+         "是",
+         "shì"
+        ],
+        [
+         "很",
+         "hěn"
+        ],
+        [
+         "有",
+         "yǒu"
+        ]
+       ]
+      ],
+      [
+       [
+        "她___老师。",
+        "Tā ___ lǎoshī."
+       ],
+       [
+        "是",
+        "shì"
+       ],
+       {
+        "de": "Sie ist Lehrerin.",
+        "en": "She is a teacher."
+       },
+       [
+        [
+         "很",
+         "hěn"
+        ],
+        [
+         "是",
+         "shì"
+        ],
+        [
+         "在",
+         "zài"
+        ]
+       ]
+      ],
+      [
+       [
+        "我___好。",
+        "Wǒ ___ hǎo."
+       ],
+       [
+        "很",
+        "hěn"
+       ],
+       {
+        "de": "Mir geht es gut.",
+        "en": "I'm fine."
+       },
+       [
+        [
+         "是",
+         "shì"
+        ],
+        [
+         "很",
+         "hěn"
+        ],
+        [
+         "有",
+         "yǒu"
+        ]
+       ]
+      ],
+      [
+       [
+        "这个___贵。",
+        "Zhège ___ guì."
+       ],
+       [
+        "很",
+        "hěn"
+       ],
+       {
+        "de": "Das hier ist teuer.",
+        "en": "This is expensive."
+       },
+       [
+        [
+         "是",
+         "shì"
+        ],
+        [
+         "很",
+         "hěn"
+        ],
+        [
+         "的",
+         "de"
+        ]
+       ]
+      ],
+      [
+       [
+        "他们___我的朋友。",
+        "Tāmen ___ wǒ de péngyou."
+       ],
+       [
+        "是",
+        "shì"
+       ],
+       {
+        "de": "Sie sind meine Freunde.",
+        "en": "They are my friends."
+       },
+       [
+        [
+         "是",
+         "shì"
+        ],
+        [
+         "很",
+         "hěn"
+        ],
+        [
+         "们",
+         "men"
+        ]
+       ]
+      ],
+      [
+       [
+        "你___学生吗？",
+        "Nǐ ___ xuésheng ma?"
+       ],
+       [
+        "是",
+        "shì"
+       ],
+       {
+        "de": "Bist du Student(in)?",
+        "en": "Are you a student?"
+       },
+       null
+      ],
+      [
+       [
+        "今天___冷。",
+        "Jīntiān ___ lěng."
+       ],
+       [
+        "很",
+        "hěn"
+       ],
+       {
+        "de": "Heute ist es kalt.",
+        "en": "It's cold today."
+       },
+       null
+      ],
+      [
+       [
+        "我___中国人。",
+        "Wǒ ___ Zhōngguó rén."
+       ],
+       [
+        "是",
+        "shì"
+       ],
+       {
+        "de": "Ich bin Chinese / Chinesin.",
+        "en": "I'm Chinese."
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g02",
+     "type": "grammar",
+     "title": {
+      "de": "Verneinung: 不 und 没",
+      "en": "Negation: 不 and 没"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "不 (bù) steht vor dem Verb oder Adjektiv und verneint fast alles."
+       },
+       {
+        "ex": [
+         [
+          [
+           "我不是老师。",
+           "Wǒ bú shì lǎoshī."
+          ],
+          "Ich bin kein Lehrer."
+         ],
+         [
+          [
+           "我不喝咖啡。",
+           "Wǒ bù hē kāfēi."
+          ],
+          "Ich trinke keinen Kaffee."
+         ],
+         [
+          [
+           "不贵。",
+           "Bú guì."
+          ],
+          "Nicht teuer."
+         ]
+        ]
+       },
+       {
+        "h": "Nur bei 有: 没"
+       },
+       {
+        "p": "有 (haben, es gibt) wird nie mit 不 verneint, sondern immer mit 没 (méi): 没有."
+       },
+       {
+        "ex": [
+         [
+          [
+           "我没有钱。",
+           "Wǒ méi yǒu qián."
+          ],
+          "Ich habe kein Geld."
+         ],
+         [
+          [
+           "这儿没有地铁。",
+           "Zhèr méi yǒu dìtiě."
+          ],
+          "Hier gibt es keine U-Bahn."
+         ]
+        ]
+       },
+       {
+        "tip": "不 wird vor einem vierten Ton zu bú: 不是 (bú shì), 不要 (bú yào). Sonst bleibt es bù."
+       }
+      ],
+      "en": [
+       {
+        "p": "不 (bù) goes in front of the verb or adjective and negates almost everything."
+       },
+       {
+        "ex": [
+         [
+          [
+           "我不是老师。",
+           "Wǒ bú shì lǎoshī."
+          ],
+          "I'm not a teacher."
+         ],
+         [
+          [
+           "我不喝咖啡。",
+           "Wǒ bù hē kāfēi."
+          ],
+          "I don't drink coffee."
+         ],
+         [
+          [
+           "不贵。",
+           "Bú guì."
+          ],
+          "Not expensive."
+         ]
+        ]
+       },
+       {
+        "h": "Only with 有: 没"
+       },
+       {
+        "p": "有 (to have, there is) is never negated with 不, always with 没 (méi): 没有."
+       },
+       {
+        "ex": [
+         [
+          [
+           "我没有钱。",
+           "Wǒ méi yǒu qián."
+          ],
+          "I have no money."
+         ],
+         [
+          [
+           "这儿没有地铁。",
+           "Zhèr méi yǒu dìtiě."
+          ],
+          "There's no metro here."
+         ]
+        ]
+       },
+       {
+        "tip": "不 becomes bú before a fourth tone: 不是 (bú shì), 不要 (bú yào). Otherwise it stays bù."
+       }
+      ]
+     },
+     "exercises": [
+      [
+       [
+        "我___喝酒。",
+        "Wǒ ___ hē jiǔ."
+       ],
+       [
+        "不",
+        "bù"
+       ],
+       {
+        "de": "Ich trinke keinen Alkohol.",
+        "en": "I don't drink alcohol."
+       },
+       [
+        [
+         "不",
+         "bù"
+        ],
+        [
+         "没",
+         "méi"
+        ]
+       ]
+      ],
+      [
+       [
+        "我___有车。",
+        "Wǒ ___ yǒu chē."
+       ],
+       [
+        "没",
+        "méi"
+       ],
+       {
+        "de": "Ich habe kein Auto.",
+        "en": "I don't have a car."
+       },
+       [
+        [
+         "不",
+         "bù"
+        ],
+        [
+         "没",
+         "méi"
+        ]
+       ]
+      ],
+      [
+       [
+        "他___是德国人。",
+        "Tā ___ shì Déguó rén."
+       ],
+       [
+        "不",
+        "bù"
+       ],
+       {
+        "de": "Er ist kein Deutscher.",
+        "en": "He isn't German."
+       },
+       [
+        [
+         "不",
+         "bù"
+        ],
+        [
+         "没",
+         "méi"
+        ]
+       ]
+      ],
+      [
+       [
+        "这儿___有洗手间。",
+        "Zhèr ___ yǒu xǐshǒujiān."
+       ],
+       [
+        "没",
+        "méi"
+       ],
+       {
+        "de": "Hier gibt es keine Toilette.",
+        "en": "There's no toilet here."
+       },
+       [
+        [
+         "不",
+         "bù"
+        ],
+        [
+         "没",
+         "méi"
+        ]
+       ]
+      ],
+      [
+       [
+        "太贵了，我___要。",
+        "Tài guì le, wǒ ___ yào."
+       ],
+       [
+        "不",
+        "bú"
+       ],
+       {
+        "de": "Zu teuer, ich will es nicht.",
+        "en": "Too expensive, I don't want it."
+       },
+       [
+        [
+         "不",
+         "bú"
+        ],
+        [
+         "没",
+         "méi"
+        ]
+       ]
+      ],
+      [
+       [
+        "我___懂。",
+        "Wǒ ___ dǒng."
+       ],
+       [
+        "不",
+        "bù"
+       ],
+       {
+        "de": "Ich verstehe nicht.",
+        "en": "I don't understand."
+       },
+       null
+      ],
+      [
+       [
+        "我们___有时间。",
+        "Wǒmen ___ yǒu shíjiān."
+       ],
+       [
+        "没",
+        "méi"
+       ],
+       {
+        "de": "Wir haben keine Zeit.",
+        "en": "We don't have time."
+       },
+       null
+      ],
+      [
+       [
+        "我___知道。",
+        "Wǒ ___ zhīdào."
+       ],
+       [
+        "不",
+        "bù"
+       ],
+       {
+        "de": "Ich weiß nicht.",
+        "en": "I don't know."
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g03",
+     "type": "grammar",
+     "title": {
+      "de": "Ja/Nein-Fragen mit 吗",
+      "en": "Yes/no questions with 吗"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Aus einem Aussagesatz wird eine Ja/Nein-Frage, wenn man 吗 (ma) ans Ende hängt. Die Wortstellung bleibt gleich."
+       },
+       {
+        "ex": [
+         [
+          [
+           "你是德国人。→ 你是德国人吗？",
+           "Nǐ shì Déguó rén. → Nǐ shì Déguó rén ma?"
+          ],
+          "Du bist Deutsche(r). → Bist du Deutsche(r)?"
+         ],
+         [
+          [
+           "你有地图吗？",
+           "Nǐ yǒu dìtú ma?"
+          ],
+          "Hast du einen Stadtplan?"
+         ]
+        ]
+       },
+       {
+        "h": "Antworten"
+       },
+       {
+        "p": "Man antwortet mit dem Verb der Frage – mit oder ohne 不 / 没:"
+       },
+       {
+        "ex": [
+         [
+          [
+           "你喜欢咖啡吗？– 喜欢。",
+           "Nǐ xǐhuan kāfēi ma? – Xǐhuan."
+          ],
+          "Magst du Kaffee? – Ja."
+         ],
+         [
+          [
+           "你有钱吗？– 没有。",
+           "Nǐ yǒu qián ma? – Méi yǒu."
+          ],
+          "Hast du Geld? – Nein."
+         ]
+        ]
+       },
+       {
+        "tip": "Fragen mit einem Fragewort (什么, 哪儿 …) bekommen kein 吗."
+       }
+      ],
+      "en": [
+       {
+        "p": "A statement becomes a yes/no question when you add 吗 (ma) at the end. The word order stays the same."
+       },
+       {
+        "ex": [
+         [
+          [
+           "你是德国人。→ 你是德国人吗？",
+           "Nǐ shì Déguó rén. → Nǐ shì Déguó rén ma?"
+          ],
+          "You're German. → Are you German?"
+         ],
+         [
+          [
+           "你有地图吗？",
+           "Nǐ yǒu dìtú ma?"
+          ],
+          "Do you have a map?"
+         ]
+        ]
+       },
+       {
+        "h": "Answering"
+       },
+       {
+        "p": "You answer with the verb from the question – with or without 不 / 没:"
+       },
+       {
+        "ex": [
+         [
+          [
+           "你喜欢咖啡吗？– 喜欢。",
+           "Nǐ xǐhuan kāfēi ma? – Xǐhuan."
+          ],
+          "Do you like coffee? – Yes."
+         ],
+         [
+          [
+           "你有钱吗？– 没有。",
+           "Nǐ yǒu qián ma? – Méi yǒu."
+          ],
+          "Do you have money? – No."
+         ]
+        ]
+       },
+       {
+        "tip": "Questions with a question word (什么, 哪儿 …) don't take 吗."
+       }
+      ]
+     },
+     "exercises": [
+      [
+       [
+        "你是学生___？",
+        "Nǐ shì xuésheng ___?"
+       ],
+       [
+        "吗",
+        "ma"
+       ],
+       {
+        "de": "Bist du Student(in)?",
+        "en": "Are you a student?"
+       },
+       [
+        [
+         "吗",
+         "ma"
+        ],
+        [
+         "呢",
+         "ne"
+        ],
+        [
+         "了",
+         "le"
+        ]
+       ]
+      ],
+      [
+       [
+        "你喝茶吗？– ___。",
+        "Nǐ hē chá ma? – ___."
+       ],
+       [
+        "喝",
+        "hē"
+       ],
+       {
+        "de": "Trinkst du Tee? – Ja.",
+        "en": "Do you drink tea? – Yes."
+       },
+       [
+        [
+         "是",
+         "shì"
+        ],
+        [
+         "喝",
+         "hē"
+        ],
+        [
+         "对",
+         "duì"
+        ]
+       ]
+      ],
+      [
+       [
+        "你有票吗？– ___。",
+        "Nǐ yǒu piào ma? – ___."
+       ],
+       [
+        "没有",
+        "méi yǒu"
+       ],
+       {
+        "de": "Hast du eine Fahrkarte? – Nein.",
+        "en": "Do you have a ticket? – No."
+       },
+       [
+        [
+         "不有",
+         "bù yǒu"
+        ],
+        [
+         "没有",
+         "méi yǒu"
+        ],
+        [
+         "不是",
+         "bú shì"
+        ]
+       ]
+      ],
+      [
+       [
+        "你叫什么名字___",
+        "Nǐ jiào shénme míngzi ___"
+       ],
+       [
+        "？",
+        "?"
+       ],
+       {
+        "de": "Wie heißt du?",
+        "en": "What's your name?"
+       },
+       [
+        [
+         "吗？",
+         "ma?"
+        ],
+        [
+         "？",
+         "?"
+        ]
+       ]
+      ],
+      [
+       [
+        "你会说中文吗？– ___。",
+        "Nǐ huì shuō Zhōngwén ma? – ___."
+       ],
+       [
+        "会",
+        "huì"
+       ],
+       {
+        "de": "Sprichst du Chinesisch? – Ja.",
+        "en": "Do you speak Chinese? – Yes."
+       },
+       [
+        [
+         "会",
+         "huì"
+        ],
+        [
+         "是",
+         "shì"
+        ],
+        [
+         "有",
+         "yǒu"
+        ]
+       ]
+      ],
+      [
+       [
+        "远___？",
+        "Yuǎn ___?"
+       ],
+       [
+        "吗",
+        "ma"
+       ],
+       {
+        "de": "Ist es weit?",
+        "en": "Is it far?"
+       },
+       null
+      ],
+      [
+       [
+        "你懂___？",
+        "Nǐ dǒng ___?"
+       ],
+       [
+        "吗",
+        "ma"
+       ],
+       {
+        "de": "Verstehst du?",
+        "en": "Do you understand?"
+       },
+       null
+      ],
+      [
+       [
+        "你喜欢北京吗？– 不___。",
+        "Nǐ xǐhuan Běijīng ma? – Bù ___."
+       ],
+       [
+        "喜欢",
+        "xǐhuan"
+       ],
+       {
+        "de": "Magst du Peking? – Nein.",
+        "en": "Do you like Beijing? – No."
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g04",
+     "type": "grammar",
+     "title": {
+      "de": "Zählwörter: 个, 杯, 张",
+      "en": "Measure words: 个, 杯, 张"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Zwischen Zahl und Nomen steht im Chinesischen immer ein Zählwort – ähnlich wie „eine Tasse Kaffee“ oder „ein Blatt Papier“, nur bei jedem Nomen."
+       },
+       {
+        "table": [
+         [
+          "Zählwort",
+          "für",
+          "Beispiel"
+         ],
+         [
+          [
+           "个",
+           "ge"
+          ],
+          "fast alles, auch Menschen",
+          [
+           "一个人",
+           "yí ge rén"
+          ]
+         ],
+         [
+          [
+           "杯",
+           "bēi"
+          ],
+          "Getränke (Tasse, Glas)",
+          [
+           "两杯咖啡",
+           "liǎng bēi kāfēi"
+          ]
+         ],
+         [
+          [
+           "张",
+           "zhāng"
+          ],
+          "Flaches: Tickets, Tische, Karten",
+          [
+           "一张票",
+           "yì zhāng piào"
+          ]
+         ],
+         [
+          [
+           "位",
+           "wèi"
+          ],
+          "Personen (höflich)",
+          [
+           "两位",
+           "liǎng wèi"
+          ]
+         ]
+        ]
+       },
+       {
+        "tip": "Wenn du das richtige Zählwort nicht weißt, nimm 个 – das versteht jeder."
+       },
+       {
+        "p": "Auch nach 这 (dieser) und 那 (jener) steht ein Zählwort: 这个 (das hier), 那个 (das da)."
+       }
+      ],
+      "en": [
+       {
+        "p": "In Chinese there's always a measure word between a number and a noun – like “a cup of coffee” or “a sheet of paper”, but for every noun."
+       },
+       {
+        "table": [
+         [
+          "Measure word",
+          "for",
+          "Example"
+         ],
+         [
+          [
+           "个",
+           "ge"
+          ],
+          "almost anything, also people",
+          [
+           "一个人",
+           "yí ge rén"
+          ]
+         ],
+         [
+          [
+           "杯",
+           "bēi"
+          ],
+          "drinks (cup, glass)",
+          [
+           "两杯咖啡",
+           "liǎng bēi kāfēi"
+          ]
+         ],
+         [
+          [
+           "张",
+           "zhāng"
+          ],
+          "flat things: tickets, tables, cards",
+          [
+           "一张票",
+           "yì zhāng piào"
+          ]
+         ],
+         [
+          [
+           "位",
+           "wèi"
+          ],
+          "people (polite)",
+          [
+           "两位",
+           "liǎng wèi"
+          ]
+         ]
+        ]
+       },
+       {
+        "tip": "If you don't know the right measure word, use 个 – everyone will understand."
+       },
+       {
+        "p": "这 (this) and 那 (that) also take a measure word: 这个 (this one), 那个 (that one)."
+       }
+      ]
+     },
+     "exercises": [
+      [
+       [
+        "两___咖啡",
+        "liǎng ___ kāfēi"
+       ],
+       [
+        "杯",
+        "bēi"
+       ],
+       {
+        "de": "zwei Tassen Kaffee",
+        "en": "two cups of coffee"
+       },
+       [
+        [
+         "杯",
+         "bēi"
+        ],
+        [
+         "张",
+         "zhāng"
+        ],
+        [
+         "位",
+         "wèi"
+        ]
+       ]
+      ],
+      [
+       [
+        "一___票",
+        "yì ___ piào"
+       ],
+       [
+        "张",
+        "zhāng"
+       ],
+       {
+        "de": "eine Fahrkarte",
+        "en": "one ticket"
+       },
+       [
+        [
+         "杯",
+         "bēi"
+        ],
+        [
+         "张",
+         "zhāng"
+        ],
+        [
+         "本",
+         "běn"
+        ]
+       ]
+      ],
+      [
+       [
+        "三___人",
+        "sān ___ rén"
+       ],
+       [
+        "个",
+        "ge"
+       ],
+       {
+        "de": "drei Personen",
+        "en": "three people"
+       },
+       [
+        [
+         "个",
+         "ge"
+        ],
+        [
+         "杯",
+         "bēi"
+        ],
+        [
+         "张",
+         "zhāng"
+        ]
+       ]
+      ],
+      [
+       [
+        "___个人",
+        "___ ge rén"
+       ],
+       [
+        "两",
+        "liǎng"
+       ],
+       {
+        "de": "zwei Personen",
+        "en": "two people"
+       },
+       [
+        [
+         "二",
+         "èr"
+        ],
+        [
+         "两",
+         "liǎng"
+        ]
+       ]
+      ],
+      [
+       [
+        "我要这___。",
+        "Wǒ yào zhè ___."
+       ],
+       [
+        "个",
+        "ge"
+       ],
+       {
+        "de": "Ich möchte das hier.",
+        "en": "I'd like this one."
+       },
+       [
+        [
+         "个",
+         "ge"
+        ],
+        [
+         "是",
+         "shì"
+        ],
+        [
+         "很",
+         "hěn"
+        ]
+       ]
+      ],
+      [
+       [
+        "一___茶",
+        "yì ___ chá"
+       ],
+       [
+        "杯",
+        "bēi"
+       ],
+       {
+        "de": "eine Tasse Tee",
+        "en": "a cup of tea"
+       },
+       null
+      ],
+      [
+       [
+        "我要那___。",
+        "Wǒ yào nà ___."
+       ],
+       [
+        "个",
+        "ge"
+       ],
+       {
+        "de": "Ich möchte das da.",
+        "en": "I'd like that one."
+       },
+       null
+      ],
+      [
+       [
+        "两___去上海的票",
+        "liǎng ___ qù Shànghǎi de piào"
+       ],
+       [
+        "张",
+        "zhāng"
+       ],
+       {
+        "de": "zwei Fahrkarten nach Shanghai",
+        "en": "two tickets to Shanghai"
+       },
+       null
+      ]
+     ]
+    }
+   ],
+   "subtitle": {
+    "de": "是 (sein), Verneinung mit 不 und 没, Fragen mit 吗, Zählwörter",
+    "en": "是 (to be), negation with 不 and 没, questions with 吗, measure words"
+   }
+  },
+  {
+   "id": "u3",
+   "title": {
+    "de": "Einfache Bitten & Fragen",
+    "en": "Simple requests & questions"
+   },
+   "subtitle": {
+    "de": "Wo bin ich? Wo ist …? Können Sie bitte …? Uhrzeit, Datum, bestellen, bezahlen, Fahrkarten",
+    "en": "Where am I? Where is …? Can you please …? Time, date, ordering, paying, tickets"
+   },
+   "lessons": [
+    {
+     "id": "v08",
+     "type": "vocab",
+     "title": {
+      "de": "Wo bin ich? Wo ist …?",
+      "en": "Where am I? Where is …?"
+     },
+     "words": [
+      [
+       [
+        "我在哪儿？",
+        "wǒ zài nǎr?"
+       ],
+       "wo bin ich?",
+       "where am I?"
+      ],
+      [
+       [
+        "我迷路了",
+        "wǒ mílù le"
+       ],
+       "ich habe mich verlaufen",
+       "I'm lost"
+      ],
+      [
+       [
+        "洗手间在哪儿？",
+        "xǐshǒujiān zài nǎr?"
+       ],
+       "wo ist die Toilette?",
+       "where is the toilet?"
+      ],
+      [
+       [
+        "洗手间",
+        "xǐshǒujiān"
+       ],
+       "die Toilette",
+       "the toilet"
+      ],
+      [
+       [
+        "……在哪儿？",
+        "… zài nǎr?"
+       ],
+       "wo ist …?",
+       "where is …?"
+      ],
+      [
+       [
+        "远吗？",
+        "yuǎn ma?"
+       ],
+       "ist es weit?",
+       "is it far?"
+      ],
+      [
+       [
+        "左边",
+        "zuǒbian"
+       ],
+       "links",
+       "(on the) left"
+      ],
+      [
+       [
+        "右边",
+        "yòubian"
+       ],
+       "rechts",
+       "(on the) right"
+      ],
+      [
+       [
+        "一直走",
+        "yìzhí zǒu"
+       ],
+       "geradeaus gehen",
+       "go straight ahead"
+      ],
+      [
+       [
+        "近",
+        "jìn"
+       ],
+       "nah / in der Nähe",
+       "near / close by"
+      ],
+      [
+       [
+        "远",
+        "yuǎn"
+       ],
+       "weit weg",
+       "far away"
+      ],
+      [
+       [
+        "地图",
+        "dìtú"
+       ],
+       "die Landkarte / der Stadtplan",
+       "the map"
+      ]
+     ]
+    },
+    {
+     "id": "v09",
+     "type": "vocab",
+     "title": {
+      "de": "Können Sie bitte …? Einfache Bitten",
+      "en": "Can you please …? Simple requests"
+     },
+     "words": [
+      [
+       [
+        "您能帮我吗？",
+        "nín néng bāng wǒ ma?"
+       ],
+       "können Sie mir helfen?",
+       "can you help me?"
+      ],
+      [
+       [
+        "救命！",
+        "jiùmìng!"
+       ],
+       "Hilfe!",
+       "help!"
+      ],
+      [
+       [
+        "请问……",
+        "qǐngwèn …"
+       ],
+       "Entschuldigung, darf ich fragen …?",
+       "excuse me, may I ask …?"
+      ],
+      [
+       [
+        "能给我看看吗？",
+        "néng gěi wǒ kànkan ma?"
+       ],
+       "können Sie es mir zeigen?",
+       "can you show me?"
+      ],
+      [
+       [
+        "能写下来吗？",
+        "néng xiě xiàlai ma?"
+       ],
+       "können Sie das aufschreiben?",
+       "can you write it down?"
+      ],
+      [
+       [
+        "我可以……吗？",
+        "wǒ kěyǐ … ma?"
+       ],
+       "darf ich …?",
+       "may I …?"
+      ],
+      [
+       [
+        "有……吗？",
+        "yǒu … ma?"
+       ],
+       "haben Sie …?",
+       "do you have …?"
+      ],
+      [
+       [
+        "我要……",
+        "wǒ yào …"
+       ],
+       "ich hätte gern …",
+       "I'd like …"
+      ],
+      [
+       [
+        "我需要……",
+        "wǒ xūyào …"
+       ],
+       "ich brauche …",
+       "I need …"
+      ],
+      [
+       [
+        "请等一下",
+        "qǐng děng yíxià"
+       ],
+       "einen Moment, bitte",
+       "one moment, please"
+      ],
+      [
+       [
+        "借过一下",
+        "jièguò yíxià"
+       ],
+       "Entschuldigung, darf ich mal?",
+       "excuse me (may I get past?)"
+      ]
+     ]
+    },
+    {
+     "id": "v10",
+     "type": "vocab",
+     "title": {
+      "de": "Wenn du nicht verstehst",
+      "en": "When you don't understand"
+     },
+     "words": [
+      [
+       [
+        "我听不懂",
+        "wǒ tīng bu dǒng"
+       ],
+       "ich verstehe (das Gesagte) nicht",
+       "I don't understand (what you said)"
+      ],
+      [
+       [
+        "请再说一遍",
+        "qǐng zài shuō yí biàn"
+       ],
+       "bitte sagen Sie es noch einmal",
+       "please say it again"
+      ],
+      [
+       [
+        "请说慢一点",
+        "qǐng shuō màn yìdiǎn"
+       ],
+       "bitte langsamer sprechen",
+       "please speak more slowly"
+      ],
+      [
+       [
+        "您会说英语吗？",
+        "nín huì shuō Yīngyǔ ma?"
+       ],
+       "sprechen Sie Englisch?",
+       "do you speak English?"
+      ],
+      [
+       [
+        "我不知道",
+        "wǒ bù zhīdào"
+       ],
+       "ich weiß nicht",
+       "I don't know"
+      ],
+      [
+       [
+        "……用中文怎么说？",
+        "… yòng Zhōngwén zěnme shuō?"
+       ],
+       "wie sagt man … auf Chinesisch?",
+       "how do you say … in Chinese?"
+      ],
+      [
+       [
+        "……是什么意思？",
+        "… shì shénme yìsi?"
+       ],
+       "was bedeutet …?",
+       "what does … mean?"
+      ],
+      [
+       [
+        "词",
+        "cí"
+       ],
+       "das Wort",
+       "the word"
+      ],
+      [
+       [
+        "好的",
+        "hǎo de"
+       ],
+       "in Ordnung / okay",
+       "OK / all right"
+      ],
+      [
+       [
+        "当然",
+        "dāngrán"
+       ],
+       "klar / natürlich",
+       "sure / of course"
+      ],
+      [
+       [
+        "没问题",
+        "méi wèntí"
+       ],
+       "kein Problem",
+       "no problem"
+      ]
+     ]
+    },
+    {
+     "id": "v11",
+     "type": "vocab",
+     "title": {
+      "de": "Zahlen 11–30",
+      "en": "Numbers 11–30"
+     },
+     "words": [
+      [
+       [
+        "十一",
+        "shíyī"
+       ],
+       "elf",
+       "eleven"
+      ],
+      [
+       [
+        "十二",
+        "shí'èr"
+       ],
+       "zwölf",
+       "twelve"
+      ],
+      [
+       [
+        "十三",
+        "shísān"
+       ],
+       "dreizehn",
+       "thirteen"
+      ],
+      [
+       [
+        "十四",
+        "shísì"
+       ],
+       "vierzehn",
+       "fourteen"
+      ],
+      [
+       [
+        "十五",
+        "shíwǔ"
+       ],
+       "fünfzehn",
+       "fifteen"
+      ],
+      [
+       [
+        "十六",
+        "shíliù"
+       ],
+       "sechzehn",
+       "sixteen"
+      ],
+      [
+       [
+        "十七",
+        "shíqī"
+       ],
+       "siebzehn",
+       "seventeen"
+      ],
+      [
+       [
+        "十八",
+        "shíbā"
+       ],
+       "achtzehn",
+       "eighteen"
+      ],
+      [
+       [
+        "十九",
+        "shíjiǔ"
+       ],
+       "neunzehn",
+       "nineteen"
+      ],
+      [
+       [
+        "二十",
+        "èrshí"
+       ],
+       "zwanzig",
+       "twenty"
+      ],
+      [
+       [
+        "二十一",
+        "èrshíyī"
+       ],
+       "einundzwanzig",
+       "twenty-one"
+      ],
+      [
+       [
+        "三十",
+        "sānshí"
+       ],
+       "dreißig",
+       "thirty"
+      ]
+     ]
+    },
+    {
+     "id": "v12",
+     "type": "vocab",
+     "title": {
+      "de": "Wie spät ist es?",
+      "en": "What time is it?"
+     },
+     "words": [
+      [
+       [
+        "现在几点？",
+        "xiànzài jǐ diǎn?"
+       ],
+       "wie spät ist es?",
+       "what time is it?"
+      ],
+      [
+       [
+        "点",
+        "diǎn"
+       ],
+       "Uhr (bei Uhrzeiten)",
+       "o'clock"
+      ],
+      [
+       [
+        "分钟",
+        "fēnzhōng"
+       ],
+       "die Minute",
+       "the minute"
+      ],
+      [
+       [
+        "半",
+        "bàn"
+       ],
+       "halb",
+       "half"
+      ],
+      [
+       [
+        "现在",
+        "xiànzài"
+       ],
+       "jetzt",
+       "now"
+      ],
+      [
+       [
+        "以后",
+        "yǐhòu"
+       ],
+       "später",
+       "later"
+      ],
+      [
+       [
+        "以前",
+        "yǐqián"
+       ],
+       "vorher",
+       "before"
+      ],
+      [
+       [
+        "早",
+        "zǎo"
+       ],
+       "früh",
+       "early"
+      ],
+      [
+       [
+        "晚",
+        "wǎn"
+       ],
+       "spät",
+       "late"
+      ],
+      [
+       [
+        "早上",
+        "zǎoshang"
+       ],
+       "der Morgen",
+       "the morning"
+      ],
+      [
+       [
+        "下午",
+        "xiàwǔ"
+       ],
+       "der Nachmittag",
+       "the afternoon"
+      ],
+      [
+       [
+        "晚上",
+        "wǎnshang"
+       ],
+       "der Abend",
+       "the evening"
+      ],
+      [
+       [
+        "夜里",
+        "yèli"
+       ],
+       "die Nacht",
+       "the night"
+      ],
+      [
+       [
+        "小时",
+        "xiǎoshí"
+       ],
+       "die Stunde (Dauer)",
+       "the hour (duration)"
+      ]
+     ]
+    },
+    {
+     "id": "v13",
+     "type": "vocab",
+     "title": {
+      "de": "Welcher Tag ist heute?",
+      "en": "What day is it today?"
+     },
+     "notes": [
+      {
+       "de": "Die Wochentage sind einfach „Woche + Zahl“: 星期一 (Montag) bis 星期六 (Samstag). Nur Sonntag ist 星期天.",
+       "en": "The weekdays are just “week + number”: 星期一 (Monday) to 星期六 (Saturday). Only Sunday is 星期天."
+      }
+     ],
+     "words": [
+      [
+       [
+        "今天星期几？",
+        "jīntiān xīngqī jǐ?"
+       ],
+       "welcher Tag ist heute?",
+       "what day is it today?"
+      ],
+      [
+       [
+        "今天",
+        "jīntiān"
+       ],
+       "heute",
+       "today"
+      ],
+      [
+       [
+        "明天",
+        "míngtiān"
+       ],
+       "morgen",
+       "tomorrow"
+      ],
+      [
+       [
+        "昨天",
+        "zuótiān"
+       ],
+       "gestern",
+       "yesterday"
+      ],
+      [
+       [
+        "星期一",
+        "xīngqīyī"
+       ],
+       "Montag",
+       "Monday"
+      ],
+      [
+       [
+        "星期二",
+        "xīngqī'èr"
+       ],
+       "Dienstag",
+       "Tuesday"
+      ],
+      [
+       [
+        "星期三",
+        "xīngqīsān"
+       ],
+       "Mittwoch",
+       "Wednesday"
+      ],
+      [
+       [
+        "星期四",
+        "xīngqīsì"
+       ],
+       "Donnerstag",
+       "Thursday"
+      ],
+      [
+       [
+        "星期五",
+        "xīngqīwǔ"
+       ],
+       "Freitag",
+       "Friday"
+      ],
+      [
+       [
+        "星期六",
+        "xīngqīliù"
+       ],
+       "Samstag",
+       "Saturday"
+      ],
+      [
+       [
+        "星期天",
+        "xīngqītiān"
+       ],
+       "Sonntag",
+       "Sunday"
+      ],
+      [
+       [
+        "天",
+        "tiān"
+       ],
+       "der Tag",
+       "the day"
+      ],
+      [
+       [
+        "星期",
+        "xīngqī"
+       ],
+       "die Woche",
+       "the week"
+      ]
+     ]
+    },
+    {
+     "id": "v14",
+     "type": "vocab",
+     "title": {
+      "de": "Sich vorstellen",
+      "en": "Introducing yourself"
+     },
+     "words": [
+      [
+       [
+        "我叫……",
+        "wǒ jiào …"
+       ],
+       "ich heiße …",
+       "my name is …"
+      ],
+      [
+       [
+        "您贵姓？",
+        "nín guìxìng?"
+       ],
+       "wie ist Ihr Familienname? (höflich)",
+       "what's your surname? (polite)"
+      ],
+      [
+       [
+        "认识你很高兴",
+        "rènshi nǐ hěn gāoxìng"
+       ],
+       "freut mich",
+       "nice to meet you"
+      ],
+      [
+       [
+        "名字",
+        "míngzi"
+       ],
+       "der Name",
+       "the name"
+      ],
+      [
+       [
+        "我是……人",
+        "wǒ shì … rén"
+       ],
+       "ich komme aus … (wörtlich: ich bin …-Mensch)",
+       "I'm from … (literally: I am a …-person)"
+      ],
+      [
+       [
+        "你是哪国人？",
+        "nǐ shì nǎ guó rén?"
+       ],
+       "aus welchem Land kommst du?",
+       "which country are you from?"
+      ],
+      [
+       [
+        "我住在……",
+        "wǒ zhù zài …"
+       ],
+       "ich wohne in …",
+       "I live in …"
+      ],
+      [
+       [
+        "我会说一点儿中文",
+        "wǒ huì shuō yìdiǎnr Zhōngwén"
+       ],
+       "ich spreche ein bisschen Chinesisch",
+       "I speak a little Chinese"
+      ],
+      [
+       [
+        "德国",
+        "Déguó"
+       ],
+       "Deutschland",
+       "Germany"
+      ],
+      [
+       [
+        "德语",
+        "Déyǔ"
+       ],
+       "Deutsch (die Sprache)",
+       "German (the language)"
+      ],
+      [
+       [
+        "英语",
+        "Yīngyǔ"
+       ],
+       "Englisch (die Sprache)",
+       "English (the language)"
+      ],
+      [
+       [
+        "中文",
+        "Zhōngwén"
+       ],
+       "Chinesisch (die Sprache)",
+       "Chinese (the language)"
+      ],
+      [
+       [
+        "你叫什么名字？",
+        "nǐ jiào shénme míngzi?"
+       ],
+       "wie heißt du?",
+       "what's your name? (informal)"
+      ]
+     ]
+    },
+    {
+     "id": "v15",
+     "type": "vocab",
+     "title": {
+      "de": "Im Café: bestellen",
+      "en": "At the café: ordering"
+     },
+     "words": [
+      [
+       [
+        "咖啡",
+        "kāfēi"
+       ],
+       "der Kaffee",
+       "the coffee"
+      ],
+      [
+       [
+        "茶",
+        "chá"
+       ],
+       "der Tee",
+       "the tea"
+      ],
+      [
+       [
+        "水",
+        "shuǐ"
+       ],
+       "das Wasser",
+       "the water"
+      ],
+      [
+       [
+        "啤酒",
+        "píjiǔ"
+       ],
+       "das Bier",
+       "the beer"
+      ],
+      [
+       [
+        "葡萄酒",
+        "pútaojiǔ"
+       ],
+       "der Wein",
+       "the wine"
+      ],
+      [
+       [
+        "果汁",
+        "guǒzhī"
+       ],
+       "der Saft",
+       "the juice"
+      ],
+      [
+       [
+        "牛奶",
+        "niúnǎi"
+       ],
+       "die Milch",
+       "the milk"
+      ],
+      [
+       [
+        "糖",
+        "táng"
+       ],
+       "der Zucker",
+       "the sugar"
+      ],
+      [
+       [
+        "面包",
+        "miànbāo"
+       ],
+       "das Brot",
+       "the bread"
+      ],
+      [
+       [
+        "再来一个",
+        "zài lái yí ge"
+       ],
+       "noch eins, bitte",
+       "one more, please"
+      ],
+      [
+       [
+        "买单！",
+        "mǎidān!"
+       ],
+       "zahlen, bitte!",
+       "the bill, please!"
+      ]
+     ]
+    },
+    {
+     "id": "v16",
+     "type": "vocab",
+     "title": {
+      "de": "Bezahlen: Was kostet das?",
+      "en": "Paying: how much is it?"
+     },
+     "notes": [
+      {
+       "de": "In China zahlt man fast überall mit dem Handy (WeChat Pay, Alipay). Bargeld wird zwar angenommen, aber Wechselgeld haben manche Läden kaum.",
+       "en": "In China people pay almost everywhere by phone (WeChat Pay, Alipay). Cash is accepted, but some shops barely have change."
+      }
+     ],
+     "words": [
+      [
+       [
+        "多少钱？",
+        "duōshao qián?"
+       ],
+       "wie viel kostet das?",
+       "how much is it?"
+      ],
+      [
+       [
+        "钱",
+        "qián"
+       ],
+       "das Geld",
+       "the money"
+      ],
+      [
+       [
+        "块",
+        "kuài"
+       ],
+       "Yuan (gesprochen: kuài)",
+       "yuan (spoken: kuài)"
+      ],
+      [
+       [
+        "银行卡",
+        "yínhángkǎ"
+       ],
+       "die Karte (Bankkarte)",
+       "the (bank) card"
+      ],
+      [
+       [
+        "可以刷卡吗？",
+        "kěyǐ shuākǎ ma?"
+       ],
+       "kann ich mit Karte zahlen?",
+       "can I pay by card?"
+      ],
+      [
+       [
+        "现金",
+        "xiànjīn"
+       ],
+       "bar / das Bargeld",
+       "cash"
+      ],
+      [
+       [
+        "价格",
+        "jiàgé"
+       ],
+       "der Preis",
+       "the price"
+      ],
+      [
+       [
+        "贵",
+        "guì"
+       ],
+       "teuer",
+       "expensive"
+      ],
+      [
+       [
+        "便宜",
+        "piányi"
+       ],
+       "billig",
+       "cheap"
+      ],
+      [
+       [
+        "太贵了",
+        "tài guì le"
+       ],
+       "das ist zu teuer",
+       "that's too expensive"
+      ],
+      [
+       [
+        "袋子",
+        "dàizi"
+       ],
+       "die Tüte",
+       "the bag"
+      ],
+      [
+       [
+        "发票",
+        "fāpiào"
+       ],
+       "die Quittung",
+       "the receipt"
+      ],
+      [
+       [
+        "元",
+        "yuán"
+       ],
+       "Yuan (geschrieben)",
+       "yuan (written)"
+      ],
+      [
+       [
+        "微信支付",
+        "Wēixìn zhīfù"
+       ],
+       "mit WeChat bezahlen",
+       "WeChat Pay"
+      ]
+     ]
+    },
+    {
+     "id": "v17",
+     "type": "vocab",
+     "title": {
+      "de": "Unterwegs: Fahrkarten & Verkehrsmittel",
+      "en": "Getting around: tickets & transport"
+     },
+     "words": [
+      [
+       [
+        "票",
+        "piào"
+       ],
+       "die Fahrkarte / das Ticket",
+       "the ticket"
+      ],
+      [
+       [
+        "一张去……的票",
+        "yì zhāng qù … de piào"
+       ],
+       "eine Fahrkarte nach …",
+       "a ticket to …"
+      ],
+      [
+       [
+        "……几点出发？",
+        "… jǐ diǎn chūfā?"
+       ],
+       "wann fährt … ab?",
+       "what time does … leave?"
+      ],
+      [
+       [
+        "公交车",
+        "gōngjiāochē"
+       ],
+       "der Bus",
+       "the bus"
+      ],
+      [
+       [
+        "火车",
+        "huǒchē"
+       ],
+       "der Zug",
+       "the train"
+      ],
+      [
+       [
+        "地铁",
+        "dìtiě"
+       ],
+       "die U-Bahn",
+       "the underground / metro"
+      ],
+      [
+       [
+        "车站",
+        "chēzhàn"
+       ],
+       "die Haltestelle",
+       "the stop"
+      ],
+      [
+       [
+        "火车站",
+        "huǒchēzhàn"
+       ],
+       "der Bahnhof",
+       "the train station"
+      ],
+      [
+       [
+        "出租车",
+        "chūzūchē"
+       ],
+       "das Taxi",
+       "the taxi"
+      ],
+      [
+       [
+        "机场",
+        "jīchǎng"
+       ],
+       "der Flughafen",
+       "the airport"
+      ],
+      [
+       [
+        "汽车",
+        "qìchē"
+       ],
+       "das Auto",
+       "the car"
+      ],
+      [
+       [
+        "飞机",
+        "fēijī"
+       ],
+       "das Flugzeug",
+       "the plane"
+      ]
+     ]
+    },
+    {
+     "id": "v18",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Orte in der Stadt",
+      "en": "Important places in town"
+     },
+     "words": [
+      [
+       [
+        "药店",
+        "yàodiàn"
+       ],
+       "die Apotheke",
+       "the pharmacy"
+      ],
+      [
+       [
+        "超市",
+        "chāoshì"
+       ],
+       "der Supermarkt",
+       "the supermarket"
+      ],
+      [
+       [
+        "取款机",
+        "qǔkuǎnjī"
+       ],
+       "der Geldautomat",
+       "the cash machine / ATM"
+      ],
+      [
+       [
+        "饭馆",
+        "fànguǎn"
+       ],
+       "das Restaurant",
+       "the restaurant"
+      ],
+      [
+       [
+        "银行",
+        "yínháng"
+       ],
+       "die Bank",
+       "the bank"
+      ],
+      [
+       [
+        "商店",
+        "shāngdiàn"
+       ],
+       "der Laden",
+       "the shop"
+      ],
+      [
+       [
+        "市场",
+        "shìchǎng"
+       ],
+       "der Markt",
+       "the market"
+      ],
+      [
+       [
+        "医院",
+        "yīyuàn"
+       ],
+       "das Krankenhaus",
+       "the hospital"
+      ],
+      [
+       [
+        "酒店",
+        "jiǔdiàn"
+       ],
+       "das Hotel",
+       "the hotel"
+      ],
+      [
+       [
+        "开门",
+        "kāimén"
+       ],
+       "geöffnet (hat offen)",
+       "open (for business)"
+      ],
+      [
+       [
+        "关门",
+        "guānmén"
+       ],
+       "geschlossen",
+       "closed"
+      ],
+      [
+       [
+        "街",
+        "jiē"
+       ],
+       "die Straße",
+       "the street"
+      ],
+      [
+       [
+        "城市",
+        "chéngshì"
+       ],
+       "die Stadt",
+       "the city / town"
+      ]
+     ]
+    },
+    {
+     "id": "v19",
+     "type": "vocab",
+     "title": {
+      "de": "Im Restaurant",
+      "en": "At the restaurant"
+     },
+     "words": [
+      [
+       [
+        "两位",
+        "liǎng wèi"
+       ],
+       "zwei Personen (beim Hereinkommen)",
+       "two people (when you come in)"
+      ],
+      [
+       [
+        "菜单",
+        "càidān"
+       ],
+       "die Speisekarte",
+       "the menu"
+      ],
+      [
+       [
+        "服务员",
+        "fúwùyuán"
+       ],
+       "die Bedienung (auch zum Rufen)",
+       "the waiter (also to call them)"
+      ],
+      [
+       [
+        "菜",
+        "cài"
+       ],
+       "das Gericht / das Essen",
+       "the dish / the food"
+      ],
+      [
+       [
+        "肉",
+        "ròu"
+       ],
+       "das Fleisch",
+       "the meat"
+      ],
+      [
+       [
+        "鱼",
+        "yú"
+       ],
+       "der Fisch",
+       "the fish"
+      ],
+      [
+       [
+        "我吃素",
+        "wǒ chī sù"
+       ],
+       "ich esse vegetarisch",
+       "I'm vegetarian"
+      ],
+      [
+       [
+        "好吃",
+        "hǎochī"
+       ],
+       "lecker",
+       "delicious"
+      ],
+      [
+       [
+        "账单",
+        "zhàngdān"
+       ],
+       "die Rechnung",
+       "the bill"
+      ],
+      [
+       [
+        "慢用",
+        "màn yòng"
+       ],
+       "guten Appetit (wörtlich: iss langsam)",
+       "enjoy your meal (literally: eat slowly)"
+      ],
+      [
+       [
+        "干杯！",
+        "gānbēi!"
+       ],
+       "Prost!",
+       "cheers!"
+      ],
+      [
+       [
+        "晚饭",
+        "wǎnfàn"
+       ],
+       "das Abendessen",
+       "the dinner"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u4",
+   "title": {
+    "de": "Einfache Grammatik",
+    "en": "Simple grammar"
+   },
+   "lessons": [
+    {
+     "id": "g05",
+     "type": "grammar",
+     "title": {
+      "de": "Fragewörter bleiben an ihrem Platz",
+      "en": "Question words stay in place"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Im Chinesischen rückt das Fragewort nicht an den Satzanfang. Es steht genau dort, wo in der Antwort die Information steht."
+       },
+       {
+        "ex": [
+         [
+          [
+           "你去哪儿？– 我去北京。",
+           "Nǐ qù nǎr? – Wǒ qù Běijīng."
+          ],
+          "Wohin gehst du? – Ich fahre nach Peking."
+         ],
+         [
+          [
+           "你喝什么？– 我喝茶。",
+           "Nǐ hē shénme? – Wǒ hē chá."
+          ],
+          "Was trinkst du? – Ich trinke Tee."
+         ],
+         [
+          [
+           "他是谁？– 他是我朋友。",
+           "Tā shì shéi? – Tā shì wǒ péngyou."
+          ],
+          "Wer ist er? – Er ist mein Freund."
+         ]
+        ]
+       },
+       {
+        "tip": "Ortsangaben mit 在 (zài, „sich befinden“): 洗手间在哪儿？ – wörtlich „Toilette befindet sich wo?“"
+       }
+      ],
+      "en": [
+       {
+        "p": "In Chinese the question word doesn't move to the front. It stands exactly where the information will be in the answer."
+       },
+       {
+        "ex": [
+         [
+          [
+           "你去哪儿？– 我去北京。",
+           "Nǐ qù nǎr? – Wǒ qù Běijīng."
+          ],
+          "Where are you going? – I'm going to Beijing."
+         ],
+         [
+          [
+           "你喝什么？– 我喝茶。",
+           "Nǐ hē shénme? – Wǒ hē chá."
+          ],
+          "What are you drinking? – I'm drinking tea."
+         ],
+         [
+          [
+           "他是谁？– 他是我朋友。",
+           "Tā shì shéi? – Tā shì wǒ péngyou."
+          ],
+          "Who is he? – He's my friend."
+         ]
+        ]
+       },
+       {
+        "tip": "Locations use 在 (zài, “to be located”): 洗手间在哪儿？ – literally “toilet is located where?”"
+       }
+      ]
+     },
+     "exercises": [
+      [
+       [
+        "你去___？",
+        "Nǐ qù ___?"
+       ],
+       [
+        "哪儿",
+        "nǎr"
+       ],
+       {
+        "de": "Wohin gehst du?",
+        "en": "Where are you going?"
+       },
+       [
+        [
+         "哪儿",
+         "nǎr"
+        ],
+        [
+         "什么",
+         "shénme"
+        ],
+        [
+         "谁",
+         "shéi"
+        ]
+       ]
+      ],
+      [
+       [
+        "这是___？",
+        "Zhè shì ___?"
+       ],
+       [
+        "什么",
+        "shénme"
+       ],
+       {
+        "de": "Was ist das?",
+        "en": "What is this?"
+       },
+       [
+        [
+         "哪儿",
+         "nǎr"
+        ],
+        [
+         "什么",
+         "shénme"
+        ],
+        [
+         "几",
+         "jǐ"
+        ]
+       ]
+      ],
+      [
+       [
+        "她是___？",
+        "Tā shì ___?"
+       ],
+       [
+        "谁",
+        "shéi"
+       ],
+       {
+        "de": "Wer ist sie?",
+        "en": "Who is she?"
+       },
+       [
+        [
+         "谁",
+         "shéi"
+        ],
+        [
+         "哪儿",
+         "nǎr"
+        ],
+        [
+         "多少",
+         "duōshao"
+        ]
+       ]
+      ],
+      [
+       [
+        "这个___钱？",
+        "Zhège ___ qián?"
+       ],
+       [
+        "多少",
+        "duōshao"
+       ],
+       {
+        "de": "Wie viel kostet das hier?",
+        "en": "How much is this?"
+       },
+       [
+        [
+         "多少",
+         "duōshao"
+        ],
+        [
+         "什么",
+         "shénme"
+        ],
+        [
+         "哪个",
+         "nǎge"
+        ]
+       ]
+      ],
+      [
+       [
+        "银行___哪儿？",
+        "Yínháng ___ nǎr?"
+       ],
+       [
+        "在",
+        "zài"
+       ],
+       {
+        "de": "Wo ist die Bank?",
+        "en": "Where is the bank?"
+       },
+       [
+        [
+         "是",
+         "shì"
+        ],
+        [
+         "在",
+         "zài"
+        ],
+        [
+         "有",
+         "yǒu"
+        ]
+       ]
+      ],
+      [
+       [
+        "你叫___名字？",
+        "Nǐ jiào ___ míngzi?"
+       ],
+       [
+        "什么",
+        "shénme"
+       ],
+       {
+        "de": "Wie heißt du?",
+        "en": "What's your name?"
+       },
+       null
+      ],
+      [
+       [
+        "地铁站在___？",
+        "Dìtiězhàn zài ___?"
+       ],
+       [
+        "哪儿",
+        "nǎr"
+       ],
+       {
+        "de": "Wo ist die U-Bahn-Station?",
+        "en": "Where is the metro station?"
+       },
+       null
+      ],
+      [
+       [
+        "你___来？",
+        "Nǐ ___ lái?"
+       ],
+       [
+        "什么时候",
+        "shénme shíhou"
+       ],
+       {
+        "de": "Wann kommst du?",
+        "en": "When are you coming?"
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g06",
+     "type": "grammar",
+     "title": {
+      "de": "Uhrzeit & Tage",
+      "en": "Time & days"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Die Uhrzeit: Zahl + 点 (Uhr) + Zahl + 分 (Minuten). „Halb“ ist 半."
+       },
+       {
+        "ex": [
+         [
+          [
+           "三点",
+           "sān diǎn"
+          ],
+          "drei Uhr"
+         ],
+         [
+          [
+           "三点半",
+           "sān diǎn bàn"
+          ],
+          "halb vier (3:30)"
+         ],
+         [
+          [
+           "八点十分",
+           "bā diǎn shí fēn"
+          ],
+          "8:10 Uhr"
+         ],
+         [
+          [
+           "两点",
+           "liǎng diǎn"
+          ],
+          "zwei Uhr (mit 两!)"
+         ]
+        ]
+       },
+       {
+        "h": "Zeitangaben stehen vorne"
+       },
+       {
+        "p": "Wann etwas passiert, steht vor dem Verb – meist direkt nach dem Subjekt oder ganz am Anfang. Vom Großen zum Kleinen: Tag, dann Tageszeit, dann Uhrzeit."
+       },
+       {
+        "ex": [
+         [
+          [
+           "我明天去上海。",
+           "Wǒ míngtiān qù Shànghǎi."
+          ],
+          "Ich fahre morgen nach Shanghai."
+         ],
+         [
+          [
+           "星期一早上八点",
+           "xīngqīyī zǎoshang bā diǎn"
+          ],
+          "Montag um 8 Uhr morgens"
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "Telling the time: number + 点 (o'clock) + number + 分 (minutes). “Half past” is 半."
+       },
+       {
+        "ex": [
+         [
+          [
+           "三点",
+           "sān diǎn"
+          ],
+          "three o'clock"
+         ],
+         [
+          [
+           "三点半",
+           "sān diǎn bàn"
+          ],
+          "half past three (3:30)"
+         ],
+         [
+          [
+           "八点十分",
+           "bā diǎn shí fēn"
+          ],
+          "8:10"
+         ],
+         [
+          [
+           "两点",
+           "liǎng diǎn"
+          ],
+          "two o'clock (with 两!)"
+         ]
+        ]
+       },
+       {
+        "h": "Time comes first"
+       },
+       {
+        "p": "When something happens goes before the verb – usually right after the subject or at the very start. From big to small: day, then part of the day, then the time."
+       },
+       {
+        "ex": [
+         [
+          [
+           "我明天去上海。",
+           "Wǒ míngtiān qù Shànghǎi."
+          ],
+          "I'm going to Shanghai tomorrow."
+         ],
+         [
+          [
+           "星期一早上八点",
+           "xīngqīyī zǎoshang bā diǎn"
+          ],
+          "Monday at 8 in the morning"
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       [
+        "现在三点___。",
+        "Xiànzài sān diǎn ___."
+       ],
+       [
+        "半",
+        "bàn"
+       ],
+       {
+        "de": "Es ist halb vier.",
+        "en": "It's half past three."
+       },
+       [
+        [
+         "半",
+         "bàn"
+        ],
+        [
+         "分",
+         "fēn"
+        ],
+        [
+         "点",
+         "diǎn"
+        ]
+       ]
+      ],
+      [
+       [
+        "现在___点。",
+        "Xiànzài ___ diǎn."
+       ],
+       [
+        "两",
+        "liǎng"
+       ],
+       {
+        "de": "Es ist zwei Uhr.",
+        "en": "It's two o'clock."
+       },
+       [
+        [
+         "二",
+         "èr"
+        ],
+        [
+         "两",
+         "liǎng"
+        ]
+       ]
+      ],
+      [
+       [
+        "我___去北京。",
+        "Wǒ ___ qù Běijīng."
+       ],
+       [
+        "明天",
+        "míngtiān"
+       ],
+       {
+        "de": "Ich fahre morgen nach Peking.",
+        "en": "I'm going to Beijing tomorrow."
+       },
+       [
+        [
+         "明天",
+         "míngtiān"
+        ],
+        [
+         "哪儿",
+         "nǎr"
+        ],
+        [
+         "很",
+         "hěn"
+        ]
+       ]
+      ],
+      [
+       [
+        "火车___点出发？",
+        "Huǒchē ___ diǎn chūfā?"
+       ],
+       [
+        "几",
+        "jǐ"
+       ],
+       {
+        "de": "Um wie viel Uhr fährt der Zug?",
+        "en": "What time does the train leave?"
+       },
+       [
+        [
+         "几",
+         "jǐ"
+        ],
+        [
+         "多少",
+         "duōshao"
+        ],
+        [
+         "什么",
+         "shénme"
+        ]
+       ]
+      ],
+      [
+       [
+        "今天星期___？",
+        "Jīntiān xīngqī ___?"
+       ],
+       [
+        "几",
+        "jǐ"
+       ],
+       {
+        "de": "Welcher Wochentag ist heute?",
+        "en": "What day of the week is it today?"
+       },
+       [
+        [
+         "几",
+         "jǐ"
+        ],
+        [
+         "什么",
+         "shénme"
+        ],
+        [
+         "哪",
+         "nǎ"
+        ]
+       ]
+      ],
+      [
+       [
+        "现在八点十___。",
+        "Xiànzài bā diǎn shí ___."
+       ],
+       [
+        "分",
+        "fēn"
+       ],
+       {
+        "de": "Es ist 8:10 Uhr.",
+        "en": "It's 8:10."
+       },
+       null
+      ],
+      [
+       [
+        "今天星期___。",
+        "Jīntiān xīngqī ___."
+       ],
+       [
+        "五",
+        "wǔ"
+       ],
+       {
+        "de": "Heute ist Freitag.",
+        "en": "Today is Friday."
+       },
+       null
+      ],
+      [
+       [
+        "现在___点？",
+        "Xiànzài ___ diǎn?"
+       ],
+       [
+        "几",
+        "jǐ"
+       ],
+       {
+        "de": "Wie spät ist es?",
+        "en": "What time is it?"
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g07",
+     "type": "grammar",
+     "title": {
+      "de": "要, 想, 可以 – wollen, möchten, dürfen",
+      "en": "要, 想, 可以 – want, would like, may"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Diese Wörter stehen direkt vor dem Verb. Auch sie werden nie verändert."
+       },
+       {
+        "table": [
+         [
+          "Wort",
+          "Bedeutung",
+          "Beispiel"
+         ],
+         [
+          [
+           "要",
+           "yào"
+          ],
+          "wollen / haben wollen",
+          [
+           "我要一杯茶。",
+           "Wǒ yào yì bēi chá."
+          ]
+         ],
+         [
+          [
+           "想",
+           "xiǎng"
+          ],
+          "möchten / vorhaben",
+          [
+           "我想去上海。",
+           "Wǒ xiǎng qù Shànghǎi."
+          ]
+         ],
+         [
+          [
+           "可以",
+           "kěyǐ"
+          ],
+          "dürfen",
+          [
+           "我可以坐这儿吗？",
+           "Wǒ kěyǐ zuò zhèr ma?"
+          ]
+         ],
+         [
+          [
+           "会",
+           "huì"
+          ],
+          "können (gelernt)",
+          [
+           "我会说中文。",
+           "Wǒ huì shuō Zhōngwén."
+          ]
+         ]
+        ]
+       },
+       {
+        "tip": "Beim Bestellen reicht 我要 …: 我要两杯咖啡 (zwei Kaffee, bitte). Das ist im Chinesischen nicht unhöflich."
+       },
+       {
+        "p": "Verneint: 不要 (nicht wollen), 不想 (nicht möchten), 不可以 (nicht dürfen), 不会 (nicht können)."
+       }
+      ],
+      "en": [
+       {
+        "p": "These words go right before the verb. They never change either."
+       },
+       {
+        "table": [
+         [
+          "Word",
+          "Meaning",
+          "Example"
+         ],
+         [
+          [
+           "要",
+           "yào"
+          ],
+          "to want / will",
+          [
+           "我要一杯茶。",
+           "Wǒ yào yì bēi chá."
+          ]
+         ],
+         [
+          [
+           "想",
+           "xiǎng"
+          ],
+          "would like to / plan to",
+          [
+           "我想去上海。",
+           "Wǒ xiǎng qù Shànghǎi."
+          ]
+         ],
+         [
+          [
+           "可以",
+           "kěyǐ"
+          ],
+          "may / be allowed to",
+          [
+           "我可以坐这儿吗？",
+           "Wǒ kěyǐ zuò zhèr ma?"
+          ]
+         ],
+         [
+          [
+           "会",
+           "huì"
+          ],
+          "can (a learned skill)",
+          [
+           "我会说中文。",
+           "Wǒ huì shuō Zhōngwén."
+          ]
+         ]
+        ]
+       },
+       {
+        "tip": "When ordering, 我要 … is enough: 我要两杯咖啡 (two coffees, please). That isn't rude in Chinese."
+       },
+       {
+        "p": "Negated: 不要 (don't want), 不想 (wouldn't like), 不可以 (mustn't), 不会 (can't)."
+       }
+      ]
+     },
+     "exercises": [
+      [
+       [
+        "我___一杯咖啡。",
+        "Wǒ ___ yì bēi kāfēi."
+       ],
+       [
+        "要",
+        "yào"
+       ],
+       {
+        "de": "Ich hätte gern einen Kaffee.",
+        "en": "I'd like a coffee."
+       },
+       [
+        [
+         "要",
+         "yào"
+        ],
+        [
+         "会",
+         "huì"
+        ],
+        [
+         "是",
+         "shì"
+        ]
+       ]
+      ],
+      [
+       [
+        "我___说一点儿中文。",
+        "Wǒ ___ shuō yìdiǎnr Zhōngwén."
+       ],
+       [
+        "会",
+        "huì"
+       ],
+       {
+        "de": "Ich kann ein bisschen Chinesisch.",
+        "en": "I can speak a little Chinese."
+       },
+       [
+        [
+         "会",
+         "huì"
+        ],
+        [
+         "要",
+         "yào"
+        ],
+        [
+         "可以",
+         "kěyǐ"
+        ]
+       ]
+      ],
+      [
+       [
+        "我___坐这儿吗？",
+        "Wǒ ___ zuò zhèr ma?"
+       ],
+       [
+        "可以",
+        "kěyǐ"
+       ],
+       {
+        "de": "Darf ich mich hierher setzen?",
+        "en": "May I sit here?"
+       },
+       [
+        [
+         "会",
+         "huì"
+        ],
+        [
+         "可以",
+         "kěyǐ"
+        ],
+        [
+         "很",
+         "hěn"
+        ]
+       ]
+      ],
+      [
+       [
+        "我___去中国。",
+        "Wǒ ___ qù Zhōngguó."
+       ],
+       [
+        "想",
+        "xiǎng"
+       ],
+       {
+        "de": "Ich möchte nach China reisen.",
+        "en": "I'd like to go to China."
+       },
+       [
+        [
+         "想",
+         "xiǎng"
+        ],
+        [
+         "是",
+         "shì"
+        ],
+        [
+         "在",
+         "zài"
+        ]
+       ]
+      ],
+      [
+       [
+        "___刷卡吗？",
+        "___ shuākǎ ma?"
+       ],
+       [
+        "可以",
+        "kěyǐ"
+       ],
+       {
+        "de": "Kann man mit Karte zahlen?",
+        "en": "Can I pay by card?"
+       },
+       [
+        [
+         "可以",
+         "kěyǐ"
+        ],
+        [
+         "会",
+         "huì"
+        ],
+        [
+         "想",
+         "xiǎng"
+        ]
+       ]
+      ],
+      [
+       [
+        "我不___。",
+        "Wǒ bú ___."
+       ],
+       [
+        "要",
+        "yào"
+       ],
+       {
+        "de": "Ich will das nicht.",
+        "en": "I don't want it."
+       },
+       null
+      ],
+      [
+       [
+        "你___说英语吗？",
+        "Nǐ ___ shuō Yīngyǔ ma?"
+       ],
+       [
+        "会",
+        "huì"
+       ],
+       {
+        "de": "Kannst du Englisch?",
+        "en": "Can you speak English?"
+       },
+       null
+      ],
+      [
+       [
+        "我___两张票。",
+        "Wǒ ___ liǎng zhāng piào."
+       ],
+       [
+        "要",
+        "yào"
+       ],
+       {
+        "de": "Ich möchte zwei Fahrkarten.",
+        "en": "I'd like two tickets."
+       },
+       null
+      ]
+     ]
+    }
+   ],
+   "subtitle": {
+    "de": "Fragewörter an ihrem Platz, Uhrzeit & Tage, 要 / 想 / 可以",
+    "en": "question words in place, time & days, 要 / 想 / 可以"
+   }
+  }
+ ]
+}

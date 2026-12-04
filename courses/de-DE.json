@@ -1,0 +1,2016 @@
+{
+ "id": "de-DE",
+ "language": "de",
+ "tag": "DE",
+ "name": {
+  "en": "German (Germany)"
+ },
+ "short": {
+  "en": "German"
+ },
+ "variant": {
+  "en": "German as spoken in Germany"
+ },
+ "level": "A1",
+ "coverage": {
+  "en": "A1 parts 1–4 – more coming"
+ },
+ "natives": [
+  "en"
+ ],
+ "accents": "äöüß",
+ "articles": [
+  "der",
+  "die",
+  "das",
+  "ein",
+  "eine"
+ ],
+ "equivalents": {
+  "ß": "ss",
+  "ä": "ae",
+  "ö": "oe",
+  "ü": "ue"
+ },
+ "units": [
+  {
+   "id": "u1",
+   "title": {
+    "en": "Core words"
+   },
+   "subtitle": {
+    "en": "The words you need everywhere"
+   },
+   "lessons": [
+    {
+     "id": "v01",
+     "type": "vocab",
+     "title": {
+      "en": "Greetings & politeness"
+     },
+     "notes": [
+      {
+       "en": "hallo and tschüss are casual. With strangers, in shops and at work, guten Tag and auf Wiedersehen are safer."
+      }
+     ],
+     "words": [
+      [
+       "hallo",
+       "hello"
+      ],
+      [
+       "danke",
+       "thank you"
+      ],
+      [
+       "bitte",
+       "please"
+      ],
+      [
+       "Entschuldigung",
+       "sorry / excuse me"
+      ],
+      [
+       "gern geschehen",
+       "you're welcome"
+      ],
+      [
+       "guten Morgen",
+       "good morning"
+      ],
+      [
+       "guten Tag",
+       "good afternoon / good day"
+      ],
+      [
+       "guten Abend",
+       "good evening"
+      ],
+      [
+       "wie geht's?",
+       "how are you?"
+      ],
+      [
+       "gut, danke",
+       "fine, thanks"
+      ],
+      [
+       "tschüss",
+       "bye / goodbye"
+      ],
+      [
+       "bis später",
+       "see you later"
+      ],
+      [
+       "auf Wiedersehen",
+       "goodbye (polite)"
+      ],
+      [
+       "servus / grüß Gott",
+       "hello (southern Germany, Austria)"
+      ]
+     ]
+    },
+    {
+     "id": "v02",
+     "type": "vocab",
+     "title": {
+      "en": "Small words"
+     },
+     "words": [
+      [
+       "ja",
+       "yes"
+      ],
+      [
+       "nein",
+       "no"
+      ],
+      [
+       "nicht",
+       "not"
+      ],
+      [
+       "und",
+       "and"
+      ],
+      [
+       "aber",
+       "but"
+      ],
+      [
+       "oder",
+       "or"
+      ],
+      [
+       "mit",
+       "with"
+      ],
+      [
+       "sehr",
+       "very"
+      ],
+      [
+       "hier",
+       "here"
+      ],
+      [
+       "dort",
+       "there"
+      ],
+      [
+       "auch",
+       "also / too"
+      ],
+      [
+       "vielleicht",
+       "maybe"
+      ]
+     ]
+    },
+    {
+     "id": "v03",
+     "type": "vocab",
+     "title": {
+      "en": "People"
+     },
+     "notes": [
+      {
+       "en": "Sie (always capitalised) is the polite “you” for strangers, shops and work. du is for friends, family and children. sie (lower case) means “she” or “they”."
+      }
+     ],
+     "words": [
+      [
+       "ich",
+       "I"
+      ],
+      [
+       "du",
+       "you (informal)"
+      ],
+      [
+       "Sie",
+       "you (polite)"
+      ],
+      [
+       "er",
+       "he"
+      ],
+      [
+       "sie",
+       "she / they"
+      ],
+      [
+       "wir",
+       "we"
+      ],
+      [
+       "ihr",
+       "you (plural)"
+      ],
+      [
+       "die Person",
+       "the person"
+      ],
+      [
+       "der Mann",
+       "the man"
+      ],
+      [
+       "die Frau",
+       "the woman"
+      ],
+      [
+       "der Freund / die Freundin",
+       "the friend (male / female)"
+      ]
+     ]
+    },
+    {
+     "id": "v04",
+     "type": "vocab",
+     "title": {
+      "en": "Question words"
+     },
+     "words": [
+      [
+       "wo",
+       "where"
+      ],
+      [
+       "was",
+       "what"
+      ],
+      [
+       "wer",
+       "who"
+      ],
+      [
+       "wann",
+       "when"
+      ],
+      [
+       "wie",
+       "how"
+      ],
+      [
+       "wie viel",
+       "how much"
+      ],
+      [
+       "welcher / welche / welches",
+       "which"
+      ],
+      [
+       "warum",
+       "why"
+      ],
+      [
+       "weil",
+       "because"
+      ],
+      [
+       "woher",
+       "where from"
+      ],
+      [
+       "wohin",
+       "where to"
+      ],
+      [
+       "um wie viel Uhr",
+       "at what time"
+      ]
+     ]
+    },
+    {
+     "id": "v05",
+     "type": "vocab",
+     "title": {
+      "en": "Key verbs 1"
+     },
+     "words": [
+      [
+       "sein",
+       "to be"
+      ],
+      [
+       "haben",
+       "to have"
+      ],
+      [
+       "wollen",
+       "to want"
+      ],
+      [
+       "können",
+       "can / to be able to"
+      ],
+      [
+       "gehen",
+       "to go"
+      ],
+      [
+       "kommen",
+       "to come"
+      ],
+      [
+       "sprechen",
+       "to speak"
+      ],
+      [
+       "essen",
+       "to eat"
+      ],
+      [
+       "trinken",
+       "to drink"
+      ],
+      [
+       "machen",
+       "to do / to make"
+      ],
+      [
+       "wohnen",
+       "to live (reside)"
+      ],
+      [
+       "geben",
+       "to give"
+      ]
+     ]
+    },
+    {
+     "id": "v06",
+     "type": "vocab",
+     "title": {
+      "en": "Key verbs 2"
+     },
+     "words": [
+      [
+       "verstehen",
+       "to understand"
+      ],
+      [
+       "wissen",
+       "to know"
+      ],
+      [
+       "brauchen",
+       "to need"
+      ],
+      [
+       "bezahlen",
+       "to pay"
+      ],
+      [
+       "kaufen",
+       "to buy"
+      ],
+      [
+       "mögen",
+       "to like"
+      ],
+      [
+       "sehen",
+       "to see"
+      ],
+      [
+       "arbeiten",
+       "to work"
+      ],
+      [
+       "lesen",
+       "to read"
+      ],
+      [
+       "schreiben",
+       "to write"
+      ],
+      [
+       "hören",
+       "to hear"
+      ],
+      [
+       "schlafen",
+       "to sleep"
+      ]
+     ]
+    },
+    {
+     "id": "v07",
+     "type": "vocab",
+     "title": {
+      "en": "Numbers 0–10"
+     },
+     "notes": [
+      {
+       "en": "All German nouns are written with a capital letter: der Bahnhof, das Wasser, die Zahl."
+      }
+     ],
+     "words": [
+      [
+       "null",
+       "zero"
+      ],
+      [
+       "eins",
+       "one"
+      ],
+      [
+       "zwei",
+       "two"
+      ],
+      [
+       "drei",
+       "three"
+      ],
+      [
+       "vier",
+       "four"
+      ],
+      [
+       "fünf",
+       "five"
+      ],
+      [
+       "sechs",
+       "six"
+      ],
+      [
+       "sieben",
+       "seven"
+      ],
+      [
+       "acht",
+       "eight"
+      ],
+      [
+       "neun",
+       "nine"
+      ],
+      [
+       "zehn",
+       "ten"
+      ],
+      [
+       "die Zahl",
+       "the number"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u2",
+   "title": {
+    "en": "First grammar"
+   },
+   "lessons": [
+    {
+     "id": "g01",
+     "type": "grammar",
+     "title": {
+      "en": "Articles: der, die, das"
+     },
+     "explanation": {
+      "en": [
+       {
+        "p": "Every German noun has one of three genders: masculine (der), feminine (die) or neuter (das). The gender often can't be guessed – learn every noun with its article."
+       },
+       {
+        "table": [
+         [
+          "",
+          "masculine",
+          "feminine",
+          "neuter",
+          "plural"
+         ],
+         [
+          "the",
+          "der",
+          "die",
+          "das",
+          "die"
+         ],
+         [
+          "a / an",
+          "ein",
+          "eine",
+          "ein",
+          "–"
+         ]
+        ]
+       },
+       {
+        "ex": [
+         [
+          "der Zug",
+          "the train"
+         ],
+         [
+          "die Fahrkarte",
+          "the ticket"
+         ],
+         [
+          "das Hotel",
+          "the hotel"
+         ],
+         [
+          "die Züge",
+          "the trains"
+         ]
+        ]
+       },
+       {
+        "tip": "Useful clues: words ending in -ung, -heit, -keit are always die; -chen is always das. Many words in -e are die."
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "___ Zug",
+       "der",
+       {
+        "en": "the train"
+       },
+       [
+        "der",
+        "die",
+        "das"
+       ]
+      ],
+      [
+       "___ Fahrkarte",
+       "die",
+       {
+        "en": "the ticket"
+       },
+       [
+        "der",
+        "die",
+        "das"
+       ]
+      ],
+      [
+       "___ Hotel",
+       "das",
+       {
+        "en": "the hotel"
+       },
+       [
+        "der",
+        "die",
+        "das"
+       ]
+      ],
+      [
+       "___ Rechnung",
+       "die",
+       {
+        "en": "the bill (-ung = die)"
+       },
+       [
+        "der",
+        "die",
+        "das"
+       ]
+      ],
+      [
+       "___ Brötchen",
+       "das",
+       {
+        "en": "the bread roll (-chen = das)"
+       },
+       [
+        "der",
+        "die",
+        "das"
+       ]
+      ],
+      [
+       "Ich hätte gern ___ Kaffee.",
+       "einen",
+       {
+        "en": "I'd like a coffee."
+       },
+       [
+        "ein",
+        "eine",
+        "einen"
+       ]
+      ],
+      [
+       "___ Bahnhof",
+       "der",
+       {
+        "en": "the station"
+       },
+       null
+      ],
+      [
+       "___ Apotheke",
+       "die",
+       {
+        "en": "the pharmacy"
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g02",
+     "type": "grammar",
+     "title": {
+      "en": "sein & haben"
+     },
+     "explanation": {
+      "en": [
+       {
+        "p": "The two most important verbs are irregular:"
+       },
+       {
+        "table": [
+         [
+          "Person",
+          "sein",
+          "haben"
+         ],
+         [
+          "ich",
+          "bin",
+          "habe"
+         ],
+         [
+          "du",
+          "bist",
+          "hast"
+         ],
+         [
+          "er / sie / es",
+          "ist",
+          "hat"
+         ],
+         [
+          "wir",
+          "sind",
+          "haben"
+         ],
+         [
+          "ihr",
+          "seid",
+          "habt"
+         ],
+         [
+          "sie / Sie",
+          "sind",
+          "haben"
+         ]
+        ]
+       },
+       {
+        "ex": [
+         [
+          "Ich bin müde.",
+          "I'm tired."
+         ],
+         [
+          "Haben Sie ein Zimmer?",
+          "Do you have a room?"
+         ],
+         [
+          "Wir sind aus England.",
+          "We're from England."
+         ]
+        ]
+       },
+       {
+        "tip": "German uses haben for hunger and thirst: Ich habe Hunger (I'm hungry) – literally “I have hunger”."
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "Ich ___ müde.",
+       "bin",
+       {
+        "en": "I'm tired."
+       },
+       [
+        "bin",
+        "bist",
+        "ist"
+       ]
+      ],
+      [
+       "___ Sie ein Zimmer?",
+       "Haben",
+       {
+        "en": "Do you have a room?"
+       },
+       [
+        "Haben",
+        "Hast",
+        "Hat"
+       ]
+      ],
+      [
+       "Er ___ aus London.",
+       "ist",
+       {
+        "en": "He's from London."
+       },
+       [
+        "bin",
+        "ist",
+        "sind"
+       ]
+      ],
+      [
+       "Wir ___ Hunger.",
+       "haben",
+       {
+        "en": "We're hungry."
+       },
+       [
+        "haben",
+        "sind",
+        "hat"
+       ]
+      ],
+      [
+       "Du ___ sehr nett.",
+       "bist",
+       {
+        "en": "You're very nice."
+       },
+       [
+        "bin",
+        "bist",
+        "ist"
+       ]
+      ],
+      [
+       "Ich ___ eine Frage.",
+       "habe",
+       {
+        "en": "I have a question."
+       },
+       null
+      ],
+      [
+       "Das ___ zu teuer.",
+       "ist",
+       {
+        "en": "That's too expensive."
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g03",
+     "type": "grammar",
+     "title": {
+      "en": "Negation: nicht & kein"
+     },
+     "explanation": {
+      "en": [
+       {
+        "p": "kein (“no / not a”) negates nouns that would have ein or no article. nicht negates everything else – verbs, adjectives, nouns with der/die/das."
+       },
+       {
+        "ex": [
+         [
+          "Ich habe kein Auto.",
+          "I don't have a car."
+         ],
+         [
+          "Ich habe keine Zeit.",
+          "I don't have time."
+         ],
+         [
+          "Ich verstehe nicht.",
+          "I don't understand."
+         ],
+         [
+          "Das ist nicht teuer.",
+          "That's not expensive."
+         ]
+        ]
+       },
+       {
+        "tip": "kein takes the same endings as ein: kein Zug, keine Fahrkarte, kein Hotel."
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "Ich habe ___ Auto.",
+       "kein",
+       {
+        "en": "I don't have a car."
+       },
+       [
+        "kein",
+        "nicht",
+        "keine"
+       ]
+      ],
+      [
+       "Ich verstehe ___.",
+       "nicht",
+       {
+        "en": "I don't understand."
+       },
+       [
+        "kein",
+        "nicht"
+       ]
+      ],
+      [
+       "Wir haben ___ Zeit.",
+       "keine",
+       {
+        "en": "We don't have time."
+       },
+       [
+        "kein",
+        "keine",
+        "nicht"
+       ]
+      ],
+      [
+       "Das ist ___ weit.",
+       "nicht",
+       {
+        "en": "It isn't far."
+       },
+       [
+        "kein",
+        "nicht"
+       ]
+      ],
+      [
+       "Ich esse ___ Fleisch.",
+       "kein",
+       {
+        "en": "I don't eat meat."
+       },
+       [
+        "kein",
+        "nicht"
+       ]
+      ],
+      [
+       "Ich weiß es ___.",
+       "nicht",
+       {
+        "en": "I don't know."
+       },
+       null
+      ],
+      [
+       "Es gibt ___ Bus.",
+       "keinen",
+       {
+        "en": "There's no bus."
+       },
+       null
+      ]
+     ]
+    }
+   ],
+   "subtitle": {
+    "en": "der / die / das, sein & haben, nicht & kein"
+   }
+  },
+  {
+   "id": "u3",
+   "title": {
+    "en": "Simple requests & questions"
+   },
+   "subtitle": {
+    "en": "Where am I? Where is …? Can you please …? Time, date, ordering, paying, tickets"
+   },
+   "lessons": [
+    {
+     "id": "v08",
+     "type": "vocab",
+     "title": {
+      "en": "Where am I? Where is …?"
+     },
+     "words": [
+      [
+       "wo bin ich?",
+       "where am I?"
+      ],
+      [
+       "ich habe mich verlaufen",
+       "I'm lost"
+      ],
+      [
+       "wo ist die Toilette?",
+       "where is the toilet?"
+      ],
+      [
+       "die Toilette",
+       "the toilet"
+      ],
+      [
+       "wo ist …?",
+       "where is …?"
+      ],
+      [
+       "ist es weit?",
+       "is it far?"
+      ],
+      [
+       "links",
+       "(on the) left"
+      ],
+      [
+       "rechts",
+       "(on the) right"
+      ],
+      [
+       "geradeaus",
+       "straight ahead"
+      ],
+      [
+       "in der Nähe",
+       "near / close by"
+      ],
+      [
+       "weit weg",
+       "far away"
+      ],
+      [
+       "der Stadtplan",
+       "the map"
+      ]
+     ]
+    },
+    {
+     "id": "v09",
+     "type": "vocab",
+     "title": {
+      "en": "Can you please …? Simple requests"
+     },
+     "words": [
+      [
+       "können Sie mir helfen?",
+       "can you help me?"
+      ],
+      [
+       "Hilfe!",
+       "help!"
+      ],
+      [
+       "können Sie mir sagen …?",
+       "can you tell me …?"
+      ],
+      [
+       "können Sie es mir zeigen?",
+       "can you show me?"
+      ],
+      [
+       "können Sie das aufschreiben?",
+       "can you write it down?"
+      ],
+      [
+       "darf ich …?",
+       "may I …?"
+      ],
+      [
+       "haben Sie …?",
+       "do you have …?"
+      ],
+      [
+       "ich hätte gern …",
+       "I'd like …"
+      ],
+      [
+       "ich brauche …",
+       "I need …"
+      ],
+      [
+       "einen Moment, bitte",
+       "one moment, please"
+      ],
+      [
+       "darf ich mal vorbei?",
+       "excuse me (may I get past?)"
+      ]
+     ]
+    },
+    {
+     "id": "v10",
+     "type": "vocab",
+     "title": {
+      "en": "When you don't understand"
+     },
+     "words": [
+      [
+       "ich verstehe nicht",
+       "I don't understand"
+      ],
+      [
+       "können Sie das wiederholen?",
+       "can you repeat that?"
+      ],
+      [
+       "langsamer, bitte",
+       "slower, please"
+      ],
+      [
+       "sprechen Sie Englisch?",
+       "do you speak English?"
+      ],
+      [
+       "ich weiß nicht",
+       "I don't know"
+      ],
+      [
+       "wie sagt man … auf Deutsch?",
+       "how do you say … in German?"
+      ],
+      [
+       "was bedeutet …?",
+       "what does … mean?"
+      ],
+      [
+       "das Wort",
+       "the word"
+      ],
+      [
+       "in Ordnung",
+       "OK / all right"
+      ],
+      [
+       "natürlich",
+       "sure / of course"
+      ],
+      [
+       "kein Problem",
+       "no problem"
+      ]
+     ]
+    },
+    {
+     "id": "v11",
+     "type": "vocab",
+     "title": {
+      "en": "Numbers 11–30"
+     },
+     "words": [
+      [
+       "elf",
+       "eleven"
+      ],
+      [
+       "zwölf",
+       "twelve"
+      ],
+      [
+       "dreizehn",
+       "thirteen"
+      ],
+      [
+       "vierzehn",
+       "fourteen"
+      ],
+      [
+       "fünfzehn",
+       "fifteen"
+      ],
+      [
+       "sechzehn",
+       "sixteen"
+      ],
+      [
+       "siebzehn",
+       "seventeen"
+      ],
+      [
+       "achtzehn",
+       "eighteen"
+      ],
+      [
+       "neunzehn",
+       "nineteen"
+      ],
+      [
+       "zwanzig",
+       "twenty"
+      ],
+      [
+       "einundzwanzig",
+       "twenty-one"
+      ],
+      [
+       "dreißig",
+       "thirty"
+      ]
+     ]
+    },
+    {
+     "id": "v12",
+     "type": "vocab",
+     "title": {
+      "en": "What time is it?"
+     },
+     "notes": [
+      {
+       "en": "Careful: halb drei means 2:30 (half to three), not 3:30!"
+      }
+     ],
+     "words": [
+      [
+       "wie spät ist es?",
+       "what time is it?"
+      ],
+      [
+       "die Stunde",
+       "the hour"
+      ],
+      [
+       "die Minute",
+       "the minute"
+      ],
+      [
+       "halb",
+       "half (halb drei = 2:30!)"
+      ],
+      [
+       "jetzt",
+       "now"
+      ],
+      [
+       "später",
+       "later"
+      ],
+      [
+       "vorher",
+       "before"
+      ],
+      [
+       "früh",
+       "early"
+      ],
+      [
+       "spät",
+       "late"
+      ],
+      [
+       "der Morgen",
+       "the morning"
+      ],
+      [
+       "der Nachmittag",
+       "the afternoon"
+      ],
+      [
+       "der Abend",
+       "the evening"
+      ],
+      [
+       "die Nacht",
+       "the night"
+      ],
+      [
+       "Viertel nach",
+       "quarter past"
+      ],
+      [
+       "Viertel vor",
+       "quarter to"
+      ]
+     ]
+    },
+    {
+     "id": "v13",
+     "type": "vocab",
+     "title": {
+      "en": "What day is it today?"
+     },
+     "words": [
+      [
+       "welcher Tag ist heute?",
+       "what day is it today?"
+      ],
+      [
+       "heute",
+       "today"
+      ],
+      [
+       "morgen",
+       "tomorrow"
+      ],
+      [
+       "gestern",
+       "yesterday"
+      ],
+      [
+       "Montag",
+       "Monday"
+      ],
+      [
+       "Dienstag",
+       "Tuesday"
+      ],
+      [
+       "Mittwoch",
+       "Wednesday"
+      ],
+      [
+       "Donnerstag",
+       "Thursday"
+      ],
+      [
+       "Freitag",
+       "Friday"
+      ],
+      [
+       "Samstag",
+       "Saturday"
+      ],
+      [
+       "Sonntag",
+       "Sunday"
+      ],
+      [
+       "der Tag",
+       "the day"
+      ],
+      [
+       "die Woche",
+       "the week"
+      ]
+     ]
+    },
+    {
+     "id": "v14",
+     "type": "vocab",
+     "title": {
+      "en": "Introducing yourself"
+     },
+     "words": [
+      [
+       "ich heiße …",
+       "my name is …"
+      ],
+      [
+       "wie heißen Sie?",
+       "what's your name?"
+      ],
+      [
+       "freut mich",
+       "nice to meet you"
+      ],
+      [
+       "der Name",
+       "the name"
+      ],
+      [
+       "ich komme aus …",
+       "I'm from …"
+      ],
+      [
+       "woher kommen Sie?",
+       "where are you from?"
+      ],
+      [
+       "ich wohne in …",
+       "I live in …"
+      ],
+      [
+       "ich spreche ein bisschen Deutsch",
+       "I speak a little German"
+      ],
+      [
+       "Deutschland",
+       "Germany"
+      ],
+      [
+       "Englisch",
+       "English (the language)"
+      ],
+      [
+       "Deutsch",
+       "German (the language)"
+      ]
+     ]
+    },
+    {
+     "id": "v15",
+     "type": "vocab",
+     "title": {
+      "en": "At the café: ordering"
+     },
+     "words": [
+      [
+       "der Kaffee",
+       "the coffee"
+      ],
+      [
+       "der Tee",
+       "the tea"
+      ],
+      [
+       "das Wasser",
+       "the water"
+      ],
+      [
+       "das Bier",
+       "the beer"
+      ],
+      [
+       "der Wein",
+       "the wine"
+      ],
+      [
+       "der Saft",
+       "the juice"
+      ],
+      [
+       "die Milch",
+       "the milk"
+      ],
+      [
+       "der Zucker",
+       "the sugar"
+      ],
+      [
+       "das Brot",
+       "the bread"
+      ],
+      [
+       "noch eins, bitte",
+       "one more, please"
+      ],
+      [
+       "die Rechnung, bitte",
+       "the bill, please"
+      ]
+     ]
+    },
+    {
+     "id": "v16",
+     "type": "vocab",
+     "title": {
+      "en": "Paying: how much is it?"
+     },
+     "words": [
+      [
+       "was kostet das?",
+       "how much is it?"
+      ],
+      [
+       "das Geld",
+       "the money"
+      ],
+      [
+       "der Euro",
+       "the euro"
+      ],
+      [
+       "die Karte",
+       "the (bank) card"
+      ],
+      [
+       "kann ich mit Karte zahlen?",
+       "can I pay by card?"
+      ],
+      [
+       "bar",
+       "cash"
+      ],
+      [
+       "der Preis",
+       "the price"
+      ],
+      [
+       "teuer",
+       "expensive"
+      ],
+      [
+       "billig",
+       "cheap"
+      ],
+      [
+       "das ist zu teuer",
+       "that's too expensive"
+      ],
+      [
+       "die Tüte",
+       "the bag"
+      ],
+      [
+       "die Quittung",
+       "the receipt"
+      ]
+     ]
+    },
+    {
+     "id": "v17",
+     "type": "vocab",
+     "title": {
+      "en": "Getting around: tickets & transport"
+     },
+     "words": [
+      [
+       "die Fahrkarte",
+       "the ticket"
+      ],
+      [
+       "eine Fahrkarte nach …",
+       "a ticket to …"
+      ],
+      [
+       "wann fährt … ab?",
+       "what time does … leave?"
+      ],
+      [
+       "der Bus",
+       "the bus"
+      ],
+      [
+       "der Zug",
+       "the train"
+      ],
+      [
+       "die U-Bahn",
+       "the underground / metro"
+      ],
+      [
+       "die Haltestelle",
+       "the stop"
+      ],
+      [
+       "der Bahnhof",
+       "the station"
+      ],
+      [
+       "das Taxi",
+       "the taxi"
+      ],
+      [
+       "der Flughafen",
+       "the airport"
+      ],
+      [
+       "das Auto",
+       "the car"
+      ],
+      [
+       "das Flugzeug",
+       "the plane"
+      ]
+     ]
+    },
+    {
+     "id": "v18",
+     "type": "vocab",
+     "title": {
+      "en": "Important places in town"
+     },
+     "words": [
+      [
+       "die Apotheke",
+       "the pharmacy"
+      ],
+      [
+       "der Supermarkt",
+       "the supermarket"
+      ],
+      [
+       "der Geldautomat",
+       "the cash machine / ATM"
+      ],
+      [
+       "das Restaurant",
+       "the restaurant"
+      ],
+      [
+       "die Bank",
+       "the bank"
+      ],
+      [
+       "der Laden",
+       "the shop"
+      ],
+      [
+       "der Markt",
+       "the market"
+      ],
+      [
+       "das Krankenhaus",
+       "the hospital"
+      ],
+      [
+       "das Hotel",
+       "the hotel"
+      ],
+      [
+       "geöffnet",
+       "open"
+      ],
+      [
+       "geschlossen",
+       "closed"
+      ],
+      [
+       "die Straße",
+       "the street"
+      ],
+      [
+       "die Stadt",
+       "the city / town"
+      ]
+     ]
+    },
+    {
+     "id": "v19",
+     "type": "vocab",
+     "title": {
+      "en": "At the restaurant"
+     },
+     "words": [
+      [
+       "einen Tisch für zwei, bitte",
+       "a table for two, please"
+      ],
+      [
+       "die Speisekarte",
+       "the menu"
+      ],
+      [
+       "der Kellner",
+       "the waiter"
+      ],
+      [
+       "das Essen",
+       "the food"
+      ],
+      [
+       "das Fleisch",
+       "the meat"
+      ],
+      [
+       "der Fisch",
+       "the fish"
+      ],
+      [
+       "ich bin Vegetarier / Vegetarierin",
+       "I'm vegetarian (man / woman)"
+      ],
+      [
+       "lecker",
+       "delicious"
+      ],
+      [
+       "die Rechnung",
+       "the bill"
+      ],
+      [
+       "guten Appetit",
+       "enjoy your meal"
+      ],
+      [
+       "Prost!",
+       "cheers!"
+      ],
+      [
+       "das Abendessen",
+       "the dinner"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u4",
+   "title": {
+    "en": "Simple grammar"
+   },
+   "lessons": [
+    {
+     "id": "g04",
+     "type": "grammar",
+     "title": {
+      "en": "The present tense"
+     },
+     "explanation": {
+      "en": [
+       {
+        "p": "Take the infinitive, drop -en, add the ending:"
+       },
+       {
+        "table": [
+         [
+          "Person",
+          "Ending",
+          "wohnen",
+          "kommen"
+         ],
+         [
+          "ich",
+          "-e",
+          "wohne",
+          "komme"
+         ],
+         [
+          "du",
+          "-st",
+          "wohnst",
+          "kommst"
+         ],
+         [
+          "er / sie / es",
+          "-t",
+          "wohnt",
+          "kommt"
+         ],
+         [
+          "wir",
+          "-en",
+          "wohnen",
+          "kommen"
+         ],
+         [
+          "ihr",
+          "-t",
+          "wohnt",
+          "kommt"
+         ],
+         [
+          "sie / Sie",
+          "-en",
+          "wohnen",
+          "kommen"
+         ]
+        ]
+       },
+       {
+        "tip": "Some verbs change their vowel in the du and er forms: sprechen → du sprichst, er spricht; essen → du isst, er isst; fahren → du fährst, er fährt."
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "Ich ___ in London.",
+       "wohne",
+       {
+        "en": "I live in London."
+       },
+       [
+        "wohne",
+        "wohnst",
+        "wohnt"
+       ]
+      ],
+      [
+       "Woher ___ du?",
+       "kommst",
+       {
+        "en": "Where are you from?"
+       },
+       [
+        "komme",
+        "kommst",
+        "kommt"
+       ]
+      ],
+      [
+       "Er ___ Englisch.",
+       "spricht",
+       {
+        "en": "He speaks English."
+       },
+       [
+        "sprecht",
+        "spricht",
+        "sprechen"
+       ]
+      ],
+      [
+       "Wir ___ in Berlin.",
+       "arbeiten",
+       {
+        "en": "We work in Berlin."
+       },
+       [
+        "arbeite",
+        "arbeitet",
+        "arbeiten"
+       ]
+      ],
+      [
+       "___ Sie Deutsch?",
+       "Sprechen",
+       {
+        "en": "Do you speak German?"
+       },
+       [
+        "Sprechen",
+        "Sprichst",
+        "Spricht"
+       ]
+      ],
+      [
+       "Ich ___ aus England.",
+       "komme",
+       {
+        "en": "I'm from England."
+       },
+       null
+      ],
+      [
+       "Was ___ das?",
+       "kostet",
+       {
+        "en": "How much is that?"
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g05",
+     "type": "grammar",
+     "title": {
+      "en": "Word order: the verb comes second"
+     },
+     "explanation": {
+      "en": [
+       {
+        "p": "In a German statement the verb is always the second element. If something else comes first (a time, a place), the subject moves behind the verb."
+       },
+       {
+        "ex": [
+         [
+          "Ich fahre morgen nach Berlin.",
+          "I'm going to Berlin tomorrow."
+         ],
+         [
+          "Morgen fahre ich nach Berlin.",
+          "Tomorrow I'm going to Berlin."
+         ],
+         [
+          "Heute ist das Museum geschlossen.",
+          "Today the museum is closed."
+         ]
+        ]
+       },
+       {
+        "h": "Questions"
+       },
+       {
+        "p": "Yes/no questions start with the verb. W-questions start with the question word, then the verb."
+       },
+       {
+        "ex": [
+         [
+          "Sprechen Sie Englisch?",
+          "Do you speak English?"
+         ],
+         [
+          "Wo ist der Bahnhof?",
+          "Where is the station?"
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       {
+        "en": "Tomorrow I'm going to Berlin."
+       },
+       "Morgen fahre ich nach Berlin.",
+       "",
+       [
+        "Morgen fahre ich nach Berlin.",
+        "Morgen ich fahre nach Berlin.",
+        "Morgen nach Berlin ich fahre."
+       ],
+       {
+        "en": "Choose the correct sentence"
+       }
+      ],
+      [
+       {
+        "en": "Do you speak English?"
+       },
+       "Sprechen Sie Englisch?",
+       "",
+       [
+        "Sprechen Sie Englisch?",
+        "Sie sprechen Englisch?",
+        "Tun Sie sprechen Englisch?"
+       ],
+       {
+        "en": "Choose the correct sentence"
+       }
+      ],
+      [
+       "Heute ___ ich keine Zeit.",
+       "habe",
+       {
+        "en": "Today I don't have time."
+       },
+       [
+        "habe",
+        "ich habe"
+       ]
+      ],
+      [
+       "Wo ___ der Bahnhof?",
+       "ist",
+       {
+        "en": "Where is the station?"
+       },
+       [
+        "ist",
+        "der Bahnhof ist"
+       ]
+      ],
+      [
+       {
+        "en": "At eight the train leaves."
+       },
+       "Um acht fährt der Zug.",
+       "",
+       [
+        "Um acht fährt der Zug.",
+        "Um acht der Zug fährt."
+       ],
+       {
+        "en": "Choose the correct sentence"
+       }
+      ],
+      [
+       "Morgen ___ ich nach Hamburg.",
+       "fahre",
+       {
+        "en": "Tomorrow I'm going to Hamburg."
+       },
+       null
+      ],
+      [
+       "Wann ___ der Bus?",
+       "kommt",
+       {
+        "en": "When is the bus coming?"
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g06",
+     "type": "grammar",
+     "title": {
+      "en": "können & möchten"
+     },
+     "explanation": {
+      "en": [
+       {
+        "p": "With können (can) and möchten (would like), the second verb goes to the very end of the sentence in its infinitive form."
+       },
+       {
+        "table": [
+         [
+          "Person",
+          "können",
+          "möchten"
+         ],
+         [
+          "ich",
+          "kann",
+          "möchte"
+         ],
+         [
+          "du",
+          "kannst",
+          "möchtest"
+         ],
+         [
+          "er / sie / es",
+          "kann",
+          "möchte"
+         ],
+         [
+          "wir / sie / Sie",
+          "können",
+          "möchten"
+         ]
+        ]
+       },
+       {
+        "ex": [
+         [
+          "Können Sie mir helfen?",
+          "Can you help me?"
+         ],
+         [
+          "Ich möchte einen Kaffee trinken.",
+          "I'd like to drink a coffee."
+         ],
+         [
+          "Kann ich mit Karte zahlen?",
+          "Can I pay by card?"
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "___ Sie mir helfen?",
+       "Können",
+       {
+        "en": "Can you help me?"
+       },
+       [
+        "Können",
+        "Kann",
+        "Kannst"
+       ]
+      ],
+      [
+       "Ich ___ einen Tisch für zwei.",
+       "möchte",
+       {
+        "en": "I'd like a table for two."
+       },
+       [
+        "möchte",
+        "möchten",
+        "möchtest"
+       ]
+      ],
+      [
+       "Kann ich mit Karte ___?",
+       "zahlen",
+       {
+        "en": "Can I pay by card?"
+       },
+       [
+        "zahlen",
+        "zahle",
+        "zahlt"
+       ]
+      ],
+      [
+       "Ich möchte nach Berlin ___.",
+       "fahren",
+       {
+        "en": "I'd like to go to Berlin."
+       },
+       [
+        "fahren",
+        "fahre",
+        "fährt"
+       ]
+      ],
+      [
+       "Du ___ gut Deutsch sprechen.",
+       "kannst",
+       {
+        "en": "You can speak German well."
+       },
+       [
+        "kann",
+        "kannst",
+        "können"
+       ]
+      ],
+      [
+       "___ ich hier sitzen?",
+       "Kann",
+       {
+        "en": "Can I sit here?"
+       },
+       null
+      ],
+      [
+       "Wir ___ zahlen, bitte.",
+       "möchten",
+       {
+        "en": "We'd like to pay, please."
+       },
+       null
+      ]
+     ]
+    }
+   ],
+   "subtitle": {
+    "en": "present tense, verb second, können & möchten"
+   }
+  }
+ ]
+}

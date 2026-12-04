@@ -124,6 +124,7 @@ class Question:
     prompt: str
     options: list
     correct: int
+    shown: str = ""    # the word as shown, with its romanization if the script needs one
 
     @property
     def correct_text(self) -> str:
@@ -227,6 +228,18 @@ def list_courses(folder: Path) -> list:
     return [c for c in (course_info(p) for p in sorted(Path(folder).glob("*.json"))) if c and c.get("id")]
 
 
+def _pair(value) -> tuple:
+    """A course text in a non-Latin script comes as [script, romanization]; anything else has none."""
+    if isinstance(value, list):
+        return value[0], value[1] if len(value) > 1 else ""
+    return value, ""
+
+
+def shown(text: str, rom: str = "") -> str:
+    """A text as the learner sees it: with its romanization, if it has one ("你好 (nǐ hǎo)")."""
+    return t("fmt.rom", w=text, r=rom) if rom else text
+
+
 def _load_course(data: dict, native: str):
     """Units and lessons. Labels (unit, lesson and section titles, exercise instructions) are in the
     app language; what teaches or translates (explanations, notes, translations) is in the learner's
@@ -251,7 +264,9 @@ def _load_course(data: dict, native: str):
             for si, s in enumerate(parts, start=1):
                 sec = Section(si, label(s.get("title", "")) if s is not l else "")
                 for row in s.get("words", []):
-                    e = {"word": row[0], "translation": row[col], "group": l["id"], "section": si}
+                    word, rom = _pair(row[0])
+                    e = {"word": word, "rom": rom, "shown": shown(word, rom), "translation": row[col],
+                         "group": l["id"], "section": si, "letter": bool(l.get("letters"))}
                     sec.words.append(e)
                     lesson.words.append(e)
                 sec.explanation = loc(s.get("explanation", []), native)
@@ -260,8 +275,13 @@ def _load_course(data: dict, native: str):
                 lesson.explanation.extend(sec.explanation)
                 for ex in s.get("exercises", []):
                     sec.exercises.append(len(lesson.exercises))
-                    lesson.exercises.append({"q": loc(ex[0], native), "a": ex[1], "de": loc(ex[2], native),
-                                             "opts": ex[3], "ask": label(ex[4]) if len(ex) > 4 and ex[4] else None})
+                    q, q_rom = _pair(ex[0]) if not isinstance(ex[0], dict) else (loc(ex[0], native), "")
+                    a, a_rom = _pair(loc(ex[1], native))   # an answer may be a translated text too
+                    lesson.exercises.append({
+                        "q": q, "q_rom": q_rom, "a": a, "a_rom": a_rom, "a_shown": shown(a, a_rom),
+                        "de": loc(ex[2], native),
+                        "opts": [shown(*_pair(loc(o, native))) for o in ex[3]] if ex[3] else None,
+                        "ask": label(ex[4]) if len(ex) > 4 and ex[4] else None})
                 lesson.sections.append(sec)
             unit.lessons.append(lesson)
             lessons.append(lesson)
@@ -285,6 +305,7 @@ class Card:
     accents: bool        # show the accent buttons
     item: tuple = None
     retry: bool = False
+    romanized: bool = False   # typed in a romanization: wrong tone marks / accents are "almost"
 
 
 def item_key(item: tuple) -> str:
@@ -305,6 +326,7 @@ class Trainer:
                        "variant": data.get("variant", data["name"]), "coverage": data.get("coverage", "")}
         self.tag = data.get("tag", data["language"].upper())
         self.accents = data.get("accents", "")
+        self._romanization = data.get("romanization", "")   # e.g. Pinyin; only for non-Latin scripts
         self._level = data.get("level", "")
         ARTICLES.clear()
         ARTICLES.update(a.lower() for a in data.get("articles", []))
@@ -345,6 +367,10 @@ class Trainer:
     @property
     def coverage(self) -> str:
         return loc(self._names["coverage"])
+
+    @property
+    def romanization(self) -> str:   # e.g. "Pinyin"; empty for courses in the Latin alphabet
+        return loc(self._romanization)
 
     @property
     def level_name(self) -> str:     # the course level, e.g. "A1"
@@ -525,54 +551,71 @@ class Trainer:
         return random.sample(pool, n)
 
     def make_question(self, entry: dict, reverse: bool, n_options: int = 3) -> Question:
-        field = "word" if reverse else "translation"
+        # picking the foreign word: shown with its romanization, except a letter, whose romanization gives it away
+        field = ("word" if entry.get("letter") else "shown") if reverse else "translation"
         options = [entry[field]] + self._distractors(entry, field, n_options - 1)
         random.shuffle(options)
         if reverse:
             prompt = t("notif.how_say", w=quote(entry["translation"]), lang=self.language)
         else:
-            prompt = t("notif.what_means", w=quote(entry["word"]))
+            prompt = t("notif.what_means", w=quote(entry["shown"]))
         return Question(uuid.uuid4().hex[:8], entry["word"], entry["translation"], reverse,
-                        prompt, options, options.index(entry[field]))
+                        prompt, options, options.index(entry[field]), entry["shown"])
 
     def word_card(self, entry: dict, mode: str) -> Card:
         """mode: recognize (pick German), recall (pick foreign), write (type foreign),
         read (type German), auto (by how well it's known) or test (anything)."""
+        # A letter of a script lesson: its meaning is a sound description, nothing to type out.
+        # A letter whose sound is only a sign (Ь, ع, a silent carrier …) can't be typed either.
+        if not entry.get("letter"):
+            all_modes = ["recognize", "recall", "write", "read"]
+        elif _normalize(entry["rom"], False).strip(" '’ʻ-–/"):
+            all_modes = ["recognize", "recall", "write"]
+        else:
+            all_modes = ["recognize", "recall"]
         if mode == "auto":
             p = self.progress_of(entry["word"])
             weak = p is None or p["box"] < 1
-            mode = random.choice(["recognize", "recall"] if weak else ["recognize", "recall", "write", "read"])
+            mode = random.choice(["recognize", "recall"] if weak else all_modes)
         elif mode == "test":
-            mode = random.choice(["recognize", "recall", "write", "read"])
+            mode = random.choice(all_modes)
+        elif mode not in all_modes:
+            mode = "write" if "write" in all_modes else "recall"
 
-        pt, de = entry["word"], entry["translation"]
-        solution = t("fmt.pair", a=pt, b=de)
+        pt, de, rom = entry["word"], entry["translation"], entry["rom"]
+        solution = t("fmt.pair", a=entry["shown"], b=de)
         if mode in ("recognize", "recall"):
             reverse = mode == "recall"
             q = self.make_question(entry, reverse, 4)
             ask = t("ask.recall", lang=self.language) if reverse else t("ask.recognize")
-            return Card("choice", ask, de if reverse else pt, "", q.options, q.correct, q.correct_text,
-                        False, solution, pt, False)
-        if mode == "write":
-            return Card("type", t("ask.write", lang=self.language), de, "", [], 0, pt, False, solution, pt, True)
-        return Card("type", t("ask.read", native=self.native), pt, "", [], 0, de, False, solution, pt, False)
+            hint = "" if reverse or entry.get("letter") else rom   # a letter's romanization is its answer
+            return Card("choice", ask, de if reverse else pt, hint, q.options, q.correct,
+                        q.correct_text, False, solution, pt, False)
+        if mode == "write":   # a non-Latin script is typed in its romanization
+            ask = t("ask.write_rom", lang=self.language, rom=self.romanization) if rom else                 t("ask.write", lang=self.language)
+            return Card("type", ask, de, "", [], 0, rom or pt, False, solution, pt, True, romanized=bool(rom))
+        return Card("type", t("ask.read", native=self.native), pt, rom, [], 0, de, False, solution, pt, False)
 
     def exercise_card(self, lesson: Lesson, idx: int) -> Card:
         ex = lesson.exercises[idx]
-        first_answer = ex["a"].split(" / ")[0]
+        first = ex["a"].split(" / ")[0]
+        first_rom = ex["a_rom"].split(" / ")[0]
         if "___" in ex["q"]:
-            filled = _without_hints(ex["q"].replace("___", first_answer))
-            solution = f"{filled}\n{ex['de']}" if ex["de"] else filled
-            hint = ex["de"]
-        else:  # a German sentence; pick the Portuguese one
-            solution, hint = first_answer, ""
+            filled = _without_hints(ex["q"].replace("___", first))
+            filled_rom = _without_hints(ex["q_rom"].replace("___", first_rom)) if ex["q_rom"] else ""
+            solution = "\n".join(x for x in (filled, filled_rom, ex["de"]) if x)
+            hint = "\n".join(x for x in (ex["q_rom"], ex["de"]) if x)
+        else:  # a sentence in the native language; pick the one in the language you learn
+            solution, hint = shown(first, first_rom), ""
         if ex["opts"]:
             options = list(ex["opts"])
             random.shuffle(options)
             return Card("choice", ex["ask"] or t("ask.choose"), ex["q"], hint, options,
-                        options.index(ex["a"]), ex["a"], True, solution, None, False)
-        return Card("type", ex["ask"] or t("ask.fill"), ex["q"], hint, [], 0, ex["a"], True,
-                    solution, None, True)
+                        options.index(ex["a_shown"]), ex["a_shown"], True, solution, None, False)
+        rom = bool(ex["a_rom"])
+        ask = ex["ask"] or (t("ask.fill_rom", rom=self.romanization) if rom else t("ask.fill"))
+        return Card("type", ask, ex["q"], hint, [], 0, ex["a_rom"] or ex["a"], True,
+                    solution, None, True, romanized=rom)
 
     def card_for(self, item: tuple) -> Card:
         if item[0] == "w":

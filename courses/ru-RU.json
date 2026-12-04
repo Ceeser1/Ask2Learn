@@ -1,0 +1,4110 @@
+{
+ "id": "ru-RU",
+ "language": "ru",
+ "tag": "RU",
+ "name": {
+  "de": "Russisch",
+  "en": "Russian"
+ },
+ "short": {
+  "de": "Russisch",
+  "en": "Russian"
+ },
+ "variant": {
+  "de": "Russisch in kyrillischer Schrift, mit Umschrift",
+  "en": "Russian in Cyrillic script, with transliteration"
+ },
+ "level": "A1",
+ "coverage": {
+  "de": "A1 Teile 1–4 – wird erweitert",
+  "en": "A1 parts 1–4 – more coming"
+ },
+ "natives": [
+  "de",
+  "en"
+ ],
+ "romanization": {
+  "de": "Umschrift",
+  "en": "transliteration"
+ },
+ "accents": "",
+ "articles": [],
+ "equivalents": {},
+ "units": [
+  {
+   "id": "u0",
+   "title": {
+    "de": "Die Schrift: das kyrillische Alphabet",
+    "en": "The script: the Cyrillic alphabet"
+   },
+   "subtitle": {
+    "de": "33 Buchstaben – manche kennst du schon, manche täuschen",
+    "en": "33 letters – some you know, some are deceiving"
+   },
+   "lessons": [
+    {
+     "id": "s01",
+     "type": "grammar",
+     "title": {
+      "de": "So funktioniert Kyrillisch",
+      "en": "How Cyrillic works"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Russisch wird mit dem kyrillischen Alphabet geschrieben: 33 Buchstaben, von links nach rechts, mit Groß- und Kleinbuchstaben. Fast jeder Buchstabe steht für genau einen Laut – wer die Buchstaben kennt, kann alles vorlesen."
+       },
+       {
+        "table": [
+         [
+          "Gruppe",
+          "Buchstaben"
+         ],
+         [
+          "wie im Lateinischen",
+          "А К М О Т"
+         ],
+         [
+          "falsche Freunde",
+          "В Е Н Р С У Х"
+         ],
+         [
+          "neue Buchstaben",
+          "Б Г Д Ж З И Й Л П Ф Ц Ч Ш Щ Э Ю Я Ё Ы Ь Ъ"
+         ]
+        ]
+       },
+       {
+        "ex": [
+         [
+          [
+           "МАМА",
+           "mama"
+          ],
+          "Mama – liest sich wie im Deutschen"
+         ],
+         [
+          [
+           "РЕСТОРАН",
+           "restoran"
+          ],
+          "Restaurant – Р ist r, С ist s, Н ist n"
+         ],
+         [
+          [
+           "МЕТРО",
+           "metro"
+          ],
+          "U-Bahn"
+         ]
+        ]
+       },
+       {
+        "tip": "Die Betonung kann auf jeder Silbe liegen und wird nicht geschrieben. Unbetontes o klingt wie a: молоко (Milch) spricht man malakó."
+       }
+      ],
+      "en": [
+       {
+        "p": "Russian is written in the Cyrillic alphabet: 33 letters, left to right, with capital and small letters. Almost every letter stands for exactly one sound – once you know the letters, you can read anything aloud."
+       },
+       {
+        "table": [
+         [
+          "Group",
+          "Letters"
+         ],
+         [
+          "same as Latin",
+          "А К М О Т"
+         ],
+         [
+          "false friends",
+          "В Е Н Р С У Х"
+         ],
+         [
+          "new letters",
+          "Б Г Д Ж З И Й Л П Ф Ц Ч Ш Щ Э Ю Я Ё Ы Ь Ъ"
+         ]
+        ]
+       },
+       {
+        "ex": [
+         [
+          [
+           "МАМА",
+           "mama"
+          ],
+          "mum – reads like English"
+         ],
+         [
+          [
+           "РЕСТОРАН",
+           "restoran"
+          ],
+          "restaurant – Р is r, С is s, Н is n"
+         ],
+         [
+          [
+           "МЕТРО",
+           "metro"
+          ],
+          "metro"
+         ]
+        ]
+       },
+       {
+        "tip": "Stress can fall on any syllable and isn't written. Unstressed o sounds like a: молоко (milk) is said malakó."
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "КАФЕ",
+       "kafe",
+       "",
+       [
+        "kafe",
+        "kare",
+        "kaje"
+       ],
+       {
+        "de": "Wie liest man das? (heißt: Café)",
+        "en": "How do you read this? (means: café)"
+       }
+      ],
+      [
+       "ТАКСИ",
+       "taksi",
+       "",
+       [
+        "takci",
+        "taksi",
+        "takhi"
+       ],
+       {
+        "de": "Wie liest man das?",
+        "en": "How do you read this?"
+       }
+      ],
+      [
+       "РЕСТОРАН",
+       "restoran",
+       "",
+       [
+        "pectopah",
+        "restoran",
+        "rectoran"
+       ],
+       {
+        "de": "Wie liest man das?",
+        "en": "How do you read this?"
+       }
+      ],
+      [
+       {
+        "de": "Welcher Buchstabe ist ein „n“?",
+        "en": "Which letter is an “n”?"
+       },
+       "Н",
+       "",
+       [
+        "Н",
+        "П",
+        "И"
+       ]
+      ],
+      [
+       {
+        "de": "Welcher Buchstabe ist ein „r“?",
+        "en": "Which letter is an “r”?"
+       },
+       "Р",
+       "",
+       [
+        "Р",
+        "Я",
+        "В"
+       ]
+      ],
+      [
+       "МЕТРО",
+       [
+        "МЕТРО",
+        "metro"
+       ],
+       "",
+       null,
+       {
+        "de": "Schreib es in Umschrift",
+        "en": "Write it in transliteration"
+       }
+      ],
+      [
+       "БАНК",
+       [
+        "БАНК",
+        "bank"
+       ],
+       "",
+       null,
+       {
+        "de": "Schreib es in Umschrift",
+        "en": "Write it in transliteration"
+       }
+      ]
+     ]
+    },
+    {
+     "id": "s02",
+     "type": "vocab",
+     "letters": true,
+     "title": {
+      "de": "Falsche Freunde",
+      "en": "False friends"
+     },
+     "notes": [
+      {
+       "de": "Diese Buchstaben sehen aus wie lateinische, klingen aber anders. Hier lauern die meisten Lesefehler.",
+       "en": "These letters look like Latin ones but sound different. This is where most reading mistakes happen."
+      }
+     ],
+     "words": [
+      [
+       [
+        "В в",
+        "v"
+       ],
+       "w wie in „Wasser“",
+       "v as in “van”"
+      ],
+      [
+       [
+        "Е е",
+        "ye"
+       ],
+       "je wie in „jetzt“ (nach Konsonant: e)",
+       "ye as in “yes” (after a consonant: e)"
+      ],
+      [
+       [
+        "Н н",
+        "n"
+       ],
+       "n",
+       "n"
+      ],
+      [
+       [
+        "Р р",
+        "r"
+       ],
+       "gerolltes r",
+       "rolled r"
+      ],
+      [
+       [
+        "С с",
+        "s"
+       ],
+       "scharfes s wie in „Haus“",
+       "s as in “sun”"
+      ],
+      [
+       [
+        "У у",
+        "u"
+       ],
+       "u wie in „gut“",
+       "oo as in “food”"
+      ],
+      [
+       [
+        "Х х",
+        "kh"
+       ],
+       "ch wie in „Bach“",
+       "ch as in Scottish “loch”"
+      ],
+      [
+       [
+        "Ы ы",
+        "y"
+       ],
+       "dumpfes i, weit hinten gesprochen",
+       "a dull “i”, said far back in the mouth"
+      ],
+      [
+       [
+        "Ь ь",
+        "'"
+       ],
+       "Weichheitszeichen: macht den Laut davor weich",
+       "soft sign: softens the sound before it"
+      ]
+     ]
+    },
+    {
+     "id": "s03",
+     "type": "vocab",
+     "letters": true,
+     "title": {
+      "de": "Neue Buchstaben",
+      "en": "New letters"
+     },
+     "words": [
+      [
+       [
+        "Б б",
+        "b"
+       ],
+       "b",
+       "b"
+      ],
+      [
+       [
+        "Г г",
+        "g"
+       ],
+       "g",
+       "g as in “go”"
+      ],
+      [
+       [
+        "Д д",
+        "d"
+       ],
+       "d",
+       "d"
+      ],
+      [
+       [
+        "Ж ж",
+        "zh"
+       ],
+       "stimmhaftes sch wie in „Garage“",
+       "s as in “pleasure”"
+      ],
+      [
+       [
+        "З з",
+        "z"
+       ],
+       "stimmhaftes s wie in „Rose“",
+       "z"
+      ],
+      [
+       [
+        "И и",
+        "i"
+       ],
+       "i wie in „Lied“",
+       "ee as in “see”"
+      ],
+      [
+       [
+        "Й й",
+        "y"
+       ],
+       "kurzes j wie in „Mai“",
+       "short y as in “boy”"
+      ],
+      [
+       [
+        "Л л",
+        "l"
+       ],
+       "l",
+       "l"
+      ],
+      [
+       [
+        "П п",
+        "p"
+       ],
+       "p",
+       "p"
+      ],
+      [
+       [
+        "Ф ф",
+        "f"
+       ],
+       "f",
+       "f"
+      ],
+      [
+       [
+        "Ц ц",
+        "ts"
+       ],
+       "z wie in „Zeit“",
+       "ts as in “cats”"
+      ],
+      [
+       [
+        "Ч ч",
+        "ch"
+       ],
+       "tsch wie in „Matsch“",
+       "ch as in “church”"
+      ],
+      [
+       [
+        "Ш ш",
+        "sh"
+       ],
+       "sch",
+       "sh"
+      ],
+      [
+       [
+        "Щ щ",
+        "shch"
+       ],
+       "langes, weiches sch",
+       "long, soft sh"
+      ],
+      [
+       [
+        "Э э",
+        "e"
+       ],
+       "e wie in „Ende“",
+       "e as in “bet”"
+      ],
+      [
+       [
+        "Ю ю",
+        "yu"
+       ],
+       "ju",
+       "yu as in “you”"
+      ],
+      [
+       [
+        "Я я",
+        "ya"
+       ],
+       "ja",
+       "ya as in “yard”"
+      ],
+      [
+       [
+        "Ё ё",
+        "yo"
+       ],
+       "jo (immer betont)",
+       "yo as in “yoghurt” (always stressed)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u1",
+   "title": {
+    "de": "Grundwortschatz",
+    "en": "Core words"
+   },
+   "subtitle": {
+    "de": "Die Wörter, die du überall brauchst",
+    "en": "The words you need everywhere"
+   },
+   "lessons": [
+    {
+     "id": "v01",
+     "type": "vocab",
+     "title": {
+      "de": "Begrüßen & Höflichkeit",
+      "en": "Greetings & politeness"
+     },
+     "notes": [
+      {
+       "de": "здравствуйте ist das höfliche Hallo für Fremde. Unter Freunden sagt man привет. Das erste в in здравствуйте spricht man nicht: zdrástvujte.",
+       "en": "здравствуйте is the polite hello for strangers. Among friends people say привет. The first в in здравствуйте is silent: zdrástvuyte."
+      }
+     ],
+     "words": [
+      [
+       [
+        "здравствуйте",
+        "zdravstvuyte"
+       ],
+       "guten Tag / hallo (höflich)",
+       "hello (polite)"
+      ],
+      [
+       [
+        "спасибо",
+        "spasibo"
+       ],
+       "danke",
+       "thank you"
+      ],
+      [
+       [
+        "пожалуйста",
+        "pozhaluysta"
+       ],
+       "bitte / gern geschehen",
+       "please / you're welcome"
+      ],
+      [
+       [
+        "извините",
+        "izvinite"
+       ],
+       "Entschuldigung",
+       "sorry / excuse me"
+      ],
+      [
+       [
+        "не за что",
+        "ne za chto"
+       ],
+       "keine Ursache",
+       "don't mention it"
+      ],
+      [
+       [
+        "доброе утро",
+        "dobroye utro"
+       ],
+       "guten Morgen",
+       "good morning"
+      ],
+      [
+       [
+        "добрый день",
+        "dobryy den'"
+       ],
+       "guten Tag",
+       "good afternoon / good day"
+      ],
+      [
+       [
+        "добрый вечер",
+        "dobryy vecher"
+       ],
+       "guten Abend",
+       "good evening"
+      ],
+      [
+       [
+        "как дела?",
+        "kak dela?"
+       ],
+       "wie geht's?",
+       "how are you?"
+      ],
+      [
+       [
+        "хорошо, спасибо",
+        "khorosho, spasibo"
+       ],
+       "gut, danke",
+       "fine, thanks"
+      ],
+      [
+       [
+        "до свидания",
+        "do svidaniya"
+       ],
+       "tschüss / auf Wiedersehen",
+       "bye / goodbye"
+      ],
+      [
+       [
+        "пока",
+        "poka"
+       ],
+       "tschüss / bis dann",
+       "bye / see you"
+      ],
+      [
+       [
+        "привет",
+        "privet"
+       ],
+       "hallo (unter Freunden)",
+       "hi (among friends)"
+      ]
+     ]
+    },
+    {
+     "id": "v02",
+     "type": "vocab",
+     "title": {
+      "de": "Kleine Wörter",
+      "en": "Small words"
+     },
+     "words": [
+      [
+       [
+        "да",
+        "da"
+       ],
+       "ja",
+       "yes"
+      ],
+      [
+       [
+        "нет",
+        "net"
+       ],
+       "nein",
+       "no"
+      ],
+      [
+       [
+        "не",
+        "ne"
+       ],
+       "nicht",
+       "not"
+      ],
+      [
+       [
+        "и",
+        "i"
+       ],
+       "und",
+       "and"
+      ],
+      [
+       [
+        "но",
+        "no"
+       ],
+       "aber",
+       "but"
+      ],
+      [
+       [
+        "или",
+        "ili"
+       ],
+       "oder",
+       "or"
+      ],
+      [
+       [
+        "с",
+        "s"
+       ],
+       "mit",
+       "with"
+      ],
+      [
+       [
+        "очень",
+        "ochen'"
+       ],
+       "sehr",
+       "very"
+      ],
+      [
+       [
+        "здесь",
+        "zdes'"
+       ],
+       "hier",
+       "here"
+      ],
+      [
+       [
+        "там",
+        "tam"
+       ],
+       "dort",
+       "there"
+      ],
+      [
+       [
+        "тоже",
+        "tozhe"
+       ],
+       "auch",
+       "also / too"
+      ],
+      [
+       [
+        "может быть",
+        "mozhet byt'"
+       ],
+       "vielleicht",
+       "maybe"
+      ]
+     ]
+    },
+    {
+     "id": "v03",
+     "type": "vocab",
+     "title": {
+      "de": "Personen",
+      "en": "People"
+     },
+     "notes": [
+      {
+       "de": "вы ist die höfliche Form (Sie) und zugleich die Mehrzahl (ihr). Mit Fremden immer вы.",
+       "en": "вы is the polite form and also the plural. Always use вы with strangers."
+      }
+     ],
+     "words": [
+      [
+       [
+        "я",
+        "ya"
+       ],
+       "ich",
+       "I"
+      ],
+      [
+       [
+        "ты",
+        "ty"
+       ],
+       "du",
+       "you (informal)"
+      ],
+      [
+       [
+        "вы",
+        "vy"
+       ],
+       "Sie (höflich) / ihr",
+       "you (polite or plural)"
+      ],
+      [
+       [
+        "он",
+        "on"
+       ],
+       "er",
+       "he"
+      ],
+      [
+       [
+        "она",
+        "ona"
+       ],
+       "sie (eine Person)",
+       "she"
+      ],
+      [
+       [
+        "мы",
+        "my"
+       ],
+       "wir",
+       "we"
+      ],
+      [
+       [
+        "они",
+        "oni"
+       ],
+       "sie (mehrere)",
+       "they"
+      ],
+      [
+       [
+        "человек",
+        "chelovek"
+       ],
+       "die Person",
+       "the person"
+      ],
+      [
+       [
+        "мужчина",
+        "muzhchina"
+       ],
+       "der Mann",
+       "the man"
+      ],
+      [
+       [
+        "женщина",
+        "zhenshchina"
+       ],
+       "die Frau",
+       "the woman"
+      ],
+      [
+       [
+        "друг",
+        "drug"
+       ],
+       "der Freund",
+       "the friend"
+      ],
+      [
+       [
+        "подруга",
+        "podruga"
+       ],
+       "die Freundin",
+       "the (female) friend"
+      ]
+     ]
+    },
+    {
+     "id": "v04",
+     "type": "vocab",
+     "title": {
+      "de": "Fragewörter",
+      "en": "Question words"
+     },
+     "words": [
+      [
+       [
+        "где",
+        "gde"
+       ],
+       "wo",
+       "where"
+      ],
+      [
+       [
+        "что",
+        "chto"
+       ],
+       "was",
+       "what"
+      ],
+      [
+       [
+        "кто",
+        "kto"
+       ],
+       "wer",
+       "who"
+      ],
+      [
+       [
+        "когда",
+        "kogda"
+       ],
+       "wann",
+       "when"
+      ],
+      [
+       [
+        "как",
+        "kak"
+       ],
+       "wie",
+       "how"
+      ],
+      [
+       [
+        "сколько",
+        "skol'ko"
+       ],
+       "wie viel",
+       "how much"
+      ],
+      [
+       [
+        "какой",
+        "kakoy"
+       ],
+       "welche(r, s)",
+       "which"
+      ],
+      [
+       [
+        "почему",
+        "pochemu"
+       ],
+       "warum",
+       "why"
+      ],
+      [
+       [
+        "потому что",
+        "potomu chto"
+       ],
+       "weil",
+       "because"
+      ],
+      [
+       [
+        "откуда",
+        "otkuda"
+       ],
+       "woher",
+       "where from"
+      ],
+      [
+       [
+        "куда",
+        "kuda"
+       ],
+       "wohin",
+       "where to"
+      ],
+      [
+       [
+        "во сколько",
+        "vo skol'ko"
+       ],
+       "um wie viel Uhr",
+       "at what time"
+      ]
+     ]
+    },
+    {
+     "id": "v05",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Verben 1",
+      "en": "Key verbs 1"
+     },
+     "notes": [
+      {
+       "de": "Russische Verben gibt es oft paarweise (unvollendet / vollendet). Hier stehen die unvollendeten Grundformen – die brauchst du fürs Präsens.",
+       "en": "Russian verbs often come in pairs (imperfective / perfective). These are the imperfective forms – the ones you need for the present tense."
+      }
+     ],
+     "words": [
+      [
+       [
+        "быть",
+        "byt'"
+       ],
+       "sein",
+       "to be"
+      ],
+      [
+       [
+        "у меня есть",
+        "u menya yest'"
+       ],
+       "ich habe (wörtlich: bei mir ist)",
+       "I have (literally: by me is)"
+      ],
+      [
+       [
+        "хотеть",
+        "khotet'"
+       ],
+       "wollen",
+       "to want"
+      ],
+      [
+       [
+        "мочь",
+        "moch'"
+       ],
+       "können",
+       "can / to be able to"
+      ],
+      [
+       [
+        "идти",
+        "idti"
+       ],
+       "gehen (zu Fuß)",
+       "to go (on foot)"
+      ],
+      [
+       [
+        "приходить",
+        "prikhodit'"
+       ],
+       "kommen",
+       "to come"
+      ],
+      [
+       [
+        "говорить",
+        "govorit'"
+       ],
+       "sprechen",
+       "to speak"
+      ],
+      [
+       [
+        "есть",
+        "yest'"
+       ],
+       "essen",
+       "to eat"
+      ],
+      [
+       [
+        "пить",
+        "pit'"
+       ],
+       "trinken",
+       "to drink"
+      ],
+      [
+       [
+        "делать",
+        "delat'"
+       ],
+       "machen / tun",
+       "to do / to make"
+      ],
+      [
+       [
+        "жить",
+        "zhit'"
+       ],
+       "wohnen",
+       "to live (reside)"
+      ],
+      [
+       [
+        "давать",
+        "davat'"
+       ],
+       "geben",
+       "to give"
+      ]
+     ]
+    },
+    {
+     "id": "v06",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Verben 2",
+      "en": "Key verbs 2"
+     },
+     "words": [
+      [
+       [
+        "понимать",
+        "ponimat'"
+       ],
+       "verstehen",
+       "to understand"
+      ],
+      [
+       [
+        "знать",
+        "znat'"
+       ],
+       "wissen",
+       "to know"
+      ],
+      [
+       [
+        "нужно",
+        "nuzhno"
+       ],
+       "nötig (мне нужно = ich brauche)",
+       "necessary (мне нужно = I need)"
+      ],
+      [
+       [
+        "платить",
+        "platit'"
+       ],
+       "bezahlen",
+       "to pay"
+      ],
+      [
+       [
+        "покупать",
+        "pokupat'"
+       ],
+       "kaufen",
+       "to buy"
+      ],
+      [
+       [
+        "нравиться",
+        "nravit'sya"
+       ],
+       "gefallen (мне нравится = mir gefällt)",
+       "to be pleasing (мне нравится = I like)"
+      ],
+      [
+       [
+        "видеть",
+        "videt'"
+       ],
+       "sehen",
+       "to see"
+      ],
+      [
+       [
+        "работать",
+        "rabotat'"
+       ],
+       "arbeiten",
+       "to work"
+      ],
+      [
+       [
+        "читать",
+        "chitat'"
+       ],
+       "lesen",
+       "to read"
+      ],
+      [
+       [
+        "писать",
+        "pisat'"
+       ],
+       "schreiben",
+       "to write"
+      ],
+      [
+       [
+        "слышать",
+        "slyshat'"
+       ],
+       "hören",
+       "to hear"
+      ],
+      [
+       [
+        "спать",
+        "spat'"
+       ],
+       "schlafen",
+       "to sleep"
+      ]
+     ]
+    },
+    {
+     "id": "v07",
+     "type": "vocab",
+     "title": {
+      "de": "Zahlen 0–10",
+      "en": "Numbers 0–10"
+     },
+     "words": [
+      [
+       [
+        "ноль",
+        "nol'"
+       ],
+       "null",
+       "zero"
+      ],
+      [
+       [
+        "один",
+        "odin"
+       ],
+       "eins",
+       "one"
+      ],
+      [
+       [
+        "два",
+        "dva"
+       ],
+       "zwei",
+       "two"
+      ],
+      [
+       [
+        "три",
+        "tri"
+       ],
+       "drei",
+       "three"
+      ],
+      [
+       [
+        "четыре",
+        "chetyre"
+       ],
+       "vier",
+       "four"
+      ],
+      [
+       [
+        "пять",
+        "pyat'"
+       ],
+       "fünf",
+       "five"
+      ],
+      [
+       [
+        "шесть",
+        "shest'"
+       ],
+       "sechs",
+       "six"
+      ],
+      [
+       [
+        "семь",
+        "sem'"
+       ],
+       "sieben",
+       "seven"
+      ],
+      [
+       [
+        "восемь",
+        "vosem'"
+       ],
+       "acht",
+       "eight"
+      ],
+      [
+       [
+        "девять",
+        "devyat'"
+       ],
+       "neun",
+       "nine"
+      ],
+      [
+       [
+        "десять",
+        "desyat'"
+       ],
+       "zehn",
+       "ten"
+      ],
+      [
+       [
+        "номер",
+        "nomer"
+       ],
+       "die Zahl / die Nummer",
+       "the number"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u2",
+   "title": {
+    "de": "Erste Grammatik",
+    "en": "First grammar"
+   },
+   "lessons": [
+    {
+     "id": "g01",
+     "type": "grammar",
+     "title": {
+      "de": "Ohne „sein“ und ohne Artikel",
+      "en": "Without “to be” and without articles"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Zwei gute Nachrichten: Russisch hat keine Artikel (der, ein …), und im Präsens fällt „sein“ weg."
+       },
+       {
+        "ex": [
+         [
+          [
+           "Я студент.",
+           "Ya student."
+          ],
+          "Ich (bin) Student."
+         ],
+         [
+          [
+           "Это вокзал.",
+           "Eto vokzal."
+          ],
+          "Das (ist der) Bahnhof."
+         ],
+         [
+          [
+           "Где метро?",
+           "Gde metro?"
+          ],
+          "Wo (ist die) U-Bahn?"
+         ]
+        ]
+       },
+       {
+        "tip": "это (eto) = „das ist / das hier“. Damit kannst du auf alles zeigen: Это мой паспорт. (Das ist mein Pass.)"
+       }
+      ],
+      "en": [
+       {
+        "p": "Two pieces of good news: Russian has no articles (the, a …), and in the present “to be” is left out."
+       },
+       {
+        "ex": [
+         [
+          [
+           "Я студент.",
+           "Ya student."
+          ],
+          "I (am a) student."
+         ],
+         [
+          [
+           "Это вокзал.",
+           "Eto vokzal."
+          ],
+          "This (is the) station."
+         ],
+         [
+          [
+           "Где метро?",
+           "Gde metro?"
+          ],
+          "Where (is the) metro?"
+         ]
+        ]
+       },
+       {
+        "tip": "это (eto) = “this is / that is”. You can point at anything with it: Это мой паспорт. (This is my passport.)"
+       }
+      ]
+     },
+     "exercises": [
+      [
+       {
+        "de": "Ich bin Student.",
+        "en": "I'm a student."
+       },
+       [
+        "Я студент.",
+        "Ya student."
+       ],
+       "",
+       [
+        [
+         "Я студент.",
+         "Ya student."
+        ],
+        [
+         "Я есть студент.",
+         "Ya yest' student."
+        ],
+        [
+         "Я быть студент.",
+         "Ya byt' student."
+        ]
+       ],
+       {
+        "de": "Wähle den richtigen Satz",
+        "en": "Choose the correct sentence"
+       }
+      ],
+      [
+       [
+        "___ вокзал.",
+        "___ vokzal."
+       ],
+       [
+        "Это",
+        "Eto"
+       ],
+       {
+        "de": "Das ist der Bahnhof.",
+        "en": "This is the station."
+       },
+       [
+        [
+         "Это",
+         "Eto"
+        ],
+        [
+         "Где",
+         "Gde"
+        ],
+        [
+         "Кто",
+         "Kto"
+        ]
+       ]
+      ],
+      [
+       [
+        "___ метро?",
+        "___ metro?"
+       ],
+       [
+        "Где",
+        "Gde"
+       ],
+       {
+        "de": "Wo ist die U-Bahn?",
+        "en": "Where is the metro?"
+       },
+       [
+        [
+         "Где",
+         "Gde"
+        ],
+        [
+         "Это",
+         "Eto"
+        ],
+        [
+         "Как",
+         "Kak"
+        ]
+       ]
+      ],
+      [
+       [
+        "___ врач.",
+        "___ vrach."
+       ],
+       [
+        "Он",
+        "On"
+       ],
+       {
+        "de": "Er ist Arzt.",
+        "en": "He is a doctor."
+       },
+       [
+        [
+         "Он",
+         "On"
+        ],
+        [
+         "Это",
+         "Eto"
+        ],
+        [
+         "Где",
+         "Gde"
+        ]
+       ]
+      ],
+      [
+       [
+        "___ это?",
+        "___ eto?"
+       ],
+       [
+        "Что",
+        "Chto"
+       ],
+       {
+        "de": "Was ist das?",
+        "en": "What is this?"
+       },
+       [
+        [
+         "Что",
+         "Chto"
+        ],
+        [
+         "Где",
+         "Gde"
+        ],
+        [
+         "Я",
+         "Ya"
+        ]
+       ]
+      ],
+      [
+       [
+        "Я ___.",
+        "Ya ___."
+       ],
+       [
+        "турист",
+        "turist"
+       ],
+       {
+        "de": "Ich bin Tourist.",
+        "en": "I'm a tourist."
+       },
+       null
+      ],
+      [
+       [
+        "___ мой друг.",
+        "___ moy drug."
+       ],
+       [
+        "Это",
+        "Eto"
+       ],
+       {
+        "de": "Das ist mein Freund.",
+        "en": "This is my friend."
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g02",
+     "type": "grammar",
+     "title": {
+      "de": "Männlich, weiblich, sächlich",
+      "en": "Masculine, feminine, neuter"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Wie im Deutschen gibt es drei Geschlechter – aber man sieht sie meist an der Endung:"
+       },
+       {
+        "table": [
+         [
+          "Geschlecht",
+          "Endung",
+          "Beispiel",
+          "mein"
+         ],
+         [
+          "männlich",
+          "Konsonant, -й",
+          [
+           "билет",
+           "bilet"
+          ],
+          [
+           "мой",
+           "moy"
+          ]
+         ],
+         [
+          "weiblich",
+          "-а, -я",
+          [
+           "машина",
+           "mashina"
+          ],
+          [
+           "моя",
+           "moya"
+          ]
+         ],
+         [
+          "sächlich",
+          "-о, -е",
+          [
+           "метро",
+           "metro"
+          ],
+          [
+           "моё",
+           "moyo"
+          ]
+         ]
+        ]
+       },
+       {
+        "ex": [
+         [
+          [
+           "мой билет",
+           "moy bilet"
+          ],
+          "meine Fahrkarte"
+         ],
+         [
+          [
+           "моя машина",
+           "moya mashina"
+          ],
+          "mein Auto"
+         ],
+         [
+          [
+           "моё место",
+           "moyo mesto"
+          ],
+          "mein Platz"
+         ]
+        ]
+       },
+       {
+        "tip": "Wörter auf -ь können männlich oder weiblich sein – die musst du lernen: день (der Tag) ist männlich, ночь (die Nacht) weiblich."
+       }
+      ],
+      "en": [
+       {
+        "p": "There are three genders – but you can usually see them from the ending:"
+       },
+       {
+        "table": [
+         [
+          "Gender",
+          "Ending",
+          "Example",
+          "my"
+         ],
+         [
+          "masculine",
+          "consonant, -й",
+          [
+           "билет",
+           "bilet"
+          ],
+          [
+           "мой",
+           "moy"
+          ]
+         ],
+         [
+          "feminine",
+          "-а, -я",
+          [
+           "машина",
+           "mashina"
+          ],
+          [
+           "моя",
+           "moya"
+          ]
+         ],
+         [
+          "neuter",
+          "-о, -е",
+          [
+           "метро",
+           "metro"
+          ],
+          [
+           "моё",
+           "moyo"
+          ]
+         ]
+        ]
+       },
+       {
+        "ex": [
+         [
+          [
+           "мой билет",
+           "moy bilet"
+          ],
+          "my ticket"
+         ],
+         [
+          [
+           "моя машина",
+           "moya mashina"
+          ],
+          "my car"
+         ],
+         [
+          [
+           "моё место",
+           "moyo mesto"
+          ],
+          "my seat"
+         ]
+        ]
+       },
+       {
+        "tip": "Words ending in -ь can be masculine or feminine – you have to learn them: день (day) is masculine, ночь (night) is feminine."
+       }
+      ]
+     },
+     "exercises": [
+      [
+       [
+        "___ билет",
+        "___ bilet"
+       ],
+       [
+        "мой",
+        "moy"
+       ],
+       {
+        "de": "meine Fahrkarte",
+        "en": "my ticket"
+       },
+       [
+        [
+         "мой",
+         "moy"
+        ],
+        [
+         "моя",
+         "moya"
+        ],
+        [
+         "моё",
+         "moyo"
+        ]
+       ]
+      ],
+      [
+       [
+        "___ машина",
+        "___ mashina"
+       ],
+       [
+        "моя",
+        "moya"
+       ],
+       {
+        "de": "mein Auto",
+        "en": "my car"
+       },
+       [
+        [
+         "мой",
+         "moy"
+        ],
+        [
+         "моя",
+         "moya"
+        ],
+        [
+         "моё",
+         "moyo"
+        ]
+       ]
+      ],
+      [
+       [
+        "___ место",
+        "___ mesto"
+       ],
+       [
+        "моё",
+        "moyo"
+       ],
+       {
+        "de": "mein Platz",
+        "en": "my seat"
+       },
+       [
+        [
+         "мой",
+         "moy"
+        ],
+        [
+         "моя",
+         "moya"
+        ],
+        [
+         "моё",
+         "moyo"
+        ]
+       ]
+      ],
+      [
+       [
+        "___ гостиница",
+        "___ gostinitsa"
+       ],
+       [
+        "моя",
+        "moya"
+       ],
+       {
+        "de": "mein Hotel",
+        "en": "my hotel"
+       },
+       [
+        [
+         "мой",
+         "moy"
+        ],
+        [
+         "моя",
+         "moya"
+        ],
+        [
+         "моё",
+         "moyo"
+        ]
+       ]
+      ],
+      [
+       [
+        "___ паспорт",
+        "___ pasport"
+       ],
+       [
+        "мой",
+        "moy"
+       ],
+       {
+        "de": "mein Pass",
+        "en": "my passport"
+       },
+       [
+        [
+         "мой",
+         "moy"
+        ],
+        [
+         "моя",
+         "moya"
+        ],
+        [
+         "моё",
+         "moyo"
+        ]
+       ]
+      ],
+      [
+       [
+        "Это ___ подруга.",
+        "Eto ___ podruga."
+       ],
+       [
+        "моя",
+        "moya"
+       ],
+       {
+        "de": "Das ist meine Freundin.",
+        "en": "This is my (female) friend."
+       },
+       null
+      ],
+      [
+       [
+        "Это ___ друг.",
+        "Eto ___ drug."
+       ],
+       [
+        "мой",
+        "moy"
+       ],
+       {
+        "de": "Das ist mein Freund.",
+        "en": "This is my friend."
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g03",
+     "type": "grammar",
+     "title": {
+      "de": "Verneinung & Fragen",
+      "en": "Negation & questions"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "не (ne) steht direkt vor dem, was verneint wird. нет (net) heißt „nein“."
+       },
+       {
+        "ex": [
+         [
+          [
+           "Я не понимаю.",
+           "Ya ne ponimayu."
+          ],
+          "Ich verstehe nicht."
+         ],
+         [
+          [
+           "Это не далеко.",
+           "Eto ne daleko."
+          ],
+          "Es ist nicht weit."
+         ],
+         [
+          [
+           "Нет, спасибо.",
+           "Net, spasibo."
+          ],
+          "Nein, danke."
+         ]
+        ]
+       },
+       {
+        "h": "Fragen"
+       },
+       {
+        "p": "Ja/Nein-Fragen bildet man nur mit der Stimme: Die Stimme geht beim wichtigen Wort hoch. Die Wortstellung bleibt gleich."
+       },
+       {
+        "ex": [
+         [
+          [
+           "Это далеко.",
+           "Eto daleko."
+          ],
+          "Es ist weit."
+         ],
+         [
+          [
+           "Это далеко?",
+           "Eto daleko?"
+          ],
+          "Ist es weit?"
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "не (ne) goes right before whatever is negated. нет (net) means “no”."
+       },
+       {
+        "ex": [
+         [
+          [
+           "Я не понимаю.",
+           "Ya ne ponimayu."
+          ],
+          "I don't understand."
+         ],
+         [
+          [
+           "Это не далеко.",
+           "Eto ne daleko."
+          ],
+          "It isn't far."
+         ],
+         [
+          [
+           "Нет, спасибо.",
+           "Net, spasibo."
+          ],
+          "No, thank you."
+         ]
+        ]
+       },
+       {
+        "h": "Questions"
+       },
+       {
+        "p": "Yes/no questions are made just with intonation: your voice rises on the key word. The word order stays the same."
+       },
+       {
+        "ex": [
+         [
+          [
+           "Это далеко.",
+           "Eto daleko."
+          ],
+          "It's far."
+         ],
+         [
+          [
+           "Это далеко?",
+           "Eto daleko?"
+          ],
+          "Is it far?"
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       [
+        "Я ___ понимаю.",
+        "Ya ___ ponimayu."
+       ],
+       [
+        "не",
+        "ne"
+       ],
+       {
+        "de": "Ich verstehe nicht.",
+        "en": "I don't understand."
+       },
+       [
+        [
+         "не",
+         "ne"
+        ],
+        [
+         "нет",
+         "net"
+        ]
+       ]
+      ],
+      [
+       [
+        "___, спасибо.",
+        "___, spasibo."
+       ],
+       [
+        "Нет",
+        "Net"
+       ],
+       {
+        "de": "Nein, danke.",
+        "en": "No, thank you."
+       },
+       [
+        [
+         "Не",
+         "Ne"
+        ],
+        [
+         "Нет",
+         "Net"
+        ]
+       ]
+      ],
+      [
+       [
+        "Это ___ дорого.",
+        "Eto ___ dorogo."
+       ],
+       [
+        "не",
+        "ne"
+       ],
+       {
+        "de": "Das ist nicht teuer.",
+        "en": "That isn't expensive."
+       },
+       [
+        [
+         "не",
+         "ne"
+        ],
+        [
+         "нет",
+         "net"
+        ]
+       ]
+      ],
+      [
+       {
+        "de": "Ist es weit?",
+        "en": "Is it far?"
+       },
+       [
+        "Это далеко?",
+        "Eto daleko?"
+       ],
+       "",
+       [
+        [
+         "Это далеко?",
+         "Eto daleko?"
+        ],
+        [
+         "Далеко ли это есть?",
+         "Daleko li eto yest'?"
+        ]
+       ],
+       {
+        "de": "Wähle den richtigen Satz",
+        "en": "Choose the correct sentence"
+       }
+      ],
+      [
+       [
+        "Я ___ знаю.",
+        "Ya ___ znayu."
+       ],
+       [
+        "не",
+        "ne"
+       ],
+       {
+        "de": "Ich weiß nicht.",
+        "en": "I don't know."
+       },
+       [
+        [
+         "не",
+         "ne"
+        ],
+        [
+         "нет",
+         "net"
+        ]
+       ]
+      ],
+      [
+       [
+        "Он ___ говорит по-английски.",
+        "On ___ govorit po-angliyski."
+       ],
+       [
+        "не",
+        "ne"
+       ],
+       {
+        "de": "Er spricht kein Englisch.",
+        "en": "He doesn't speak English."
+       },
+       null
+      ],
+      [
+       [
+        "Это ___ мой билет.",
+        "Eto ___ moy bilet."
+       ],
+       [
+        "не",
+        "ne"
+       ],
+       {
+        "de": "Das ist nicht meine Fahrkarte.",
+        "en": "That's not my ticket."
+       },
+       null
+      ]
+     ]
+    }
+   ],
+   "subtitle": {
+    "de": "Kein „sein“, kein Artikel, drei Geschlechter, Verneinung & Fragen",
+    "en": "no “to be”, no articles, three genders, negation & questions"
+   }
+  },
+  {
+   "id": "u3",
+   "title": {
+    "de": "Einfache Bitten & Fragen",
+    "en": "Simple requests & questions"
+   },
+   "subtitle": {
+    "de": "Wo bin ich? Wo ist …? Können Sie bitte …? Uhrzeit, Datum, bestellen, bezahlen, Fahrkarten",
+    "en": "Where am I? Where is …? Can you please …? Time, date, ordering, paying, tickets"
+   },
+   "lessons": [
+    {
+     "id": "v08",
+     "type": "vocab",
+     "title": {
+      "de": "Wo bin ich? Wo ist …?",
+      "en": "Where am I? Where is …?"
+     },
+     "words": [
+      [
+       [
+        "где я?",
+        "gde ya?"
+       ],
+       "wo bin ich?",
+       "where am I?"
+      ],
+      [
+       [
+        "я заблудился",
+        "ya zabludilsya"
+       ],
+       "ich habe mich verlaufen (Mann; Frau: zabludilas')",
+       "I'm lost (man; woman: zabludilas')"
+      ],
+      [
+       [
+        "где туалет?",
+        "gde tualet?"
+       ],
+       "wo ist die Toilette?",
+       "where is the toilet?"
+      ],
+      [
+       [
+        "туалет",
+        "tualet"
+       ],
+       "die Toilette",
+       "the toilet"
+      ],
+      [
+       [
+        "где …?",
+        "gde …?"
+       ],
+       "wo ist …?",
+       "where is …?"
+      ],
+      [
+       [
+        "это далеко?",
+        "eto daleko?"
+       ],
+       "ist es weit?",
+       "is it far?"
+      ],
+      [
+       [
+        "налево",
+        "nalevo"
+       ],
+       "links",
+       "(on the) left"
+      ],
+      [
+       [
+        "направо",
+        "napravo"
+       ],
+       "rechts",
+       "(on the) right"
+      ],
+      [
+       [
+        "прямо",
+        "pryamo"
+       ],
+       "geradeaus",
+       "straight ahead"
+      ],
+      [
+       [
+        "близко",
+        "blizko"
+       ],
+       "nah / in der Nähe",
+       "near / close by"
+      ],
+      [
+       [
+        "далеко",
+        "daleko"
+       ],
+       "weit weg",
+       "far away"
+      ],
+      [
+       [
+        "карта",
+        "karta"
+       ],
+       "die Landkarte / der Stadtplan",
+       "the map"
+      ]
+     ]
+    },
+    {
+     "id": "v09",
+     "type": "vocab",
+     "title": {
+      "de": "Können Sie bitte …? Einfache Bitten",
+      "en": "Can you please …? Simple requests"
+     },
+     "words": [
+      [
+       [
+        "помогите мне, пожалуйста",
+        "pomogite mne, pozhaluysta"
+       ],
+       "können Sie mir helfen?",
+       "can you help me?"
+      ],
+      [
+       [
+        "помогите!",
+        "pomogite!"
+       ],
+       "Hilfe!",
+       "help!"
+      ],
+      [
+       [
+        "скажите, пожалуйста …",
+        "skazhite, pozhaluysta …"
+       ],
+       "können Sie mir sagen …?",
+       "can you tell me …?"
+      ],
+      [
+       [
+        "покажите, пожалуйста",
+        "pokazhite, pozhaluysta"
+       ],
+       "können Sie es mir zeigen?",
+       "can you show me?"
+      ],
+      [
+       [
+        "напишите, пожалуйста",
+        "napishite, pozhaluysta"
+       ],
+       "können Sie das aufschreiben?",
+       "can you write it down?"
+      ],
+      [
+       [
+        "можно …?",
+        "mozhno …?"
+       ],
+       "darf ich …?",
+       "may I …?"
+      ],
+      [
+       [
+        "у вас есть …?",
+        "u vas yest' …?"
+       ],
+       "haben Sie …?",
+       "do you have …?"
+      ],
+      [
+       [
+        "я хотел бы …",
+        "ya khotel by …"
+       ],
+       "ich hätte gern … (Mann; Frau: khotela by)",
+       "I'd like … (man; woman: khotela by)"
+      ],
+      [
+       [
+        "мне нужно …",
+        "mne nuzhno …"
+       ],
+       "ich brauche …",
+       "I need …"
+      ],
+      [
+       [
+        "минуточку",
+        "minutochku"
+       ],
+       "einen Moment, bitte",
+       "one moment, please"
+      ],
+      [
+       [
+        "разрешите пройти",
+        "razreshite proyti"
+       ],
+       "Entschuldigung, darf ich mal?",
+       "excuse me (may I get past?)"
+      ]
+     ]
+    },
+    {
+     "id": "v10",
+     "type": "vocab",
+     "title": {
+      "de": "Wenn du nicht verstehst",
+      "en": "When you don't understand"
+     },
+     "words": [
+      [
+       [
+        "я не понимаю",
+        "ya ne ponimayu"
+       ],
+       "ich verstehe nicht",
+       "I don't understand"
+      ],
+      [
+       [
+        "повторите, пожалуйста",
+        "povtorite, pozhaluysta"
+       ],
+       "können Sie das wiederholen?",
+       "can you repeat that?"
+      ],
+      [
+       [
+        "медленнее, пожалуйста",
+        "medlenneye, pozhaluysta"
+       ],
+       "langsamer, bitte",
+       "slower, please"
+      ],
+      [
+       [
+        "вы говорите по-английски?",
+        "vy govorite po-angliyski?"
+       ],
+       "sprechen Sie Englisch?",
+       "do you speak English?"
+      ],
+      [
+       [
+        "я не знаю",
+        "ya ne znayu"
+       ],
+       "ich weiß nicht",
+       "I don't know"
+      ],
+      [
+       [
+        "как сказать … по-русски?",
+        "kak skazat' … po-russki?"
+       ],
+       "wie sagt man … auf Russisch?",
+       "how do you say … in Russian?"
+      ],
+      [
+       [
+        "что значит …?",
+        "chto znachit …?"
+       ],
+       "was bedeutet …?",
+       "what does … mean?"
+      ],
+      [
+       [
+        "слово",
+        "slovo"
+       ],
+       "das Wort",
+       "the word"
+      ],
+      [
+       [
+        "ладно",
+        "ladno"
+       ],
+       "in Ordnung / okay",
+       "OK / all right"
+      ],
+      [
+       [
+        "конечно",
+        "konechno"
+       ],
+       "klar / natürlich",
+       "sure / of course"
+      ],
+      [
+       [
+        "без проблем",
+        "bez problem"
+       ],
+       "kein Problem",
+       "no problem"
+      ]
+     ]
+    },
+    {
+     "id": "v11",
+     "type": "vocab",
+     "title": {
+      "de": "Zahlen 11–30",
+      "en": "Numbers 11–30"
+     },
+     "words": [
+      [
+       [
+        "одиннадцать",
+        "odinnadtsat'"
+       ],
+       "elf",
+       "eleven"
+      ],
+      [
+       [
+        "двенадцать",
+        "dvenadtsat'"
+       ],
+       "zwölf",
+       "twelve"
+      ],
+      [
+       [
+        "тринадцать",
+        "trinadtsat'"
+       ],
+       "dreizehn",
+       "thirteen"
+      ],
+      [
+       [
+        "четырнадцать",
+        "chetyrnadtsat'"
+       ],
+       "vierzehn",
+       "fourteen"
+      ],
+      [
+       [
+        "пятнадцать",
+        "pyatnadtsat'"
+       ],
+       "fünfzehn",
+       "fifteen"
+      ],
+      [
+       [
+        "шестнадцать",
+        "shestnadtsat'"
+       ],
+       "sechzehn",
+       "sixteen"
+      ],
+      [
+       [
+        "семнадцать",
+        "semnadtsat'"
+       ],
+       "siebzehn",
+       "seventeen"
+      ],
+      [
+       [
+        "восемнадцать",
+        "vosemnadtsat'"
+       ],
+       "achtzehn",
+       "eighteen"
+      ],
+      [
+       [
+        "девятнадцать",
+        "devyatnadtsat'"
+       ],
+       "neunzehn",
+       "nineteen"
+      ],
+      [
+       [
+        "двадцать",
+        "dvadtsat'"
+       ],
+       "zwanzig",
+       "twenty"
+      ],
+      [
+       [
+        "двадцать один",
+        "dvadtsat' odin"
+       ],
+       "einundzwanzig",
+       "twenty-one"
+      ],
+      [
+       [
+        "тридцать",
+        "tridtsat'"
+       ],
+       "dreißig",
+       "thirty"
+      ]
+     ]
+    },
+    {
+     "id": "v12",
+     "type": "vocab",
+     "title": {
+      "de": "Wie spät ist es?",
+      "en": "What time is it?"
+     },
+     "words": [
+      [
+       [
+        "который час?",
+        "kotoryy chas?"
+       ],
+       "wie spät ist es?",
+       "what time is it?"
+      ],
+      [
+       [
+        "час",
+        "chas"
+       ],
+       "die Stunde / die Uhr",
+       "the hour / o'clock"
+      ],
+      [
+       [
+        "минута",
+        "minuta"
+       ],
+       "die Minute",
+       "the minute"
+      ],
+      [
+       [
+        "половина",
+        "polovina"
+       ],
+       "halb",
+       "half"
+      ],
+      [
+       [
+        "сейчас",
+        "seychas"
+       ],
+       "jetzt",
+       "now"
+      ],
+      [
+       [
+        "позже",
+        "pozzhe"
+       ],
+       "später",
+       "later"
+      ],
+      [
+       [
+        "раньше",
+        "ran'she"
+       ],
+       "vorher",
+       "before"
+      ],
+      [
+       [
+        "рано",
+        "rano"
+       ],
+       "früh",
+       "early"
+      ],
+      [
+       [
+        "поздно",
+        "pozdno"
+       ],
+       "spät",
+       "late"
+      ],
+      [
+       [
+        "утро",
+        "utro"
+       ],
+       "der Morgen",
+       "the morning"
+      ],
+      [
+       [
+        "после обеда",
+        "posle obeda"
+       ],
+       "der Nachmittag",
+       "the afternoon"
+      ],
+      [
+       [
+        "вечер",
+        "vecher"
+       ],
+       "der Abend",
+       "the evening"
+      ],
+      [
+       [
+        "ночь",
+        "noch'"
+       ],
+       "die Nacht",
+       "the night"
+      ]
+     ]
+    },
+    {
+     "id": "v13",
+     "type": "vocab",
+     "title": {
+      "de": "Welcher Tag ist heute?",
+      "en": "What day is it today?"
+     },
+     "words": [
+      [
+       [
+        "какой сегодня день?",
+        "kakoy segodnya den'?"
+       ],
+       "welcher Tag ist heute?",
+       "what day is it today?"
+      ],
+      [
+       [
+        "сегодня",
+        "segodnya"
+       ],
+       "heute",
+       "today"
+      ],
+      [
+       [
+        "завтра",
+        "zavtra"
+       ],
+       "morgen",
+       "tomorrow"
+      ],
+      [
+       [
+        "вчера",
+        "vchera"
+       ],
+       "gestern",
+       "yesterday"
+      ],
+      [
+       [
+        "понедельник",
+        "ponedel'nik"
+       ],
+       "Montag",
+       "Monday"
+      ],
+      [
+       [
+        "вторник",
+        "vtornik"
+       ],
+       "Dienstag",
+       "Tuesday"
+      ],
+      [
+       [
+        "среда",
+        "sreda"
+       ],
+       "Mittwoch",
+       "Wednesday"
+      ],
+      [
+       [
+        "четверг",
+        "chetverg"
+       ],
+       "Donnerstag",
+       "Thursday"
+      ],
+      [
+       [
+        "пятница",
+        "pyatnitsa"
+       ],
+       "Freitag",
+       "Friday"
+      ],
+      [
+       [
+        "суббота",
+        "subbota"
+       ],
+       "Samstag",
+       "Saturday"
+      ],
+      [
+       [
+        "воскресенье",
+        "voskresen'ye"
+       ],
+       "Sonntag",
+       "Sunday"
+      ],
+      [
+       [
+        "день",
+        "den'"
+       ],
+       "der Tag",
+       "the day"
+      ],
+      [
+       [
+        "неделя",
+        "nedelya"
+       ],
+       "die Woche",
+       "the week"
+      ]
+     ]
+    },
+    {
+     "id": "v14",
+     "type": "vocab",
+     "title": {
+      "de": "Sich vorstellen",
+      "en": "Introducing yourself"
+     },
+     "words": [
+      [
+       [
+        "меня зовут …",
+        "menya zovut …"
+       ],
+       "ich heiße …",
+       "my name is …"
+      ],
+      [
+       [
+        "как вас зовут?",
+        "kak vas zovut?"
+       ],
+       "wie heißen Sie?",
+       "what's your name?"
+      ],
+      [
+       [
+        "очень приятно",
+        "ochen' priyatno"
+       ],
+       "freut mich",
+       "nice to meet you"
+      ],
+      [
+       [
+        "имя",
+        "imya"
+       ],
+       "der Name",
+       "the name"
+      ],
+      [
+       [
+        "я из …",
+        "ya iz …"
+       ],
+       "ich komme aus …",
+       "I'm from …"
+      ],
+      [
+       [
+        "откуда вы?",
+        "otkuda vy?"
+       ],
+       "woher kommen Sie?",
+       "where are you from?"
+      ],
+      [
+       [
+        "я живу в …",
+        "ya zhivu v …"
+       ],
+       "ich wohne in …",
+       "I live in …"
+      ],
+      [
+       [
+        "я немного говорю по-русски",
+        "ya nemnogo govoryu po-russki"
+       ],
+       "ich spreche ein bisschen Russisch",
+       "I speak a little Russian"
+      ],
+      [
+       [
+        "Германия",
+        "Germaniya"
+       ],
+       "Deutschland",
+       "Germany"
+      ],
+      [
+       [
+        "немецкий язык",
+        "nemetskiy yazyk"
+       ],
+       "Deutsch (die Sprache)",
+       "German (the language)"
+      ],
+      [
+       [
+        "английский язык",
+        "angliyskiy yazyk"
+       ],
+       "Englisch (die Sprache)",
+       "English (the language)"
+      ],
+      [
+       [
+        "русский язык",
+        "russkiy yazyk"
+       ],
+       "Russisch (die Sprache)",
+       "Russian (the language)"
+      ]
+     ]
+    },
+    {
+     "id": "v15",
+     "type": "vocab",
+     "title": {
+      "de": "Im Café: bestellen",
+      "en": "At the café: ordering"
+     },
+     "words": [
+      [
+       [
+        "кофе",
+        "kofe"
+       ],
+       "der Kaffee",
+       "the coffee"
+      ],
+      [
+       [
+        "чай",
+        "chay"
+       ],
+       "der Tee",
+       "the tea"
+      ],
+      [
+       [
+        "вода",
+        "voda"
+       ],
+       "das Wasser",
+       "the water"
+      ],
+      [
+       [
+        "пиво",
+        "pivo"
+       ],
+       "das Bier",
+       "the beer"
+      ],
+      [
+       [
+        "вино",
+        "vino"
+       ],
+       "der Wein",
+       "the wine"
+      ],
+      [
+       [
+        "сок",
+        "sok"
+       ],
+       "der Saft",
+       "the juice"
+      ],
+      [
+       [
+        "молоко",
+        "moloko"
+       ],
+       "die Milch",
+       "the milk"
+      ],
+      [
+       [
+        "сахар",
+        "sakhar"
+       ],
+       "der Zucker",
+       "the sugar"
+      ],
+      [
+       [
+        "хлеб",
+        "khleb"
+       ],
+       "das Brot",
+       "the bread"
+      ],
+      [
+       [
+        "ещё один, пожалуйста",
+        "yeshchyo odin, pozhaluysta"
+       ],
+       "noch eins, bitte",
+       "one more, please"
+      ],
+      [
+       [
+        "счёт, пожалуйста",
+        "schyot, pozhaluysta"
+       ],
+       "die Rechnung, bitte",
+       "the bill, please"
+      ]
+     ]
+    },
+    {
+     "id": "v16",
+     "type": "vocab",
+     "title": {
+      "de": "Bezahlen: Was kostet das?",
+      "en": "Paying: how much is it?"
+     },
+     "words": [
+      [
+       [
+        "сколько это стоит?",
+        "skol'ko eto stoit?"
+       ],
+       "wie viel kostet das?",
+       "how much is it?"
+      ],
+      [
+       [
+        "деньги",
+        "den'gi"
+       ],
+       "das Geld",
+       "the money"
+      ],
+      [
+       [
+        "рубль",
+        "rubl'"
+       ],
+       "der Rubel",
+       "the rouble"
+      ],
+      [
+       [
+        "банковская карта",
+        "bankovskaya karta"
+       ],
+       "die Karte (Bankkarte)",
+       "the (bank) card"
+      ],
+      [
+       [
+        "можно оплатить картой?",
+        "mozhno oplatit' kartoy?"
+       ],
+       "kann ich mit Karte zahlen?",
+       "can I pay by card?"
+      ],
+      [
+       [
+        "наличными",
+        "nalichnymi"
+       ],
+       "bar",
+       "in cash"
+      ],
+      [
+       [
+        "цена",
+        "tsena"
+       ],
+       "der Preis",
+       "the price"
+      ],
+      [
+       [
+        "дорого",
+        "dorogo"
+       ],
+       "teuer",
+       "expensive"
+      ],
+      [
+       [
+        "дёшево",
+        "dyoshevo"
+       ],
+       "billig",
+       "cheap"
+      ],
+      [
+       [
+        "слишком дорого",
+        "slishkom dorogo"
+       ],
+       "das ist zu teuer",
+       "that's too expensive"
+      ],
+      [
+       [
+        "пакет",
+        "paket"
+       ],
+       "die Tüte",
+       "the bag"
+      ],
+      [
+       [
+        "чек",
+        "chek"
+       ],
+       "die Quittung",
+       "the receipt"
+      ]
+     ]
+    },
+    {
+     "id": "v17",
+     "type": "vocab",
+     "title": {
+      "de": "Unterwegs: Fahrkarten & Verkehrsmittel",
+      "en": "Getting around: tickets & transport"
+     },
+     "words": [
+      [
+       [
+        "билет",
+        "bilet"
+       ],
+       "die Fahrkarte / das Ticket",
+       "the ticket"
+      ],
+      [
+       [
+        "билет до …",
+        "bilet do …"
+       ],
+       "eine Fahrkarte nach …",
+       "a ticket to …"
+      ],
+      [
+       [
+        "когда отправляется …?",
+        "kogda otpravlyayetsya …?"
+       ],
+       "wann fährt … ab?",
+       "what time does … leave?"
+      ],
+      [
+       [
+        "автобус",
+        "avtobus"
+       ],
+       "der Bus",
+       "the bus"
+      ],
+      [
+       [
+        "поезд",
+        "poyezd"
+       ],
+       "der Zug",
+       "the train"
+      ],
+      [
+       [
+        "метро",
+        "metro"
+       ],
+       "die U-Bahn",
+       "the underground / metro"
+      ],
+      [
+       [
+        "остановка",
+        "ostanovka"
+       ],
+       "die Haltestelle",
+       "the stop"
+      ],
+      [
+       [
+        "вокзал",
+        "vokzal"
+       ],
+       "der Bahnhof",
+       "the station"
+      ],
+      [
+       [
+        "такси",
+        "taksi"
+       ],
+       "das Taxi",
+       "the taxi"
+      ],
+      [
+       [
+        "аэропорт",
+        "aeroport"
+       ],
+       "der Flughafen",
+       "the airport"
+      ],
+      [
+       [
+        "машина",
+        "mashina"
+       ],
+       "das Auto",
+       "the car"
+      ],
+      [
+       [
+        "самолёт",
+        "samolyot"
+       ],
+       "das Flugzeug",
+       "the plane"
+      ]
+     ]
+    },
+    {
+     "id": "v18",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Orte in der Stadt",
+      "en": "Important places in town"
+     },
+     "words": [
+      [
+       [
+        "аптека",
+        "apteka"
+       ],
+       "die Apotheke",
+       "the pharmacy"
+      ],
+      [
+       [
+        "супермаркет",
+        "supermarket"
+       ],
+       "der Supermarkt",
+       "the supermarket"
+      ],
+      [
+       [
+        "банкомат",
+        "bankomat"
+       ],
+       "der Geldautomat",
+       "the cash machine / ATM"
+      ],
+      [
+       [
+        "ресторан",
+        "restoran"
+       ],
+       "das Restaurant",
+       "the restaurant"
+      ],
+      [
+       [
+        "банк",
+        "bank"
+       ],
+       "die Bank",
+       "the bank"
+      ],
+      [
+       [
+        "магазин",
+        "magazin"
+       ],
+       "der Laden",
+       "the shop"
+      ],
+      [
+       [
+        "рынок",
+        "rynok"
+       ],
+       "der Markt",
+       "the market"
+      ],
+      [
+       [
+        "больница",
+        "bol'nitsa"
+       ],
+       "das Krankenhaus",
+       "the hospital"
+      ],
+      [
+       [
+        "гостиница",
+        "gostinitsa"
+       ],
+       "das Hotel",
+       "the hotel"
+      ],
+      [
+       [
+        "открыто",
+        "otkryto"
+       ],
+       "geöffnet / offen",
+       "open"
+      ],
+      [
+       [
+        "закрыто",
+        "zakryto"
+       ],
+       "geschlossen",
+       "closed"
+      ],
+      [
+       [
+        "улица",
+        "ulitsa"
+       ],
+       "die Straße",
+       "the street"
+      ],
+      [
+       [
+        "город",
+        "gorod"
+       ],
+       "die Stadt",
+       "the city / town"
+      ]
+     ]
+    },
+    {
+     "id": "v19",
+     "type": "vocab",
+     "title": {
+      "de": "Im Restaurant",
+      "en": "At the restaurant"
+     },
+     "words": [
+      [
+       [
+        "столик на двоих, пожалуйста",
+        "stolik na dvoikh, pozhaluysta"
+       ],
+       "einen Tisch für zwei, bitte",
+       "a table for two, please"
+      ],
+      [
+       [
+        "меню",
+        "menyu"
+       ],
+       "die Speisekarte",
+       "the menu"
+      ],
+      [
+       [
+        "официант",
+        "ofitsiant"
+       ],
+       "der Kellner",
+       "the waiter"
+      ],
+      [
+       [
+        "еда",
+        "yeda"
+       ],
+       "das Essen",
+       "the food"
+      ],
+      [
+       [
+        "мясо",
+        "myaso"
+       ],
+       "das Fleisch",
+       "the meat"
+      ],
+      [
+       [
+        "рыба",
+        "ryba"
+       ],
+       "der Fisch",
+       "the fish"
+      ],
+      [
+       [
+        "я вегетарианец",
+        "ya vegetarianets"
+       ],
+       "ich bin Vegetarier (Frau: vegetarianka)",
+       "I'm vegetarian (woman: vegetarianka)"
+      ],
+      [
+       [
+        "вкусно",
+        "vkusno"
+       ],
+       "lecker",
+       "delicious"
+      ],
+      [
+       [
+        "счёт",
+        "schyot"
+       ],
+       "die Rechnung",
+       "the bill"
+      ],
+      [
+       [
+        "приятного аппетита",
+        "priyatnogo appetita"
+       ],
+       "guten Appetit",
+       "enjoy your meal"
+      ],
+      [
+       [
+        "за здоровье!",
+        "za zdorov'ye!"
+       ],
+       "Prost!",
+       "cheers!"
+      ],
+      [
+       [
+        "ужин",
+        "uzhin"
+       ],
+       "das Abendessen",
+       "the dinner"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u4",
+   "title": {
+    "de": "Einfache Grammatik",
+    "en": "Simple grammar"
+   },
+   "lessons": [
+    {
+     "id": "g04",
+     "type": "grammar",
+     "title": {
+      "de": "Das Präsens: читать & говорить",
+      "en": "The present tense: читать & говорить"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Es gibt zwei Muster. Verben auf -ать haben meist -е- in der Endung, viele auf -ить haben -и-:"
+       },
+       {
+        "table": [
+         [
+          "Person",
+          [
+           "читать",
+           "chitat'"
+          ],
+          [
+           "говорить",
+           "govorit'"
+          ]
+         ],
+         [
+          [
+           "я",
+           "ya"
+          ],
+          [
+           "читаю",
+           "chitayu"
+          ],
+          [
+           "говорю",
+           "govoryu"
+          ]
+         ],
+         [
+          [
+           "ты",
+           "ty"
+          ],
+          [
+           "читаешь",
+           "chitayesh'"
+          ],
+          [
+           "говоришь",
+           "govorish'"
+          ]
+         ],
+         [
+          [
+           "он / она",
+           "on / ona"
+          ],
+          [
+           "читает",
+           "chitayet"
+          ],
+          [
+           "говорит",
+           "govorit"
+          ]
+         ],
+         [
+          [
+           "мы",
+           "my"
+          ],
+          [
+           "читаем",
+           "chitayem"
+          ],
+          [
+           "говорим",
+           "govorim"
+          ]
+         ],
+         [
+          [
+           "вы",
+           "vy"
+          ],
+          [
+           "читаете",
+           "chitayete"
+          ],
+          [
+           "говорите",
+           "govorite"
+          ]
+         ],
+         [
+          [
+           "они",
+           "oni"
+          ],
+          [
+           "читают",
+           "chitayut"
+          ],
+          [
+           "говорят",
+           "govoryat"
+          ]
+         ]
+        ]
+       },
+       {
+        "ex": [
+         [
+          [
+           "Я немного говорю по-русски.",
+           "Ya nemnogo govoryu po-russki."
+          ],
+          "Ich spreche ein bisschen Russisch."
+         ],
+         [
+          [
+           "Вы понимаете?",
+           "Vy ponimayete?"
+          ],
+          "Verstehen Sie?"
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "There are two patterns. Verbs in -ать usually have -е- in the ending, many in -ить have -и-:"
+       },
+       {
+        "table": [
+         [
+          "Person",
+          [
+           "читать",
+           "chitat'"
+          ],
+          [
+           "говорить",
+           "govorit'"
+          ]
+         ],
+         [
+          [
+           "я",
+           "ya"
+          ],
+          [
+           "читаю",
+           "chitayu"
+          ],
+          [
+           "говорю",
+           "govoryu"
+          ]
+         ],
+         [
+          [
+           "ты",
+           "ty"
+          ],
+          [
+           "читаешь",
+           "chitayesh'"
+          ],
+          [
+           "говоришь",
+           "govorish'"
+          ]
+         ],
+         [
+          [
+           "он / она",
+           "on / ona"
+          ],
+          [
+           "читает",
+           "chitayet"
+          ],
+          [
+           "говорит",
+           "govorit"
+          ]
+         ],
+         [
+          [
+           "мы",
+           "my"
+          ],
+          [
+           "читаем",
+           "chitayem"
+          ],
+          [
+           "говорим",
+           "govorim"
+          ]
+         ],
+         [
+          [
+           "вы",
+           "vy"
+          ],
+          [
+           "читаете",
+           "chitayete"
+          ],
+          [
+           "говорите",
+           "govorite"
+          ]
+         ],
+         [
+          [
+           "они",
+           "oni"
+          ],
+          [
+           "читают",
+           "chitayut"
+          ],
+          [
+           "говорят",
+           "govoryat"
+          ]
+         ]
+        ]
+       },
+       {
+        "ex": [
+         [
+          [
+           "Я немного говорю по-русски.",
+           "Ya nemnogo govoryu po-russki."
+          ],
+          "I speak a little Russian."
+         ],
+         [
+          [
+           "Вы понимаете?",
+           "Vy ponimayete?"
+          ],
+          "Do you understand?"
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       [
+        "Я ___ по-русски.",
+        "Ya ___ po-russki."
+       ],
+       [
+        "говорю",
+        "govoryu"
+       ],
+       {
+        "de": "Ich spreche Russisch.",
+        "en": "I speak Russian."
+       },
+       [
+        [
+         "говорю",
+         "govoryu"
+        ],
+        [
+         "говорит",
+         "govorit"
+        ],
+        [
+         "говорим",
+         "govorim"
+        ]
+       ]
+      ],
+      [
+       [
+        "Вы ___ по-английски?",
+        "Vy ___ po-angliyski?"
+       ],
+       [
+        "говорите",
+        "govorite"
+       ],
+       {
+        "de": "Sprechen Sie Englisch?",
+        "en": "Do you speak English?"
+       },
+       [
+        [
+         "говоришь",
+         "govorish'"
+        ],
+        [
+         "говорите",
+         "govorite"
+        ],
+        [
+         "говорят",
+         "govoryat"
+        ]
+       ]
+      ],
+      [
+       [
+        "Он ___ книгу.",
+        "On ___ knigu."
+       ],
+       [
+        "читает",
+        "chitayet"
+       ],
+       {
+        "de": "Er liest ein Buch.",
+        "en": "He's reading a book."
+       },
+       [
+        [
+         "читаю",
+         "chitayu"
+        ],
+        [
+         "читает",
+         "chitayet"
+        ],
+        [
+         "читают",
+         "chitayut"
+        ]
+       ]
+      ],
+      [
+       [
+        "Мы ___ в Берлине.",
+        "My ___ v Berline."
+       ],
+       [
+        "работаем",
+        "rabotayem"
+       ],
+       {
+        "de": "Wir arbeiten in Berlin.",
+        "en": "We work in Berlin."
+       },
+       [
+        [
+         "работаем",
+         "rabotayem"
+        ],
+        [
+         "работает",
+         "rabotayet"
+        ],
+        [
+         "работаю",
+         "rabotayu"
+        ]
+       ]
+      ],
+      [
+       [
+        "Я не ___.",
+        "Ya ne ___."
+       ],
+       [
+        "понимаю",
+        "ponimayu"
+       ],
+       {
+        "de": "Ich verstehe nicht.",
+        "en": "I don't understand."
+       },
+       [
+        [
+         "понимаю",
+         "ponimayu"
+        ],
+        [
+         "понимает",
+         "ponimayet"
+        ],
+        [
+         "понимать",
+         "ponimat'"
+        ]
+       ]
+      ],
+      [
+       [
+        "Ты ___ по-немецки?",
+        "Ty ___ po-nemetski?"
+       ],
+       [
+        "говоришь",
+        "govorish'"
+       ],
+       {
+        "de": "Sprichst du Deutsch?",
+        "en": "Do you speak German?"
+       },
+       null
+      ],
+      [
+       [
+        "Они ___ здесь.",
+        "Oni ___ zdes'."
+       ],
+       [
+        "работают",
+        "rabotayut"
+       ],
+       {
+        "de": "Sie arbeiten hier.",
+        "en": "They work here."
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g05",
+     "type": "grammar",
+     "title": {
+      "de": "Wo? – в und на",
+      "en": "Where? – в and на"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "„In / an / auf“ heißt meist в (v) oder на (na). Danach bekommt das Nomen eine Endung, meist -е:"
+       },
+       {
+        "ex": [
+         [
+          [
+           "Москва → в Москве",
+           "Moskva → v Moskve"
+          ],
+          "Moskau → in Moskau"
+         ],
+         [
+          [
+           "ресторан → в ресторане",
+           "restoran → v restorane"
+          ],
+          "Restaurant → im Restaurant"
+         ],
+         [
+          [
+           "вокзал → на вокзале",
+           "vokzal → na vokzale"
+          ],
+          "Bahnhof → am Bahnhof"
+         ]
+        ]
+       },
+       {
+        "tip": "на nimmt man für offene Orte und Ereignisse: на вокзале (am Bahnhof), на улице (auf der Straße / draußen), на работе (auf der Arbeit)."
+       }
+      ],
+      "en": [
+       {
+        "p": "“In / at / on” is usually в (v) or на (na). After them the noun gets an ending, usually -е:"
+       },
+       {
+        "ex": [
+         [
+          [
+           "Москва → в Москве",
+           "Moskva → v Moskve"
+          ],
+          "Moscow → in Moscow"
+         ],
+         [
+          [
+           "ресторан → в ресторане",
+           "restoran → v restorane"
+          ],
+          "restaurant → in the restaurant"
+         ],
+         [
+          [
+           "вокзал → на вокзале",
+           "vokzal → na vokzale"
+          ],
+          "station → at the station"
+         ]
+        ]
+       },
+       {
+        "tip": "на is used for open places and events: на вокзале (at the station), на улице (in the street / outside), на работе (at work)."
+       }
+      ]
+     },
+     "exercises": [
+      [
+       [
+        "Я живу ___ Берлине.",
+        "Ya zhivu ___ Berline."
+       ],
+       [
+        "в",
+        "v"
+       ],
+       {
+        "de": "Ich wohne in Berlin.",
+        "en": "I live in Berlin."
+       },
+       [
+        [
+         "в",
+         "v"
+        ],
+        [
+         "на",
+         "na"
+        ]
+       ]
+      ],
+      [
+       [
+        "Он ___ работе.",
+        "On ___ rabote."
+       ],
+       [
+        "на",
+        "na"
+       ],
+       {
+        "de": "Er ist auf der Arbeit.",
+        "en": "He's at work."
+       },
+       [
+        [
+         "в",
+         "v"
+        ],
+        [
+         "на",
+         "na"
+        ]
+       ]
+      ],
+      [
+       [
+        "Мы в ___.",
+        "My v ___."
+       ],
+       [
+        "ресторане",
+        "restorane"
+       ],
+       {
+        "de": "Wir sind im Restaurant.",
+        "en": "We're in the restaurant."
+       },
+       [
+        [
+         "ресторан",
+         "restoran"
+        ],
+        [
+         "ресторане",
+         "restorane"
+        ]
+       ]
+      ],
+      [
+       [
+        "Я на ___.",
+        "Ya na ___."
+       ],
+       [
+        "вокзале",
+        "vokzale"
+       ],
+       {
+        "de": "Ich bin am Bahnhof.",
+        "en": "I'm at the station."
+       },
+       [
+        [
+         "вокзал",
+         "vokzal"
+        ],
+        [
+         "вокзале",
+         "vokzale"
+        ]
+       ]
+      ],
+      [
+       [
+        "Она живёт в ___.",
+        "Ona zhivyot v ___."
+       ],
+       [
+        "Москве",
+        "Moskve"
+       ],
+       {
+        "de": "Sie wohnt in Moskau.",
+        "en": "She lives in Moscow."
+       },
+       [
+        [
+         "Москва",
+         "Moskva"
+        ],
+        [
+         "Москве",
+         "Moskve"
+        ]
+       ]
+      ],
+      [
+       [
+        "Я ___ гостинице.",
+        "Ya ___ gostinitse."
+       ],
+       [
+        "в",
+        "v"
+       ],
+       {
+        "de": "Ich bin im Hotel.",
+        "en": "I'm at the hotel."
+       },
+       null
+      ],
+      [
+       [
+        "Он ___ улице.",
+        "On ___ ulitse."
+       ],
+       [
+        "на",
+        "na"
+       ],
+       {
+        "de": "Er ist draußen (auf der Straße).",
+        "en": "He's outside (in the street)."
+       },
+       null
+      ]
+     ]
+    }
+   ],
+   "subtitle": {
+    "de": "Das Präsens, wo? – в / на",
+    "en": "the present tense, where? – в / на"
+   }
+  }
+ ]
+}

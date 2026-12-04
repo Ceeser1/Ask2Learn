@@ -1,0 +1,3467 @@
+{
+ "id": "ps-AF",
+ "language": "ps",
+ "tag": "PS",
+ "name": {
+  "de": "Paschtu",
+  "en": "Pashto"
+ },
+ "short": {
+  "de": "Paschtu",
+  "en": "Pashto"
+ },
+ "variant": {
+  "de": "Paschtu (Afghanistan) in persisch-arabischer Schrift, mit vereinfachter Umschrift",
+  "en": "Pashto (Afghanistan) in Perso-Arabic script, with simplified romanization"
+ },
+ "level": "A1",
+ "coverage": {
+  "de": "A1 Teile 1–4 – wird erweitert",
+  "en": "A1 parts 1–4 – more coming"
+ },
+ "natives": [
+  "de",
+  "en"
+ ],
+ "romanization": {
+  "de": "Umschrift",
+  "en": "romanization"
+ },
+ "accents": "",
+ "articles": [],
+ "equivalents": {},
+ "units": [
+  {
+   "id": "u0",
+   "title": {
+    "de": "Die Schrift: das Paschtu-Alphabet",
+    "en": "The script: the Pashto alphabet"
+   },
+   "subtitle": {
+    "de": "Persisch-arabische Buchstaben plus eigene Paschtu-Buchstaben, von rechts nach links",
+    "en": "Perso-Arabic letters plus Pashto's own letters, right to left"
+   },
+   "lessons": [
+    {
+     "id": "s01",
+     "type": "grammar",
+     "title": {
+      "de": "So funktioniert die Paschtu-Schrift",
+      "en": "How Pashto script works"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Paschtu schreibt man mit einer Erweiterung des persisch-arabischen Alphabets, von rechts nach links. Die Buchstaben eines Wortes werden verbunden und kurze Vokale meist nicht geschrieben."
+       },
+       {
+        "p": "Für eigene Laute hat Paschtu zusätzliche Buchstaben: ټ ډ ړ ڼ (Zunge zurückgebogen, mit kleinem Ring), ځ څ (ds, ts), ښ ږ (je nach Region sch/ch und sch/g) sowie ې ۍ ئ für Vokale am Wortende."
+       },
+       {
+        "ex": [
+         [
+          [
+           "پښتو",
+           "pakhto"
+          ],
+          "Paschtu"
+         ],
+         [
+          [
+           "سلام",
+           "salam"
+          ],
+          "hallo"
+         ],
+         [
+          [
+           "چای",
+           "chay"
+          ],
+          "Tee"
+         ]
+        ]
+       },
+       {
+        "tip": "Die Umschrift hier ist vereinfacht: ښ schreiben wir „kh“ wie in Ostafghanistan, im Süden (Kandahar) klingt es wie „sch“."
+       }
+      ],
+      "en": [
+       {
+        "p": "Pashto is written in an extended Perso-Arabic alphabet, from right to left. The letters of a word are joined and short vowels are usually not written."
+       },
+       {
+        "p": "Pashto has extra letters for its own sounds: ټ ډ ړ ڼ (tongue curled back, with a small ring), ځ څ (dz, ts), ښ ږ (sh/kh and zh/g depending on the region) and ې ۍ ئ for vowels at the end of a word."
+       },
+       {
+        "ex": [
+         [
+          [
+           "پښتو",
+           "pakhto"
+          ],
+          "Pashto"
+         ],
+         [
+          [
+           "سلام",
+           "salam"
+          ],
+          "hello"
+         ],
+         [
+          [
+           "چای",
+           "chay"
+          ],
+          "tea"
+         ]
+        ]
+       },
+       {
+        "tip": "The romanization here is simplified: we write ښ as “kh” as in eastern Afghanistan; in the south (Kandahar) it sounds like “sh”."
+       }
+      ]
+     },
+     "exercises": [
+      [
+       {
+        "de": "In welche Richtung schreibt man Paschtu?",
+        "en": "Which way is Pashto written?"
+       },
+       {
+        "de": "von rechts nach links",
+        "en": "right to left"
+       },
+       "",
+       [
+        {
+         "de": "von links nach rechts",
+         "en": "left to right"
+        },
+        {
+         "de": "von rechts nach links",
+         "en": "right to left"
+        }
+       ]
+      ],
+      [
+       {
+        "de": "Welcher Buchstabe ist das zurückgebogene „ṭ“?",
+        "en": "Which letter is the retroflex “ṭ”?"
+       },
+       "ټ",
+       "",
+       [
+        "ت",
+        "ټ",
+        "ث"
+       ]
+      ],
+      [
+       {
+        "de": "Welcher Buchstabe klingt wie „ts“?",
+        "en": "Which letter sounds like “ts”?"
+       },
+       "څ",
+       "",
+       [
+        "ځ",
+        "څ",
+        "ح"
+       ]
+      ],
+      [
+       {
+        "de": "Wie spricht man ښ aus?",
+        "en": "How is ښ pronounced?"
+       },
+       {
+        "de": "sch oder ch – je nach Region",
+        "en": "sh or kh – depending on the region"
+       },
+       "",
+       [
+        {
+         "de": "sch oder ch – je nach Region",
+         "en": "sh or kh – depending on the region"
+        },
+        {
+         "de": "wie ein langes i",
+         "en": "like a long i"
+        }
+       ]
+      ],
+      [
+       "پښتو",
+       [
+        "پښتو",
+        "pakhto"
+       ],
+       "",
+       null,
+       {
+        "de": "Schreib es in Umschrift (heißt: Paschtu)",
+        "en": "Write it in romanization (means: Pashto)"
+       }
+      ]
+     ]
+    },
+    {
+     "id": "s02",
+     "type": "vocab",
+     "letters": true,
+     "title": {
+      "de": "Buchstaben 1: die Grundbuchstaben",
+      "en": "Letters 1: the basic letters"
+     },
+     "notes": [
+      {
+       "de": "Die wichtigsten Buchstaben in ihrer Einzelform. Gleiche Grundform, andere Punkte = anderer Buchstabe: ب پ ت.",
+       "en": "The most important letters in their standalone form. Same basic shape, different dots = different letter: ب پ ت."
+      }
+     ],
+     "words": [
+      [
+       [
+        "ا",
+        "a"
+       ],
+       "a (langes a) oder Träger für Vokale",
+       "a (long a) or a seat for vowels"
+      ],
+      [
+       [
+        "ب",
+        "b"
+       ],
+       "b",
+       "b"
+      ],
+      [
+       [
+        "پ",
+        "p"
+       ],
+       "p",
+       "p"
+      ],
+      [
+       [
+        "ت",
+        "t"
+       ],
+       "t (Zunge an den Zähnen)",
+       "t (tongue on the teeth)"
+      ],
+      [
+       [
+        "ج",
+        "j"
+       ],
+       "dsch",
+       "j as in “jam”"
+      ],
+      [
+       [
+        "چ",
+        "ch"
+       ],
+       "tsch",
+       "ch as in “church”"
+      ],
+      [
+       [
+        "خ",
+        "kh"
+       ],
+       "ch wie in „Bach“",
+       "ch as in “loch”"
+      ],
+      [
+       [
+        "د",
+        "d"
+       ],
+       "d (Zunge an den Zähnen)",
+       "d (tongue on the teeth)"
+      ],
+      [
+       [
+        "ر",
+        "r"
+       ],
+       "gerolltes r",
+       "rolled r"
+      ],
+      [
+       [
+        "ز",
+        "z"
+       ],
+       "s wie in „Rose“",
+       "z"
+      ],
+      [
+       [
+        "ژ",
+        "zh"
+       ],
+       "stimmhaftes sch wie in „Garage“",
+       "s as in “pleasure”"
+      ],
+      [
+       [
+        "س",
+        "s"
+       ],
+       "scharfes s",
+       "s"
+      ],
+      [
+       [
+        "ش",
+        "sh"
+       ],
+       "sch",
+       "sh"
+      ],
+      [
+       [
+        "غ",
+        "gh"
+       ],
+       "Zäpfchen-r",
+       "gargled r"
+      ],
+      [
+       [
+        "ف",
+        "f"
+       ],
+       "f",
+       "f"
+      ],
+      [
+       [
+        "ک",
+        "k"
+       ],
+       "k",
+       "k"
+      ],
+      [
+       [
+        "ګ",
+        "g"
+       ],
+       "g (Paschtu-Form mit Ring)",
+       "g (Pashto form with a ring)"
+      ],
+      [
+       [
+        "ل",
+        "l"
+       ],
+       "l",
+       "l"
+      ],
+      [
+       [
+        "م",
+        "m"
+       ],
+       "m",
+       "m"
+      ],
+      [
+       [
+        "ن",
+        "n"
+       ],
+       "n",
+       "n"
+      ],
+      [
+       [
+        "و",
+        "w / o / u"
+       ],
+       "w oder langes o/u",
+       "w or long o/u"
+      ],
+      [
+       [
+        "ه",
+        "h / a"
+       ],
+       "h (am Wortende oft: a)",
+       "h (at the end of a word often: a)"
+      ],
+      [
+       [
+        "ي",
+        "y / i"
+       ],
+       "j oder langes i",
+       "y or long i"
+      ]
+     ]
+    },
+    {
+     "id": "s03",
+     "type": "vocab",
+     "letters": true,
+     "title": {
+      "de": "Buchstaben 2: die Paschtu-Buchstaben",
+      "en": "Letters 2: the Pashto letters"
+     },
+     "notes": [
+      {
+       "de": "Diese Buchstaben gibt es nur im Paschtu. Der kleine Ring (ټ ډ ړ ڼ) heißt: Zunge zurückbiegen.",
+       "en": "These letters exist only in Pashto. The small ring (ټ ډ ړ ڼ) means: curl the tongue back."
+      }
+     ],
+     "words": [
+      [
+       [
+        "ټ",
+        "ṭ"
+       ],
+       "t (Zunge zurückgebogen)",
+       "t (tongue curled back)"
+      ],
+      [
+       [
+        "ډ",
+        "ḍ"
+       ],
+       "d (Zunge zurückgebogen)",
+       "d (tongue curled back)"
+      ],
+      [
+       [
+        "ړ",
+        "ṛ"
+       ],
+       "r mit zurückgebogener Zunge",
+       "flapped r, tongue curled back"
+      ],
+      [
+       [
+        "ڼ",
+        "ṇ"
+       ],
+       "n (Zunge zurückgebogen)",
+       "n (tongue curled back)"
+      ],
+      [
+       [
+        "ځ",
+        "dz"
+       ],
+       "ds",
+       "dz"
+      ],
+      [
+       [
+        "څ",
+        "ts"
+       ],
+       "ts wie in „Zahl“",
+       "ts as in “cats”"
+      ],
+      [
+       [
+        "ښ",
+        "kh / sh"
+       ],
+       "ch (Osten) oder sch (Süden)",
+       "kh (east) or sh (south)"
+      ],
+      [
+       [
+        "ږ",
+        "g / zh"
+       ],
+       "g (Osten) oder stimmhaftes sch (Süden)",
+       "g (east) or zh (south)"
+      ],
+      [
+       [
+        "ې",
+        "e"
+       ],
+       "langes e",
+       "long e"
+      ],
+      [
+       [
+        "ۍ",
+        "ai"
+       ],
+       "ai am Wortende (weiblich)",
+       "ai at the end of a word (feminine)"
+      ],
+      [
+       [
+        "ئ",
+        "ai / ey"
+       ],
+       "ai/ej am Wortende (z. B. bei Verben)",
+       "ai/ey at the end of a word (e.g. on verbs)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u1",
+   "title": {
+    "de": "Grundwortschatz",
+    "en": "Core words"
+   },
+   "subtitle": {
+    "de": "Die Wörter, die du überall brauchst",
+    "en": "The words you need everywhere"
+   },
+   "lessons": [
+    {
+     "id": "v01",
+     "type": "vocab",
+     "title": {
+      "de": "Begrüßen & Höflichkeit",
+      "en": "Greetings & politeness"
+     },
+     "notes": [
+      {
+       "de": "سلام (salam) passt immer. Bei Begrüßungen fragt man oft mehrmals nach dem Befinden – das ist höflich.",
+       "en": "سلام (salam) always works. When greeting, people often ask several times how you are – it's polite."
+      }
+     ],
+     "words": [
+      [
+       [
+        "سلام",
+        "salam"
+       ],
+       "hallo",
+       "hello"
+      ],
+      [
+       [
+        "مننه",
+        "manana"
+       ],
+       "danke",
+       "thank you"
+      ],
+      [
+       [
+        "مهرباني وکړئ",
+        "mehrabani wakrai"
+       ],
+       "bitte",
+       "please"
+      ],
+      [
+       [
+        "بخښنه غواړم",
+        "bakhshana ghwaram"
+       ],
+       "Entschuldigung",
+       "sorry / excuse me"
+      ],
+      [
+       [
+        "هیڅ خبره نه ده",
+        "hits khabara na da"
+       ],
+       "keine Ursache (wörtlich: das ist nichts)",
+       "you're welcome (literally: it's nothing)"
+      ],
+      [
+       [
+        "سهار مو پخیر",
+        "sahar mo pa khair"
+       ],
+       "guten Morgen",
+       "good morning"
+      ],
+      [
+       [
+        "ماښام مو پخیر",
+        "makham mo pa khair"
+       ],
+       "guten Abend",
+       "good evening"
+      ],
+      [
+       [
+        "څنګه یې؟",
+        "tsanga ye?"
+       ],
+       "wie geht's?",
+       "how are you?"
+      ],
+      [
+       [
+        "ښه یم، مننه",
+        "kha yam, manana"
+       ],
+       "gut, danke",
+       "fine, thanks"
+      ],
+      [
+       [
+        "په مخه دې ښه",
+        "pa makha de kha"
+       ],
+       "tschüss / auf Wiedersehen",
+       "bye / goodbye"
+      ],
+      [
+       [
+        "بیا به سره ووینو",
+        "bya ba sara wuwino"
+       ],
+       "bis später",
+       "see you later"
+      ]
+     ]
+    },
+    {
+     "id": "v02",
+     "type": "vocab",
+     "title": {
+      "de": "Kleine Wörter",
+      "en": "Small words"
+     },
+     "words": [
+      [
+       [
+        "هو",
+        "ho"
+       ],
+       "ja",
+       "yes"
+      ],
+      [
+       [
+        "نه",
+        "na"
+       ],
+       "nein / nicht",
+       "no / not"
+      ],
+      [
+       [
+        "او",
+        "aw"
+       ],
+       "und",
+       "and"
+      ],
+      [
+       [
+        "لیکن",
+        "lekin"
+       ],
+       "aber",
+       "but"
+      ],
+      [
+       [
+        "یا",
+        "ya"
+       ],
+       "oder",
+       "or"
+      ],
+      [
+       [
+        "سره",
+        "sara"
+       ],
+       "mit (nach dem Wort)",
+       "with (after the word)"
+      ],
+      [
+       [
+        "ډېر",
+        "der"
+       ],
+       "sehr",
+       "very"
+      ],
+      [
+       [
+        "دلته",
+        "dalta"
+       ],
+       "hier",
+       "here"
+      ],
+      [
+       [
+        "هلته",
+        "halta"
+       ],
+       "dort",
+       "there"
+      ],
+      [
+       [
+        "هم",
+        "ham"
+       ],
+       "auch",
+       "also / too"
+      ],
+      [
+       [
+        "ښايي",
+        "khayi"
+       ],
+       "vielleicht",
+       "maybe"
+      ]
+     ]
+    },
+    {
+     "id": "v03",
+     "type": "vocab",
+     "title": {
+      "de": "Personen",
+      "en": "People"
+     },
+     "notes": [
+      {
+       "de": "ته (ta) ist „du“ für Freunde und Familie, تاسو (taso) ist höflich und gleichzeitig „ihr“.",
+       "en": "ته (ta) is “you” for friends and family, تاسو (taso) is polite and also plural."
+      }
+     ],
+     "words": [
+      [
+       [
+        "زه",
+        "za"
+       ],
+       "ich",
+       "I"
+      ],
+      [
+       [
+        "ته",
+        "ta"
+       ],
+       "du",
+       "you (informal)"
+      ],
+      [
+       [
+        "تاسو",
+        "taso"
+       ],
+       "Sie / ihr",
+       "you (polite / plural)"
+      ],
+      [
+       [
+        "هغه",
+        "hagha"
+       ],
+       "er / sie",
+       "he / she"
+      ],
+      [
+       [
+        "موږ",
+        "muzh"
+       ],
+       "wir",
+       "we"
+      ],
+      [
+       [
+        "هغوی",
+        "haghwi"
+       ],
+       "sie (mehrere)",
+       "they"
+      ],
+      [
+       [
+        "انسان",
+        "insan"
+       ],
+       "die Person",
+       "the person"
+      ],
+      [
+       [
+        "سړی",
+        "saray"
+       ],
+       "der Mann",
+       "the man"
+      ],
+      [
+       [
+        "ښځه",
+        "khaza"
+       ],
+       "die Frau",
+       "the woman"
+      ],
+      [
+       [
+        "ملګری",
+        "malgaray"
+       ],
+       "der Freund / die Freundin",
+       "the friend"
+      ]
+     ]
+    },
+    {
+     "id": "v04",
+     "type": "vocab",
+     "title": {
+      "de": "Fragewörter",
+      "en": "Question words"
+     },
+     "words": [
+      [
+       [
+        "چېرته",
+        "chirta"
+       ],
+       "wo",
+       "where"
+      ],
+      [
+       [
+        "څه",
+        "tsa"
+       ],
+       "was",
+       "what"
+      ],
+      [
+       [
+        "څوک",
+        "tsok"
+       ],
+       "wer",
+       "who"
+      ],
+      [
+       [
+        "کله",
+        "kala"
+       ],
+       "wann",
+       "when"
+      ],
+      [
+       [
+        "څنګه",
+        "tsanga"
+       ],
+       "wie",
+       "how"
+      ],
+      [
+       [
+        "څومره",
+        "tsomra"
+       ],
+       "wie viel",
+       "how much"
+      ],
+      [
+       [
+        "کوم",
+        "kum"
+       ],
+       "welche(r, s)",
+       "which"
+      ],
+      [
+       [
+        "ولې",
+        "wale"
+       ],
+       "warum",
+       "why"
+      ],
+      [
+       [
+        "ځکه",
+        "dzaka"
+       ],
+       "weil",
+       "because"
+      ],
+      [
+       [
+        "له کومه ځایه",
+        "la kuma dzaya"
+       ],
+       "woher",
+       "where from"
+      ],
+      [
+       [
+        "په څو بجو",
+        "pa tso bajo"
+       ],
+       "um wie viel Uhr",
+       "at what time"
+      ]
+     ]
+    },
+    {
+     "id": "v05",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Verben 1",
+      "en": "Key verbs 1"
+     },
+     "words": [
+      [
+       [
+        "کېدل",
+        "kedal"
+       ],
+       "sein / werden",
+       "to be / to become"
+      ],
+      [
+       [
+        "لرل",
+        "laral"
+       ],
+       "haben",
+       "to have"
+      ],
+      [
+       [
+        "غوښتل",
+        "ghokhtal"
+       ],
+       "wollen",
+       "to want"
+      ],
+      [
+       [
+        "شول",
+        "shwal"
+       ],
+       "können",
+       "can / to be able"
+      ],
+      [
+       [
+        "تلل",
+        "tlal"
+       ],
+       "gehen",
+       "to go"
+      ],
+      [
+       [
+        "راتلل",
+        "ratlal"
+       ],
+       "kommen",
+       "to come"
+      ],
+      [
+       [
+        "خبرې کول",
+        "khabare kawal"
+       ],
+       "sprechen",
+       "to speak"
+      ],
+      [
+       [
+        "خوړل",
+        "khwaral"
+       ],
+       "essen",
+       "to eat"
+      ],
+      [
+       [
+        "څښل",
+        "tskhal"
+       ],
+       "trinken",
+       "to drink"
+      ],
+      [
+       [
+        "کول",
+        "kawal"
+       ],
+       "machen / tun",
+       "to do / to make"
+      ],
+      [
+       [
+        "اوسېدل",
+        "osedal"
+       ],
+       "wohnen",
+       "to live (reside)"
+      ],
+      [
+       [
+        "ورکول",
+        "warkawal"
+       ],
+       "geben",
+       "to give"
+      ]
+     ]
+    },
+    {
+     "id": "v06",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Verben 2",
+      "en": "Key verbs 2"
+     },
+     "words": [
+      [
+       [
+        "پوهېدل",
+        "pohedal"
+       ],
+       "verstehen / wissen",
+       "to understand / to know (a fact)"
+      ],
+      [
+       [
+        "پېژندل",
+        "pezhandal"
+       ],
+       "kennen (eine Person)",
+       "to know (a person)"
+      ],
+      [
+       [
+        "اړتیا لرل",
+        "artya laral"
+       ],
+       "brauchen",
+       "to need"
+      ],
+      [
+       [
+        "پیسې ورکول",
+        "paise warkawal"
+       ],
+       "bezahlen",
+       "to pay"
+      ],
+      [
+       [
+        "اخیستل",
+        "akhistal"
+       ],
+       "kaufen",
+       "to buy"
+      ],
+      [
+       [
+        "خوښول",
+        "khwashawal"
+       ],
+       "mögen",
+       "to like"
+      ],
+      [
+       [
+        "لیدل",
+        "lidal"
+       ],
+       "sehen",
+       "to see"
+      ],
+      [
+       [
+        "کار کول",
+        "kar kawal"
+       ],
+       "arbeiten",
+       "to work"
+      ],
+      [
+       [
+        "لوستل",
+        "lwastal"
+       ],
+       "lesen",
+       "to read"
+      ],
+      [
+       [
+        "لیکل",
+        "likal"
+       ],
+       "schreiben",
+       "to write"
+      ],
+      [
+       [
+        "اورېدل",
+        "awredal"
+       ],
+       "hören",
+       "to hear"
+      ],
+      [
+       [
+        "ویده کېدل",
+        "wida kedal"
+       ],
+       "schlafen",
+       "to sleep"
+      ]
+     ]
+    },
+    {
+     "id": "v07",
+     "type": "vocab",
+     "title": {
+      "de": "Zahlen 0–10",
+      "en": "Numbers 0–10"
+     },
+     "words": [
+      [
+       [
+        "صفر",
+        "sifr"
+       ],
+       "null",
+       "zero"
+      ],
+      [
+       [
+        "یو",
+        "yaw"
+       ],
+       "eins",
+       "one"
+      ],
+      [
+       [
+        "دوه",
+        "dwa"
+       ],
+       "zwei",
+       "two"
+      ],
+      [
+       [
+        "درې",
+        "dre"
+       ],
+       "drei",
+       "three"
+      ],
+      [
+       [
+        "څلور",
+        "tsalor"
+       ],
+       "vier",
+       "four"
+      ],
+      [
+       [
+        "پنځه",
+        "pindza"
+       ],
+       "fünf",
+       "five"
+      ],
+      [
+       [
+        "شپږ",
+        "shpazh"
+       ],
+       "sechs",
+       "six"
+      ],
+      [
+       [
+        "اووه",
+        "owa"
+       ],
+       "sieben",
+       "seven"
+      ],
+      [
+       [
+        "اته",
+        "ata"
+       ],
+       "acht",
+       "eight"
+      ],
+      [
+       [
+        "نهه",
+        "naha"
+       ],
+       "neun",
+       "nine"
+      ],
+      [
+       [
+        "لس",
+        "las"
+       ],
+       "zehn",
+       "ten"
+      ],
+      [
+       [
+        "شمېره",
+        "shmera"
+       ],
+       "die Zahl / die Nummer",
+       "the number"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u2",
+   "title": {
+    "de": "Erste Grammatik",
+    "en": "First grammar"
+   },
+   "lessons": [
+    {
+     "id": "g01",
+     "type": "grammar",
+     "title": {
+      "de": "„sein“: یم, یې, دی …",
+      "en": "“to be”: یم, یې, دی …"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Das Verb steht im Paschtu am Satzende. „Sein“ heißt: زه … یم (yam, ich bin), ته … یې (ye, du bist), هغه … دی / ده (day / da, er/sie ist), موږ … یو (yu, wir sind), تاسو … یاست (yast, Sie sind / ihr seid), هغوی … دي (di, sie sind)."
+       },
+       {
+        "ex": [
+         [
+          [
+           "زه ښه یم.",
+           "za kha yam."
+          ],
+          "Mir geht es gut."
+         ],
+         [
+          [
+           "دا ګران دی.",
+           "da gran day."
+          ],
+          "Das ist teuer."
+         ],
+         [
+          [
+           "موږ له آلمان څخه یو.",
+           "muzh la alman tsakha yu."
+          ],
+          "Wir sind aus Deutschland."
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "In Pashto the verb comes last. “To be” goes: زه … یم (yam, I am), ته … یې (ye, you are), هغه … دی / ده (day / da, he/she is), موږ … یو (yu, we are), تاسو … یاست (yast, you are – polite/plural), هغوی … دي (di, they are)."
+       },
+       {
+        "ex": [
+         [
+          [
+           "زه ښه یم.",
+           "za kha yam."
+          ],
+          "I'm fine."
+         ],
+         [
+          [
+           "دا ګران دی.",
+           "da gran day."
+          ],
+          "This is expensive."
+         ],
+         [
+          [
+           "موږ له آلمان څخه یو.",
+           "muzh la alman tsakha yu."
+          ],
+          "We're from Germany."
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       [
+        "زه ښه ___.",
+        "za kha ___."
+       ],
+       [
+        "یم",
+        "yam"
+       ],
+       {
+        "de": "Mir geht es gut.",
+        "en": "I'm fine."
+       },
+       [
+        [
+         "یم",
+         "yam"
+        ],
+        [
+         "دی",
+         "day"
+        ],
+        [
+         "یو",
+         "yu"
+        ]
+       ]
+      ],
+      [
+       [
+        "تشناب چېرته ___؟",
+        "tashnab chirta ___?"
+       ],
+       [
+        "دی",
+        "day"
+       ],
+       {
+        "de": "Wo ist die Toilette?",
+        "en": "Where is the toilet?"
+       },
+       [
+        [
+         "دی",
+         "day"
+        ],
+        [
+         "یم",
+         "yam"
+        ]
+       ]
+      ],
+      [
+       [
+        "موږ له آلمان څخه ___.",
+        "muzh la alman tsakha ___."
+       ],
+       [
+        "یو",
+        "yu"
+       ],
+       {
+        "de": "Wir sind aus Deutschland.",
+        "en": "We're from Germany."
+       },
+       [
+        [
+         "یو",
+         "yu"
+        ],
+        [
+         "یې",
+         "ye"
+        ],
+        [
+         "دي",
+         "di"
+        ]
+       ]
+      ],
+      [
+       [
+        "ته څنګه ___؟",
+        "ta tsanga ___?"
+       ],
+       [
+        "یې",
+        "ye"
+       ],
+       {
+        "de": "Wie geht es dir?",
+        "en": "How are you?"
+       },
+       [
+        [
+         "یې",
+         "ye"
+        ],
+        [
+         "یم",
+         "yam"
+        ]
+       ]
+      ],
+      [
+       [
+        "دا ګران ___.",
+        "da gran ___."
+       ],
+       [
+        "دی",
+        "day"
+       ],
+       {
+        "de": "Das ist teuer.",
+        "en": "This is expensive."
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g02",
+     "type": "grammar",
+     "title": {
+      "de": "Verneinung mit نه",
+      "en": "Negation with نه"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "نه (na) steht direkt vor dem Verb."
+       },
+       {
+        "ex": [
+         [
+          [
+           "نه پوهېږم.",
+           "na pohezham."
+          ],
+          "Ich verstehe nicht."
+         ],
+         [
+          [
+           "زه غوښه نه خورم.",
+           "za ghwakha na khwram."
+          ],
+          "Ich esse kein Fleisch."
+         ],
+         [
+          [
+           "دا لرې نه دی.",
+           "da lare na day."
+          ],
+          "Das ist nicht weit."
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "نه (na) goes right before the verb."
+       },
+       {
+        "ex": [
+         [
+          [
+           "نه پوهېږم.",
+           "na pohezham."
+          ],
+          "I don't understand."
+         ],
+         [
+          [
+           "زه غوښه نه خورم.",
+           "za ghwakha na khwram."
+          ],
+          "I don't eat meat."
+         ],
+         [
+          [
+           "دا لرې نه دی.",
+           "da lare na day."
+          ],
+          "It's not far."
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       [
+        "___ پوهېږم.",
+        "___ pohezham."
+       ],
+       [
+        "نه",
+        "na"
+       ],
+       {
+        "de": "Ich verstehe nicht.",
+        "en": "I don't understand."
+       },
+       [
+        [
+         "نه",
+         "na"
+        ],
+        [
+         "هو",
+         "ho"
+        ]
+       ]
+      ],
+      [
+       [
+        "زه غوښه ___ خورم.",
+        "za ghwakha ___ khwram."
+       ],
+       [
+        "نه",
+        "na"
+       ],
+       {
+        "de": "Ich esse kein Fleisch.",
+        "en": "I don't eat meat."
+       },
+       [
+        [
+         "نه",
+         "na"
+        ],
+        [
+         "او",
+         "aw"
+        ]
+       ]
+      ],
+      [
+       [
+        "دا لرې نه ___.",
+        "da lare na ___."
+       ],
+       [
+        "دی",
+        "day"
+       ],
+       {
+        "de": "Das ist nicht weit.",
+        "en": "It's not far."
+       },
+       [
+        [
+         "دی",
+         "day"
+        ],
+        [
+         "یم",
+         "yam"
+        ]
+       ]
+      ],
+      [
+       {
+        "de": "Ich trinke keinen Kaffee.",
+        "en": "I don't drink coffee."
+       },
+       [
+        "زه قهوه نه څښم.",
+        "za qahwa na tskham."
+       ],
+       "",
+       [
+        [
+         "زه قهوه نه څښم.",
+         "za qahwa na tskham."
+        ],
+        [
+         "زه نه قهوه څښم.",
+         "za na qahwa tskham."
+        ]
+       ],
+       {
+        "de": "Wähle den richtigen Satz",
+        "en": "Choose the correct sentence"
+       }
+      ],
+      [
+       [
+        "زه پښتو ___ پوهېږم.",
+        "za pakhto ___ pohezham."
+       ],
+       [
+        "نه",
+        "na"
+       ],
+       {
+        "de": "Ich verstehe kein Paschtu.",
+        "en": "I don't understand Pashto."
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g03",
+     "type": "grammar",
+     "title": {
+      "de": "Fragen",
+      "en": "Questions"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Ja/Nein-Fragen erkennt man nur an der Satzmelodie: لرې دی؟ (Ist es weit?). Fragewörter stehen meist direkt vor dem Verb."
+       },
+       {
+        "ex": [
+         [
+          [
+           "لرې دی؟",
+           "lare day?"
+          ],
+          "Ist es weit?"
+         ],
+         [
+          [
+           "دا څه دی؟",
+           "da tsa day?"
+          ],
+          "Was ist das?"
+         ],
+         [
+          [
+           "بس کله ځي؟",
+           "bas kala dzi?"
+          ],
+          "Wann fährt der Bus?"
+         ]
+        ]
+       },
+       {
+        "tip": "Das Fragezeichen ist gespiegelt: ؟"
+       }
+      ],
+      "en": [
+       {
+        "p": "Yes/no questions are marked only by intonation: لرې دی؟ (Is it far?). Question words usually go right before the verb."
+       },
+       {
+        "ex": [
+         [
+          [
+           "لرې دی؟",
+           "lare day?"
+          ],
+          "Is it far?"
+         ],
+         [
+          [
+           "دا څه دی؟",
+           "da tsa day?"
+          ],
+          "What is this?"
+         ],
+         [
+          [
+           "بس کله ځي؟",
+           "bas kala dzi?"
+          ],
+          "When does the bus leave?"
+         ]
+        ]
+       },
+       {
+        "tip": "The question mark is mirrored: ؟"
+       }
+      ]
+     },
+     "exercises": [
+      [
+       [
+        "دا ___ دی؟",
+        "da ___ day?"
+       ],
+       [
+        "څه",
+        "tsa"
+       ],
+       {
+        "de": "Was ist das?",
+        "en": "What is this?"
+       },
+       [
+        [
+         "څه",
+         "tsa"
+        ],
+        [
+         "چېرته",
+         "chirta"
+        ],
+        [
+         "څوک",
+         "tsok"
+        ]
+       ]
+      ],
+      [
+       [
+        "تشناب ___ دی؟",
+        "tashnab ___ day?"
+       ],
+       [
+        "چېرته",
+        "chirta"
+       ],
+       {
+        "de": "Wo ist die Toilette?",
+        "en": "Where is the toilet?"
+       },
+       [
+        [
+         "چېرته",
+         "chirta"
+        ],
+        [
+         "کله",
+         "kala"
+        ]
+       ]
+      ],
+      [
+       [
+        "بس ___ ځي؟",
+        "bas ___ dzi?"
+       ],
+       [
+        "کله",
+        "kala"
+       ],
+       {
+        "de": "Wann fährt der Bus?",
+        "en": "When does the bus leave?"
+       },
+       [
+        [
+         "کله",
+         "kala"
+        ],
+        [
+         "څوک",
+         "tsok"
+        ]
+       ]
+      ],
+      [
+       [
+        "دا په ___ دی؟",
+        "da pa ___ day?"
+       ],
+       [
+        "څو",
+        "tso"
+       ],
+       {
+        "de": "Wie viel kostet das?",
+        "en": "How much is this?"
+       },
+       [
+        [
+         "څو",
+         "tso"
+        ],
+        [
+         "څه",
+         "tsa"
+        ]
+       ]
+      ],
+      [
+       [
+        "ته ___ یې؟",
+        "ta ___ ye?"
+       ],
+       [
+        "څنګه",
+        "tsanga"
+       ],
+       {
+        "de": "Wie geht es dir?",
+        "en": "How are you?"
+       },
+       null
+      ]
+     ]
+    }
+   ],
+   "subtitle": {
+    "de": "„sein“ (یم / دی …), Verneinung mit نه, Fragen",
+    "en": "“to be” (یم / دی …), negation with نه, questions"
+   }
+  },
+  {
+   "id": "u3",
+   "title": {
+    "de": "Einfache Bitten & Fragen",
+    "en": "Simple requests & questions"
+   },
+   "subtitle": {
+    "de": "Wo bin ich? Wo ist …? Können Sie bitte …? Uhrzeit, Datum, bestellen, bezahlen, Fahrkarten",
+    "en": "Where am I? Where is …? Can you please …? Time, date, ordering, paying, tickets"
+   },
+   "lessons": [
+    {
+     "id": "v08",
+     "type": "vocab",
+     "title": {
+      "de": "Wo bin ich? Wo ist …?",
+      "en": "Where am I? Where is …?"
+     },
+     "words": [
+      [
+       [
+        "زه چېرته یم؟",
+        "za chirta yam?"
+       ],
+       "wo bin ich?",
+       "where am I?"
+      ],
+      [
+       [
+        "ورک شوی یم",
+        "wrak shaway yam"
+       ],
+       "ich habe mich verlaufen",
+       "I'm lost"
+      ],
+      [
+       [
+        "تشناب چېرته دی؟",
+        "tashnab chirta day?"
+       ],
+       "wo ist die Toilette?",
+       "where is the toilet?"
+      ],
+      [
+       [
+        "تشناب",
+        "tashnab"
+       ],
+       "die Toilette",
+       "the toilet"
+      ],
+      [
+       [
+        "… چېرته دی؟",
+        "… chirta day?"
+       ],
+       "wo ist …?",
+       "where is …?"
+      ],
+      [
+       [
+        "لرې دی؟",
+        "lare day?"
+       ],
+       "ist es weit?",
+       "is it far?"
+      ],
+      [
+       [
+        "کیڼ",
+        "kin"
+       ],
+       "links",
+       "(on the) left"
+      ],
+      [
+       [
+        "ښي",
+        "khay"
+       ],
+       "rechts",
+       "(on the) right"
+      ],
+      [
+       [
+        "سیده",
+        "sida"
+       ],
+       "geradeaus",
+       "straight ahead"
+      ],
+      [
+       [
+        "نږدې",
+        "nazhde"
+       ],
+       "nah / in der Nähe",
+       "near / close by"
+      ],
+      [
+       [
+        "لرې",
+        "lare"
+       ],
+       "weit weg",
+       "far away"
+      ],
+      [
+       [
+        "نقشه",
+        "naqsha"
+       ],
+       "die Landkarte / der Stadtplan",
+       "the map"
+      ]
+     ]
+    },
+    {
+     "id": "v09",
+     "type": "vocab",
+     "title": {
+      "de": "Können Sie bitte …? Einfache Bitten",
+      "en": "Can you please …? Simple requests"
+     },
+     "words": [
+      [
+       [
+        "مرسته راسره وکړئ",
+        "mrasta rasara wakrai"
+       ],
+       "können Sie mir helfen?",
+       "can you help me?"
+      ],
+      [
+       [
+        "مرسته!",
+        "mrasta!"
+       ],
+       "Hilfe!",
+       "help!"
+      ],
+      [
+       [
+        "راته ووایاست",
+        "rata wwayast"
+       ],
+       "können Sie mir sagen …?",
+       "can you tell me …?"
+      ],
+      [
+       [
+        "راته وښیاست",
+        "rata wakhayast"
+       ],
+       "können Sie es mir zeigen?",
+       "can you show me?"
+      ],
+      [
+       [
+        "راته یې ولیکئ",
+        "rata ye wlikai"
+       ],
+       "können Sie das aufschreiben?",
+       "can you write it down?"
+      ],
+      [
+       [
+        "کولای شم چې …؟",
+        "kawalay sham che …?"
+       ],
+       "darf ich …?",
+       "may I …?"
+      ],
+      [
+       [
+        "… لرئ؟",
+        "… larai?"
+       ],
+       "haben Sie …?",
+       "do you have …?"
+      ],
+      [
+       [
+        "… غواړم",
+        "… ghwaram"
+       ],
+       "ich hätte gern …",
+       "I'd like …"
+      ],
+      [
+       [
+        "… ته اړتیا لرم",
+        "… ta artya laram"
+       ],
+       "ich brauche …",
+       "I need …"
+      ],
+      [
+       [
+        "یوه شېبه",
+        "yawa sheba"
+       ],
+       "einen Moment, bitte",
+       "one moment, please"
+      ],
+      [
+       [
+        "بخښنه",
+        "bakhshana"
+       ],
+       "Entschuldigung, darf ich mal?",
+       "excuse me (may I get past?)"
+      ]
+     ]
+    },
+    {
+     "id": "v10",
+     "type": "vocab",
+     "title": {
+      "de": "Wenn du nicht verstehst",
+      "en": "When you don't understand"
+     },
+     "words": [
+      [
+       [
+        "نه پوهېږم",
+        "na pohezham"
+       ],
+       "ich verstehe nicht",
+       "I don't understand"
+      ],
+      [
+       [
+        "بیا یې ووایاست",
+        "bya ye wwayast"
+       ],
+       "können Sie das wiederholen?",
+       "can you repeat that?"
+      ],
+      [
+       [
+        "ورو خبرې وکړئ",
+        "wro khabare wakrai"
+       ],
+       "langsamer, bitte",
+       "slower, please"
+      ],
+      [
+       [
+        "په انګرېزي خبرې کولای شئ؟",
+        "pa angrezi khabare kawalay shai?"
+       ],
+       "sprechen Sie Englisch?",
+       "do you speak English?"
+      ],
+      [
+       [
+        "نه یم خبر",
+        "na yam khabar"
+       ],
+       "ich weiß nicht",
+       "I don't know"
+      ],
+      [
+       [
+        "… په پښتو څنګه وایئ؟",
+        "… pa pakhto tsanga wayai?"
+       ],
+       "wie sagt man … auf Paschtu?",
+       "how do you say … in Pashto?"
+      ],
+      [
+       [
+        "… څه معنا لري؟",
+        "… tsa mana lari?"
+       ],
+       "was bedeutet …?",
+       "what does … mean?"
+      ],
+      [
+       [
+        "کلمه",
+        "kalima"
+       ],
+       "das Wort",
+       "the word"
+      ],
+      [
+       [
+        "سمه ده",
+        "sama da"
+       ],
+       "in Ordnung / okay",
+       "OK / all right"
+      ],
+      [
+       [
+        "هو، ولې نه",
+        "ho, wale na"
+       ],
+       "klar / natürlich",
+       "sure / of course"
+      ],
+      [
+       [
+        "کومه ستونزه نشته",
+        "kuma stunza nishta"
+       ],
+       "kein Problem",
+       "no problem"
+      ]
+     ]
+    },
+    {
+     "id": "v11",
+     "type": "vocab",
+     "title": {
+      "de": "Zahlen 11–30",
+      "en": "Numbers 11–30"
+     },
+     "words": [
+      [
+       [
+        "یوولس",
+        "yawolas"
+       ],
+       "elf",
+       "eleven"
+      ],
+      [
+       [
+        "دولس",
+        "dolas"
+       ],
+       "zwölf",
+       "twelve"
+      ],
+      [
+       [
+        "دیارلس",
+        "dyarlas"
+       ],
+       "dreizehn",
+       "thirteen"
+      ],
+      [
+       [
+        "څوارلس",
+        "tswarlas"
+       ],
+       "vierzehn",
+       "fourteen"
+      ],
+      [
+       [
+        "پنځلس",
+        "pindzalas"
+       ],
+       "fünfzehn",
+       "fifteen"
+      ],
+      [
+       [
+        "شپاړس",
+        "shparas"
+       ],
+       "sechzehn",
+       "sixteen"
+      ],
+      [
+       [
+        "اوولس",
+        "owalas"
+       ],
+       "siebzehn",
+       "seventeen"
+      ],
+      [
+       [
+        "اتلس",
+        "atalas"
+       ],
+       "achtzehn",
+       "eighteen"
+      ],
+      [
+       [
+        "نولس",
+        "nolas"
+       ],
+       "neunzehn",
+       "nineteen"
+      ],
+      [
+       [
+        "شل",
+        "shal"
+       ],
+       "zwanzig",
+       "twenty"
+      ],
+      [
+       [
+        "یوویشت",
+        "yawwisht"
+       ],
+       "einundzwanzig",
+       "twenty-one"
+      ],
+      [
+       [
+        "دېرش",
+        "dersh"
+       ],
+       "dreißig",
+       "thirty"
+      ]
+     ]
+    },
+    {
+     "id": "v12",
+     "type": "vocab",
+     "title": {
+      "de": "Wie spät ist es?",
+      "en": "What time is it?"
+     },
+     "words": [
+      [
+       [
+        "څو بجې دي؟",
+        "tso baje di?"
+       ],
+       "wie spät ist es?",
+       "what time is it?"
+      ],
+      [
+       [
+        "ساعت",
+        "saat"
+       ],
+       "die Stunde / die Uhr",
+       "the hour / the clock"
+      ],
+      [
+       [
+        "دقیقه",
+        "daqiqa"
+       ],
+       "die Minute",
+       "the minute"
+      ],
+      [
+       [
+        "نیم",
+        "nim"
+       ],
+       "halb",
+       "half"
+      ],
+      [
+       [
+        "اوس",
+        "os"
+       ],
+       "jetzt",
+       "now"
+      ],
+      [
+       [
+        "وروسته",
+        "wrusta"
+       ],
+       "später",
+       "later"
+      ],
+      [
+       [
+        "مخکې",
+        "makhke"
+       ],
+       "vorher",
+       "before"
+      ],
+      [
+       [
+        "وختي",
+        "wakhti"
+       ],
+       "früh",
+       "early"
+      ],
+      [
+       [
+        "ناوخته",
+        "nawakhta"
+       ],
+       "spät",
+       "late"
+      ],
+      [
+       [
+        "سهار",
+        "sahar"
+       ],
+       "der Morgen",
+       "the morning"
+      ],
+      [
+       [
+        "ماسپښین",
+        "maspakhin"
+       ],
+       "der Nachmittag",
+       "the afternoon"
+      ],
+      [
+       [
+        "ماښام",
+        "makham"
+       ],
+       "der Abend",
+       "the evening"
+      ],
+      [
+       [
+        "شپه",
+        "shpa"
+       ],
+       "die Nacht",
+       "the night"
+      ]
+     ]
+    },
+    {
+     "id": "v13",
+     "type": "vocab",
+     "title": {
+      "de": "Welcher Tag ist heute?",
+      "en": "What day is it today?"
+     },
+     "words": [
+      [
+       [
+        "نن کومه ورځ ده؟",
+        "nan kuma wradz da?"
+       ],
+       "welcher Tag ist heute?",
+       "what day is it today?"
+      ],
+      [
+       [
+        "نن",
+        "nan"
+       ],
+       "heute",
+       "today"
+      ],
+      [
+       [
+        "سبا",
+        "saba"
+       ],
+       "morgen",
+       "tomorrow"
+      ],
+      [
+       [
+        "پرون",
+        "paron"
+       ],
+       "gestern",
+       "yesterday"
+      ],
+      [
+       [
+        "دوشنبه",
+        "dushamba"
+       ],
+       "Montag",
+       "Monday"
+      ],
+      [
+       [
+        "سه شنبه",
+        "seshamba"
+       ],
+       "Dienstag",
+       "Tuesday"
+      ],
+      [
+       [
+        "چهارشنبه",
+        "charshamba"
+       ],
+       "Mittwoch",
+       "Wednesday"
+      ],
+      [
+       [
+        "پنجشنبه",
+        "panjshamba"
+       ],
+       "Donnerstag",
+       "Thursday"
+      ],
+      [
+       [
+        "جمعه",
+        "juma"
+       ],
+       "Freitag",
+       "Friday"
+      ],
+      [
+       [
+        "شنبه",
+        "shamba"
+       ],
+       "Samstag",
+       "Saturday"
+      ],
+      [
+       [
+        "یکشنبه",
+        "yakshamba"
+       ],
+       "Sonntag",
+       "Sunday"
+      ],
+      [
+       [
+        "ورځ",
+        "wradz"
+       ],
+       "der Tag",
+       "the day"
+      ],
+      [
+       [
+        "اونۍ",
+        "wonai"
+       ],
+       "die Woche",
+       "the week"
+      ]
+     ]
+    },
+    {
+     "id": "v14",
+     "type": "vocab",
+     "title": {
+      "de": "Sich vorstellen",
+      "en": "Introducing yourself"
+     },
+     "words": [
+      [
+       [
+        "زما نوم … دی",
+        "zma num … day"
+       ],
+       "ich heiße …",
+       "my name is …"
+      ],
+      [
+       [
+        "ستاسو نوم څه دی؟",
+        "staso num tsa day?"
+       ],
+       "wie heißen Sie?",
+       "what's your name?"
+      ],
+      [
+       [
+        "له تاسو سره په لیدو خوشحاله شوم",
+        "la taso sara pa lido khoshhala shwam"
+       ],
+       "freut mich",
+       "nice to meet you"
+      ],
+      [
+       [
+        "نوم",
+        "num"
+       ],
+       "der Name",
+       "the name"
+      ],
+      [
+       [
+        "زه له … څخه یم",
+        "za la … tsakha yam"
+       ],
+       "ich komme aus …",
+       "I'm from …"
+      ],
+      [
+       [
+        "تاسو له کومه یاست؟",
+        "taso la kuma yast?"
+       ],
+       "woher kommen Sie?",
+       "where are you from?"
+      ],
+      [
+       [
+        "زه په … کې اوسېږم",
+        "za pa … ke osezham"
+       ],
+       "ich wohne in …",
+       "I live in …"
+      ],
+      [
+       [
+        "لږ پښتو وایم",
+        "lazh pakhto wayam"
+       ],
+       "ich spreche ein bisschen Paschtu",
+       "I speak a little Pashto"
+      ],
+      [
+       [
+        "آلمان",
+        "alman"
+       ],
+       "Deutschland",
+       "Germany"
+      ],
+      [
+       [
+        "آلماني",
+        "almani"
+       ],
+       "Deutsch (die Sprache)",
+       "German (the language)"
+      ],
+      [
+       [
+        "انګرېزي",
+        "angrezi"
+       ],
+       "Englisch (die Sprache)",
+       "English (the language)"
+      ],
+      [
+       [
+        "پښتو",
+        "pakhto"
+       ],
+       "Paschtu (die Sprache)",
+       "Pashto (the language)"
+      ]
+     ]
+    },
+    {
+     "id": "v15",
+     "type": "vocab",
+     "title": {
+      "de": "Im Café: bestellen",
+      "en": "At the café: ordering"
+     },
+     "words": [
+      [
+       [
+        "قهوه",
+        "qahwa"
+       ],
+       "der Kaffee",
+       "the coffee"
+      ],
+      [
+       [
+        "چای",
+        "chay"
+       ],
+       "der Tee",
+       "the tea"
+      ],
+      [
+       [
+        "اوبه",
+        "oba"
+       ],
+       "das Wasser",
+       "the water"
+      ],
+      [
+       [
+        "بیر",
+        "bir"
+       ],
+       "das Bier",
+       "the beer"
+      ],
+      [
+       [
+        "شراب",
+        "sharab"
+       ],
+       "der Wein",
+       "the wine"
+      ],
+      [
+       [
+        "جوس",
+        "jus"
+       ],
+       "der Saft",
+       "the juice"
+      ],
+      [
+       [
+        "شیدې",
+        "shide"
+       ],
+       "die Milch",
+       "the milk"
+      ],
+      [
+       [
+        "بوره",
+        "bura"
+       ],
+       "der Zucker",
+       "the sugar"
+      ],
+      [
+       [
+        "ډوډۍ",
+        "dodai"
+       ],
+       "das Brot (auch: das Essen, die Mahlzeit)",
+       "bread (also: food, a meal)"
+      ],
+      [
+       [
+        "یو بل",
+        "yaw bal"
+       ],
+       "noch eins, bitte",
+       "one more, please"
+      ],
+      [
+       [
+        "حساب راکړئ",
+        "hisab rakrai"
+       ],
+       "die Rechnung, bitte",
+       "the bill, please"
+      ]
+     ]
+    },
+    {
+     "id": "v16",
+     "type": "vocab",
+     "title": {
+      "de": "Bezahlen: Was kostet das?",
+      "en": "Paying: how much is it?"
+     },
+     "words": [
+      [
+       [
+        "دا په څو دی؟",
+        "da pa tso day?"
+       ],
+       "wie viel kostet das?",
+       "how much is it?"
+      ],
+      [
+       [
+        "پیسې",
+        "paise"
+       ],
+       "das Geld",
+       "the money"
+      ],
+      [
+       [
+        "افغانۍ",
+        "afghanai"
+       ],
+       "der Afghani",
+       "the afghani"
+      ],
+      [
+       [
+        "کارت",
+        "kart"
+       ],
+       "die Karte (Bankkarte)",
+       "the (bank) card"
+      ],
+      [
+       [
+        "په کارت پیسې ورکولای شم؟",
+        "pa kart paise warkawalay sham?"
+       ],
+       "kann ich mit Karte zahlen?",
+       "can I pay by card?"
+      ],
+      [
+       [
+        "نغدې پیسې",
+        "naghde paise"
+       ],
+       "bar / das Bargeld",
+       "cash"
+      ],
+      [
+       [
+        "بیه",
+        "baya"
+       ],
+       "der Preis",
+       "the price"
+      ],
+      [
+       [
+        "ګران دی",
+        "gran day"
+       ],
+       "es ist teuer",
+       "it's expensive"
+      ],
+      [
+       [
+        "ارزان دی",
+        "arzan day"
+       ],
+       "es ist billig",
+       "it's cheap"
+      ],
+      [
+       [
+        "ډېر ګران دی",
+        "der gran day"
+       ],
+       "das ist zu teuer",
+       "that's too expensive"
+      ],
+      [
+       [
+        "کڅوړه",
+        "katsora"
+       ],
+       "die Tüte",
+       "the bag"
+      ],
+      [
+       [
+        "رسید",
+        "rasid"
+       ],
+       "die Quittung",
+       "the receipt"
+      ]
+     ]
+    },
+    {
+     "id": "v17",
+     "type": "vocab",
+     "title": {
+      "de": "Unterwegs: Fahrkarten & Verkehrsmittel",
+      "en": "Getting around: tickets & transport"
+     },
+     "words": [
+      [
+       [
+        "ټکټ",
+        "tikat"
+       ],
+       "die Fahrkarte / das Ticket",
+       "the ticket"
+      ],
+      [
+       [
+        "… ته یو ټکټ",
+        "… ta yaw tikat"
+       ],
+       "eine Fahrkarte nach …",
+       "a ticket to …"
+      ],
+      [
+       [
+        "… کله ځي؟",
+        "… kala dzi?"
+       ],
+       "wann fährt … ab?",
+       "what time does … leave?"
+      ],
+      [
+       [
+        "بس",
+        "bas"
+       ],
+       "der Bus",
+       "the bus"
+      ],
+      [
+       [
+        "اورګاډی",
+        "orgaday"
+       ],
+       "der Zug",
+       "the train"
+      ],
+      [
+       [
+        "د بس تمځای",
+        "da bas tamdzay"
+       ],
+       "die Haltestelle",
+       "the stop"
+      ],
+      [
+       [
+        "سټېشن",
+        "steshan"
+       ],
+       "der Bahnhof",
+       "the station"
+      ],
+      [
+       [
+        "ټکسي",
+        "taksi"
+       ],
+       "das Taxi",
+       "the taxi"
+      ],
+      [
+       [
+        "هوايي ډګر",
+        "hawayi dagar"
+       ],
+       "der Flughafen",
+       "the airport"
+      ],
+      [
+       [
+        "موټر",
+        "motar"
+       ],
+       "das Auto",
+       "the car"
+      ],
+      [
+       [
+        "الوتکه",
+        "alwataka"
+       ],
+       "das Flugzeug",
+       "the plane"
+      ]
+     ]
+    },
+    {
+     "id": "v18",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Orte in der Stadt",
+      "en": "Important places in town"
+     },
+     "words": [
+      [
+       [
+        "درملتون",
+        "darmaltun"
+       ],
+       "die Apotheke",
+       "the pharmacy"
+      ],
+      [
+       [
+        "سوپرمارکېټ",
+        "supermarket"
+       ],
+       "der Supermarkt",
+       "the supermarket"
+      ],
+      [
+       [
+        "رستورانت",
+        "restorant"
+       ],
+       "das Restaurant",
+       "the restaurant"
+      ],
+      [
+       [
+        "بانک",
+        "bank"
+       ],
+       "die Bank",
+       "the bank"
+      ],
+      [
+       [
+        "دوکان",
+        "dukan"
+       ],
+       "der Laden",
+       "the shop"
+      ],
+      [
+       [
+        "بازار",
+        "bazar"
+       ],
+       "der Markt",
+       "the market"
+      ],
+      [
+       [
+        "روغتون",
+        "roghtun"
+       ],
+       "das Krankenhaus",
+       "the hospital"
+      ],
+      [
+       [
+        "هوټل",
+        "hotal"
+       ],
+       "das Hotel",
+       "the hotel"
+      ],
+      [
+       [
+        "خلاص دی",
+        "khlas day"
+       ],
+       "es ist geöffnet",
+       "it's open"
+      ],
+      [
+       [
+        "بند دی",
+        "band day"
+       ],
+       "es ist geschlossen",
+       "it's closed"
+      ],
+      [
+       [
+        "سړک",
+        "sarak"
+       ],
+       "die Straße",
+       "the street"
+      ],
+      [
+       [
+        "ښار",
+        "khar"
+       ],
+       "die Stadt",
+       "the city / town"
+      ]
+     ]
+    },
+    {
+     "id": "v19",
+     "type": "vocab",
+     "title": {
+      "de": "Im Restaurant",
+      "en": "At the restaurant"
+     },
+     "words": [
+      [
+       [
+        "د دوو کسانو مېز",
+        "da dwo kasano mez"
+       ],
+       "einen Tisch für zwei, bitte",
+       "a table for two, please"
+      ],
+      [
+       [
+        "مینو",
+        "minu"
+       ],
+       "die Speisekarte",
+       "the menu"
+      ],
+      [
+       [
+        "خدمتګار",
+        "khidmatgar"
+       ],
+       "der Kellner",
+       "the waiter"
+      ],
+      [
+       [
+        "خواړه",
+        "khwara"
+       ],
+       "das Essen",
+       "the food"
+      ],
+      [
+       [
+        "غوښه",
+        "ghwakha"
+       ],
+       "das Fleisch",
+       "the meat"
+      ],
+      [
+       [
+        "کب",
+        "kab"
+       ],
+       "der Fisch",
+       "the fish"
+      ],
+      [
+       [
+        "زه غوښه نه خورم",
+        "za ghwakha na khwram"
+       ],
+       "ich esse kein Fleisch (vegetarisch)",
+       "I don't eat meat (vegetarian)"
+      ],
+      [
+       [
+        "خوندور دی",
+        "khwandawar day"
+       ],
+       "lecker",
+       "delicious"
+      ],
+      [
+       [
+        "حساب",
+        "hisab"
+       ],
+       "die Rechnung",
+       "the bill"
+      ],
+      [
+       [
+        "د ماښام ډوډۍ",
+        "da makham dodai"
+       ],
+       "das Abendessen",
+       "the dinner"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u4",
+   "title": {
+    "de": "Einfache Grammatik",
+    "en": "Simple grammar"
+   },
+   "lessons": [
+    {
+     "id": "g04",
+     "type": "grammar",
+     "title": {
+      "de": "Verben in der Gegenwart",
+      "en": "Present-tense verbs"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Die Gegenwart bildet man aus dem Verbstamm plus Personalendung: -م (-am, ich), -ې (-e, du), -ي (-i, er/sie), -و (-u, wir), -ئ (-ai, Sie/ihr), -ي (-i, sie). Beispiel څښل (trinken): څښم, څښې, څښي …"
+       },
+       {
+        "ex": [
+         [
+          [
+           "زه چای څښم.",
+           "za chay tskham."
+          ],
+          "Ich trinke Tee."
+         ],
+         [
+          [
+           "هغه په کابل کې اوسېږي.",
+           "hagha pa kabul ke osezhi."
+          ],
+          "Er/Sie wohnt in Kabul."
+         ],
+         [
+          [
+           "موږ ډوډۍ خورو.",
+           "muzh dodai khwru."
+          ],
+          "Wir essen Brot."
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "The present tense is the verb stem plus a personal ending: -م (-am, I), -ې (-e, you), -ي (-i, he/she), -و (-u, we), -ئ (-ai, you polite/plural), -ي (-i, they). Example څښل (to drink): څښم, څښې, څښي …"
+       },
+       {
+        "ex": [
+         [
+          [
+           "زه چای څښم.",
+           "za chay tskham."
+          ],
+          "I drink tea."
+         ],
+         [
+          [
+           "هغه په کابل کې اوسېږي.",
+           "hagha pa kabul ke osezhi."
+          ],
+          "He/She lives in Kabul."
+         ],
+         [
+          [
+           "موږ ډوډۍ خورو.",
+           "muzh dodai khwru."
+          ],
+          "We eat bread."
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       [
+        "زه چای ___.",
+        "za chay ___."
+       ],
+       [
+        "څښم",
+        "tskham"
+       ],
+       {
+        "de": "Ich trinke Tee.",
+        "en": "I drink tea."
+       },
+       [
+        [
+         "څښم",
+         "tskham"
+        ],
+        [
+         "څښې",
+         "tskhe"
+        ],
+        [
+         "څښي",
+         "tskhi"
+        ]
+       ]
+      ],
+      [
+       [
+        "ته چای ___؟",
+        "ta chay ___?"
+       ],
+       [
+        "څښې",
+        "tskhe"
+       ],
+       {
+        "de": "Trinkst du Tee?",
+        "en": "Do you drink tea?"
+       },
+       [
+        [
+         "څښم",
+         "tskham"
+        ],
+        [
+         "څښې",
+         "tskhe"
+        ],
+        [
+         "څښي",
+         "tskhi"
+        ]
+       ]
+      ],
+      [
+       [
+        "هغه په کابل کې ___.",
+        "hagha pa kabul ke ___."
+       ],
+       [
+        "اوسېږي",
+        "osezhi"
+       ],
+       {
+        "de": "Er/Sie wohnt in Kabul.",
+        "en": "He/She lives in Kabul."
+       },
+       [
+        [
+         "اوسېږم",
+         "osezham"
+        ],
+        [
+         "اوسېږي",
+         "osezhi"
+        ]
+       ]
+      ],
+      [
+       [
+        "موږ ډوډۍ ___.",
+        "muzh dodai ___."
+       ],
+       [
+        "خورو",
+        "khwru"
+       ],
+       {
+        "de": "Wir essen Brot.",
+        "en": "We eat bread."
+       },
+       [
+        [
+         "خورو",
+         "khwru"
+        ],
+        [
+         "خورم",
+         "khwram"
+        ]
+       ]
+      ],
+      [
+       [
+        "زه لږ پښتو ___.",
+        "za lazh pakhto ___."
+       ],
+       [
+        "وایم",
+        "wayam"
+       ],
+       {
+        "de": "Ich spreche ein wenig Paschtu.",
+        "en": "I speak a little Pashto."
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g05",
+     "type": "grammar",
+     "title": {
+      "de": "Höfliche Bitten",
+      "en": "Polite requests"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Höfliche Bitten enden auf -ئ (-ai) oder -است (-ast), oft mit der Vorsilbe و (wa-/w-): وکړئ (wakrai, „machen Sie“), ووایاست (wwayast, „sagen Sie“), راکړئ (rakrai, „geben Sie mir“). Mit مهرباني (mehrabani, „Freundlichkeit“) davor wird daraus „bitte“."
+       },
+       {
+        "ex": [
+         [
+          [
+           "مهرباني وکړئ، اوبه راکړئ.",
+           "mehrabani wakrai, oba rakrai."
+          ],
+          "Wasser, bitte."
+         ],
+         [
+          [
+           "ورو خبرې وکړئ.",
+           "wro khabare wakrai."
+          ],
+          "Bitte langsam sprechen."
+         ],
+         [
+          [
+           "بیا یې ووایاست.",
+           "bya ye wwayast."
+          ],
+          "Bitte noch einmal sagen."
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "Polite requests end in -ئ (-ai) or -است (-ast), often with the prefix و (wa-/w-): وکړئ (wakrai, “do”), ووایاست (wwayast, “say”), راکړئ (rakrai, “give me”). Put مهرباني (mehrabani, “kindness”) in front to make it “please”."
+       },
+       {
+        "ex": [
+         [
+          [
+           "مهرباني وکړئ، اوبه راکړئ.",
+           "mehrabani wakrai, oba rakrai."
+          ],
+          "Water, please."
+         ],
+         [
+          [
+           "ورو خبرې وکړئ.",
+           "wro khabare wakrai."
+          ],
+          "Please speak slowly."
+         ],
+         [
+          [
+           "بیا یې ووایاست.",
+           "bya ye wwayast."
+          ],
+          "Please say it again."
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       [
+        "اوبه ___.",
+        "oba ___."
+       ],
+       [
+        "راکړئ",
+        "rakrai"
+       ],
+       {
+        "de": "Wasser, bitte. (Geben Sie mir Wasser.)",
+        "en": "Water, please. (Give me water.)"
+       },
+       [
+        [
+         "راکړئ",
+         "rakrai"
+        ],
+        [
+         "څښم",
+         "tskham"
+        ]
+       ]
+      ],
+      [
+       [
+        "حساب ___.",
+        "hisab ___."
+       ],
+       [
+        "راکړئ",
+        "rakrai"
+       ],
+       {
+        "de": "Die Rechnung, bitte.",
+        "en": "The bill, please."
+       },
+       [
+        [
+         "راکړئ",
+         "rakrai"
+        ],
+        [
+         "خورم",
+         "khwram"
+        ]
+       ]
+      ],
+      [
+       [
+        "ورو خبرې ___.",
+        "wro khabare ___."
+       ],
+       [
+        "وکړئ",
+        "wakrai"
+       ],
+       {
+        "de": "Bitte langsam sprechen.",
+        "en": "Please speak slowly."
+       },
+       [
+        [
+         "وکړئ",
+         "wakrai"
+        ],
+        [
+         "وایم",
+         "wayam"
+        ]
+       ]
+      ],
+      [
+       [
+        "بیا یې ___.",
+        "bya ye ___."
+       ],
+       [
+        "ووایاست",
+        "wwayast"
+       ],
+       {
+        "de": "Bitte noch einmal sagen.",
+        "en": "Please say it again."
+       },
+       [
+        [
+         "ووایاست",
+         "wwayast"
+        ],
+        [
+         "وایم",
+         "wayam"
+        ]
+       ]
+      ],
+      [
+       [
+        "مهرباني ___.",
+        "mehrabani ___."
+       ],
+       [
+        "وکړئ",
+        "wakrai"
+       ],
+       {
+        "de": "Bitte.",
+        "en": "Please."
+       },
+       null
+      ]
+     ]
+    }
+   ],
+   "subtitle": {
+    "de": "Verben in der Gegenwart, höfliche Bitten",
+    "en": "present-tense verbs, polite requests"
+   }
+  }
+ ]
+}

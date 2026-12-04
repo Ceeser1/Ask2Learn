@@ -1,0 +1,1877 @@
+{
+ "id": "en-GB",
+ "language": "en",
+ "tag": "EN",
+ "name": {
+  "de": "Englisch (Großbritannien)"
+ },
+ "short": {
+  "de": "Englisch"
+ },
+ "variant": {
+  "de": "Britisches Englisch – wo Amerikaner anders sagen, steht es dabei"
+ },
+ "level": "A1",
+ "coverage": {
+  "de": "A1 Teile 1–4 – wird erweitert"
+ },
+ "natives": [
+  "de"
+ ],
+ "accents": "",
+ "articles": [
+  "the",
+  "a",
+  "an",
+  "to"
+ ],
+ "equivalents": {},
+ "units": [
+  {
+   "id": "u1",
+   "title": {
+    "de": "Grundwortschatz"
+   },
+   "subtitle": {
+    "de": "Die Wörter, die du überall brauchst"
+   },
+   "lessons": [
+    {
+     "id": "v01",
+     "type": "vocab",
+     "title": {
+      "de": "Begrüßen & Höflichkeit"
+     },
+     "notes": [
+      {
+       "de": "„How are you?“ ist oft nur eine Begrüßung, keine echte Frage. Die Antwort ist kurz: „Fine, thanks – and you?“"
+      }
+     ],
+     "words": [
+      [
+       "hello",
+       "hallo"
+      ],
+      [
+       "thank you",
+       "danke"
+      ],
+      [
+       "please",
+       "bitte"
+      ],
+      [
+       "sorry",
+       "Entschuldigung"
+      ],
+      [
+       "you're welcome",
+       "gern geschehen"
+      ],
+      [
+       "good morning",
+       "guten Morgen"
+      ],
+      [
+       "good afternoon",
+       "guten Tag (nachmittags)"
+      ],
+      [
+       "good evening",
+       "guten Abend"
+      ],
+      [
+       "how are you?",
+       "wie geht's?"
+      ],
+      [
+       "fine, thanks",
+       "gut, danke"
+      ],
+      [
+       "goodbye",
+       "tschüss / auf Wiedersehen"
+      ],
+      [
+       "see you later",
+       "bis später"
+      ],
+      [
+       "hi",
+       "hallo (locker)"
+      ]
+     ]
+    },
+    {
+     "id": "v02",
+     "type": "vocab",
+     "title": {
+      "de": "Kleine Wörter"
+     },
+     "words": [
+      [
+       "yes",
+       "ja"
+      ],
+      [
+       "no",
+       "nein"
+      ],
+      [
+       "not",
+       "nicht"
+      ],
+      [
+       "and",
+       "und"
+      ],
+      [
+       "but",
+       "aber"
+      ],
+      [
+       "or",
+       "oder"
+      ],
+      [
+       "with",
+       "mit"
+      ],
+      [
+       "very",
+       "sehr"
+      ],
+      [
+       "here",
+       "hier"
+      ],
+      [
+       "there",
+       "dort"
+      ],
+      [
+       "also",
+       "auch"
+      ],
+      [
+       "maybe",
+       "vielleicht"
+      ]
+     ]
+    },
+    {
+     "id": "v03",
+     "type": "vocab",
+     "title": {
+      "de": "Personen"
+     },
+     "notes": [
+      {
+       "de": "you heißt du, Sie und ihr – Englisch unterscheidet das nicht. Höflich wird man mit please, could you … und thank you."
+      }
+     ],
+     "words": [
+      [
+       "I",
+       "ich"
+      ],
+      [
+       "you",
+       "du / Sie / ihr"
+      ],
+      [
+       "he",
+       "er"
+      ],
+      [
+       "she",
+       "sie (eine Person)"
+      ],
+      [
+       "we",
+       "wir"
+      ],
+      [
+       "they",
+       "sie (mehrere)"
+      ],
+      [
+       "person",
+       "die Person"
+      ],
+      [
+       "man",
+       "der Mann"
+      ],
+      [
+       "woman",
+       "die Frau"
+      ],
+      [
+       "friend",
+       "der Freund / die Freundin"
+      ]
+     ]
+    },
+    {
+     "id": "v04",
+     "type": "vocab",
+     "title": {
+      "de": "Fragewörter"
+     },
+     "words": [
+      [
+       "where",
+       "wo"
+      ],
+      [
+       "what",
+       "was"
+      ],
+      [
+       "who",
+       "wer"
+      ],
+      [
+       "when",
+       "wann"
+      ],
+      [
+       "how",
+       "wie"
+      ],
+      [
+       "how much",
+       "wie viel"
+      ],
+      [
+       "which",
+       "welche(r, s)"
+      ],
+      [
+       "why",
+       "warum"
+      ],
+      [
+       "because",
+       "weil"
+      ],
+      [
+       "where from",
+       "woher"
+      ],
+      [
+       "what time",
+       "um wie viel Uhr"
+      ]
+     ]
+    },
+    {
+     "id": "v05",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Verben 1"
+     },
+     "words": [
+      [
+       "to be",
+       "sein"
+      ],
+      [
+       "to have",
+       "haben"
+      ],
+      [
+       "to want",
+       "wollen"
+      ],
+      [
+       "can",
+       "können"
+      ],
+      [
+       "to go",
+       "gehen"
+      ],
+      [
+       "to come",
+       "kommen"
+      ],
+      [
+       "to speak",
+       "sprechen"
+      ],
+      [
+       "to eat",
+       "essen"
+      ],
+      [
+       "to drink",
+       "trinken"
+      ],
+      [
+       "to do / to make",
+       "tun / machen"
+      ],
+      [
+       "to live",
+       "wohnen"
+      ],
+      [
+       "to give",
+       "geben"
+      ]
+     ]
+    },
+    {
+     "id": "v06",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Verben 2"
+     },
+     "words": [
+      [
+       "to understand",
+       "verstehen"
+      ],
+      [
+       "to know",
+       "wissen"
+      ],
+      [
+       "to need",
+       "brauchen"
+      ],
+      [
+       "to pay",
+       "bezahlen"
+      ],
+      [
+       "to buy",
+       "kaufen"
+      ],
+      [
+       "to like",
+       "mögen"
+      ],
+      [
+       "to see",
+       "sehen"
+      ],
+      [
+       "to work",
+       "arbeiten"
+      ],
+      [
+       "to read",
+       "lesen"
+      ],
+      [
+       "to write",
+       "schreiben"
+      ],
+      [
+       "to hear",
+       "hören"
+      ],
+      [
+       "to sleep",
+       "schlafen"
+      ]
+     ]
+    },
+    {
+     "id": "v07",
+     "type": "vocab",
+     "title": {
+      "de": "Zahlen 0–10"
+     },
+     "words": [
+      [
+       "zero",
+       "null"
+      ],
+      [
+       "one",
+       "eins"
+      ],
+      [
+       "two",
+       "zwei"
+      ],
+      [
+       "three",
+       "drei"
+      ],
+      [
+       "four",
+       "vier"
+      ],
+      [
+       "five",
+       "fünf"
+      ],
+      [
+       "six",
+       "sechs"
+      ],
+      [
+       "seven",
+       "sieben"
+      ],
+      [
+       "eight",
+       "acht"
+      ],
+      [
+       "nine",
+       "neun"
+      ],
+      [
+       "ten",
+       "zehn"
+      ],
+      [
+       "number",
+       "die Zahl / die Nummer"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u2",
+   "title": {
+    "de": "Erste Grammatik"
+   },
+   "lessons": [
+    {
+     "id": "g01",
+     "type": "grammar",
+     "title": {
+      "de": "to be: I am, you are, he is"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "„Sein“ hat im Präsens drei Formen. Im Gespräch zieht man sie fast immer zusammen."
+       },
+       {
+        "table": [
+         [
+          "Person",
+          "lang",
+          "kurz"
+         ],
+         [
+          "I",
+          "I am",
+          "I'm"
+         ],
+         [
+          "you / we / they",
+          "you are",
+          "you're"
+         ],
+         [
+          "he / she / it",
+          "he is",
+          "he's"
+         ]
+        ]
+       },
+       {
+        "ex": [
+         [
+          "I'm from Germany.",
+          "Ich komme aus Deutschland."
+         ],
+         [
+          "She's a doctor.",
+          "Sie ist Ärztin."
+         ],
+         [
+          "We're on holiday.",
+          "Wir sind im Urlaub."
+         ]
+        ]
+       },
+       {
+        "tip": "Berufe brauchen im Englischen ein a: She's a doctor (nicht: She's doctor)."
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "I ___ from Germany.",
+       "am",
+       {
+        "de": "Ich komme aus Deutschland."
+       },
+       [
+        "am",
+        "is",
+        "are"
+       ]
+      ],
+      [
+       "She ___ a doctor.",
+       "is",
+       {
+        "de": "Sie ist Ärztin."
+       },
+       [
+        "am",
+        "is",
+        "are"
+       ]
+      ],
+      [
+       "We ___ on holiday.",
+       "are",
+       {
+        "de": "Wir sind im Urlaub."
+       },
+       [
+        "am",
+        "is",
+        "are"
+       ]
+      ],
+      [
+       "___ you tired?",
+       "Are",
+       {
+        "de": "Bist du müde?"
+       },
+       [
+        "Am",
+        "Is",
+        "Are"
+       ]
+      ],
+      [
+       "It ___ very expensive.",
+       "is",
+       {
+        "de": "Es ist sehr teuer."
+       },
+       [
+        "am",
+        "is",
+        "are"
+       ]
+      ],
+      [
+       "They ___ my friends.",
+       "are",
+       {
+        "de": "Sie sind meine Freunde."
+       },
+       null
+      ],
+      [
+       "I'm ___ teacher.",
+       "a",
+       {
+        "de": "Ich bin Lehrer(in)."
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g02",
+     "type": "grammar",
+     "title": {
+      "de": "a, an, the"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Englisch hat kein Geschlecht: the heißt der, die und das. „Ein / eine“ ist a – vor einem Vokal-Laut an."
+       },
+       {
+        "ex": [
+         [
+          "the train, the station, the ticket",
+          "der Zug, der Bahnhof, die Fahrkarte"
+         ],
+         [
+          "a ticket, an apple",
+          "eine Fahrkarte, ein Apfel"
+         ],
+         [
+          "an hour",
+          "eine Stunde (h wird nicht gesprochen)"
+         ]
+        ]
+       },
+       {
+        "tip": "Entscheidend ist der Laut, nicht der Buchstabe: an hour (h stumm), aber a university (gesprochen „ju…“)."
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "___ apple",
+       "an",
+       {
+        "de": "ein Apfel"
+       },
+       [
+        "a",
+        "an",
+        "the"
+       ]
+      ],
+      [
+       "___ ticket to London",
+       "a",
+       {
+        "de": "eine Fahrkarte nach London"
+       },
+       [
+        "a",
+        "an"
+       ]
+      ],
+      [
+       "___ hour",
+       "an",
+       {
+        "de": "eine Stunde"
+       },
+       [
+        "a",
+        "an"
+       ]
+      ],
+      [
+       "Where is ___ station?",
+       "the",
+       {
+        "de": "Wo ist der Bahnhof?"
+       },
+       [
+        "a",
+        "an",
+        "the"
+       ]
+      ],
+      [
+       "I'd like ___ coffee, please.",
+       "a",
+       {
+        "de": "Ich hätte gern einen Kaffee."
+       },
+       [
+        "a",
+        "an",
+        "the"
+       ]
+      ],
+      [
+       "___ bill, please.",
+       "The",
+       {
+        "de": "Die Rechnung, bitte."
+       },
+       null
+      ],
+      [
+       "It's ___ old car.",
+       "an",
+       {
+        "de": "Es ist ein altes Auto."
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g03",
+     "type": "grammar",
+     "title": {
+      "de": "Verneinung & Fragen mit do"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Normale Verben verneint man mit don't (do not), bei he / she / it mit doesn't. Fragen beginnen mit Do bzw. Does."
+       },
+       {
+        "ex": [
+         [
+          "I don't understand.",
+          "Ich verstehe nicht."
+         ],
+         [
+          "She doesn't eat meat.",
+          "Sie isst kein Fleisch."
+         ],
+         [
+          "Do you speak German?",
+          "Sprechen Sie Deutsch?"
+         ],
+         [
+          "Does it hurt?",
+          "Tut es weh?"
+         ]
+        ]
+       },
+       {
+        "tip": "Bei to be und can braucht man kein do: I'm not tired. Can you help me? Is it far?"
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "I ___ understand.",
+       "don't",
+       {
+        "de": "Ich verstehe nicht."
+       },
+       [
+        "don't",
+        "doesn't",
+        "not"
+       ]
+      ],
+      [
+       "She ___ eat meat.",
+       "doesn't",
+       {
+        "de": "Sie isst kein Fleisch."
+       },
+       [
+        "don't",
+        "doesn't",
+        "isn't"
+       ]
+      ],
+      [
+       "___ you speak German?",
+       "Do",
+       {
+        "de": "Sprechen Sie Deutsch?"
+       },
+       [
+        "Do",
+        "Does",
+        "Are"
+       ]
+      ],
+      [
+       "___ he live here?",
+       "Does",
+       {
+        "de": "Wohnt er hier?"
+       },
+       [
+        "Do",
+        "Does",
+        "Is"
+       ]
+      ],
+      [
+       "___ it far?",
+       "Is",
+       {
+        "de": "Ist es weit?"
+       },
+       [
+        "Do",
+        "Does",
+        "Is"
+       ]
+      ],
+      [
+       "I ___ know.",
+       "don't",
+       {
+        "de": "Ich weiß nicht."
+       },
+       null
+      ],
+      [
+       "___ you have a room?",
+       "Do",
+       {
+        "de": "Haben Sie ein Zimmer?"
+       },
+       null
+      ]
+     ]
+    }
+   ],
+   "subtitle": {
+    "de": "to be, a / an / the, Verneinung & Fragen mit do"
+   }
+  },
+  {
+   "id": "u3",
+   "title": {
+    "de": "Einfache Bitten & Fragen"
+   },
+   "subtitle": {
+    "de": "Wo bin ich? Wo ist …? Können Sie bitte …? Uhrzeit, Datum, bestellen, bezahlen, Fahrkarten"
+   },
+   "lessons": [
+    {
+     "id": "v08",
+     "type": "vocab",
+     "title": {
+      "de": "Wo bin ich? Wo ist …?"
+     },
+     "words": [
+      [
+       "where am I?",
+       "wo bin ich?"
+      ],
+      [
+       "I'm lost",
+       "ich habe mich verlaufen"
+      ],
+      [
+       "where are the toilets?",
+       "wo ist die Toilette?"
+      ],
+      [
+       "toilet",
+       "die Toilette"
+      ],
+      [
+       "where is …?",
+       "wo ist …?"
+      ],
+      [
+       "is it far?",
+       "ist es weit?"
+      ],
+      [
+       "left",
+       "links"
+      ],
+      [
+       "right",
+       "rechts"
+      ],
+      [
+       "straight on",
+       "geradeaus"
+      ],
+      [
+       "near",
+       "nah / in der Nähe"
+      ],
+      [
+       "far",
+       "weit weg"
+      ],
+      [
+       "map",
+       "die Landkarte / der Stadtplan"
+      ]
+     ]
+    },
+    {
+     "id": "v09",
+     "type": "vocab",
+     "title": {
+      "de": "Können Sie bitte …? Einfache Bitten"
+     },
+     "words": [
+      [
+       "can you help me?",
+       "können Sie mir helfen?"
+      ],
+      [
+       "help!",
+       "Hilfe!"
+      ],
+      [
+       "could you tell me …?",
+       "können Sie mir sagen …?"
+      ],
+      [
+       "could you show me?",
+       "können Sie es mir zeigen?"
+      ],
+      [
+       "could you write it down?",
+       "können Sie das aufschreiben?"
+      ],
+      [
+       "may I …?",
+       "darf ich …?"
+      ],
+      [
+       "do you have …?",
+       "haben Sie …?"
+      ],
+      [
+       "I'd like …",
+       "ich hätte gern …"
+      ],
+      [
+       "I need …",
+       "ich brauche …"
+      ],
+      [
+       "just a moment, please",
+       "einen Moment, bitte"
+      ],
+      [
+       "excuse me",
+       "Entschuldigung, darf ich mal?"
+      ]
+     ]
+    },
+    {
+     "id": "v10",
+     "type": "vocab",
+     "title": {
+      "de": "Wenn du nicht verstehst"
+     },
+     "words": [
+      [
+       "I don't understand",
+       "ich verstehe nicht"
+      ],
+      [
+       "could you repeat that?",
+       "können Sie das wiederholen?"
+      ],
+      [
+       "more slowly, please",
+       "langsamer, bitte"
+      ],
+      [
+       "do you speak German?",
+       "sprechen Sie Deutsch?"
+      ],
+      [
+       "I don't know",
+       "ich weiß nicht"
+      ],
+      [
+       "how do you say … in English?",
+       "wie sagt man … auf Englisch?"
+      ],
+      [
+       "what does … mean?",
+       "was bedeutet …?"
+      ],
+      [
+       "word",
+       "das Wort"
+      ],
+      [
+       "OK",
+       "in Ordnung / okay"
+      ],
+      [
+       "of course",
+       "klar / natürlich"
+      ],
+      [
+       "no problem",
+       "kein Problem"
+      ]
+     ]
+    },
+    {
+     "id": "v11",
+     "type": "vocab",
+     "title": {
+      "de": "Zahlen 11–30"
+     },
+     "words": [
+      [
+       "eleven",
+       "elf"
+      ],
+      [
+       "twelve",
+       "zwölf"
+      ],
+      [
+       "thirteen",
+       "dreizehn"
+      ],
+      [
+       "fourteen",
+       "vierzehn"
+      ],
+      [
+       "fifteen",
+       "fünfzehn"
+      ],
+      [
+       "sixteen",
+       "sechzehn"
+      ],
+      [
+       "seventeen",
+       "siebzehn"
+      ],
+      [
+       "eighteen",
+       "achtzehn"
+      ],
+      [
+       "nineteen",
+       "neunzehn"
+      ],
+      [
+       "twenty",
+       "zwanzig"
+      ],
+      [
+       "twenty-one",
+       "einundzwanzig"
+      ],
+      [
+       "thirty",
+       "dreißig"
+      ]
+     ]
+    },
+    {
+     "id": "v12",
+     "type": "vocab",
+     "title": {
+      "de": "Wie spät ist es?"
+     },
+     "notes": [
+      {
+       "de": "Achtung: „half past three“ ist 3:30 – also „halb vier“, nicht „halb drei“!"
+      }
+     ],
+     "words": [
+      [
+       "what time is it?",
+       "wie spät ist es?"
+      ],
+      [
+       "hour",
+       "die Stunde / die Uhr"
+      ],
+      [
+       "minute",
+       "die Minute"
+      ],
+      [
+       "half past",
+       "halb (half past three = 3:30 = halb vier!)"
+      ],
+      [
+       "now",
+       "jetzt"
+      ],
+      [
+       "later",
+       "später"
+      ],
+      [
+       "before",
+       "vorher"
+      ],
+      [
+       "early",
+       "früh"
+      ],
+      [
+       "late",
+       "spät"
+      ],
+      [
+       "morning",
+       "der Morgen"
+      ],
+      [
+       "afternoon",
+       "der Nachmittag"
+      ],
+      [
+       "evening",
+       "der Abend"
+      ],
+      [
+       "night",
+       "die Nacht"
+      ],
+      [
+       "quarter past",
+       "Viertel nach"
+      ],
+      [
+       "quarter to",
+       "Viertel vor"
+      ]
+     ]
+    },
+    {
+     "id": "v13",
+     "type": "vocab",
+     "title": {
+      "de": "Welcher Tag ist heute?"
+     },
+     "words": [
+      [
+       "what day is it today?",
+       "welcher Tag ist heute?"
+      ],
+      [
+       "today",
+       "heute"
+      ],
+      [
+       "tomorrow",
+       "morgen"
+      ],
+      [
+       "yesterday",
+       "gestern"
+      ],
+      [
+       "Monday",
+       "Montag"
+      ],
+      [
+       "Tuesday",
+       "Dienstag"
+      ],
+      [
+       "Wednesday",
+       "Mittwoch"
+      ],
+      [
+       "Thursday",
+       "Donnerstag"
+      ],
+      [
+       "Friday",
+       "Freitag"
+      ],
+      [
+       "Saturday",
+       "Samstag"
+      ],
+      [
+       "Sunday",
+       "Sonntag"
+      ],
+      [
+       "day",
+       "der Tag"
+      ],
+      [
+       "week",
+       "die Woche"
+      ]
+     ]
+    },
+    {
+     "id": "v14",
+     "type": "vocab",
+     "title": {
+      "de": "Sich vorstellen"
+     },
+     "words": [
+      [
+       "my name is …",
+       "ich heiße …"
+      ],
+      [
+       "what's your name?",
+       "wie heißen Sie?"
+      ],
+      [
+       "nice to meet you",
+       "freut mich"
+      ],
+      [
+       "name",
+       "der Name"
+      ],
+      [
+       "I'm from …",
+       "ich komme aus …"
+      ],
+      [
+       "where are you from?",
+       "woher kommen Sie?"
+      ],
+      [
+       "I live in …",
+       "ich wohne in …"
+      ],
+      [
+       "I speak a little English",
+       "ich spreche ein bisschen Englisch"
+      ],
+      [
+       "Germany",
+       "Deutschland"
+      ],
+      [
+       "German",
+       "Deutsch (die Sprache)"
+      ],
+      [
+       "English",
+       "Englisch (die Sprache)"
+      ]
+     ]
+    },
+    {
+     "id": "v15",
+     "type": "vocab",
+     "title": {
+      "de": "Im Café: bestellen"
+     },
+     "words": [
+      [
+       "coffee",
+       "der Kaffee"
+      ],
+      [
+       "tea",
+       "der Tee"
+      ],
+      [
+       "water",
+       "das Wasser"
+      ],
+      [
+       "beer",
+       "das Bier"
+      ],
+      [
+       "wine",
+       "der Wein"
+      ],
+      [
+       "juice",
+       "der Saft"
+      ],
+      [
+       "milk",
+       "die Milch"
+      ],
+      [
+       "sugar",
+       "der Zucker"
+      ],
+      [
+       "bread",
+       "das Brot"
+      ],
+      [
+       "another one, please",
+       "noch eins, bitte"
+      ],
+      [
+       "the bill, please",
+       "die Rechnung, bitte"
+      ]
+     ]
+    },
+    {
+     "id": "v16",
+     "type": "vocab",
+     "title": {
+      "de": "Bezahlen: Was kostet das?"
+     },
+     "notes": [
+      {
+       "de": "In Großbritannien zahlt man mit dem Pfund (£), in Irland mit dem Euro, in den USA mit dem Dollar."
+      }
+     ],
+     "words": [
+      [
+       "how much is it?",
+       "wie viel kostet das?"
+      ],
+      [
+       "money",
+       "das Geld"
+      ],
+      [
+       "pound",
+       "das Pfund"
+      ],
+      [
+       "card",
+       "die Karte (Bankkarte)"
+      ],
+      [
+       "can I pay by card?",
+       "kann ich mit Karte zahlen?"
+      ],
+      [
+       "cash",
+       "bar / das Bargeld"
+      ],
+      [
+       "price",
+       "der Preis"
+      ],
+      [
+       "expensive",
+       "teuer"
+      ],
+      [
+       "cheap",
+       "billig"
+      ],
+      [
+       "that's too expensive",
+       "das ist zu teuer"
+      ],
+      [
+       "bag",
+       "die Tüte"
+      ],
+      [
+       "receipt",
+       "die Quittung"
+      ]
+     ]
+    },
+    {
+     "id": "v17",
+     "type": "vocab",
+     "title": {
+      "de": "Unterwegs: Fahrkarten & Verkehrsmittel"
+     },
+     "words": [
+      [
+       "ticket",
+       "die Fahrkarte / das Ticket"
+      ],
+      [
+       "a ticket to …",
+       "eine Fahrkarte nach …"
+      ],
+      [
+       "what time does … leave?",
+       "wann fährt … ab?"
+      ],
+      [
+       "bus",
+       "der Bus"
+      ],
+      [
+       "train",
+       "der Zug"
+      ],
+      [
+       "the Underground",
+       "die U-Bahn (London: „the Tube“)"
+      ],
+      [
+       "bus stop",
+       "die Haltestelle"
+      ],
+      [
+       "station",
+       "der Bahnhof"
+      ],
+      [
+       "taxi",
+       "das Taxi"
+      ],
+      [
+       "airport",
+       "der Flughafen"
+      ],
+      [
+       "car",
+       "das Auto"
+      ],
+      [
+       "plane",
+       "das Flugzeug"
+      ]
+     ]
+    },
+    {
+     "id": "v18",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Orte in der Stadt"
+     },
+     "words": [
+      [
+       "chemist's",
+       "die Apotheke (US: pharmacy)"
+      ],
+      [
+       "supermarket",
+       "der Supermarkt"
+      ],
+      [
+       "cash machine",
+       "der Geldautomat (US: ATM)"
+      ],
+      [
+       "restaurant",
+       "das Restaurant"
+      ],
+      [
+       "bank",
+       "die Bank"
+      ],
+      [
+       "shop",
+       "der Laden"
+      ],
+      [
+       "market",
+       "der Markt"
+      ],
+      [
+       "hospital",
+       "das Krankenhaus"
+      ],
+      [
+       "hotel",
+       "das Hotel"
+      ],
+      [
+       "open",
+       "geöffnet / offen"
+      ],
+      [
+       "closed",
+       "geschlossen"
+      ],
+      [
+       "street",
+       "die Straße"
+      ],
+      [
+       "city",
+       "die Stadt"
+      ]
+     ]
+    },
+    {
+     "id": "v19",
+     "type": "vocab",
+     "title": {
+      "de": "Im Restaurant"
+     },
+     "words": [
+      [
+       "a table for two, please",
+       "einen Tisch für zwei, bitte"
+      ],
+      [
+       "menu",
+       "die Speisekarte"
+      ],
+      [
+       "waiter",
+       "der Kellner"
+      ],
+      [
+       "food",
+       "das Essen"
+      ],
+      [
+       "meat",
+       "das Fleisch"
+      ],
+      [
+       "fish",
+       "der Fisch"
+      ],
+      [
+       "I'm vegetarian",
+       "vegetarisch"
+      ],
+      [
+       "delicious",
+       "lecker"
+      ],
+      [
+       "bill",
+       "die Rechnung (US: check)"
+      ],
+      [
+       "enjoy your meal",
+       "guten Appetit"
+      ],
+      [
+       "cheers!",
+       "Prost!"
+      ],
+      [
+       "dinner",
+       "das Abendessen"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u4",
+   "title": {
+    "de": "Einfache Grammatik"
+   },
+   "lessons": [
+    {
+     "id": "g04",
+     "type": "grammar",
+     "title": {
+      "de": "Simple Present: he, she, it – das s muss mit"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Für Gewohnheiten und Fakten nimmt man das Simple Present. Es ist fast immer die Grundform – nur bei he / she / it kommt ein -s dazu."
+       },
+       {
+        "ex": [
+         [
+          "I work in Berlin.",
+          "Ich arbeite in Berlin."
+         ],
+         [
+          "She works in London.",
+          "Sie arbeitet in London."
+         ],
+         [
+          "The bus leaves at ten.",
+          "Der Bus fährt um zehn."
+         ]
+        ]
+       },
+       {
+        "tip": "Unregelmäßig: have → he has, go → she goes, do → it does."
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "She ___ in London.",
+       "works",
+       {
+        "de": "Sie arbeitet in London."
+       },
+       [
+        "work",
+        "works"
+       ]
+      ],
+      [
+       "I ___ in Berlin.",
+       "live",
+       {
+        "de": "Ich wohne in Berlin."
+       },
+       [
+        "live",
+        "lives"
+       ]
+      ],
+      [
+       "The train ___ at nine.",
+       "leaves",
+       {
+        "de": "Der Zug fährt um neun."
+       },
+       [
+        "leave",
+        "leaves"
+       ]
+      ],
+      [
+       "He ___ two children.",
+       "has",
+       {
+        "de": "Er hat zwei Kinder."
+       },
+       [
+        "have",
+        "has",
+        "haves"
+       ]
+      ],
+      [
+       "We ___ coffee every morning.",
+       "drink",
+       {
+        "de": "Wir trinken jeden Morgen Kaffee."
+       },
+       [
+        "drink",
+        "drinks"
+       ]
+      ],
+      [
+       "My friend ___ German.",
+       "speaks",
+       {
+        "de": "Mein Freund spricht Deutsch."
+       },
+       null
+      ],
+      [
+       "It ___ ten pounds.",
+       "costs",
+       {
+        "de": "Es kostet zehn Pfund."
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g05",
+     "type": "grammar",
+     "title": {
+      "de": "Present Continuous: gerade jetzt"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Was gerade jetzt passiert, bildet man mit am / is / are + Verb mit -ing:"
+       },
+       {
+        "ex": [
+         [
+          "I'm looking for the station.",
+          "Ich suche (gerade) den Bahnhof."
+         ],
+         [
+          "She's waiting outside.",
+          "Sie wartet draußen."
+         ],
+         [
+          "What are you doing?",
+          "Was machst du gerade?"
+         ]
+        ]
+       },
+       {
+        "tip": "Deutsch sagt beides mit „ich suche“. Englisch trennt: I look … (allgemein) und I'm looking … (jetzt gerade)."
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "I'm ___ for the station.",
+       "looking",
+       {
+        "de": "Ich suche den Bahnhof."
+       },
+       [
+        "look",
+        "looks",
+        "looking"
+       ]
+      ],
+      [
+       "She ___ waiting outside.",
+       "is",
+       {
+        "de": "Sie wartet draußen."
+       },
+       [
+        "am",
+        "is",
+        "are"
+       ]
+      ],
+      [
+       "What are you ___?",
+       "doing",
+       {
+        "de": "Was machst du gerade?"
+       },
+       [
+        "do",
+        "does",
+        "doing"
+       ]
+      ],
+      [
+       "We ___ having dinner.",
+       "are",
+       {
+        "de": "Wir essen gerade zu Abend."
+       },
+       [
+        "am",
+        "is",
+        "are"
+       ]
+      ],
+      [
+       "It's ___.",
+       "raining",
+       {
+        "de": "Es regnet (gerade)."
+       },
+       [
+        "rain",
+        "rains",
+        "raining"
+       ]
+      ],
+      [
+       "I'm ___ to my friend.",
+       "talking",
+       {
+        "de": "Ich rede gerade mit meinem Freund."
+       },
+       null
+      ],
+      [
+       "They ___ sleeping.",
+       "are",
+       {
+        "de": "Sie schlafen gerade."
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g06",
+     "type": "grammar",
+     "title": {
+      "de": "can & would like – höflich fragen"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "can (können) bleibt immer gleich und braucht kein do: I can, she can, can you …? Höflicher ist could."
+       },
+       {
+        "ex": [
+         [
+          "Can you help me?",
+          "Können Sie mir helfen?"
+         ],
+         [
+          "Could you show me on the map?",
+          "Könnten Sie es mir auf der Karte zeigen?"
+         ],
+         [
+          "I can't find my hotel.",
+          "Ich finde mein Hotel nicht."
+         ]
+        ]
+       },
+       {
+        "h": "I'd like …"
+       },
+       {
+        "p": "I'd like (= I would like) ist die höfliche Art, etwas zu bestellen – viel höflicher als I want."
+       },
+       {
+        "ex": [
+         [
+          "I'd like a coffee, please.",
+          "Ich hätte gern einen Kaffee."
+         ],
+         [
+          "Would you like some water?",
+          "Möchten Sie etwas Wasser?"
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "___ you help me?",
+       "Can",
+       {
+        "de": "Können Sie mir helfen?"
+       },
+       [
+        "Can",
+        "Do",
+        "Are"
+       ]
+      ],
+      [
+       "I ___ find my hotel.",
+       "can't",
+       {
+        "de": "Ich finde mein Hotel nicht."
+       },
+       [
+        "can't",
+        "don't can",
+        "not can"
+       ]
+      ],
+      [
+       "I'd ___ a table for two.",
+       "like",
+       {
+        "de": "Ich hätte gern einen Tisch für zwei."
+       },
+       [
+        "like",
+        "want",
+        "liking"
+       ]
+      ],
+      [
+       "___ you like some tea?",
+       "Would",
+       {
+        "de": "Möchten Sie Tee?"
+       },
+       [
+        "Would",
+        "Do",
+        "Can"
+       ]
+      ],
+      [
+       "She ___ speak three languages.",
+       "can",
+       {
+        "de": "Sie spricht drei Sprachen."
+       },
+       [
+        "can",
+        "cans",
+        "can to"
+       ]
+      ],
+      [
+       "___ you repeat that, please?",
+       "Could",
+       {
+        "de": "Könnten Sie das bitte wiederholen?"
+       },
+       null
+      ],
+      [
+       "I'd like ___ coffee, please.",
+       "a",
+       {
+        "de": "Ich hätte gern einen Kaffee."
+       },
+       null
+      ]
+     ]
+    }
+   ],
+   "subtitle": {
+    "de": "Simple Present, Present Continuous, can & would like"
+   }
+  }
+ ]
+}

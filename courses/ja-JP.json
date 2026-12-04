@@ -1,0 +1,4181 @@
+{
+ "id": "ja-JP",
+ "language": "ja",
+ "tag": "JA",
+ "name": {
+  "de": "Japanisch",
+  "en": "Japanese"
+ },
+ "short": {
+  "de": "Japanisch",
+  "en": "Japanese"
+ },
+ "variant": {
+  "de": "Japanisch in Kana und Kanji, mit Rōmaji",
+  "en": "Japanese in kana and kanji, with rōmaji"
+ },
+ "level": "A1",
+ "coverage": {
+  "de": "A1 Teile 1–4 – wird erweitert",
+  "en": "A1 parts 1–4 – more coming"
+ },
+ "natives": [
+  "de",
+  "en"
+ ],
+ "romanization": {
+  "de": "Rōmaji",
+  "en": "rōmaji"
+ },
+ "accents": "āīūēō",
+ "articles": [],
+ "equivalents": {},
+ "units": [
+  {
+   "id": "u0",
+   "title": {
+    "de": "Die Schrift: Hiragana, Katakana, Kanji",
+    "en": "The script: hiragana, katakana, kanji"
+   },
+   "subtitle": {
+    "de": "Drei Schriften, die zusammen benutzt werden",
+    "en": "Three scripts used together"
+   },
+   "lessons": [
+    {
+     "id": "s01",
+     "type": "grammar",
+     "title": {
+      "de": "Drei Schriften in einem Satz",
+      "en": "Three scripts in one sentence"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Japanisch mischt drei Schriften. Hiragana und Katakana sind Silbenschriften: Jedes Zeichen ist eine Silbe (ka, ki, ku …). Kanji sind aus dem Chinesischen übernommene Zeichen mit Bedeutung."
+       },
+       {
+        "table": [
+         [
+          "Schrift",
+          "wofür",
+          "Beispiel"
+         ],
+         [
+          "Hiragana",
+          "Endungen, kleine Wörter, Partikel",
+          [
+           "ありがとう",
+           "arigatō"
+          ]
+         ],
+         [
+          "Katakana",
+          "Fremdwörter, Namen",
+          [
+           "コーヒー",
+           "kōhī"
+          ]
+         ],
+         [
+          "Kanji",
+          "Wortstämme mit Bedeutung",
+          [
+           "日本",
+           "Nihon"
+          ]
+         ]
+        ]
+       },
+       {
+        "ex": [
+         [
+          [
+           "私はコーヒーを飲みます。",
+           "Watashi wa kōhī o nomimasu."
+          ],
+          "Ich trinke Kaffee. – Kanji (私, 飲), Katakana (コーヒー), Hiragana (は, を, みます)"
+         ]
+        ]
+       },
+       {
+        "tip": "In diesem Kurs steht immer die Umschrift (Rōmaji) dabei, und getippt wird in Rōmaji. Ein Strich verlängert den Vokal: ō = langes o. Beim Tippen darfst du ihn weglassen."
+       }
+      ],
+      "en": [
+       {
+        "p": "Japanese mixes three scripts. Hiragana and katakana are syllabaries: each character is a syllable (ka, ki, ku …). Kanji are characters taken from Chinese, each with a meaning."
+       },
+       {
+        "table": [
+         [
+          "Script",
+          "used for",
+          "Example"
+         ],
+         [
+          "Hiragana",
+          "endings, small words, particles",
+          [
+           "ありがとう",
+           "arigatō"
+          ]
+         ],
+         [
+          "Katakana",
+          "loanwords, foreign names",
+          [
+           "コーヒー",
+           "kōhī"
+          ]
+         ],
+         [
+          "Kanji",
+          "word stems with a meaning",
+          [
+           "日本",
+           "Nihon"
+          ]
+         ]
+        ]
+       },
+       {
+        "ex": [
+         [
+          [
+           "私はコーヒーを飲みます。",
+           "Watashi wa kōhī o nomimasu."
+          ],
+          "I drink coffee. – kanji (私, 飲), katakana (コーヒー), hiragana (は, を, みます)"
+         ]
+        ]
+       },
+       {
+        "tip": "This course always shows the romanization (rōmaji), and you type in rōmaji. A bar makes a vowel long: ō = long o. You may leave it out when typing."
+       }
+      ]
+     },
+     "exercises": [
+      [
+       {
+        "de": "Welche Schrift benutzt man für Fremdwörter wie „Kaffee“?",
+        "en": "Which script is used for loanwords like “coffee”?"
+       },
+       "Katakana",
+       "",
+       [
+        "Hiragana",
+        "Katakana",
+        "Kanji"
+       ]
+      ],
+      [
+       {
+        "de": "Welche Schrift hat Zeichen mit Bedeutung, die aus China kommen?",
+        "en": "Which script has characters with meanings that come from China?"
+       },
+       "Kanji",
+       "",
+       [
+        "Hiragana",
+        "Katakana",
+        "Kanji"
+       ]
+      ],
+      [
+       {
+        "de": "Wofür steht ein Hiragana-Zeichen?",
+        "en": "What does a hiragana character stand for?"
+       },
+       {
+        "de": "eine Silbe",
+        "en": "a syllable"
+       },
+       "",
+       [
+        {
+         "de": "einen Buchstaben",
+         "en": "a letter"
+        },
+        {
+         "de": "eine Silbe",
+         "en": "a syllable"
+        },
+        {
+         "de": "ein ganzes Wort",
+         "en": "a whole word"
+        }
+       ]
+      ],
+      [
+       "コーヒー",
+       "kōhī",
+       "",
+       [
+        "kōhī",
+        "kohi",
+        "kēki"
+       ],
+       {
+        "de": "Wie liest man das?",
+        "en": "How do you read this?"
+       }
+      ],
+      [
+       "ありがとう",
+       [
+        "ありがとう",
+        "arigatō"
+       ],
+       "",
+       null,
+       {
+        "de": "Schreib es in Rōmaji",
+        "en": "Write it in rōmaji"
+       }
+      ]
+     ]
+    },
+    {
+     "id": "s02",
+     "type": "vocab",
+     "letters": true,
+     "title": {
+      "de": "Hiragana: die ersten Reihen",
+      "en": "Hiragana: the first rows"
+     },
+     "notes": [
+      {
+       "de": "Hiragana ist nach Reihen geordnet: erst die fünf Vokale a, i, u, e, o, dann jeweils ein Konsonant davor (ka, ki, ku …). Achtung bei し (shi), ち (chi) und つ (tsu).",
+       "en": "Hiragana is ordered in rows: first the five vowels a, i, u, e, o, then a consonant in front of each (ka, ki, ku …). Watch out for し (shi), ち (chi) and つ (tsu)."
+      }
+     ],
+     "words": [
+      [
+       [
+        "あ",
+        "a"
+       ],
+       "a",
+       "a as in “father”"
+      ],
+      [
+       [
+        "い",
+        "i"
+       ],
+       "i",
+       "ee as in “see”"
+      ],
+      [
+       [
+        "う",
+        "u"
+       ],
+       "u (mit fast ungerundeten Lippen)",
+       "oo, with lips barely rounded"
+      ],
+      [
+       [
+        "え",
+        "e"
+       ],
+       "e",
+       "e as in “bed”"
+      ],
+      [
+       [
+        "お",
+        "o"
+       ],
+       "o",
+       "o as in “more”"
+      ],
+      [
+       [
+        "か",
+        "ka"
+       ],
+       "ka",
+       "ka"
+      ],
+      [
+       [
+        "き",
+        "ki"
+       ],
+       "ki",
+       "kee"
+      ],
+      [
+       [
+        "く",
+        "ku"
+       ],
+       "ku",
+       "koo"
+      ],
+      [
+       [
+        "け",
+        "ke"
+       ],
+       "ke",
+       "ke"
+      ],
+      [
+       [
+        "こ",
+        "ko"
+       ],
+       "ko",
+       "ko"
+      ],
+      [
+       [
+        "さ",
+        "sa"
+       ],
+       "sa (scharfes s)",
+       "sa"
+      ],
+      [
+       [
+        "し",
+        "shi"
+       ],
+       "schi",
+       "shee"
+      ],
+      [
+       [
+        "す",
+        "su"
+       ],
+       "su (scharfes s)",
+       "soo"
+      ],
+      [
+       [
+        "せ",
+        "se"
+       ],
+       "se (scharfes s)",
+       "se"
+      ],
+      [
+       [
+        "そ",
+        "so"
+       ],
+       "so (scharfes s)",
+       "so"
+      ],
+      [
+       [
+        "た",
+        "ta"
+       ],
+       "ta",
+       "ta"
+      ],
+      [
+       [
+        "ち",
+        "chi"
+       ],
+       "tschi",
+       "chee"
+      ],
+      [
+       [
+        "つ",
+        "tsu"
+       ],
+       "tsu (wie „Zu“ in „Zug“)",
+       "tsoo as in “cats”"
+      ],
+      [
+       [
+        "て",
+        "te"
+       ],
+       "te",
+       "te"
+      ],
+      [
+       [
+        "な",
+        "na"
+       ],
+       "na",
+       "na"
+      ],
+      [
+       [
+        "に",
+        "ni"
+       ],
+       "ni",
+       "nee"
+      ],
+      [
+       [
+        "ぬ",
+        "nu"
+       ],
+       "nu",
+       "noo"
+      ],
+      [
+       [
+        "ね",
+        "ne"
+       ],
+       "ne",
+       "ne"
+      ],
+      [
+       [
+        "の",
+        "no"
+       ],
+       "no",
+       "no"
+      ]
+     ]
+    },
+    {
+     "id": "s03",
+     "type": "grammar",
+     "title": {
+      "de": "Katakana lesen: Fremdwörter",
+      "en": "Reading katakana: loanwords"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Katakana sind eckigere Gegenstücke zu Hiragana – gleiche Laute, andere Zeichen. Viele Katakana-Wörter kommen aus dem Englischen und lassen sich erraten, sobald man sie liest."
+       },
+       {
+        "table": [
+         [
+          "Katakana",
+          "Rōmaji",
+          "heißt"
+         ],
+         [
+          "ホテル",
+          "hoteru",
+          "Hotel"
+         ],
+         [
+          "タクシー",
+          "takushī",
+          "Taxi"
+         ],
+         [
+          "コンビニ",
+          "konbini",
+          "24-Stunden-Laden"
+         ],
+         [
+          "トイレ",
+          "toire",
+          "Toilette"
+         ],
+         [
+          "ビール",
+          "bīru",
+          "Bier"
+         ]
+        ]
+       },
+       {
+        "tip": "Der Strich ー verlängert den Vokal davor: ビール = bīru. Ein kleines ッ verdoppelt den nächsten Konsonanten: ベッド = beddo (Bett)."
+       }
+      ],
+      "en": [
+       {
+        "p": "Katakana are angular counterparts to hiragana – same sounds, different characters. Many katakana words come from English and are easy to guess once you read them."
+       },
+       {
+        "table": [
+         [
+          "Katakana",
+          "Rōmaji",
+          "means"
+         ],
+         [
+          "ホテル",
+          "hoteru",
+          "hotel"
+         ],
+         [
+          "タクシー",
+          "takushī",
+          "taxi"
+         ],
+         [
+          "コンビニ",
+          "konbini",
+          "convenience store"
+         ],
+         [
+          "トイレ",
+          "toire",
+          "toilet"
+         ],
+         [
+          "ビール",
+          "bīru",
+          "beer"
+         ]
+        ]
+       },
+       {
+        "tip": "The dash ー lengthens the vowel before it: ビール = bīru. A small ッ doubles the next consonant: ベッド = beddo (bed)."
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "ホテル",
+       "hoteru",
+       "",
+       [
+        "hoteru",
+        "horeta",
+        "hotaru"
+       ],
+       {
+        "de": "Wie liest man das?",
+        "en": "How do you read this?"
+       }
+      ],
+      [
+       "タクシー",
+       "takushī",
+       "",
+       [
+        "takushī",
+        "tokushī",
+        "takishī"
+       ],
+       {
+        "de": "Wie liest man das?",
+        "en": "How do you read this?"
+       }
+      ],
+      [
+       "トイレ",
+       "toire",
+       "",
+       [
+        "toire",
+        "teire",
+        "toiru"
+       ],
+       {
+        "de": "Wie liest man das?",
+        "en": "How do you read this?"
+       }
+      ],
+      [
+       {
+        "de": "Was macht der Strich ー?",
+        "en": "What does the dash ー do?"
+       },
+       {
+        "de": "verlängert den Vokal",
+        "en": "lengthens the vowel"
+       },
+       "",
+       [
+        {
+         "de": "verlängert den Vokal",
+         "en": "lengthens the vowel"
+        },
+        {
+         "de": "trennt zwei Wörter",
+         "en": "separates two words"
+        },
+        {
+         "de": "macht eine Frage",
+         "en": "makes a question"
+        }
+       ]
+      ],
+      [
+       "コンビニ",
+       [
+        "コンビニ",
+        "konbini"
+       ],
+       "",
+       null,
+       {
+        "de": "Schreib es in Rōmaji",
+        "en": "Write it in rōmaji"
+       }
+      ],
+      [
+       "ビール",
+       [
+        "ビール",
+        "bīru"
+       ],
+       "",
+       null,
+       {
+        "de": "Schreib es in Rōmaji",
+        "en": "Write it in rōmaji"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u1",
+   "title": {
+    "de": "Grundwortschatz",
+    "en": "Core words"
+   },
+   "subtitle": {
+    "de": "Die Wörter, die du überall brauchst",
+    "en": "The words you need everywhere"
+   },
+   "lessons": [
+    {
+     "id": "v01",
+     "type": "vocab",
+     "title": {
+      "de": "Begrüßen & Höflichkeit",
+      "en": "Greetings & politeness"
+     },
+     "notes": [
+      {
+       "de": "すみません ist das wichtigste Wort in Japan: Entschuldigung, Verzeihung, Danke (für die Mühe) und „Hallo, Bedienung!“.",
+       "en": "すみません is the most useful word in Japan: sorry, excuse me, thanks (for the trouble) and “excuse me, waiter!”."
+      }
+     ],
+     "words": [
+      [
+       [
+        "こんにちは",
+        "konnichiwa"
+       ],
+       "hallo",
+       "hello"
+      ],
+      [
+       [
+        "ありがとうございます",
+        "arigatō gozaimasu"
+       ],
+       "danke",
+       "thank you"
+      ],
+      [
+       [
+        "お願いします",
+        "onegaishimasu"
+       ],
+       "bitte (bei einer Bitte)",
+       "please (when asking for something)"
+      ],
+      [
+       [
+        "すみません",
+        "sumimasen"
+       ],
+       "Entschuldigung / Verzeihung",
+       "sorry / excuse me"
+      ],
+      [
+       [
+        "どういたしまして",
+        "dō itashimashite"
+       ],
+       "gern geschehen",
+       "you're welcome"
+      ],
+      [
+       [
+        "おはようございます",
+        "ohayō gozaimasu"
+       ],
+       "guten Morgen",
+       "good morning"
+      ],
+      [
+       [
+        "こんばんは",
+        "konbanwa"
+       ],
+       "guten Abend",
+       "good evening"
+      ],
+      [
+       [
+        "お元気ですか？",
+        "o-genki desu ka?"
+       ],
+       "wie geht's?",
+       "how are you?"
+      ],
+      [
+       [
+        "はい、元気です",
+        "hai, genki desu"
+       ],
+       "gut, danke",
+       "fine, thanks"
+      ],
+      [
+       [
+        "さようなら",
+        "sayōnara"
+       ],
+       "tschüss / auf Wiedersehen",
+       "bye / goodbye"
+      ],
+      [
+       [
+        "またね",
+        "mata ne"
+       ],
+       "bis später",
+       "see you later"
+      ]
+     ]
+    },
+    {
+     "id": "v02",
+     "type": "vocab",
+     "title": {
+      "de": "Kleine Wörter",
+      "en": "Small words"
+     },
+     "words": [
+      [
+       [
+        "はい",
+        "hai"
+       ],
+       "ja",
+       "yes"
+      ],
+      [
+       [
+        "いいえ",
+        "iie"
+       ],
+       "nein",
+       "no"
+      ],
+      [
+       [
+        "と",
+        "to"
+       ],
+       "und / mit (zwischen Nomen)",
+       "and / with (between nouns)"
+      ],
+      [
+       [
+        "でも",
+        "demo"
+       ],
+       "aber",
+       "but"
+      ],
+      [
+       [
+        "または",
+        "mata wa"
+       ],
+       "oder",
+       "or"
+      ],
+      [
+       [
+        "とても",
+        "totemo"
+       ],
+       "sehr",
+       "very"
+      ],
+      [
+       [
+        "ここ",
+        "koko"
+       ],
+       "hier",
+       "here"
+      ],
+      [
+       [
+        "あそこ",
+        "asoko"
+       ],
+       "dort",
+       "there"
+      ],
+      [
+       [
+        "も",
+        "mo"
+       ],
+       "auch (nach dem Wort)",
+       "also / too (after the word)"
+      ],
+      [
+       [
+        "たぶん",
+        "tabun"
+       ],
+       "vielleicht",
+       "maybe"
+      ]
+     ]
+    },
+    {
+     "id": "v03",
+     "type": "vocab",
+     "title": {
+      "de": "Personen",
+      "en": "People"
+     },
+     "notes": [
+      {
+       "de": "あなた (du/Sie) vermeidet man. Man spricht Leute mit Namen + さん (san) an: 田中さん (Herr/Frau Tanaka). Oft fällt das Subjekt ganz weg.",
+       "en": "あなた (you) is avoided. People are addressed by name + さん (san): 田中さん (Mr/Ms Tanaka). Often the subject is left out entirely."
+      }
+     ],
+     "words": [
+      [
+       [
+        "私",
+        "watashi"
+       ],
+       "ich",
+       "I"
+      ],
+      [
+       [
+        "あなた",
+        "anata"
+       ],
+       "du / Sie (selten benutzt)",
+       "you (rarely used)"
+      ],
+      [
+       [
+        "彼",
+        "kare"
+       ],
+       "er",
+       "he"
+      ],
+      [
+       [
+        "彼女",
+        "kanojo"
+       ],
+       "sie (eine Person)",
+       "she"
+      ],
+      [
+       [
+        "私たち",
+        "watashitachi"
+       ],
+       "wir",
+       "we"
+      ],
+      [
+       [
+        "彼ら",
+        "karera"
+       ],
+       "sie (mehrere)",
+       "they"
+      ],
+      [
+       [
+        "人",
+        "hito"
+       ],
+       "die Person",
+       "the person"
+      ],
+      [
+       [
+        "男の人",
+        "otoko no hito"
+       ],
+       "der Mann",
+       "the man"
+      ],
+      [
+       [
+        "女の人",
+        "onna no hito"
+       ],
+       "die Frau",
+       "the woman"
+      ],
+      [
+       [
+        "友達",
+        "tomodachi"
+       ],
+       "der Freund / die Freundin",
+       "the friend"
+      ]
+     ]
+    },
+    {
+     "id": "v04",
+     "type": "vocab",
+     "title": {
+      "de": "Fragewörter",
+      "en": "Question words"
+     },
+     "words": [
+      [
+       [
+        "どこ",
+        "doko"
+       ],
+       "wo",
+       "where"
+      ],
+      [
+       [
+        "何",
+        "nani"
+       ],
+       "was",
+       "what"
+      ],
+      [
+       [
+        "誰",
+        "dare"
+       ],
+       "wer",
+       "who"
+      ],
+      [
+       [
+        "いつ",
+        "itsu"
+       ],
+       "wann",
+       "when"
+      ],
+      [
+       [
+        "どう",
+        "dō"
+       ],
+       "wie",
+       "how"
+      ],
+      [
+       [
+        "いくら",
+        "ikura"
+       ],
+       "wie viel (Preis)",
+       "how much (price)"
+      ],
+      [
+       [
+        "どれ",
+        "dore"
+       ],
+       "welche(r, s)",
+       "which"
+      ],
+      [
+       [
+        "なぜ",
+        "naze"
+       ],
+       "warum",
+       "why"
+      ],
+      [
+       [
+        "から",
+        "kara"
+       ],
+       "weil",
+       "because"
+      ],
+      [
+       [
+        "どこから",
+        "doko kara"
+       ],
+       "woher",
+       "where from"
+      ],
+      [
+       [
+        "どこへ",
+        "doko e"
+       ],
+       "wohin",
+       "where to"
+      ],
+      [
+       [
+        "何時",
+        "nanji"
+       ],
+       "um wie viel Uhr",
+       "at what time"
+      ]
+     ]
+    },
+    {
+     "id": "v05",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Verben 1",
+      "en": "Key verbs 1"
+     },
+     "notes": [
+      {
+       "de": "Die Verben stehen in der Wörterbuchform. Wie man sie höflich benutzt (-ます), lernst du in der Grammatik.",
+       "en": "The verbs are in their dictionary form. How to use them politely (-ます) comes in the grammar lessons."
+      }
+     ],
+     "words": [
+      [
+       [
+        "です",
+        "desu"
+       ],
+       "sein / ist (höflich)",
+       "to be / is (polite)"
+      ],
+      [
+       [
+        "あります",
+        "arimasu"
+       ],
+       "es gibt / haben (Dinge)",
+       "there is / to have (things)"
+      ],
+      [
+       [
+        "欲しい",
+        "hoshii"
+       ],
+       "haben wollen",
+       "to want (a thing)"
+      ],
+      [
+       [
+        "できる",
+        "dekiru"
+       ],
+       "können",
+       "can / to be able to"
+      ],
+      [
+       [
+        "行く",
+        "iku"
+       ],
+       "gehen",
+       "to go"
+      ],
+      [
+       [
+        "来る",
+        "kuru"
+       ],
+       "kommen",
+       "to come"
+      ],
+      [
+       [
+        "話す",
+        "hanasu"
+       ],
+       "sprechen",
+       "to speak"
+      ],
+      [
+       [
+        "食べる",
+        "taberu"
+       ],
+       "essen",
+       "to eat"
+      ],
+      [
+       [
+        "飲む",
+        "nomu"
+       ],
+       "trinken",
+       "to drink"
+      ],
+      [
+       [
+        "する",
+        "suru"
+       ],
+       "machen / tun",
+       "to do / to make"
+      ],
+      [
+       [
+        "住む",
+        "sumu"
+       ],
+       "wohnen",
+       "to live (reside)"
+      ],
+      [
+       [
+        "あげる",
+        "ageru"
+       ],
+       "geben",
+       "to give"
+      ]
+     ]
+    },
+    {
+     "id": "v06",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Verben 2",
+      "en": "Key verbs 2"
+     },
+     "words": [
+      [
+       [
+        "分かる",
+        "wakaru"
+       ],
+       "verstehen",
+       "to understand"
+      ],
+      [
+       [
+        "知る",
+        "shiru"
+       ],
+       "wissen",
+       "to know"
+      ],
+      [
+       [
+        "要る",
+        "iru"
+       ],
+       "brauchen",
+       "to need"
+      ],
+      [
+       [
+        "払う",
+        "harau"
+       ],
+       "bezahlen",
+       "to pay"
+      ],
+      [
+       [
+        "買う",
+        "kau"
+       ],
+       "kaufen",
+       "to buy"
+      ],
+      [
+       [
+        "好き",
+        "suki"
+       ],
+       "mögen (wörtlich: beliebt)",
+       "to like (literally: liked)"
+      ],
+      [
+       [
+        "見る",
+        "miru"
+       ],
+       "sehen",
+       "to see"
+      ],
+      [
+       [
+        "働く",
+        "hataraku"
+       ],
+       "arbeiten",
+       "to work"
+      ],
+      [
+       [
+        "読む",
+        "yomu"
+       ],
+       "lesen",
+       "to read"
+      ],
+      [
+       [
+        "書く",
+        "kaku"
+       ],
+       "schreiben",
+       "to write"
+      ],
+      [
+       [
+        "聞く",
+        "kiku"
+       ],
+       "hören / fragen",
+       "to hear / to ask"
+      ],
+      [
+       [
+        "寝る",
+        "neru"
+       ],
+       "schlafen",
+       "to sleep"
+      ]
+     ]
+    },
+    {
+     "id": "v07",
+     "type": "vocab",
+     "title": {
+      "de": "Zahlen 0–10",
+      "en": "Numbers 0–10"
+     },
+     "notes": [
+      {
+       "de": "Für 4 und 7 gibt es zwei Lesungen: yon / shi und nana / shichi. Im Alltag nimmt man meist yon und nana.",
+       "en": "4 and 7 have two readings: yon / shi and nana / shichi. In everyday use yon and nana are most common."
+      }
+     ],
+     "words": [
+      [
+       [
+        "ゼロ",
+        "zero"
+       ],
+       "null",
+       "zero"
+      ],
+      [
+       [
+        "一",
+        "ichi"
+       ],
+       "eins",
+       "one"
+      ],
+      [
+       [
+        "二",
+        "ni"
+       ],
+       "zwei",
+       "two"
+      ],
+      [
+       [
+        "三",
+        "san"
+       ],
+       "drei",
+       "three"
+      ],
+      [
+       [
+        "四",
+        "yon"
+       ],
+       "vier",
+       "four"
+      ],
+      [
+       [
+        "五",
+        "go"
+       ],
+       "fünf",
+       "five"
+      ],
+      [
+       [
+        "六",
+        "roku"
+       ],
+       "sechs",
+       "six"
+      ],
+      [
+       [
+        "七",
+        "nana"
+       ],
+       "sieben",
+       "seven"
+      ],
+      [
+       [
+        "八",
+        "hachi"
+       ],
+       "acht",
+       "eight"
+      ],
+      [
+       [
+        "九",
+        "kyū"
+       ],
+       "neun",
+       "nine"
+      ],
+      [
+       [
+        "十",
+        "jū"
+       ],
+       "zehn",
+       "ten"
+      ],
+      [
+       [
+        "番号",
+        "bangō"
+       ],
+       "die Zahl / die Nummer",
+       "the number"
+      ],
+      [
+       [
+        "一つ",
+        "hitotsu"
+       ],
+       "eins (beim Zählen von Dingen)",
+       "one (counting things)"
+      ],
+      [
+       [
+        "二つ",
+        "futatsu"
+       ],
+       "zwei (beim Zählen von Dingen)",
+       "two (counting things)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u2",
+   "title": {
+    "de": "Erste Grammatik",
+    "en": "First grammar"
+   },
+   "lessons": [
+    {
+     "id": "g01",
+     "type": "grammar",
+     "title": {
+      "de": "AはBです – A ist B",
+      "en": "AはBです – A is B"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Der wichtigste Satzbau: Thema + は (wa) + Beschreibung + です (desu). は wird hier „wa“ gesprochen."
+       },
+       {
+        "ex": [
+         [
+          [
+           "私は学生です。",
+           "Watashi wa gakusei desu."
+          ],
+          "Ich bin Student(in)."
+         ],
+         [
+          [
+           "これは駅です。",
+           "Kore wa eki desu."
+          ],
+          "Das ist der Bahnhof."
+         ],
+         [
+          [
+           "田中さんは先生です。",
+           "Tanaka-san wa sensei desu."
+          ],
+          "Herr/Frau Tanaka ist Lehrer(in)."
+         ]
+        ]
+       },
+       {
+        "tip": "Das Verb steht immer am Ende. Artikel und Mehrzahl gibt es nicht: 本 heißt Buch, das Buch, ein Buch und Bücher."
+       }
+      ],
+      "en": [
+       {
+        "p": "The most important pattern: topic + は (wa) + description + です (desu). は is pronounced “wa” here."
+       },
+       {
+        "ex": [
+         [
+          [
+           "私は学生です。",
+           "Watashi wa gakusei desu."
+          ],
+          "I am a student."
+         ],
+         [
+          [
+           "これは駅です。",
+           "Kore wa eki desu."
+          ],
+          "This is the station."
+         ],
+         [
+          [
+           "田中さんは先生です。",
+           "Tanaka-san wa sensei desu."
+          ],
+          "Mr/Ms Tanaka is a teacher."
+         ]
+        ]
+       },
+       {
+        "tip": "The verb always comes at the end. There are no articles and no plural: 本 means book, the book, a book and books."
+       }
+      ]
+     },
+     "exercises": [
+      [
+       [
+        "私___学生です。",
+        "Watashi ___ gakusei desu."
+       ],
+       [
+        "は",
+        "wa"
+       ],
+       {
+        "de": "Ich bin Student(in).",
+        "en": "I'm a student."
+       },
+       [
+        [
+         "は",
+         "wa"
+        ],
+        [
+         "を",
+         "o"
+        ],
+        [
+         "に",
+         "ni"
+        ]
+       ]
+      ],
+      [
+       [
+        "これは駅___。",
+        "Kore wa eki ___."
+       ],
+       [
+        "です",
+        "desu"
+       ],
+       {
+        "de": "Das ist der Bahnhof.",
+        "en": "This is the station."
+       },
+       [
+        [
+         "です",
+         "desu"
+        ],
+        [
+         "は",
+         "wa"
+        ],
+        [
+         "か",
+         "ka"
+        ]
+       ]
+      ],
+      [
+       [
+        "私はドイツ人___。",
+        "Watashi wa doitsujin ___."
+       ],
+       [
+        "です",
+        "desu"
+       ],
+       {
+        "de": "Ich bin Deutsche(r).",
+        "en": "I'm German."
+       },
+       [
+        [
+         "です",
+         "desu"
+        ],
+        [
+         "を",
+         "o"
+        ],
+        [
+         "に",
+         "ni"
+        ]
+       ]
+      ],
+      [
+       {
+        "de": "Das ist ein Hotel.",
+        "en": "This is a hotel."
+       },
+       [
+        "これはホテルです。",
+        "Kore wa hoteru desu."
+       ],
+       "",
+       [
+        [
+         "これはホテルです。",
+         "Kore wa hoteru desu."
+        ],
+        [
+         "これはですホテル。",
+         "Kore wa desu hoteru."
+        ],
+        [
+         "ですこれはホテル。",
+         "Desu kore wa hoteru."
+        ]
+       ],
+       {
+        "de": "Wähle den richtigen Satz",
+        "en": "Choose the correct sentence"
+       }
+      ],
+      [
+       [
+        "田中さん___先生です。",
+        "Tanaka-san ___ sensei desu."
+       ],
+       [
+        "は",
+        "wa"
+       ],
+       {
+        "de": "Herr/Frau Tanaka ist Lehrer(in).",
+        "en": "Mr/Ms Tanaka is a teacher."
+       },
+       [
+        [
+         "は",
+         "wa"
+        ],
+        [
+         "で",
+         "de"
+        ],
+        [
+         "を",
+         "o"
+        ]
+       ]
+      ],
+      [
+       [
+        "これは水___。",
+        "Kore wa mizu ___."
+       ],
+       [
+        "です",
+        "desu"
+       ],
+       {
+        "de": "Das ist Wasser.",
+        "en": "This is water."
+       },
+       null
+      ],
+      [
+       [
+        "私___会社員です。",
+        "Watashi ___ kaishain desu."
+       ],
+       [
+        "は",
+        "wa"
+       ],
+       {
+        "de": "Ich bin Angestellte(r).",
+        "en": "I'm an office worker."
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g02",
+     "type": "grammar",
+     "title": {
+      "de": "Partikeln: を, に, で",
+      "en": "Particles: を, に, で"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Kleine Wörter nach dem Nomen zeigen seine Rolle im Satz – wie Endungen, nur als eigenes Zeichen:"
+       },
+       {
+        "table": [
+         [
+          "Partikel",
+          "zeigt",
+          "Beispiel"
+         ],
+         [
+          [
+           "を",
+           "o"
+          ],
+          "das Objekt (was?)",
+          [
+           "コーヒーを飲みます",
+           "kōhī o nomimasu"
+          ]
+         ],
+         [
+          [
+           "に",
+           "ni"
+          ],
+          "Ziel, Zeitpunkt (wohin? wann?)",
+          [
+           "駅に行きます",
+           "eki ni ikimasu"
+          ]
+         ],
+         [
+          [
+           "で",
+           "de"
+          ],
+          "Ort einer Handlung, Mittel (wo? womit?)",
+          [
+           "電車で行きます",
+           "densha de ikimasu"
+          ]
+         ],
+         [
+          [
+           "は",
+           "wa"
+          ],
+          "das Thema",
+          [
+           "私は",
+           "watashi wa"
+          ]
+         ]
+        ]
+       },
+       {
+        "tip": "を spricht man „o“, obwohl es in der Umschrift manchmal „wo“ heißt."
+       }
+      ],
+      "en": [
+       {
+        "p": "Small words after a noun show its role in the sentence – like endings, but as separate characters:"
+       },
+       {
+        "table": [
+         [
+          "Particle",
+          "marks",
+          "Example"
+         ],
+         [
+          [
+           "を",
+           "o"
+          ],
+          "the object (what?)",
+          [
+           "コーヒーを飲みます",
+           "kōhī o nomimasu"
+          ]
+         ],
+         [
+          [
+           "に",
+           "ni"
+          ],
+          "destination, time (where to? when?)",
+          [
+           "駅に行きます",
+           "eki ni ikimasu"
+          ]
+         ],
+         [
+          [
+           "で",
+           "de"
+          ],
+          "place of an action, means (where? by what?)",
+          [
+           "電車で行きます",
+           "densha de ikimasu"
+          ]
+         ],
+         [
+          [
+           "は",
+           "wa"
+          ],
+          "the topic",
+          [
+           "私は",
+           "watashi wa"
+          ]
+         ]
+        ]
+       },
+       {
+        "tip": "を is said “o”, even though it's sometimes romanized “wo”."
+       }
+      ]
+     },
+     "exercises": [
+      [
+       [
+        "コーヒー___飲みます。",
+        "Kōhī ___ nomimasu."
+       ],
+       [
+        "を",
+        "o"
+       ],
+       {
+        "de": "Ich trinke Kaffee.",
+        "en": "I drink coffee."
+       },
+       [
+        [
+         "を",
+         "o"
+        ],
+        [
+         "に",
+         "ni"
+        ],
+        [
+         "で",
+         "de"
+        ]
+       ]
+      ],
+      [
+       [
+        "駅___行きます。",
+        "Eki ___ ikimasu."
+       ],
+       [
+        "に",
+        "ni"
+       ],
+       {
+        "de": "Ich gehe zum Bahnhof.",
+        "en": "I'm going to the station."
+       },
+       [
+        [
+         "を",
+         "o"
+        ],
+        [
+         "に",
+         "ni"
+        ],
+        [
+         "は",
+         "wa"
+        ]
+       ]
+      ],
+      [
+       [
+        "電車___行きます。",
+        "Densha ___ ikimasu."
+       ],
+       [
+        "で",
+        "de"
+       ],
+       {
+        "de": "Ich fahre mit dem Zug.",
+        "en": "I'm going by train."
+       },
+       [
+        [
+         "を",
+         "o"
+        ],
+        [
+         "に",
+         "ni"
+        ],
+        [
+         "で",
+         "de"
+        ]
+       ]
+      ],
+      [
+       [
+        "レストラン___食べます。",
+        "Resutoran ___ tabemasu."
+       ],
+       [
+        "で",
+        "de"
+       ],
+       {
+        "de": "Ich esse im Restaurant.",
+        "en": "I eat at a restaurant."
+       },
+       [
+        [
+         "を",
+         "o"
+        ],
+        [
+         "で",
+         "de"
+        ],
+        [
+         "は",
+         "wa"
+        ]
+       ]
+      ],
+      [
+       [
+        "七時___起きます。",
+        "Shichiji ___ okimasu."
+       ],
+       [
+        "に",
+        "ni"
+       ],
+       {
+        "de": "Ich stehe um sieben auf.",
+        "en": "I get up at seven."
+       },
+       [
+        [
+         "に",
+         "ni"
+        ],
+        [
+         "を",
+         "o"
+        ],
+        [
+         "で",
+         "de"
+        ]
+       ]
+      ],
+      [
+       [
+        "水___ください。",
+        "Mizu ___ kudasai."
+       ],
+       [
+        "を",
+        "o"
+       ],
+       {
+        "de": "Wasser, bitte.",
+        "en": "Water, please."
+       },
+       null
+      ],
+      [
+       [
+        "東京___行きます。",
+        "Tōkyō ___ ikimasu."
+       ],
+       [
+        "に",
+        "ni"
+       ],
+       {
+        "de": "Ich fahre nach Tokio.",
+        "en": "I'm going to Tokyo."
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g03",
+     "type": "grammar",
+     "title": {
+      "de": "Fragen mit か & „ist nicht“",
+      "en": "Questions with か & “is not”"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Ein か (ka) am Satzende macht eine Frage – die Wortstellung bleibt gleich."
+       },
+       {
+        "ex": [
+         [
+          [
+           "学生ですか？",
+           "Gakusei desu ka?"
+          ],
+          "Bist du / Sind Sie Student(in)?"
+         ],
+         [
+          [
+           "トイレはどこですか？",
+           "Toire wa doko desu ka?"
+          ],
+          "Wo ist die Toilette?"
+         ]
+        ]
+       },
+       {
+        "h": "Verneinung von です"
+       },
+       {
+        "p": "Aus です wird じゃありません (ja arimasen): „ist nicht“."
+       },
+       {
+        "ex": [
+         [
+          [
+           "私は学生じゃありません。",
+           "Watashi wa gakusei ja arimasen."
+          ],
+          "Ich bin kein(e) Student(in)."
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "A か (ka) at the end makes a question – the word order stays the same."
+       },
+       {
+        "ex": [
+         [
+          [
+           "学生ですか？",
+           "Gakusei desu ka?"
+          ],
+          "Are you a student?"
+         ],
+         [
+          [
+           "トイレはどこですか？",
+           "Toire wa doko desu ka?"
+          ],
+          "Where is the toilet?"
+         ]
+        ]
+       },
+       {
+        "h": "Negating です"
+       },
+       {
+        "p": "です becomes じゃありません (ja arimasen): “is not”."
+       },
+       {
+        "ex": [
+         [
+          [
+           "私は学生じゃありません。",
+           "Watashi wa gakusei ja arimasen."
+          ],
+          "I'm not a student."
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       [
+        "学生です___？",
+        "Gakusei desu ___?"
+       ],
+       [
+        "か",
+        "ka"
+       ],
+       {
+        "de": "Sind Sie Student(in)?",
+        "en": "Are you a student?"
+       },
+       [
+        [
+         "か",
+         "ka"
+        ],
+        [
+         "は",
+         "wa"
+        ],
+        [
+         "を",
+         "o"
+        ]
+       ]
+      ],
+      [
+       [
+        "トイレは___ですか？",
+        "Toire wa ___ desu ka?"
+       ],
+       [
+        "どこ",
+        "doko"
+       ],
+       {
+        "de": "Wo ist die Toilette?",
+        "en": "Where is the toilet?"
+       },
+       [
+        [
+         "どこ",
+         "doko"
+        ],
+        [
+         "何",
+         "nani"
+        ],
+        [
+         "誰",
+         "dare"
+        ]
+       ]
+      ],
+      [
+       [
+        "私は学生___。",
+        "Watashi wa gakusei ___."
+       ],
+       [
+        "じゃありません",
+        "ja arimasen"
+       ],
+       {
+        "de": "Ich bin kein(e) Student(in).",
+        "en": "I'm not a student."
+       },
+       [
+        [
+         "です",
+         "desu"
+        ],
+        [
+         "じゃありません",
+         "ja arimasen"
+        ],
+        [
+         "ですか",
+         "desu ka"
+        ]
+       ]
+      ],
+      [
+       [
+        "これは___ですか？",
+        "Kore wa ___ desu ka?"
+       ],
+       [
+        "何",
+        "nan"
+       ],
+       {
+        "de": "Was ist das?",
+        "en": "What is this?"
+       },
+       [
+        [
+         "何",
+         "nan"
+        ],
+        [
+         "どこ",
+         "doko"
+        ],
+        [
+         "いつ",
+         "itsu"
+        ]
+       ]
+      ],
+      [
+       [
+        "これは___ですか？",
+        "Kore wa ___ desu ka?"
+       ],
+       [
+        "いくら",
+        "ikura"
+       ],
+       {
+        "de": "Wie viel kostet das?",
+        "en": "How much is this?"
+       },
+       [
+        [
+         "いくら",
+         "ikura"
+        ],
+        [
+         "誰",
+         "dare"
+        ],
+        [
+         "どこ",
+         "doko"
+        ]
+       ]
+      ],
+      [
+       [
+        "駅はどこです___？",
+        "Eki wa doko desu ___?"
+       ],
+       [
+        "か",
+        "ka"
+       ],
+       {
+        "de": "Wo ist der Bahnhof?",
+        "en": "Where is the station?"
+       },
+       null
+      ],
+      [
+       [
+        "あの人は___ですか？",
+        "Ano hito wa ___ desu ka?"
+       ],
+       [
+        "誰",
+        "dare"
+       ],
+       {
+        "de": "Wer ist diese Person?",
+        "en": "Who is that person?"
+       },
+       null
+      ]
+     ]
+    }
+   ],
+   "subtitle": {
+    "de": "AはBです, die Partikeln は を に で, Fragen mit か",
+    "en": "AはBです, the particles は を に で, questions with か"
+   }
+  },
+  {
+   "id": "u3",
+   "title": {
+    "de": "Einfache Bitten & Fragen",
+    "en": "Simple requests & questions"
+   },
+   "subtitle": {
+    "de": "Wo bin ich? Wo ist …? Können Sie bitte …? Uhrzeit, Datum, bestellen, bezahlen, Fahrkarten",
+    "en": "Where am I? Where is …? Can you please …? Time, date, ordering, paying, tickets"
+   },
+   "lessons": [
+    {
+     "id": "v08",
+     "type": "vocab",
+     "title": {
+      "de": "Wo bin ich? Wo ist …?",
+      "en": "Where am I? Where is …?"
+     },
+     "words": [
+      [
+       [
+        "ここはどこですか？",
+        "koko wa doko desu ka?"
+       ],
+       "wo bin ich?",
+       "where am I?"
+      ],
+      [
+       [
+        "道に迷いました",
+        "michi ni mayoimashita"
+       ],
+       "ich habe mich verlaufen",
+       "I'm lost"
+      ],
+      [
+       [
+        "トイレはどこですか？",
+        "toire wa doko desu ka?"
+       ],
+       "wo ist die Toilette?",
+       "where is the toilet?"
+      ],
+      [
+       [
+        "トイレ",
+        "toire"
+       ],
+       "die Toilette",
+       "the toilet"
+      ],
+      [
+       [
+        "…はどこですか？",
+        "… wa doko desu ka?"
+       ],
+       "wo ist …?",
+       "where is …?"
+      ],
+      [
+       [
+        "遠いですか？",
+        "tōi desu ka?"
+       ],
+       "ist es weit?",
+       "is it far?"
+      ],
+      [
+       [
+        "左",
+        "hidari"
+       ],
+       "links",
+       "(on the) left"
+      ],
+      [
+       [
+        "右",
+        "migi"
+       ],
+       "rechts",
+       "(on the) right"
+      ],
+      [
+       [
+        "まっすぐ",
+        "massugu"
+       ],
+       "geradeaus",
+       "straight ahead"
+      ],
+      [
+       [
+        "近い",
+        "chikai"
+       ],
+       "nah / in der Nähe",
+       "near / close by"
+      ],
+      [
+       [
+        "遠い",
+        "tōi"
+       ],
+       "weit weg",
+       "far away"
+      ],
+      [
+       [
+        "地図",
+        "chizu"
+       ],
+       "die Landkarte / der Stadtplan",
+       "the map"
+      ]
+     ]
+    },
+    {
+     "id": "v09",
+     "type": "vocab",
+     "title": {
+      "de": "Können Sie bitte …? Einfache Bitten",
+      "en": "Can you please …? Simple requests"
+     },
+     "words": [
+      [
+       [
+        "手伝ってもらえますか？",
+        "tetsudatte moraemasu ka?"
+       ],
+       "können Sie mir helfen?",
+       "can you help me?"
+      ],
+      [
+       [
+        "助けて！",
+        "tasukete!"
+       ],
+       "Hilfe!",
+       "help!"
+      ],
+      [
+       [
+        "教えてください",
+        "oshiete kudasai"
+       ],
+       "bitte sagen Sie mir …",
+       "please tell me …"
+      ],
+      [
+       [
+        "見せてください",
+        "misete kudasai"
+       ],
+       "bitte zeigen Sie es mir",
+       "please show me"
+      ],
+      [
+       [
+        "書いてください",
+        "kaite kudasai"
+       ],
+       "bitte schreiben Sie es auf",
+       "please write it down"
+      ],
+      [
+       [
+        "…てもいいですか？",
+        "… te mo ii desu ka?"
+       ],
+       "darf ich …?",
+       "may I …?"
+      ],
+      [
+       [
+        "…はありますか？",
+        "… wa arimasu ka?"
+       ],
+       "haben Sie …?",
+       "do you have …?"
+      ],
+      [
+       [
+        "…をください",
+        "… o kudasai"
+       ],
+       "ich hätte gern … / geben Sie mir bitte …",
+       "I'd like … / please give me …"
+      ],
+      [
+       [
+        "…が必要です",
+        "… ga hitsuyō desu"
+       ],
+       "ich brauche …",
+       "I need …"
+      ],
+      [
+       [
+        "ちょっと待ってください",
+        "chotto matte kudasai"
+       ],
+       "einen Moment, bitte",
+       "one moment, please"
+      ],
+      [
+       [
+        "ちょっと失礼します",
+        "chotto shitsurei shimasu"
+       ],
+       "Entschuldigung, darf ich mal?",
+       "excuse me (may I get past?)"
+      ]
+     ]
+    },
+    {
+     "id": "v10",
+     "type": "vocab",
+     "title": {
+      "de": "Wenn du nicht verstehst",
+      "en": "When you don't understand"
+     },
+     "words": [
+      [
+       [
+        "分かりません",
+        "wakarimasen"
+       ],
+       "ich verstehe nicht",
+       "I don't understand"
+      ],
+      [
+       [
+        "もう一度お願いします",
+        "mō ichido onegaishimasu"
+       ],
+       "bitte noch einmal",
+       "once more, please"
+      ],
+      [
+       [
+        "ゆっくりお願いします",
+        "yukkuri onegaishimasu"
+       ],
+       "bitte langsam",
+       "slowly, please"
+      ],
+      [
+       [
+        "英語を話せますか？",
+        "eigo o hanasemasu ka?"
+       ],
+       "sprechen Sie Englisch?",
+       "do you speak English?"
+      ],
+      [
+       [
+        "知りません",
+        "shirimasen"
+       ],
+       "ich weiß nicht",
+       "I don't know"
+      ],
+      [
+       [
+        "…は日本語で何と言いますか？",
+        "… wa nihongo de nan to iimasu ka?"
+       ],
+       "wie sagt man … auf Japanisch?",
+       "how do you say … in Japanese?"
+      ],
+      [
+       [
+        "…はどういう意味ですか？",
+        "… wa dō iu imi desu ka?"
+       ],
+       "was bedeutet …?",
+       "what does … mean?"
+      ],
+      [
+       [
+        "言葉",
+        "kotoba"
+       ],
+       "das Wort",
+       "the word"
+      ],
+      [
+       [
+        "大丈夫です",
+        "daijōbu desu"
+       ],
+       "in Ordnung / alles gut",
+       "it's OK / I'm fine"
+      ],
+      [
+       [
+        "もちろん",
+        "mochiron"
+       ],
+       "klar / natürlich",
+       "sure / of course"
+      ],
+      [
+       [
+        "問題ありません",
+        "mondai arimasen"
+       ],
+       "kein Problem",
+       "no problem"
+      ]
+     ]
+    },
+    {
+     "id": "v11",
+     "type": "vocab",
+     "title": {
+      "de": "Zahlen 11–30",
+      "en": "Numbers 11–30"
+     },
+     "words": [
+      [
+       [
+        "十一",
+        "jūichi"
+       ],
+       "elf",
+       "eleven"
+      ],
+      [
+       [
+        "十二",
+        "jūni"
+       ],
+       "zwölf",
+       "twelve"
+      ],
+      [
+       [
+        "十三",
+        "jūsan"
+       ],
+       "dreizehn",
+       "thirteen"
+      ],
+      [
+       [
+        "十四",
+        "jūyon"
+       ],
+       "vierzehn",
+       "fourteen"
+      ],
+      [
+       [
+        "十五",
+        "jūgo"
+       ],
+       "fünfzehn",
+       "fifteen"
+      ],
+      [
+       [
+        "十六",
+        "jūroku"
+       ],
+       "sechzehn",
+       "sixteen"
+      ],
+      [
+       [
+        "十七",
+        "jūnana"
+       ],
+       "siebzehn",
+       "seventeen"
+      ],
+      [
+       [
+        "十八",
+        "jūhachi"
+       ],
+       "achtzehn",
+       "eighteen"
+      ],
+      [
+       [
+        "十九",
+        "jūkyū"
+       ],
+       "neunzehn",
+       "nineteen"
+      ],
+      [
+       [
+        "二十",
+        "nijū"
+       ],
+       "zwanzig",
+       "twenty"
+      ],
+      [
+       [
+        "二十一",
+        "nijūichi"
+       ],
+       "einundzwanzig",
+       "twenty-one"
+      ],
+      [
+       [
+        "三十",
+        "sanjū"
+       ],
+       "dreißig",
+       "thirty"
+      ]
+     ]
+    },
+    {
+     "id": "v12",
+     "type": "vocab",
+     "title": {
+      "de": "Wie spät ist es?",
+      "en": "What time is it?"
+     },
+     "words": [
+      [
+       [
+        "今何時ですか？",
+        "ima nanji desu ka?"
+       ],
+       "wie spät ist es?",
+       "what time is it?"
+      ],
+      [
+       [
+        "時",
+        "ji"
+       ],
+       "Uhr (bei Uhrzeiten)",
+       "o'clock"
+      ],
+      [
+       [
+        "分",
+        "fun"
+       ],
+       "die Minute",
+       "the minute"
+      ],
+      [
+       [
+        "半",
+        "han"
+       ],
+       "halb",
+       "half"
+      ],
+      [
+       [
+        "今",
+        "ima"
+       ],
+       "jetzt",
+       "now"
+      ],
+      [
+       [
+        "後で",
+        "ato de"
+       ],
+       "später",
+       "later"
+      ],
+      [
+       [
+        "前に",
+        "mae ni"
+       ],
+       "vorher",
+       "before"
+      ],
+      [
+       [
+        "早い",
+        "hayai"
+       ],
+       "früh",
+       "early"
+      ],
+      [
+       [
+        "遅い",
+        "osoi"
+       ],
+       "spät",
+       "late"
+      ],
+      [
+       [
+        "朝",
+        "asa"
+       ],
+       "der Morgen",
+       "the morning"
+      ],
+      [
+       [
+        "午後",
+        "gogo"
+       ],
+       "der Nachmittag",
+       "the afternoon"
+      ],
+      [
+       [
+        "夕方",
+        "yūgata"
+       ],
+       "der Abend",
+       "the evening"
+      ],
+      [
+       [
+        "夜",
+        "yoru"
+       ],
+       "die Nacht",
+       "the night"
+      ]
+     ]
+    },
+    {
+     "id": "v13",
+     "type": "vocab",
+     "title": {
+      "de": "Welcher Tag ist heute?",
+      "en": "What day is it today?"
+     },
+     "words": [
+      [
+       [
+        "今日は何曜日ですか？",
+        "kyō wa nan'yōbi desu ka?"
+       ],
+       "welcher Tag ist heute?",
+       "what day is it today?"
+      ],
+      [
+       [
+        "今日",
+        "kyō"
+       ],
+       "heute",
+       "today"
+      ],
+      [
+       [
+        "明日",
+        "ashita"
+       ],
+       "morgen",
+       "tomorrow"
+      ],
+      [
+       [
+        "昨日",
+        "kinō"
+       ],
+       "gestern",
+       "yesterday"
+      ],
+      [
+       [
+        "月曜日",
+        "getsuyōbi"
+       ],
+       "Montag",
+       "Monday"
+      ],
+      [
+       [
+        "火曜日",
+        "kayōbi"
+       ],
+       "Dienstag",
+       "Tuesday"
+      ],
+      [
+       [
+        "水曜日",
+        "suiyōbi"
+       ],
+       "Mittwoch",
+       "Wednesday"
+      ],
+      [
+       [
+        "木曜日",
+        "mokuyōbi"
+       ],
+       "Donnerstag",
+       "Thursday"
+      ],
+      [
+       [
+        "金曜日",
+        "kin'yōbi"
+       ],
+       "Freitag",
+       "Friday"
+      ],
+      [
+       [
+        "土曜日",
+        "doyōbi"
+       ],
+       "Samstag",
+       "Saturday"
+      ],
+      [
+       [
+        "日曜日",
+        "nichiyōbi"
+       ],
+       "Sonntag",
+       "Sunday"
+      ],
+      [
+       [
+        "日",
+        "hi"
+       ],
+       "der Tag",
+       "the day"
+      ],
+      [
+       [
+        "週",
+        "shū"
+       ],
+       "die Woche",
+       "the week"
+      ]
+     ]
+    },
+    {
+     "id": "v14",
+     "type": "vocab",
+     "title": {
+      "de": "Sich vorstellen",
+      "en": "Introducing yourself"
+     },
+     "words": [
+      [
+       [
+        "私は…です",
+        "watashi wa … desu"
+       ],
+       "ich heiße …",
+       "my name is …"
+      ],
+      [
+       [
+        "お名前は？",
+        "o-namae wa?"
+       ],
+       "wie heißen Sie?",
+       "what's your name?"
+      ],
+      [
+       [
+        "はじめまして",
+        "hajimemashite"
+       ],
+       "freut mich (beim ersten Treffen)",
+       "nice to meet you (first meeting)"
+      ],
+      [
+       [
+        "名前",
+        "namae"
+       ],
+       "der Name",
+       "the name"
+      ],
+      [
+       [
+        "…から来ました",
+        "… kara kimashita"
+       ],
+       "ich komme aus …",
+       "I'm from …"
+      ],
+      [
+       [
+        "どちらから来ましたか？",
+        "dochira kara kimashita ka?"
+       ],
+       "woher kommen Sie?",
+       "where are you from?"
+      ],
+      [
+       [
+        "…に住んでいます",
+        "… ni sunde imasu"
+       ],
+       "ich wohne in …",
+       "I live in …"
+      ],
+      [
+       [
+        "日本語が少し話せます",
+        "nihongo ga sukoshi hanasemasu"
+       ],
+       "ich spreche ein bisschen Japanisch",
+       "I speak a little Japanese"
+      ],
+      [
+       [
+        "ドイツ",
+        "Doitsu"
+       ],
+       "Deutschland",
+       "Germany"
+      ],
+      [
+       [
+        "ドイツ語",
+        "doitsugo"
+       ],
+       "Deutsch (die Sprache)",
+       "German (the language)"
+      ],
+      [
+       [
+        "英語",
+        "eigo"
+       ],
+       "Englisch (die Sprache)",
+       "English (the language)"
+      ],
+      [
+       [
+        "日本語",
+        "nihongo"
+       ],
+       "Japanisch (die Sprache)",
+       "Japanese (the language)"
+      ]
+     ]
+    },
+    {
+     "id": "v15",
+     "type": "vocab",
+     "title": {
+      "de": "Im Café: bestellen",
+      "en": "At the café: ordering"
+     },
+     "words": [
+      [
+       [
+        "コーヒー",
+        "kōhī"
+       ],
+       "der Kaffee",
+       "the coffee"
+      ],
+      [
+       [
+        "お茶",
+        "o-cha"
+       ],
+       "der (grüne) Tee",
+       "the (green) tea"
+      ],
+      [
+       [
+        "水",
+        "mizu"
+       ],
+       "das Wasser",
+       "the water"
+      ],
+      [
+       [
+        "ビール",
+        "bīru"
+       ],
+       "das Bier",
+       "the beer"
+      ],
+      [
+       [
+        "ワイン",
+        "wain"
+       ],
+       "der Wein",
+       "the wine"
+      ],
+      [
+       [
+        "ジュース",
+        "jūsu"
+       ],
+       "der Saft",
+       "the juice"
+      ],
+      [
+       [
+        "牛乳",
+        "gyūnyū"
+       ],
+       "die Milch",
+       "the milk"
+      ],
+      [
+       [
+        "砂糖",
+        "satō"
+       ],
+       "der Zucker",
+       "the sugar"
+      ],
+      [
+       [
+        "パン",
+        "pan"
+       ],
+       "das Brot",
+       "the bread"
+      ],
+      [
+       [
+        "もう一つください",
+        "mō hitotsu kudasai"
+       ],
+       "noch eins, bitte",
+       "one more, please"
+      ],
+      [
+       [
+        "お会計お願いします",
+        "o-kaikei onegaishimasu"
+       ],
+       "die Rechnung, bitte",
+       "the bill, please"
+      ]
+     ]
+    },
+    {
+     "id": "v16",
+     "type": "vocab",
+     "title": {
+      "de": "Bezahlen: Was kostet das?",
+      "en": "Paying: how much is it?"
+     },
+     "words": [
+      [
+       [
+        "いくらですか？",
+        "ikura desu ka?"
+       ],
+       "wie viel kostet das?",
+       "how much is it?"
+      ],
+      [
+       [
+        "お金",
+        "o-kane"
+       ],
+       "das Geld",
+       "the money"
+      ],
+      [
+       [
+        "円",
+        "en"
+       ],
+       "der Yen",
+       "the yen"
+      ],
+      [
+       [
+        "カード",
+        "kādo"
+       ],
+       "die Karte (Bankkarte)",
+       "the (bank) card"
+      ],
+      [
+       [
+        "カードで払えますか？",
+        "kādo de haraemasu ka?"
+       ],
+       "kann ich mit Karte zahlen?",
+       "can I pay by card?"
+      ],
+      [
+       [
+        "現金",
+        "genkin"
+       ],
+       "bar / das Bargeld",
+       "cash"
+      ],
+      [
+       [
+        "値段",
+        "nedan"
+       ],
+       "der Preis",
+       "the price"
+      ],
+      [
+       [
+        "高い",
+        "takai"
+       ],
+       "teuer",
+       "expensive"
+      ],
+      [
+       [
+        "安い",
+        "yasui"
+       ],
+       "billig",
+       "cheap"
+      ],
+      [
+       [
+        "高すぎます",
+        "takasugimasu"
+       ],
+       "das ist zu teuer",
+       "that's too expensive"
+      ],
+      [
+       [
+        "袋",
+        "fukuro"
+       ],
+       "die Tüte",
+       "the bag"
+      ],
+      [
+       [
+        "レシート",
+        "reshīto"
+       ],
+       "die Quittung",
+       "the receipt"
+      ]
+     ]
+    },
+    {
+     "id": "v17",
+     "type": "vocab",
+     "title": {
+      "de": "Unterwegs: Fahrkarten & Verkehrsmittel",
+      "en": "Getting around: tickets & transport"
+     },
+     "words": [
+      [
+       [
+        "切符",
+        "kippu"
+       ],
+       "die Fahrkarte / das Ticket",
+       "the ticket"
+      ],
+      [
+       [
+        "…までの切符",
+        "… made no kippu"
+       ],
+       "eine Fahrkarte nach …",
+       "a ticket to …"
+      ],
+      [
+       [
+        "…は何時に出ますか？",
+        "… wa nanji ni demasu ka?"
+       ],
+       "wann fährt … ab?",
+       "what time does … leave?"
+      ],
+      [
+       [
+        "バス",
+        "basu"
+       ],
+       "der Bus",
+       "the bus"
+      ],
+      [
+       [
+        "電車",
+        "densha"
+       ],
+       "der Zug",
+       "the train"
+      ],
+      [
+       [
+        "地下鉄",
+        "chikatetsu"
+       ],
+       "die U-Bahn",
+       "the underground / metro"
+      ],
+      [
+       [
+        "バス停",
+        "basutei"
+       ],
+       "die Haltestelle",
+       "the stop"
+      ],
+      [
+       [
+        "駅",
+        "eki"
+       ],
+       "der Bahnhof",
+       "the station"
+      ],
+      [
+       [
+        "タクシー",
+        "takushī"
+       ],
+       "das Taxi",
+       "the taxi"
+      ],
+      [
+       [
+        "空港",
+        "kūkō"
+       ],
+       "der Flughafen",
+       "the airport"
+      ],
+      [
+       [
+        "車",
+        "kuruma"
+       ],
+       "das Auto",
+       "the car"
+      ],
+      [
+       [
+        "飛行機",
+        "hikōki"
+       ],
+       "das Flugzeug",
+       "the plane"
+      ]
+     ]
+    },
+    {
+     "id": "v18",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Orte in der Stadt",
+      "en": "Important places in town"
+     },
+     "words": [
+      [
+       [
+        "薬局",
+        "yakkyoku"
+       ],
+       "die Apotheke",
+       "the pharmacy"
+      ],
+      [
+       [
+        "スーパー",
+        "sūpā"
+       ],
+       "der Supermarkt",
+       "the supermarket"
+      ],
+      [
+       [
+        "ATM",
+        "ētīemu"
+       ],
+       "der Geldautomat",
+       "the cash machine / ATM"
+      ],
+      [
+       [
+        "レストラン",
+        "resutoran"
+       ],
+       "das Restaurant",
+       "the restaurant"
+      ],
+      [
+       [
+        "銀行",
+        "ginkō"
+       ],
+       "die Bank",
+       "the bank"
+      ],
+      [
+       [
+        "店",
+        "mise"
+       ],
+       "der Laden",
+       "the shop"
+      ],
+      [
+       [
+        "市場",
+        "ichiba"
+       ],
+       "der Markt",
+       "the market"
+      ],
+      [
+       [
+        "病院",
+        "byōin"
+       ],
+       "das Krankenhaus",
+       "the hospital"
+      ],
+      [
+       [
+        "ホテル",
+        "hoteru"
+       ],
+       "das Hotel",
+       "the hotel"
+      ],
+      [
+       [
+        "開いている",
+        "aite iru"
+       ],
+       "geöffnet / offen",
+       "open"
+      ],
+      [
+       [
+        "閉まっている",
+        "shimatte iru"
+       ],
+       "geschlossen",
+       "closed"
+      ],
+      [
+       [
+        "道",
+        "michi"
+       ],
+       "die Straße",
+       "the street"
+      ],
+      [
+       [
+        "町",
+        "machi"
+       ],
+       "die Stadt",
+       "the city / town"
+      ],
+      [
+       [
+        "コンビニ",
+        "konbini"
+       ],
+       "der 24-Stunden-Laden",
+       "the convenience store"
+      ]
+     ]
+    },
+    {
+     "id": "v19",
+     "type": "vocab",
+     "title": {
+      "de": "Im Restaurant",
+      "en": "At the restaurant"
+     },
+     "words": [
+      [
+       [
+        "二人です",
+        "futari desu"
+       ],
+       "zwei Personen (beim Hereinkommen)",
+       "two people (when you come in)"
+      ],
+      [
+       [
+        "メニュー",
+        "menyū"
+       ],
+       "die Speisekarte",
+       "the menu"
+      ],
+      [
+       [
+        "店員",
+        "ten'in"
+       ],
+       "die Bedienung / das Personal",
+       "the staff / the waiter"
+      ],
+      [
+       [
+        "食べ物",
+        "tabemono"
+       ],
+       "das Essen",
+       "the food"
+      ],
+      [
+       [
+        "肉",
+        "niku"
+       ],
+       "das Fleisch",
+       "the meat"
+      ],
+      [
+       [
+        "魚",
+        "sakana"
+       ],
+       "der Fisch",
+       "the fish"
+      ],
+      [
+       [
+        "ベジタリアンです",
+        "bejitarian desu"
+       ],
+       "vegetarisch",
+       "vegetarian"
+      ],
+      [
+       [
+        "おいしい",
+        "oishii"
+       ],
+       "lecker",
+       "delicious"
+      ],
+      [
+       [
+        "会計",
+        "kaikei"
+       ],
+       "die Rechnung",
+       "the bill"
+      ],
+      [
+       [
+        "いただきます",
+        "itadakimasu"
+       ],
+       "guten Appetit (sagt man selbst vor dem Essen)",
+       "said before eating (like “enjoy your meal”)"
+      ],
+      [
+       [
+        "乾杯！",
+        "kanpai!"
+       ],
+       "Prost!",
+       "cheers!"
+      ],
+      [
+       [
+        "晩ご飯",
+        "bangohan"
+       ],
+       "das Abendessen",
+       "the dinner"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u4",
+   "title": {
+    "de": "Einfache Grammatik",
+    "en": "Simple grammar"
+   },
+   "lessons": [
+    {
+     "id": "g04",
+     "type": "grammar",
+     "title": {
+      "de": "Höfliche Verben: -ます und -ません",
+      "en": "Polite verbs: -ます and -ません"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Mit Fremden benutzt man die höfliche Form auf -ます (-masu). Verneint: -ません (-masen). Sie gilt für Gegenwart und Zukunft."
+       },
+       {
+        "table": [
+         [
+          "Wörterbuchform",
+          "höflich",
+          "verneint"
+         ],
+         [
+          [
+           "食べる",
+           "taberu"
+          ],
+          [
+           "食べます",
+           "tabemasu"
+          ],
+          [
+           "食べません",
+           "tabemasen"
+          ]
+         ],
+         [
+          [
+           "飲む",
+           "nomu"
+          ],
+          [
+           "飲みます",
+           "nomimasu"
+          ],
+          [
+           "飲みません",
+           "nomimasen"
+          ]
+         ],
+         [
+          [
+           "行く",
+           "iku"
+          ],
+          [
+           "行きます",
+           "ikimasu"
+          ],
+          [
+           "行きません",
+           "ikimasen"
+          ]
+         ],
+         [
+          [
+           "する",
+           "suru"
+          ],
+          [
+           "します",
+           "shimasu"
+          ],
+          [
+           "しません",
+           "shimasen"
+          ]
+         ],
+         [
+          [
+           "分かる",
+           "wakaru"
+          ],
+          [
+           "分かります",
+           "wakarimasu"
+          ],
+          [
+           "分かりません",
+           "wakarimasen"
+          ]
+         ]
+        ]
+       },
+       {
+        "tip": "Eine Frage ist wieder nur ein か dazu: 行きますか？ (Gehen Sie?)"
+       }
+      ],
+      "en": [
+       {
+        "p": "With strangers you use the polite form ending in -ます (-masu). Negative: -ません (-masen). It covers present and future."
+       },
+       {
+        "table": [
+         [
+          "Dictionary form",
+          "polite",
+          "negative"
+         ],
+         [
+          [
+           "食べる",
+           "taberu"
+          ],
+          [
+           "食べます",
+           "tabemasu"
+          ],
+          [
+           "食べません",
+           "tabemasen"
+          ]
+         ],
+         [
+          [
+           "飲む",
+           "nomu"
+          ],
+          [
+           "飲みます",
+           "nomimasu"
+          ],
+          [
+           "飲みません",
+           "nomimasen"
+          ]
+         ],
+         [
+          [
+           "行く",
+           "iku"
+          ],
+          [
+           "行きます",
+           "ikimasu"
+          ],
+          [
+           "行きません",
+           "ikimasen"
+          ]
+         ],
+         [
+          [
+           "する",
+           "suru"
+          ],
+          [
+           "します",
+           "shimasu"
+          ],
+          [
+           "しません",
+           "shimasen"
+          ]
+         ],
+         [
+          [
+           "分かる",
+           "wakaru"
+          ],
+          [
+           "分かります",
+           "wakarimasu"
+          ],
+          [
+           "分かりません",
+           "wakarimasen"
+          ]
+         ]
+        ]
+       },
+       {
+        "tip": "A question is again just an added か: 行きますか？ (Are you going?)"
+       }
+      ]
+     },
+     "exercises": [
+      [
+       [
+        "肉を食べ___。",
+        "Niku o tabe___."
+       ],
+       [
+        "ません",
+        "masen"
+       ],
+       {
+        "de": "Ich esse kein Fleisch.",
+        "en": "I don't eat meat."
+       },
+       [
+        [
+         "ます",
+         "masu"
+        ],
+        [
+         "ません",
+         "masen"
+        ]
+       ]
+      ],
+      [
+       [
+        "明日東京に行き___。",
+        "Ashita Tōkyō ni iki___."
+       ],
+       [
+        "ます",
+        "masu"
+       ],
+       {
+        "de": "Morgen fahre ich nach Tokio.",
+        "en": "I'm going to Tokyo tomorrow."
+       },
+       [
+        [
+         "ます",
+         "masu"
+        ],
+        [
+         "ません",
+         "masen"
+        ]
+       ]
+      ],
+      [
+       [
+        "分かり___。",
+        "Wakari___."
+       ],
+       [
+        "ません",
+        "masen"
+       ],
+       {
+        "de": "Ich verstehe nicht.",
+        "en": "I don't understand."
+       },
+       [
+        [
+         "ます",
+         "masu"
+        ],
+        [
+         "ません",
+         "masen"
+        ]
+       ]
+      ],
+      [
+       [
+        "お酒を飲み___か？",
+        "O-sake o nomi___ ka?"
+       ],
+       [
+        "ます",
+        "masu"
+       ],
+       {
+        "de": "Trinken Sie Alkohol?",
+        "en": "Do you drink alcohol?"
+       },
+       [
+        [
+         "ます",
+         "masu"
+        ],
+        [
+         "です",
+         "desu"
+        ]
+       ]
+      ],
+      [
+       [
+        "日本語を勉強___。",
+        "Nihongo o benkyō ___."
+       ],
+       [
+        "します",
+        "shimasu"
+       ],
+       {
+        "de": "Ich lerne Japanisch.",
+        "en": "I study Japanese."
+       },
+       [
+        [
+         "します",
+         "shimasu"
+        ],
+        [
+         "です",
+         "desu"
+        ],
+        [
+         "ます",
+         "masu"
+        ]
+       ]
+      ],
+      [
+       [
+        "コーヒーを飲み___。",
+        "Kōhī o nomi___."
+       ],
+       [
+        "ます",
+        "masu"
+       ],
+       {
+        "de": "Ich trinke Kaffee.",
+        "en": "I drink coffee."
+       },
+       null
+      ],
+      [
+       [
+        "タバコを吸い___。",
+        "Tabako o sui___."
+       ],
+       [
+        "ません",
+        "masen"
+       ],
+       {
+        "de": "Ich rauche nicht.",
+        "en": "I don't smoke."
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g05",
+     "type": "grammar",
+     "title": {
+      "de": "これ, それ, あれ & ください",
+      "en": "これ, それ, あれ & ください"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Japanisch hat drei „Zeigewörter“ – je nachdem, wo das Ding ist:"
+       },
+       {
+        "table": [
+         [
+          "Wort",
+          "Bedeutung"
+         ],
+         [
+          [
+           "これ",
+           "kore"
+          ],
+          "das hier (bei mir)"
+         ],
+         [
+          [
+           "それ",
+           "sore"
+          ],
+          "das da (bei dir)"
+         ],
+         [
+          [
+           "あれ",
+           "are"
+          ],
+          "das dort (weit weg)"
+         ],
+         [
+          [
+           "どれ",
+           "dore"
+          ],
+          "welches?"
+         ]
+        ]
+       },
+       {
+        "h": "Bestellen mit ください"
+       },
+       {
+        "p": "Ding + を + ください (kudasai) heißt „… bitte“ – damit kannst du alles bestellen."
+       },
+       {
+        "ex": [
+         [
+          [
+           "これをください。",
+           "Kore o kudasai."
+          ],
+          "Das hier, bitte."
+         ],
+         [
+          [
+           "ビールを二つください。",
+           "Bīru o futatsu kudasai."
+          ],
+          "Zwei Bier, bitte."
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "Japanese has three “pointing words” – depending on where the thing is:"
+       },
+       {
+        "table": [
+         [
+          "Word",
+          "Meaning"
+         ],
+         [
+          [
+           "これ",
+           "kore"
+          ],
+          "this (near me)"
+         ],
+         [
+          [
+           "それ",
+           "sore"
+          ],
+          "that (near you)"
+         ],
+         [
+          [
+           "あれ",
+           "are"
+          ],
+          "that over there"
+         ],
+         [
+          [
+           "どれ",
+           "dore"
+          ],
+          "which one?"
+         ]
+        ]
+       },
+       {
+        "h": "Ordering with ください"
+       },
+       {
+        "p": "Thing + を + ください (kudasai) means “… please” – you can order anything with it."
+       },
+       {
+        "ex": [
+         [
+          [
+           "これをください。",
+           "Kore o kudasai."
+          ],
+          "This one, please."
+         ],
+         [
+          [
+           "ビールを二つください。",
+           "Bīru o futatsu kudasai."
+          ],
+          "Two beers, please."
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       [
+        "___をください。",
+        "___ o kudasai."
+       ],
+       [
+        "これ",
+        "kore"
+       ],
+       {
+        "de": "Das hier, bitte.",
+        "en": "This one, please."
+       },
+       [
+        [
+         "これ",
+         "kore"
+        ],
+        [
+         "どこ",
+         "doko"
+        ],
+        [
+         "誰",
+         "dare"
+        ]
+       ]
+      ],
+      [
+       [
+        "あれは___ですか？",
+        "Are wa ___ desu ka?"
+       ],
+       [
+        "何",
+        "nan"
+       ],
+       {
+        "de": "Was ist das dort?",
+        "en": "What's that over there?"
+       },
+       [
+        [
+         "何",
+         "nan"
+        ],
+        [
+         "どこ",
+         "doko"
+        ],
+        [
+         "いつ",
+         "itsu"
+        ]
+       ]
+      ],
+      [
+       [
+        "それ___ください。",
+        "Sore ___ kudasai."
+       ],
+       [
+        "を",
+        "o"
+       ],
+       {
+        "de": "Das da, bitte.",
+        "en": "That one, please."
+       },
+       [
+        [
+         "を",
+         "o"
+        ],
+        [
+         "は",
+         "wa"
+        ],
+        [
+         "に",
+         "ni"
+        ]
+       ]
+      ],
+      [
+       [
+        "ビールを二つ___。",
+        "Bīru o futatsu ___."
+       ],
+       [
+        "ください",
+        "kudasai"
+       ],
+       {
+        "de": "Zwei Bier, bitte.",
+        "en": "Two beers, please."
+       },
+       [
+        [
+         "ください",
+         "kudasai"
+        ],
+        [
+         "です",
+         "desu"
+        ],
+        [
+         "ます",
+         "masu"
+        ]
+       ]
+      ],
+      [
+       [
+        "___がいいですか？",
+        "___ ga ii desu ka?"
+       ],
+       [
+        "どれ",
+        "dore"
+       ],
+       {
+        "de": "Welches ist gut? / Welches möchten Sie?",
+        "en": "Which one would you like?"
+       },
+       [
+        [
+         "どれ",
+         "dore"
+        ],
+        [
+         "これ",
+         "kore"
+        ],
+        [
+         "あれ",
+         "are"
+        ]
+       ]
+      ],
+      [
+       [
+        "水を___。",
+        "Mizu o ___."
+       ],
+       [
+        "ください",
+        "kudasai"
+       ],
+       {
+        "de": "Wasser, bitte.",
+        "en": "Water, please."
+       },
+       null
+      ],
+      [
+       [
+        "___は駅ですか？",
+        "___ wa eki desu ka?"
+       ],
+       [
+        "あれ",
+        "are"
+       ],
+       {
+        "de": "Ist das dort der Bahnhof?",
+        "en": "Is that over there the station?"
+       },
+       null
+      ]
+     ]
+    }
+   ],
+   "subtitle": {
+    "de": "Höfliche Verben auf -ます, これ / それ / あれ & ください",
+    "en": "polite -ます verbs, これ / それ / あれ & ください"
+   }
+  }
+ ]
+}

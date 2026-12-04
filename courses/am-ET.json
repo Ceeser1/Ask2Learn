@@ -1,0 +1,3767 @@
+{
+ "id": "am-ET",
+ "language": "am",
+ "tag": "AM",
+ "name": {
+  "de": "Amharisch",
+  "en": "Amharic"
+ },
+ "short": {
+  "de": "Amharisch",
+  "en": "Amharic"
+ },
+ "variant": {
+  "de": "Amharisch (Äthiopien) in Ge'ez-Schrift (Fidel), mit Umschrift",
+  "en": "Amharic (Ethiopia) in Ge'ez script (fidel), with transliteration"
+ },
+ "level": "A1",
+ "coverage": {
+  "de": "A1 Teile 1–4 – wird erweitert",
+  "en": "A1 parts 1–4 – more coming"
+ },
+ "natives": [
+  "de",
+  "en"
+ ],
+ "romanization": {
+  "de": "Umschrift",
+  "en": "transliteration"
+ },
+ "accents": "äəšžčñṭḥʿ",
+ "articles": [],
+ "equivalents": {
+  "ä": "a",
+  "ə": "e"
+ },
+ "units": [
+  {
+   "id": "u0",
+   "title": {
+    "de": "Die Schrift: Fidel",
+    "en": "The script: fidel"
+   },
+   "subtitle": {
+    "de": "Jedes Zeichen ist eine Silbe – Konsonant plus Vokal",
+    "en": "Each character is a syllable – consonant plus vowel"
+   },
+   "lessons": [
+    {
+     "id": "s01",
+     "type": "grammar",
+     "title": {
+      "de": "So funktioniert Fidel",
+      "en": "How fidel works"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Amharisch schreibt man mit der Ge'ez-Schrift (Fidel), von links nach rechts. Jedes Zeichen steht für eine Silbe: einen Konsonanten plus einen Vokal."
+       },
+       {
+        "p": "Zu jedem Konsonanten gibt es sieben Formen – eine pro Vokal. Die Grundform hat ein „ä“, die anderen ändern sie mit kleinen Strichen und Kringeln:"
+       },
+       {
+        "table": [
+         [
+          "Vokal",
+          "ä",
+          "u",
+          "i",
+          "a",
+          "e",
+          "ə",
+          "o"
+         ],
+         [
+          "l",
+          "ለ",
+          "ሉ",
+          "ሊ",
+          "ላ",
+          "ሌ",
+          "ል",
+          "ሎ"
+         ],
+         [
+          "m",
+          "መ",
+          "ሙ",
+          "ሚ",
+          "ማ",
+          "ሜ",
+          "ም",
+          "ሞ"
+         ],
+         [
+          "s",
+          "ሰ",
+          "ሱ",
+          "ሲ",
+          "ሳ",
+          "ሴ",
+          "ስ",
+          "ሶ"
+         ]
+        ]
+       },
+       {
+        "ex": [
+         [
+          [
+           "ሰላም",
+           "sälam"
+          ],
+          "hallo / Frieden: ሰ (sä) + ላ (la) + ም (m)"
+         ]
+        ]
+       },
+       {
+        "tip": "Die 6. Form (ə) wird oft gar nicht gesprochen – ም ist meist einfach „m“. Beim Tippen darfst du ä als a und ə als e schreiben."
+       }
+      ],
+      "en": [
+       {
+        "p": "Amharic is written in the Ge'ez script (fidel), from left to right. Each character stands for a syllable: a consonant plus a vowel."
+       },
+       {
+        "p": "Each consonant has seven forms – one per vowel. The basic form has an “ä”; the others change it with small strokes and loops:"
+       },
+       {
+        "table": [
+         [
+          "Vowel",
+          "ä",
+          "u",
+          "i",
+          "a",
+          "e",
+          "ə",
+          "o"
+         ],
+         [
+          "l",
+          "ለ",
+          "ሉ",
+          "ሊ",
+          "ላ",
+          "ሌ",
+          "ል",
+          "ሎ"
+         ],
+         [
+          "m",
+          "መ",
+          "ሙ",
+          "ሚ",
+          "ማ",
+          "ሜ",
+          "ም",
+          "ሞ"
+         ],
+         [
+          "s",
+          "ሰ",
+          "ሱ",
+          "ሲ",
+          "ሳ",
+          "ሴ",
+          "ስ",
+          "ሶ"
+         ]
+        ]
+       },
+       {
+        "ex": [
+         [
+          [
+           "ሰላም",
+           "sälam"
+          ],
+          "hello / peace: ሰ (sä) + ላ (la) + ም (m)"
+         ]
+        ]
+       },
+       {
+        "tip": "The 6th form (ə) is often not pronounced at all – ም is usually just “m”. When typing you may write ä as a and ə as e."
+       }
+      ]
+     },
+     "exercises": [
+      [
+       {
+        "de": "Wofür steht ein Fidel-Zeichen?",
+        "en": "What does a fidel character stand for?"
+       },
+       {
+        "de": "eine Silbe (Konsonant + Vokal)",
+        "en": "a syllable (consonant + vowel)"
+       },
+       "",
+       [
+        {
+         "de": "eine Silbe (Konsonant + Vokal)",
+         "en": "a syllable (consonant + vowel)"
+        },
+        {
+         "de": "einen einzelnen Buchstaben",
+         "en": "a single letter"
+        },
+        {
+         "de": "ein ganzes Wort",
+         "en": "a whole word"
+        }
+       ]
+      ],
+      [
+       "ላ",
+       "la",
+       "",
+       [
+        "lä",
+        "la",
+        "lu"
+       ],
+       {
+        "de": "Wie spricht man das aus?",
+        "en": "How is this pronounced?"
+       }
+      ],
+      [
+       "ሙ",
+       "mu",
+       "",
+       [
+        "mä",
+        "mu",
+        "mi"
+       ],
+       {
+        "de": "Wie spricht man das aus?",
+        "en": "How is this pronounced?"
+       }
+      ],
+      [
+       "ሲ",
+       "si",
+       "",
+       [
+        "sä",
+        "si",
+        "so"
+       ],
+       {
+        "de": "Wie spricht man das aus?",
+        "en": "How is this pronounced?"
+       }
+      ],
+      [
+       {
+        "de": "Wie viele Formen hat jeder Konsonant?",
+        "en": "How many forms does each consonant have?"
+       },
+       "7",
+       "",
+       [
+        "3",
+        "5",
+        "7"
+       ]
+      ],
+      [
+       "ሰላም",
+       [
+        "ሰላም",
+        "sälam"
+       ],
+       "",
+       null,
+       {
+        "de": "Schreib es in Umschrift (heißt: hallo)",
+        "en": "Write it in transliteration (means: hello)"
+       }
+      ]
+     ]
+    },
+    {
+     "id": "s02",
+     "type": "vocab",
+     "letters": true,
+     "title": {
+      "de": "Grundzeichen",
+      "en": "Basic characters"
+     },
+     "notes": [
+      {
+       "de": "Das ist jeweils die erste Form (mit ä). Mit diesen 17 Zeilen kannst du schon die meisten Wörter entziffern.",
+       "en": "These are the first forms (with ä). With these 17 rows you can already work out most words."
+      }
+     ],
+     "words": [
+      [
+       [
+        "ሀ",
+        "hä"
+       ],
+       "h + ä",
+       "h + ä"
+      ],
+      [
+       [
+        "ለ",
+        "lä"
+       ],
+       "l + ä",
+       "l + ä"
+      ],
+      [
+       [
+        "መ",
+        "mä"
+       ],
+       "m + ä",
+       "m + ä"
+      ],
+      [
+       [
+        "ረ",
+        "rä"
+       ],
+       "r + ä",
+       "r + ä"
+      ],
+      [
+       [
+        "ሰ",
+        "sä"
+       ],
+       "s + ä",
+       "s + ä"
+      ],
+      [
+       [
+        "ሸ",
+        "šä"
+       ],
+       "sch + ä",
+       "sh + ä"
+      ],
+      [
+       [
+        "በ",
+        "bä"
+       ],
+       "b + ä",
+       "b + ä"
+      ],
+      [
+       [
+        "ተ",
+        "tä"
+       ],
+       "t + ä",
+       "t + ä"
+      ],
+      [
+       [
+        "ቸ",
+        "čä"
+       ],
+       "tsch + ä",
+       "ch + ä"
+      ],
+      [
+       [
+        "ነ",
+        "nä"
+       ],
+       "n + ä",
+       "n + ä"
+      ],
+      [
+       [
+        "አ",
+        "ä"
+       ],
+       "Vokalträger: ä / a",
+       "vowel carrier: ä / a"
+      ],
+      [
+       [
+        "ከ",
+        "kä"
+       ],
+       "k + ä",
+       "k + ä"
+      ],
+      [
+       [
+        "ወ",
+        "wä"
+       ],
+       "w + ä",
+       "w + ä"
+      ],
+      [
+       [
+        "ዘ",
+        "zä"
+       ],
+       "s (stimmhaft) + ä",
+       "z + ä"
+      ],
+      [
+       [
+        "የ",
+        "yä"
+       ],
+       "j + ä",
+       "y + ä"
+      ],
+      [
+       [
+        "ደ",
+        "dä"
+       ],
+       "d + ä",
+       "d + ä"
+      ],
+      [
+       [
+        "ገ",
+        "gä"
+       ],
+       "g + ä",
+       "g + ä"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u1",
+   "title": {
+    "de": "Grundwortschatz",
+    "en": "Core words"
+   },
+   "subtitle": {
+    "de": "Die Wörter, die du überall brauchst",
+    "en": "The words you need everywhere"
+   },
+   "lessons": [
+    {
+     "id": "v01",
+     "type": "vocab",
+     "title": {
+      "de": "Begrüßen & Höflichkeit",
+      "en": "Greetings & politeness"
+     },
+     "notes": [
+      {
+       "de": "Viele Grüße und Höflichkeitswörter ändern sich je nachdem, ob man mit einem Mann, einer Frau oder höflich spricht: እባክህ (zu einem Mann), እባክሽ (zu einer Frau), እባክዎ (höflich).",
+       "en": "Many greetings and polite words change depending on whether you speak to a man, a woman or formally: እባክህ (to a man), እባክሽ (to a woman), እባክዎ (polite)."
+      }
+     ],
+     "words": [
+      [
+       [
+        "ሰላም",
+        "sälam"
+       ],
+       "hallo",
+       "hello"
+      ],
+      [
+       [
+        "አመሰግናለሁ",
+        "amäsäggənallähu"
+       ],
+       "danke",
+       "thank you"
+      ],
+      [
+       [
+        "እባክህ",
+        "əbakəh"
+       ],
+       "bitte (zu einem Mann; zu einer Frau: əbakəš)",
+       "please (to a man; to a woman: əbakəš)"
+      ],
+      [
+       [
+        "ይቅርታ",
+        "yəqərta"
+       ],
+       "Entschuldigung / Verzeihung",
+       "sorry / excuse me"
+      ],
+      [
+       [
+        "ምንም አይደለም",
+        "mənəm aydälläm"
+       ],
+       "keine Ursache / macht nichts",
+       "don't mention it / never mind"
+      ],
+      [
+       [
+        "እንደምን አደርክ?",
+        "əndämən addärk?"
+       ],
+       "guten Morgen (wörtlich: wie hast du die Nacht verbracht?)",
+       "good morning (literally: how did you spend the night?)"
+      ],
+      [
+       [
+        "እንደምን ዋልክ?",
+        "əndämən walk?"
+       ],
+       "guten Tag (wie war dein Tag?)",
+       "good afternoon (how was your day?)"
+      ],
+      [
+       [
+        "እንደምን ነህ?",
+        "əndämən näh?"
+       ],
+       "wie geht's? (zu einem Mann; Frau: näš)",
+       "how are you? (to a man; woman: näš)"
+      ],
+      [
+       [
+        "ደህና ነኝ፣ አመሰግናለሁ",
+        "dähna näñ, amäsäggənallähu"
+       ],
+       "gut, danke",
+       "fine, thanks"
+      ],
+      [
+       [
+        "ቻው",
+        "čaw"
+       ],
+       "tschüss",
+       "bye"
+      ],
+      [
+       [
+        "በኋላ እንገናኝ",
+        "bäḫwala ənnəgänaññ"
+       ],
+       "bis später",
+       "see you later"
+      ]
+     ]
+    },
+    {
+     "id": "v02",
+     "type": "vocab",
+     "title": {
+      "de": "Kleine Wörter",
+      "en": "Small words"
+     },
+     "words": [
+      [
+       [
+        "አዎ",
+        "awo"
+       ],
+       "ja",
+       "yes"
+      ],
+      [
+       [
+        "አይ",
+        "ay"
+       ],
+       "nein",
+       "no"
+      ],
+      [
+       [
+        "አይደለም",
+        "aydälläm"
+       ],
+       "ist nicht",
+       "is not"
+      ],
+      [
+       [
+        "እና",
+        "əna"
+       ],
+       "und",
+       "and"
+      ],
+      [
+       [
+        "ግን",
+        "gən"
+       ],
+       "aber",
+       "but"
+      ],
+      [
+       [
+        "ወይም",
+        "wäyəm"
+       ],
+       "oder",
+       "or"
+      ],
+      [
+       [
+        "ጋር",
+        "gar"
+       ],
+       "mit (nach dem Wort)",
+       "with (after the word)"
+      ],
+      [
+       [
+        "በጣም",
+        "bätam"
+       ],
+       "sehr",
+       "very"
+      ],
+      [
+       [
+        "እዚህ",
+        "əzzih"
+       ],
+       "hier",
+       "here"
+      ],
+      [
+       [
+        "እዚያ",
+        "əzziya"
+       ],
+       "dort",
+       "there"
+      ],
+      [
+       [
+        "ደግሞ",
+        "dägmo"
+       ],
+       "auch",
+       "also / too"
+      ],
+      [
+       [
+        "ምናልባት",
+        "mənalbat"
+       ],
+       "vielleicht",
+       "maybe"
+      ]
+     ]
+    },
+    {
+     "id": "v03",
+     "type": "vocab",
+     "title": {
+      "de": "Personen",
+      "en": "People"
+     },
+     "words": [
+      [
+       [
+        "እኔ",
+        "əne"
+       ],
+       "ich",
+       "I"
+      ],
+      [
+       [
+        "አንተ",
+        "antä"
+       ],
+       "du (zu einem Mann)",
+       "you (to a man)"
+      ],
+      [
+       [
+        "እርስዎ",
+        "ərswo"
+       ],
+       "Sie (höflich)",
+       "you (polite)"
+      ],
+      [
+       [
+        "እሱ",
+        "əssu"
+       ],
+       "er",
+       "he"
+      ],
+      [
+       [
+        "እሷ",
+        "əsswa"
+       ],
+       "sie (eine Person)",
+       "she"
+      ],
+      [
+       [
+        "እኛ",
+        "əñña"
+       ],
+       "wir",
+       "we"
+      ],
+      [
+       [
+        "እናንተ",
+        "ənnantä"
+       ],
+       "ihr",
+       "you (plural)"
+      ],
+      [
+       [
+        "እነሱ",
+        "ənnässu"
+       ],
+       "sie (mehrere)",
+       "they"
+      ],
+      [
+       [
+        "ሰው",
+        "säw"
+       ],
+       "die Person",
+       "the person"
+      ],
+      [
+       [
+        "ወንድ",
+        "wänd"
+       ],
+       "der Mann",
+       "the man"
+      ],
+      [
+       [
+        "ሴት",
+        "set"
+       ],
+       "die Frau",
+       "the woman"
+      ],
+      [
+       [
+        "ጓደኛ",
+        "gwadäñña"
+       ],
+       "der Freund / die Freundin",
+       "the friend"
+      ],
+      [
+       [
+        "አንቺ",
+        "anči"
+       ],
+       "du (zu einer Frau)",
+       "you (to a woman)"
+      ]
+     ]
+    },
+    {
+     "id": "v04",
+     "type": "vocab",
+     "title": {
+      "de": "Fragewörter",
+      "en": "Question words"
+     },
+     "words": [
+      [
+       [
+        "የት",
+        "yät"
+       ],
+       "wo",
+       "where"
+      ],
+      [
+       [
+        "ምን",
+        "mən"
+       ],
+       "was",
+       "what"
+      ],
+      [
+       [
+        "ማን",
+        "man"
+       ],
+       "wer",
+       "who"
+      ],
+      [
+       [
+        "መቼ",
+        "mäče"
+       ],
+       "wann",
+       "when"
+      ],
+      [
+       [
+        "እንዴት",
+        "əndet"
+       ],
+       "wie",
+       "how"
+      ],
+      [
+       [
+        "ስንት",
+        "sənt"
+       ],
+       "wie viel",
+       "how much"
+      ],
+      [
+       [
+        "የትኛው",
+        "yätəññaw"
+       ],
+       "welche(r, s)",
+       "which"
+      ],
+      [
+       [
+        "ለምን",
+        "lämən"
+       ],
+       "warum",
+       "why"
+      ],
+      [
+       [
+        "ምክንያቱም",
+        "məknəyatum"
+       ],
+       "weil",
+       "because"
+      ],
+      [
+       [
+        "ከየት",
+        "käyät"
+       ],
+       "woher",
+       "where from"
+      ],
+      [
+       [
+        "ወዴት",
+        "wädet"
+       ],
+       "wohin",
+       "where to"
+      ],
+      [
+       [
+        "ስንት ሰዓት",
+        "sənt säʿat"
+       ],
+       "um wie viel Uhr",
+       "at what time"
+      ]
+     ]
+    },
+    {
+     "id": "v05",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Verben 1",
+      "en": "Key verbs 1"
+     },
+     "notes": [
+      {
+       "de": "Die Verben stehen hier in der Ich-Form – so kannst du sie gleich benutzen.",
+       "en": "The verbs are given in the I-form – so you can use them right away."
+      }
+     ],
+     "words": [
+      [
+       [
+        "መሆን",
+        "mähon"
+       ],
+       "sein",
+       "to be"
+      ],
+      [
+       [
+        "አለኝ",
+        "alläñ"
+       ],
+       "ich habe (wörtlich: es ist bei mir)",
+       "I have (literally: it is with me)"
+      ],
+      [
+       [
+        "እፈልጋለሁ",
+        "əfälləgallähu"
+       ],
+       "ich will / ich brauche",
+       "I want / I need"
+      ],
+      [
+       [
+        "እችላለሁ",
+        "əččəlallähu"
+       ],
+       "ich kann",
+       "I can"
+      ],
+      [
+       [
+        "እሄዳለሁ",
+        "əhedallähu"
+       ],
+       "ich gehe",
+       "I go"
+      ],
+      [
+       [
+        "እመጣለሁ",
+        "əmäṭallähu"
+       ],
+       "ich komme",
+       "I come"
+      ],
+      [
+       [
+        "እናገራለሁ",
+        "ənnägarallähu"
+       ],
+       "ich spreche",
+       "I speak"
+      ],
+      [
+       [
+        "እበላለሁ",
+        "əbälallähu"
+       ],
+       "ich esse",
+       "I eat"
+      ],
+      [
+       [
+        "እጠጣለሁ",
+        "əṭäṭṭallähu"
+       ],
+       "ich trinke",
+       "I drink"
+      ],
+      [
+       [
+        "አደርጋለሁ",
+        "adärgallähu"
+       ],
+       "ich mache",
+       "I do"
+      ],
+      [
+       [
+        "እኖራለሁ",
+        "ənorallähu"
+       ],
+       "ich wohne / ich lebe",
+       "I live"
+      ],
+      [
+       [
+        "እሰጣለሁ",
+        "əsäṭallähu"
+       ],
+       "ich gebe",
+       "I give"
+      ]
+     ]
+    },
+    {
+     "id": "v06",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Verben 2",
+      "en": "Key verbs 2"
+     },
+     "words": [
+      [
+       [
+        "ይገባኛል",
+        "yəgäbbañal"
+       ],
+       "ich verstehe (wörtlich: es geht in mich hinein)",
+       "I understand (literally: it goes into me)"
+      ],
+      [
+       [
+        "አውቃለሁ",
+        "awqallähu"
+       ],
+       "ich weiß",
+       "I know"
+      ],
+      [
+       [
+        "እከፍላለሁ",
+        "əkäfəlallähu"
+       ],
+       "ich bezahle",
+       "I pay"
+      ],
+      [
+       [
+        "እገዛለሁ",
+        "əgäzallähu"
+       ],
+       "ich kaufe",
+       "I buy"
+      ],
+      [
+       [
+        "እወዳለሁ",
+        "əwäddallähu"
+       ],
+       "ich mag / ich liebe",
+       "I like / I love"
+      ],
+      [
+       [
+        "አያለሁ",
+        "ayallähu"
+       ],
+       "ich sehe",
+       "I see"
+      ],
+      [
+       [
+        "እሠራለሁ",
+        "əsärallähu"
+       ],
+       "ich arbeite",
+       "I work"
+      ],
+      [
+       [
+        "አነባለሁ",
+        "anäbballähu"
+       ],
+       "ich lese",
+       "I read"
+      ],
+      [
+       [
+        "እጽፋለሁ",
+        "əṣəfallähu"
+       ],
+       "ich schreibe",
+       "I write"
+      ],
+      [
+       [
+        "እሰማለሁ",
+        "əsämallähu"
+       ],
+       "ich höre",
+       "I hear"
+      ],
+      [
+       [
+        "እተኛለሁ",
+        "ətäññallähu"
+       ],
+       "ich schlafe",
+       "I sleep"
+      ]
+     ]
+    },
+    {
+     "id": "v07",
+     "type": "vocab",
+     "title": {
+      "de": "Zahlen 0–10",
+      "en": "Numbers 0–10"
+     },
+     "words": [
+      [
+       [
+        "ዜሮ",
+        "zero"
+       ],
+       "null",
+       "zero"
+      ],
+      [
+       [
+        "አንድ",
+        "and"
+       ],
+       "eins",
+       "one"
+      ],
+      [
+       [
+        "ሁለት",
+        "hulät"
+       ],
+       "zwei",
+       "two"
+      ],
+      [
+       [
+        "ሶስት",
+        "sost"
+       ],
+       "drei",
+       "three"
+      ],
+      [
+       [
+        "አራት",
+        "arat"
+       ],
+       "vier",
+       "four"
+      ],
+      [
+       [
+        "አምስት",
+        "aməst"
+       ],
+       "fünf",
+       "five"
+      ],
+      [
+       [
+        "ስድስት",
+        "sədəst"
+       ],
+       "sechs",
+       "six"
+      ],
+      [
+       [
+        "ሰባት",
+        "säbat"
+       ],
+       "sieben",
+       "seven"
+      ],
+      [
+       [
+        "ስምንት",
+        "səmənt"
+       ],
+       "acht",
+       "eight"
+      ],
+      [
+       [
+        "ዘጠኝ",
+        "zäṭäñ"
+       ],
+       "neun",
+       "nine"
+      ],
+      [
+       [
+        "አስር",
+        "assər"
+       ],
+       "zehn",
+       "ten"
+      ],
+      [
+       [
+        "ቁጥር",
+        "quṭər"
+       ],
+       "die Zahl / die Nummer",
+       "the number"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u2",
+   "title": {
+    "de": "Erste Grammatik",
+    "en": "First grammar"
+   },
+   "lessons": [
+    {
+     "id": "g01",
+     "type": "grammar",
+     "title": {
+      "de": "Ich bin …: ነኝ, ነህ, ነው",
+      "en": "I am …: ነኝ, ነህ, ነው"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "„Sein“ steht am Satzende und hängt von der Person ab:"
+       },
+       {
+        "table": [
+         [
+          "Person",
+          "sein"
+         ],
+         [
+          [
+           "እኔ",
+           "əne"
+          ],
+          [
+           "ነኝ",
+           "näñ"
+          ]
+         ],
+         [
+          [
+           "አንተ / አንቺ",
+           "antä / anči"
+          ],
+          [
+           "ነህ / ነሽ",
+           "näh / näš"
+          ]
+         ],
+         [
+          [
+           "እሱ / እሷ",
+           "əssu / əsswa"
+          ],
+          [
+           "ነው / ናት",
+           "näw / nat"
+          ]
+         ],
+         [
+          [
+           "እኛ",
+           "əñña"
+          ],
+          [
+           "ነን",
+           "nän"
+          ]
+         ],
+         [
+          [
+           "እርስዎ / እነሱ",
+           "ərswo / ənnässu"
+          ],
+          [
+           "ናቸው",
+           "naččäw"
+          ]
+         ]
+        ]
+       },
+       {
+        "ex": [
+         [
+          [
+           "እኔ ጀርመናዊ ነኝ።",
+           "əne järmänawi näñ."
+          ],
+          "Ich bin Deutscher."
+         ],
+         [
+          [
+           "ይህ ጓደኛዬ ነው።",
+           "yəh gwadäññaye näw."
+          ],
+          "Das ist mein Freund."
+         ]
+        ]
+       },
+       {
+        "tip": "Der Satz endet mit ። – dem äthiopischen Punkt."
+       }
+      ],
+      "en": [
+       {
+        "p": "“To be” comes at the end and depends on the person:"
+       },
+       {
+        "table": [
+         [
+          "Person",
+          "to be"
+         ],
+         [
+          [
+           "እኔ",
+           "əne"
+          ],
+          [
+           "ነኝ",
+           "näñ"
+          ]
+         ],
+         [
+          [
+           "አንተ / አንቺ",
+           "antä / anči"
+          ],
+          [
+           "ነህ / ነሽ",
+           "näh / näš"
+          ]
+         ],
+         [
+          [
+           "እሱ / እሷ",
+           "əssu / əsswa"
+          ],
+          [
+           "ነው / ናት",
+           "näw / nat"
+          ]
+         ],
+         [
+          [
+           "እኛ",
+           "əñña"
+          ],
+          [
+           "ነን",
+           "nän"
+          ]
+         ],
+         [
+          [
+           "እርስዎ / እነሱ",
+           "ərswo / ənnässu"
+          ],
+          [
+           "ናቸው",
+           "naččäw"
+          ]
+         ]
+        ]
+       },
+       {
+        "ex": [
+         [
+          [
+           "እኔ ጀርመናዊ ነኝ።",
+           "əne järmänawi näñ."
+          ],
+          "I'm German. (man)"
+         ],
+         [
+          [
+           "ይህ ጓደኛዬ ነው።",
+           "yəh gwadäññaye näw."
+          ],
+          "This is my friend."
+         ]
+        ]
+       },
+       {
+        "tip": "The sentence ends with ። – the Ethiopian full stop."
+       }
+      ]
+     },
+     "exercises": [
+      [
+       [
+        "እኔ ተማሪ ___።",
+        "əne tämari ___."
+       ],
+       [
+        "ነኝ",
+        "näñ"
+       ],
+       {
+        "de": "Ich bin Student(in).",
+        "en": "I'm a student."
+       },
+       [
+        [
+         "ነኝ",
+         "näñ"
+        ],
+        [
+         "ነው",
+         "näw"
+        ],
+        [
+         "ነን",
+         "nän"
+        ]
+       ]
+      ],
+      [
+       [
+        "ይህ ጓደኛዬ ___።",
+        "yəh gwadäññaye ___."
+       ],
+       [
+        "ነው",
+        "näw"
+       ],
+       {
+        "de": "Das ist mein Freund.",
+        "en": "This is my friend."
+       },
+       [
+        [
+         "ነኝ",
+         "näñ"
+        ],
+        [
+         "ነው",
+         "näw"
+        ]
+       ]
+      ],
+      [
+       [
+        "እኛ ቱሪስቶች ___።",
+        "əñña turistočč ___."
+       ],
+       [
+        "ነን",
+        "nän"
+       ],
+       {
+        "de": "Wir sind Touristen.",
+        "en": "We're tourists."
+       },
+       [
+        [
+         "ነን",
+         "nän"
+        ],
+        [
+         "ናቸው",
+         "naččäw"
+        ]
+       ]
+      ],
+      [
+       [
+        "እሷ ዶክተር ___።",
+        "əsswa doktär ___."
+       ],
+       [
+        "ናት",
+        "nat"
+       ],
+       {
+        "de": "Sie ist Ärztin.",
+        "en": "She's a doctor."
+       },
+       [
+        [
+         "ነው",
+         "näw"
+        ],
+        [
+         "ናት",
+         "nat"
+        ]
+       ]
+      ],
+      [
+       [
+        "ሽንት ቤት የት ___?",
+        "šənt bet yät ___?"
+       ],
+       [
+        "ነው",
+        "näw"
+       ],
+       {
+        "de": "Wo ist die Toilette?",
+        "en": "Where is the toilet?"
+       },
+       [
+        [
+         "ነው",
+         "näw"
+        ],
+        [
+         "ነኝ",
+         "näñ"
+        ]
+       ]
+      ],
+      [
+       [
+        "የት ___?",
+        "yät ___?"
+       ],
+       [
+        "ነኝ",
+        "näñ"
+       ],
+       {
+        "de": "Wo bin ich?",
+        "en": "Where am I?"
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g02",
+     "type": "grammar",
+     "title": {
+      "de": "Männlich & weiblich",
+      "en": "Masculine & feminine"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Viele Wörter ändern sich, je nachdem, ob man mit einem Mann oder einer Frau spricht – „du“, „dein“, Befehle und Fragen:"
+       },
+       {
+        "table": [
+         [
+          "Bedeutung",
+          "zu einem Mann",
+          "zu einer Frau"
+         ],
+         [
+          "du",
+          [
+           "አንተ",
+           "antä"
+          ],
+          [
+           "አንቺ",
+           "anči"
+          ]
+         ],
+         [
+          "bitte",
+          [
+           "እባክህ",
+           "əbakəh"
+          ],
+          [
+           "እባክሽ",
+           "əbakəš"
+          ]
+         ],
+         [
+          "wie geht's?",
+          [
+           "እንደምን ነህ?",
+           "əndämən näh?"
+          ],
+          [
+           "እንደምን ነሽ?",
+           "əndämən näš?"
+          ]
+         ],
+         [
+          "dein Name",
+          [
+           "ስምህ",
+           "səməh"
+          ],
+          [
+           "ስምሽ",
+           "səməš"
+          ]
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "Many words change depending on whether you speak to a man or a woman – “you”, “your”, commands and questions:"
+       },
+       {
+        "table": [
+         [
+          "Meaning",
+          "to a man",
+          "to a woman"
+         ],
+         [
+          "you",
+          [
+           "አንተ",
+           "antä"
+          ],
+          [
+           "አንቺ",
+           "anči"
+          ]
+         ],
+         [
+          "please",
+          [
+           "እባክህ",
+           "əbakəh"
+          ],
+          [
+           "እባክሽ",
+           "əbakəš"
+          ]
+         ],
+         [
+          "how are you?",
+          [
+           "እንደምን ነህ?",
+           "əndämən näh?"
+          ],
+          [
+           "እንደምን ነሽ?",
+           "əndämən näš?"
+          ]
+         ],
+         [
+          "your name",
+          [
+           "ስምህ",
+           "səməh"
+          ],
+          [
+           "ስምሽ",
+           "səməš"
+          ]
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       {
+        "de": "Bitte (zu einer Frau)",
+        "en": "Please (to a woman)"
+       },
+       [
+        "እባክሽ",
+        "əbakəš"
+       ],
+       "",
+       [
+        [
+         "እባክህ",
+         "əbakəh"
+        ],
+        [
+         "እባክሽ",
+         "əbakəš"
+        ]
+       ],
+       {
+        "de": "Wähle die passende Form",
+        "en": "Choose the right form"
+       }
+      ],
+      [
+       {
+        "de": "Wie geht's? (zu einem Mann)",
+        "en": "How are you? (to a man)"
+       },
+       [
+        "እንደምን ነህ?",
+        "əndämən näh?"
+       ],
+       "",
+       [
+        [
+         "እንደምን ነህ?",
+         "əndämən näh?"
+        ],
+        [
+         "እንደምን ነሽ?",
+         "əndämən näš?"
+        ]
+       ],
+       {
+        "de": "Wähle die passende Form",
+        "en": "Choose the right form"
+       }
+      ],
+      [
+       {
+        "de": "Wie heißt du? (zu einer Frau)",
+        "en": "What's your name? (to a woman)"
+       },
+       [
+        "ስምሽ ማን ነው?",
+        "səməš man näw?"
+       ],
+       "",
+       [
+        [
+         "ስምህ ማን ነው?",
+         "səməh man näw?"
+        ],
+        [
+         "ስምሽ ማን ነው?",
+         "səməš man näw?"
+        ]
+       ],
+       {
+        "de": "Wähle die passende Form",
+        "en": "Choose the right form"
+       }
+      ],
+      [
+       {
+        "de": "du (zu einem Mann)",
+        "en": "you (to a man)"
+       },
+       [
+        "አንተ",
+        "antä"
+       ],
+       "",
+       [
+        [
+         "አንተ",
+         "antä"
+        ],
+        [
+         "አንቺ",
+         "anči"
+        ]
+       ],
+       {
+        "de": "Wähle die passende Form",
+        "en": "Choose the right form"
+       }
+      ]
+     ]
+    },
+    {
+     "id": "g03",
+     "type": "grammar",
+     "title": {
+      "de": "Verneinung & Fragen",
+      "en": "Negation & questions"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Verben verneint man mit አል- davor und -ም dahinter: ገባኝ (ich verstehe) → አልገባኝም (ich verstehe nicht). „Ist nicht“ heißt አይደለም, „gibt es nicht“ የለም."
+       },
+       {
+        "ex": [
+         [
+          [
+           "አልገባኝም።",
+           "algäbbañəm."
+          ],
+          "Ich verstehe nicht."
+         ],
+         [
+          [
+           "አላውቅም።",
+           "alawqəm."
+          ],
+          "Ich weiß nicht."
+         ],
+         [
+          [
+           "ችግር የለም።",
+           "čəggər yälläm."
+          ],
+          "Kein Problem."
+         ],
+         [
+          [
+           "ሩቅ ነው?",
+           "ruq näw?"
+          ],
+          "Ist es weit? (Frage nur mit der Stimme)"
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "Verbs are negated with አል- in front and -ም at the end: ገባኝ (I understand) → አልገባኝም (I don't understand). “Is not” is አይደለም, “there isn't” is የለም."
+       },
+       {
+        "ex": [
+         [
+          [
+           "አልገባኝም።",
+           "algäbbañəm."
+          ],
+          "I don't understand."
+         ],
+         [
+          [
+           "አላውቅም።",
+           "alawqəm."
+          ],
+          "I don't know."
+         ],
+         [
+          [
+           "ችግር የለም።",
+           "čəggər yälläm."
+          ],
+          "No problem."
+         ],
+         [
+          [
+           "ሩቅ ነው?",
+           "ruq näw?"
+          ],
+          "Is it far? (question by intonation)"
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       [
+        "አልገባኝ___።",
+        "algäbbañ___."
+       ],
+       [
+        "ም",
+        "əm"
+       ],
+       {
+        "de": "Ich verstehe nicht.",
+        "en": "I don't understand."
+       },
+       [
+        [
+         "ም",
+         "əm"
+        ],
+        [
+         "ል",
+         "əl"
+        ]
+       ]
+      ],
+      [
+       [
+        "___ውቅም።",
+        "___wqəm."
+       ],
+       [
+        "አላ",
+        "ala"
+       ],
+       {
+        "de": "Ich weiß nicht.",
+        "en": "I don't know."
+       },
+       [
+        [
+         "አላ",
+         "ala"
+        ],
+        [
+         "የ",
+         "yä"
+        ]
+       ]
+      ],
+      [
+       [
+        "ችግር ___።",
+        "čəggər ___."
+       ],
+       [
+        "የለም",
+        "yälläm"
+       ],
+       {
+        "de": "Kein Problem.",
+        "en": "No problem."
+       },
+       [
+        [
+         "የለም",
+         "yälläm"
+        ],
+        [
+         "አይደለም",
+         "aydälläm"
+        ]
+       ]
+      ],
+      [
+       [
+        "ይህ ቦርሳዬ ___።",
+        "yəh borsaye ___."
+       ],
+       [
+        "አይደለም",
+        "aydälläm"
+       ],
+       {
+        "de": "Das ist nicht meine Tasche.",
+        "en": "That's not my bag."
+       },
+       [
+        [
+         "የለም",
+         "yälläm"
+        ],
+        [
+         "አይደለም",
+         "aydälläm"
+        ]
+       ]
+      ],
+      [
+       [
+        "ስንት ___?",
+        "sənt ___?"
+       ],
+       [
+        "ነው",
+        "näw"
+       ],
+       {
+        "de": "Wie viel kostet das?",
+        "en": "How much is it?"
+       },
+       null
+      ]
+     ]
+    }
+   ],
+   "subtitle": {
+    "de": "ነው / ነኝ (sein), männlich & weiblich, Verneinung & Fragen",
+    "en": "ነው / ነኝ (to be), masculine & feminine, negation & questions"
+   }
+  },
+  {
+   "id": "u3",
+   "title": {
+    "de": "Einfache Bitten & Fragen",
+    "en": "Simple requests & questions"
+   },
+   "subtitle": {
+    "de": "Wo bin ich? Wo ist …? Können Sie bitte …? Uhrzeit, Datum, bestellen, bezahlen, Fahrkarten",
+    "en": "Where am I? Where is …? Can you please …? Time, date, ordering, paying, tickets"
+   },
+   "lessons": [
+    {
+     "id": "v08",
+     "type": "vocab",
+     "title": {
+      "de": "Wo bin ich? Wo ist …?",
+      "en": "Where am I? Where is …?"
+     },
+     "words": [
+      [
+       [
+        "የት ነኝ?",
+        "yät näñ?"
+       ],
+       "wo bin ich?",
+       "where am I?"
+      ],
+      [
+       [
+        "ጠፋሁ",
+        "ṭäfahu"
+       ],
+       "ich habe mich verlaufen",
+       "I'm lost"
+      ],
+      [
+       [
+        "ሽንት ቤት የት ነው?",
+        "šənt bet yät näw?"
+       ],
+       "wo ist die Toilette?",
+       "where is the toilet?"
+      ],
+      [
+       [
+        "ሽንት ቤት",
+        "šənt bet"
+       ],
+       "die Toilette",
+       "the toilet"
+      ],
+      [
+       [
+        "… የት ነው?",
+        "… yät näw?"
+       ],
+       "wo ist …?",
+       "where is …?"
+      ],
+      [
+       [
+        "ሩቅ ነው?",
+        "ruq näw?"
+       ],
+       "ist es weit?",
+       "is it far?"
+      ],
+      [
+       [
+        "ግራ",
+        "gra"
+       ],
+       "links",
+       "(on the) left"
+      ],
+      [
+       [
+        "ቀኝ",
+        "qäñ"
+       ],
+       "rechts",
+       "(on the) right"
+      ],
+      [
+       [
+        "ቀጥታ",
+        "qäṭəta"
+       ],
+       "geradeaus",
+       "straight ahead"
+      ],
+      [
+       [
+        "ቅርብ",
+        "qərb"
+       ],
+       "nah / in der Nähe",
+       "near / close by"
+      ],
+      [
+       [
+        "ሩቅ",
+        "ruq"
+       ],
+       "weit weg",
+       "far away"
+      ],
+      [
+       [
+        "ካርታ",
+        "karta"
+       ],
+       "die Landkarte / der Stadtplan",
+       "the map"
+      ]
+     ]
+    },
+    {
+     "id": "v09",
+     "type": "vocab",
+     "title": {
+      "de": "Können Sie bitte …? Einfache Bitten",
+      "en": "Can you please …? Simple requests"
+     },
+     "words": [
+      [
+       [
+        "እርዳኝ",
+        "ərdañ"
+       ],
+       "hilf mir",
+       "help me"
+      ],
+      [
+       [
+        "እርዳታ!",
+        "ərdata!"
+       ],
+       "Hilfe!",
+       "help!"
+      ],
+      [
+       [
+        "ንገረኝ …",
+        "nəgäräñ …"
+       ],
+       "sag mir …",
+       "tell me …"
+      ],
+      [
+       [
+        "አሳየኝ",
+        "asayäñ"
+       ],
+       "zeig es mir",
+       "show me"
+      ],
+      [
+       [
+        "ጻፍልኝ",
+        "ṣafəlləñ"
+       ],
+       "schreib es mir auf",
+       "write it down for me"
+      ],
+      [
+       [
+        "… ይቻላል?",
+        "… yəččalal?"
+       ],
+       "ist … möglich? / darf man …?",
+       "is … possible? / may one …?"
+      ],
+      [
+       [
+        "… አለህ?",
+        "… alläh?"
+       ],
+       "hast du …? (zu einem Mann)",
+       "do you have …? (to a man)"
+      ],
+      [
+       [
+        "… ስጠኝ",
+        "… səṭäñ"
+       ],
+       "gib mir (bitte) …",
+       "give me … (please)"
+      ],
+      [
+       [
+        "… ያስፈልገኛል",
+        "… yasfälləgäññal"
+       ],
+       "ich brauche …",
+       "I need …"
+      ],
+      [
+       [
+        "አንድ ደቂቃ",
+        "and däqiqa"
+       ],
+       "einen Moment, bitte",
+       "one moment, please"
+      ]
+     ]
+    },
+    {
+     "id": "v10",
+     "type": "vocab",
+     "title": {
+      "de": "Wenn du nicht verstehst",
+      "en": "When you don't understand"
+     },
+     "words": [
+      [
+       [
+        "አልገባኝም",
+        "algäbbañəm"
+       ],
+       "ich verstehe nicht",
+       "I don't understand"
+      ],
+      [
+       [
+        "እንደገና ይድገሙ",
+        "əndägäna yədgämu"
+       ],
+       "bitte wiederholen Sie",
+       "please repeat"
+      ],
+      [
+       [
+        "ቀስ ብለው ይናገሩ",
+        "qäss bəläw yənnägäru"
+       ],
+       "bitte sprechen Sie langsam",
+       "please speak slowly"
+      ],
+      [
+       [
+        "እንግሊዝኛ ይናገራሉ?",
+        "ənglizəñña yənnägäralu?"
+       ],
+       "sprechen Sie Englisch?",
+       "do you speak English?"
+      ],
+      [
+       [
+        "አላውቅም",
+        "alawqəm"
+       ],
+       "ich weiß nicht",
+       "I don't know"
+      ],
+      [
+       [
+        "… በአማርኛ እንዴት ይባላል?",
+        "… bä'amarəñña əndet yəbbalal?"
+       ],
+       "wie sagt man … auf Amharisch?",
+       "how do you say … in Amharic?"
+      ],
+      [
+       [
+        "… ማለት ምን ማለት ነው?",
+        "… malät mən malät näw?"
+       ],
+       "was bedeutet …?",
+       "what does … mean?"
+      ],
+      [
+       [
+        "ቃል",
+        "qal"
+       ],
+       "das Wort",
+       "the word"
+      ],
+      [
+       [
+        "እሺ",
+        "əšši"
+       ],
+       "in Ordnung / okay",
+       "OK / all right"
+      ],
+      [
+       [
+        "በእርግጥ",
+        "bä'ərgəṭ"
+       ],
+       "klar / natürlich",
+       "sure / of course"
+      ],
+      [
+       [
+        "ችግር የለም",
+        "čəggər yälläm"
+       ],
+       "kein Problem",
+       "no problem"
+      ]
+     ]
+    },
+    {
+     "id": "v11",
+     "type": "vocab",
+     "title": {
+      "de": "Zahlen 11–30",
+      "en": "Numbers 11–30"
+     },
+     "words": [
+      [
+       [
+        "አስራ አንድ",
+        "asra and"
+       ],
+       "elf",
+       "eleven"
+      ],
+      [
+       [
+        "አስራ ሁለት",
+        "asra hulät"
+       ],
+       "zwölf",
+       "twelve"
+      ],
+      [
+       [
+        "አስራ ሶስት",
+        "asra sost"
+       ],
+       "dreizehn",
+       "thirteen"
+      ],
+      [
+       [
+        "አስራ አራት",
+        "asra arat"
+       ],
+       "vierzehn",
+       "fourteen"
+      ],
+      [
+       [
+        "አስራ አምስት",
+        "asra aməst"
+       ],
+       "fünfzehn",
+       "fifteen"
+      ],
+      [
+       [
+        "አስራ ስድስት",
+        "asra sədəst"
+       ],
+       "sechzehn",
+       "sixteen"
+      ],
+      [
+       [
+        "አስራ ሰባት",
+        "asra säbat"
+       ],
+       "siebzehn",
+       "seventeen"
+      ],
+      [
+       [
+        "አስራ ስምንት",
+        "asra səmənt"
+       ],
+       "achtzehn",
+       "eighteen"
+      ],
+      [
+       [
+        "አስራ ዘጠኝ",
+        "asra zäṭäñ"
+       ],
+       "neunzehn",
+       "nineteen"
+      ],
+      [
+       [
+        "ሃያ",
+        "haya"
+       ],
+       "zwanzig",
+       "twenty"
+      ],
+      [
+       [
+        "ሃያ አንድ",
+        "haya and"
+       ],
+       "einundzwanzig",
+       "twenty-one"
+      ],
+      [
+       [
+        "ሰላሳ",
+        "sälasa"
+       ],
+       "dreißig",
+       "thirty"
+      ]
+     ]
+    },
+    {
+     "id": "v12",
+     "type": "vocab",
+     "title": {
+      "de": "Wie spät ist es?",
+      "en": "What time is it?"
+     },
+     "notes": [
+      {
+       "de": "Die äthiopische Uhr zählt ab Sonnenaufgang (6 Uhr): 1 Uhr äthiopisch ist 7 Uhr morgens. Frag im Zweifel nach.",
+       "en": "Ethiopian time counts from sunrise (6 am): 1 o'clock Ethiopian time is 7 am. Ask if in doubt."
+      }
+     ],
+     "words": [
+      [
+       [
+        "ስንት ሰዓት ነው?",
+        "sənt säʿat näw?"
+       ],
+       "wie spät ist es?",
+       "what time is it?"
+      ],
+      [
+       [
+        "ሰዓት",
+        "säʿat"
+       ],
+       "die Stunde / die Uhr",
+       "the hour / the clock"
+      ],
+      [
+       [
+        "ደቂቃ",
+        "däqiqa"
+       ],
+       "die Minute",
+       "the minute"
+      ],
+      [
+       [
+        "ተኩል",
+        "täkul"
+       ],
+       "halb",
+       "half"
+      ],
+      [
+       [
+        "አሁን",
+        "ahun"
+       ],
+       "jetzt",
+       "now"
+      ],
+      [
+       [
+        "በኋላ",
+        "bäḫwala"
+       ],
+       "später",
+       "later"
+      ],
+      [
+       [
+        "በፊት",
+        "bäfit"
+       ],
+       "vorher",
+       "before"
+      ],
+      [
+       [
+        "ቀደም ብሎ",
+        "qädäm bəlo"
+       ],
+       "früh",
+       "early"
+      ],
+      [
+       [
+        "ዘግይቶ",
+        "zägəyto"
+       ],
+       "spät",
+       "late"
+      ],
+      [
+       [
+        "ጠዋት",
+        "ṭäwat"
+       ],
+       "der Morgen",
+       "the morning"
+      ],
+      [
+       [
+        "ከሰዓት በኋላ",
+        "käsäʿat bäḫwala"
+       ],
+       "der Nachmittag",
+       "the afternoon"
+      ],
+      [
+       [
+        "ምሽት",
+        "məšət"
+       ],
+       "der Abend",
+       "the evening"
+      ],
+      [
+       [
+        "ሌሊት",
+        "lelit"
+       ],
+       "die Nacht",
+       "the night"
+      ]
+     ]
+    },
+    {
+     "id": "v13",
+     "type": "vocab",
+     "title": {
+      "de": "Welcher Tag ist heute?",
+      "en": "What day is it today?"
+     },
+     "words": [
+      [
+       [
+        "ዛሬ ምን ቀን ነው?",
+        "zare mən qän näw?"
+       ],
+       "welcher Tag ist heute?",
+       "what day is it today?"
+      ],
+      [
+       [
+        "ዛሬ",
+        "zare"
+       ],
+       "heute",
+       "today"
+      ],
+      [
+       [
+        "ነገ",
+        "nägä"
+       ],
+       "morgen",
+       "tomorrow"
+      ],
+      [
+       [
+        "ትናንት",
+        "tənant"
+       ],
+       "gestern",
+       "yesterday"
+      ],
+      [
+       [
+        "ሰኞ",
+        "säñño"
+       ],
+       "Montag",
+       "Monday"
+      ],
+      [
+       [
+        "ማክሰኞ",
+        "maksäñño"
+       ],
+       "Dienstag",
+       "Tuesday"
+      ],
+      [
+       [
+        "ረቡዕ",
+        "räbuʿ"
+       ],
+       "Mittwoch",
+       "Wednesday"
+      ],
+      [
+       [
+        "ሐሙስ",
+        "ḥamus"
+       ],
+       "Donnerstag",
+       "Thursday"
+      ],
+      [
+       [
+        "ዓርብ",
+        "ʿarb"
+       ],
+       "Freitag",
+       "Friday"
+      ],
+      [
+       [
+        "ቅዳሜ",
+        "qədame"
+       ],
+       "Samstag",
+       "Saturday"
+      ],
+      [
+       [
+        "እሁድ",
+        "əhud"
+       ],
+       "Sonntag",
+       "Sunday"
+      ],
+      [
+       [
+        "ቀን",
+        "qän"
+       ],
+       "der Tag",
+       "the day"
+      ],
+      [
+       [
+        "ሳምንት",
+        "samənt"
+       ],
+       "die Woche",
+       "the week"
+      ]
+     ]
+    },
+    {
+     "id": "v14",
+     "type": "vocab",
+     "title": {
+      "de": "Sich vorstellen",
+      "en": "Introducing yourself"
+     },
+     "words": [
+      [
+       [
+        "ስሜ … ነው",
+        "səme … näw"
+       ],
+       "ich heiße …",
+       "my name is …"
+      ],
+      [
+       [
+        "ስምህ ማን ነው?",
+        "səməh man näw?"
+       ],
+       "wie heißt du? (zu einem Mann; Frau: səməš)",
+       "what's your name? (to a man; woman: səməš)"
+      ],
+      [
+       [
+        "ስለተዋወቅን ደስ ብሎኛል",
+        "səlätäwawäqən däss bəloññal"
+       ],
+       "freut mich",
+       "nice to meet you"
+      ],
+      [
+       [
+        "ስም",
+        "səm"
+       ],
+       "der Name",
+       "the name"
+      ],
+      [
+       [
+        "እኔ ከ… ነኝ",
+        "əne kä… näñ"
+       ],
+       "ich komme aus …",
+       "I'm from …"
+      ],
+      [
+       [
+        "ከየት ነህ?",
+        "käyät näh?"
+       ],
+       "woher kommen Sie?",
+       "where are you from?"
+      ],
+      [
+       [
+        "… ውስጥ እኖራለሁ",
+        "… wəsṭ ənorallähu"
+       ],
+       "ich wohne in …",
+       "I live in …"
+      ],
+      [
+       [
+        "ትንሽ አማርኛ እናገራለሁ",
+        "tənnəš amarəñña ənnägarallähu"
+       ],
+       "ich spreche ein bisschen Amharisch",
+       "I speak a little Amharic"
+      ],
+      [
+       [
+        "ጀርመን",
+        "järmän"
+       ],
+       "Deutschland",
+       "Germany"
+      ],
+      [
+       [
+        "ጀርመንኛ",
+        "järmänəñña"
+       ],
+       "Deutsch (die Sprache)",
+       "German (the language)"
+      ],
+      [
+       [
+        "እንግሊዝኛ",
+        "ənglizəñña"
+       ],
+       "Englisch (die Sprache)",
+       "English (the language)"
+      ],
+      [
+       [
+        "አማርኛ",
+        "amarəñña"
+       ],
+       "Amharisch (die Sprache)",
+       "Amharic (the language)"
+      ]
+     ]
+    },
+    {
+     "id": "v15",
+     "type": "vocab",
+     "title": {
+      "de": "Im Café: bestellen",
+      "en": "At the café: ordering"
+     },
+     "notes": [
+      {
+       "de": "Kaffee (ቡና) ist in Äthiopien Kultur: Die Kaffeezeremonie mit drei Runden dauert oft eine Stunde.",
+       "en": "Coffee (ቡና) is culture in Ethiopia: the coffee ceremony with three rounds often lasts an hour."
+      }
+     ],
+     "words": [
+      [
+       [
+        "ቡና",
+        "bunna"
+       ],
+       "der Kaffee",
+       "the coffee"
+      ],
+      [
+       [
+        "ሻይ",
+        "šay"
+       ],
+       "der Tee",
+       "the tea"
+      ],
+      [
+       [
+        "ውሃ",
+        "wəha"
+       ],
+       "das Wasser",
+       "the water"
+      ],
+      [
+       [
+        "ቢራ",
+        "bira"
+       ],
+       "das Bier",
+       "the beer"
+      ],
+      [
+       [
+        "ወይን ጠጅ",
+        "wäyn ṭäǧ"
+       ],
+       "der Wein",
+       "the wine"
+      ],
+      [
+       [
+        "ጭማቂ",
+        "čəmaqi"
+       ],
+       "der Saft",
+       "the juice"
+      ],
+      [
+       [
+        "ወተት",
+        "wätät"
+       ],
+       "die Milch",
+       "the milk"
+      ],
+      [
+       [
+        "ስኳር",
+        "səkkwar"
+       ],
+       "der Zucker",
+       "the sugar"
+      ],
+      [
+       [
+        "ዳቦ",
+        "dabo"
+       ],
+       "das Brot",
+       "the bread"
+      ],
+      [
+       [
+        "አንድ ተጨማሪ",
+        "and täčämari"
+       ],
+       "noch eins, bitte",
+       "one more, please"
+      ],
+      [
+       [
+        "ሂሳብ እባክህ",
+        "hisab əbakəh"
+       ],
+       "die Rechnung, bitte",
+       "the bill, please"
+      ],
+      [
+       [
+        "ኢንጀራ",
+        "ənǧära"
+       ],
+       "Injera (Sauerteig-Fladenbrot)",
+       "injera (sourdough flatbread)"
+      ]
+     ]
+    },
+    {
+     "id": "v16",
+     "type": "vocab",
+     "title": {
+      "de": "Bezahlen: Was kostet das?",
+      "en": "Paying: how much is it?"
+     },
+     "words": [
+      [
+       [
+        "ስንት ነው?",
+        "sənt näw?"
+       ],
+       "wie viel kostet das?",
+       "how much is it?"
+      ],
+      [
+       [
+        "ገንዘብ",
+        "gänzäb"
+       ],
+       "das Geld",
+       "the money"
+      ],
+      [
+       [
+        "ብር",
+        "bərr"
+       ],
+       "der Birr",
+       "the birr"
+      ],
+      [
+       [
+        "ካርድ",
+        "kard"
+       ],
+       "die Karte (Bankkarte)",
+       "the (bank) card"
+      ],
+      [
+       [
+        "በካርድ መክፈል እችላለሁ?",
+        "bäkard mäkfäl əččəlallähu?"
+       ],
+       "kann ich mit Karte zahlen?",
+       "can I pay by card?"
+      ],
+      [
+       [
+        "ጥሬ ገንዘብ",
+        "ṭəre gänzäb"
+       ],
+       "bar / das Bargeld",
+       "cash"
+      ],
+      [
+       [
+        "ዋጋ",
+        "waga"
+       ],
+       "der Preis",
+       "the price"
+      ],
+      [
+       [
+        "ውድ",
+        "wədd"
+       ],
+       "teuer",
+       "expensive"
+      ],
+      [
+       [
+        "ርካሽ",
+        "rəkaš"
+       ],
+       "billig",
+       "cheap"
+      ],
+      [
+       [
+        "በጣም ውድ ነው",
+        "bätam wədd näw"
+       ],
+       "das ist zu teuer",
+       "that's too expensive"
+      ],
+      [
+       [
+        "ቦርሳ",
+        "borsa"
+       ],
+       "die Tüte",
+       "the bag"
+      ],
+      [
+       [
+        "ደረሰኝ",
+        "därräsäñ"
+       ],
+       "die Quittung",
+       "the receipt"
+      ]
+     ]
+    },
+    {
+     "id": "v17",
+     "type": "vocab",
+     "title": {
+      "de": "Unterwegs: Fahrkarten & Verkehrsmittel",
+      "en": "Getting around: tickets & transport"
+     },
+     "words": [
+      [
+       [
+        "ትኬት",
+        "təket"
+       ],
+       "die Fahrkarte / das Ticket",
+       "the ticket"
+      ],
+      [
+       [
+        "ወደ … ትኬት",
+        "wädä … təket"
+       ],
+       "eine Fahrkarte nach …",
+       "a ticket to …"
+      ],
+      [
+       [
+        "… መቼ ይነሳል?",
+        "… mäče yənnäsal?"
+       ],
+       "wann fährt … ab?",
+       "what time does … leave?"
+      ],
+      [
+       [
+        "አውቶቡስ",
+        "awtobus"
+       ],
+       "der Bus",
+       "the bus"
+      ],
+      [
+       [
+        "ባቡር",
+        "babur"
+       ],
+       "der Zug",
+       "the train"
+      ],
+      [
+       [
+        "ቀላል ባቡር",
+        "qälal babur"
+       ],
+       "die Stadtbahn",
+       "the light rail"
+      ],
+      [
+       [
+        "ፌርማታ",
+        "fermata"
+       ],
+       "die Haltestelle",
+       "the stop"
+      ],
+      [
+       [
+        "ጣቢያ",
+        "ṭabiya"
+       ],
+       "der Bahnhof",
+       "the station"
+      ],
+      [
+       [
+        "ታክሲ",
+        "taksi"
+       ],
+       "das Taxi",
+       "the taxi"
+      ],
+      [
+       [
+        "አየር ማረፊያ",
+        "ayär maräfiya"
+       ],
+       "der Flughafen",
+       "the airport"
+      ],
+      [
+       [
+        "መኪና",
+        "mäkina"
+       ],
+       "das Auto",
+       "the car"
+      ],
+      [
+       [
+        "አውሮፕላን",
+        "awroplan"
+       ],
+       "das Flugzeug",
+       "the plane"
+      ]
+     ]
+    },
+    {
+     "id": "v18",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Orte in der Stadt",
+      "en": "Important places in town"
+     },
+     "words": [
+      [
+       [
+        "ፋርማሲ",
+        "farmasi"
+       ],
+       "die Apotheke",
+       "the pharmacy"
+      ],
+      [
+       [
+        "ሱፐርማርኬት",
+        "supärmarket"
+       ],
+       "der Supermarkt",
+       "the supermarket"
+      ],
+      [
+       [
+        "ኤቲኤም",
+        "etiem"
+       ],
+       "der Geldautomat",
+       "the cash machine / ATM"
+      ],
+      [
+       [
+        "ምግብ ቤት",
+        "məgəb bet"
+       ],
+       "das Restaurant",
+       "the restaurant"
+      ],
+      [
+       [
+        "ባንክ",
+        "bank"
+       ],
+       "die Bank",
+       "the bank"
+      ],
+      [
+       [
+        "ሱቅ",
+        "suq"
+       ],
+       "der Laden",
+       "the shop"
+      ],
+      [
+       [
+        "ገበያ",
+        "gäbäya"
+       ],
+       "der Markt",
+       "the market"
+      ],
+      [
+       [
+        "ሆስፒታል",
+        "hospital"
+       ],
+       "das Krankenhaus",
+       "the hospital"
+      ],
+      [
+       [
+        "ሆቴል",
+        "hotel"
+       ],
+       "das Hotel",
+       "the hotel"
+      ],
+      [
+       [
+        "ክፍት ነው",
+        "kəft näw"
+       ],
+       "geöffnet / offen",
+       "open"
+      ],
+      [
+       [
+        "ዝግ ነው",
+        "zəg näw"
+       ],
+       "geschlossen",
+       "closed"
+      ],
+      [
+       [
+        "መንገድ",
+        "mängäd"
+       ],
+       "die Straße",
+       "the street"
+      ],
+      [
+       [
+        "ከተማ",
+        "kätäma"
+       ],
+       "die Stadt",
+       "the city / town"
+      ]
+     ]
+    },
+    {
+     "id": "v19",
+     "type": "vocab",
+     "title": {
+      "de": "Im Restaurant",
+      "en": "At the restaurant"
+     },
+     "words": [
+      [
+       [
+        "ለሁለት ሰው ጠረጴዛ",
+        "lähulät säw ṭäräppeza"
+       ],
+       "einen Tisch für zwei, bitte",
+       "a table for two, please"
+      ],
+      [
+       [
+        "ሜኑ",
+        "menu"
+       ],
+       "die Speisekarte",
+       "the menu"
+      ],
+      [
+       [
+        "አስተናጋጅ",
+        "astänagaǧ"
+       ],
+       "der Kellner",
+       "the waiter"
+      ],
+      [
+       [
+        "ምግብ",
+        "məgəb"
+       ],
+       "das Essen",
+       "the food"
+      ],
+      [
+       [
+        "ሥጋ",
+        "səga"
+       ],
+       "das Fleisch",
+       "the meat"
+      ],
+      [
+       [
+        "ዓሣ",
+        "ʿasa"
+       ],
+       "der Fisch",
+       "the fish"
+      ],
+      [
+       [
+        "ሥጋ አልበላም",
+        "səga albälam"
+       ],
+       "ich esse kein Fleisch",
+       "I don't eat meat"
+      ],
+      [
+       [
+        "ጣፋጭ ነው",
+        "ṭafač näw"
+       ],
+       "lecker",
+       "delicious"
+      ],
+      [
+       [
+        "ሂሳብ",
+        "hisab"
+       ],
+       "die Rechnung",
+       "the bill"
+      ],
+      [
+       [
+        "መልካም ምግብ",
+        "mälkam məgəb"
+       ],
+       "guten Appetit",
+       "enjoy your meal"
+      ],
+      [
+       [
+        "ለጤናችን!",
+        "läṭenačən!"
+       ],
+       "Prost!",
+       "cheers!"
+      ],
+      [
+       [
+        "እራት",
+        "ərat"
+       ],
+       "das Abendessen",
+       "the dinner"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u4",
+   "title": {
+    "de": "Einfache Grammatik",
+    "en": "Simple grammar"
+   },
+   "lessons": [
+    {
+     "id": "g04",
+     "type": "grammar",
+     "title": {
+      "de": "Das Präsens: እ-…-አለሁ",
+      "en": "The present: እ-…-አለሁ"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Die Ich-Form erkennst du an እ- vorne und -አለሁ hinten. Andere Personen haben andere Vor- und Nachsilben:"
+       },
+       {
+        "table": [
+         [
+          "Person",
+          "trinken"
+         ],
+         [
+          [
+           "እኔ",
+           "əne"
+          ],
+          [
+           "እጠጣለሁ",
+           "əṭäṭṭallähu"
+          ]
+         ],
+         [
+          [
+           "አንተ",
+           "antä"
+          ],
+          [
+           "ትጠጣለህ",
+           "təṭäṭṭalläh"
+          ]
+         ],
+         [
+          [
+           "እሱ",
+           "əssu"
+          ],
+          [
+           "ይጠጣል",
+           "yəṭäṭṭal"
+          ]
+         ],
+         [
+          [
+           "እሷ",
+           "əsswa"
+          ],
+          [
+           "ትጠጣለች",
+           "təṭäṭṭalläčč"
+          ]
+         ],
+         [
+          [
+           "እኛ",
+           "əñña"
+          ],
+          [
+           "እንጠጣለን",
+           "ənṭäṭṭallän"
+          ]
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "You recognise the I-form by እ- at the front and -አለሁ at the end. Other persons have other affixes:"
+       },
+       {
+        "table": [
+         [
+          "Person",
+          "to drink"
+         ],
+         [
+          [
+           "እኔ",
+           "əne"
+          ],
+          [
+           "እጠጣለሁ",
+           "əṭäṭṭallähu"
+          ]
+         ],
+         [
+          [
+           "አንተ",
+           "antä"
+          ],
+          [
+           "ትጠጣለህ",
+           "təṭäṭṭalläh"
+          ]
+         ],
+         [
+          [
+           "እሱ",
+           "əssu"
+          ],
+          [
+           "ይጠጣል",
+           "yəṭäṭṭal"
+          ]
+         ],
+         [
+          [
+           "እሷ",
+           "əsswa"
+          ],
+          [
+           "ትጠጣለች",
+           "təṭäṭṭalläčč"
+          ]
+         ],
+         [
+          [
+           "እኛ",
+           "əñña"
+          ],
+          [
+           "እንጠጣለን",
+           "ənṭäṭṭallän"
+          ]
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       [
+        "እኔ ቡና ___።",
+        "əne bunna ___."
+       ],
+       [
+        "እጠጣለሁ",
+        "əṭäṭṭallähu"
+       ],
+       {
+        "de": "Ich trinke Kaffee.",
+        "en": "I drink coffee."
+       },
+       [
+        [
+         "እጠጣለሁ",
+         "əṭäṭṭallähu"
+        ],
+        [
+         "ይጠጣል",
+         "yəṭäṭṭal"
+        ]
+       ]
+      ],
+      [
+       [
+        "እሱ ሻይ ___።",
+        "əssu šay ___."
+       ],
+       [
+        "ይጠጣል",
+        "yəṭäṭṭal"
+       ],
+       {
+        "de": "Er trinkt Tee.",
+        "en": "He drinks tea."
+       },
+       [
+        [
+         "እጠጣለሁ",
+         "əṭäṭṭallähu"
+        ],
+        [
+         "ይጠጣል",
+         "yəṭäṭṭal"
+        ]
+       ]
+      ],
+      [
+       [
+        "እኛ ውሃ ___።",
+        "əñña wəha ___."
+       ],
+       [
+        "እንጠጣለን",
+        "ənṭäṭṭallän"
+       ],
+       {
+        "de": "Wir trinken Wasser.",
+        "en": "We drink water."
+       },
+       [
+        [
+         "እንጠጣለን",
+         "ənṭäṭṭallän"
+        ],
+        [
+         "ትጠጣለች",
+         "təṭäṭṭalläčč"
+        ]
+       ]
+      ],
+      [
+       [
+        "ትንሽ አማርኛ ___።",
+        "tənnəš amarəñña ___."
+       ],
+       [
+        "እናገራለሁ",
+        "ənnägarallähu"
+       ],
+       {
+        "de": "Ich spreche ein bisschen Amharisch.",
+        "en": "I speak a little Amharic."
+       },
+       [
+        [
+         "እናገራለሁ",
+         "ənnägarallähu"
+        ],
+        [
+         "ይናገራል",
+         "yənnägaral"
+        ]
+       ]
+      ],
+      [
+       [
+        "አዲስ አበባ ውስጥ ___።",
+        "addis abäba wəsṭ ___."
+       ],
+       [
+        "እኖራለሁ",
+        "ənorallähu"
+       ],
+       {
+        "de": "Ich wohne in Addis Abeba.",
+        "en": "I live in Addis Ababa."
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g05",
+     "type": "grammar",
+     "title": {
+      "de": "Orte: ከ, ወደ, በ",
+      "en": "Places: ከ, ወደ, በ"
+     },
+     "explanation": {
+      "de": [
+       {
+        "table": [
+         [
+          "Wort",
+          "Bedeutung",
+          "Beispiel"
+         ],
+         [
+          [
+           "ከ",
+           "kä"
+          ],
+          "aus, von",
+          [
+           "ከጀርመን",
+           "käjärmän"
+          ]
+         ],
+         [
+          [
+           "ወደ",
+           "wädä"
+          ],
+          "nach, zu",
+          [
+           "ወደ ላሊበላ",
+           "wädä lalibäla"
+          ]
+         ],
+         [
+          [
+           "በ",
+           "bä"
+          ],
+          "in, mit, durch",
+          [
+           "በአውቶቡስ",
+           "bä'awtobus"
+          ]
+         ]
+        ]
+       },
+       {
+        "ex": [
+         [
+          [
+           "እኔ ከጀርመን ነኝ።",
+           "əne käjärmän näñ."
+          ],
+          "Ich komme aus Deutschland."
+         ],
+         [
+          [
+           "ወደ ላሊበላ እሄዳለሁ።",
+           "wädä lalibäla əhedallähu."
+          ],
+          "Ich fahre nach Lalibela."
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "table": [
+         [
+          "Word",
+          "Meaning",
+          "Example"
+         ],
+         [
+          [
+           "ከ",
+           "kä"
+          ],
+          "from",
+          [
+           "ከጀርመን",
+           "käjärmän"
+          ]
+         ],
+         [
+          [
+           "ወደ",
+           "wädä"
+          ],
+          "to",
+          [
+           "ወደ ላሊበላ",
+           "wädä lalibäla"
+          ]
+         ],
+         [
+          [
+           "በ",
+           "bä"
+          ],
+          "in, by, with",
+          [
+           "በአውቶቡስ",
+           "bä'awtobus"
+          ]
+         ]
+        ]
+       },
+       {
+        "ex": [
+         [
+          [
+           "እኔ ከጀርመን ነኝ።",
+           "əne käjärmän näñ."
+          ],
+          "I'm from Germany."
+         ],
+         [
+          [
+           "ወደ ላሊበላ እሄዳለሁ።",
+           "wädä lalibäla əhedallähu."
+          ],
+          "I'm going to Lalibela."
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       [
+        "እኔ ___ጀርመን ነኝ።",
+        "əne ___järmän näñ."
+       ],
+       [
+        "ከ",
+        "kä"
+       ],
+       {
+        "de": "Ich komme aus Deutschland.",
+        "en": "I'm from Germany."
+       },
+       [
+        [
+         "ከ",
+         "kä"
+        ],
+        [
+         "ወደ",
+         "wädä"
+        ],
+        [
+         "በ",
+         "bä"
+        ]
+       ]
+      ],
+      [
+       [
+        "___ ላሊበላ እሄዳለሁ።",
+        "___ lalibäla əhedallähu."
+       ],
+       [
+        "ወደ",
+        "wädä"
+       ],
+       {
+        "de": "Ich fahre nach Lalibela.",
+        "en": "I'm going to Lalibela."
+       },
+       [
+        [
+         "ከ",
+         "kä"
+        ],
+        [
+         "ወደ",
+         "wädä"
+        ]
+       ]
+      ],
+      [
+       [
+        "___አውቶቡስ እሄዳለሁ።",
+        "___'awtobus əhedallähu."
+       ],
+       [
+        "በ",
+        "bä"
+       ],
+       {
+        "de": "Ich fahre mit dem Bus.",
+        "en": "I'm going by bus."
+       },
+       [
+        [
+         "በ",
+         "bä"
+        ],
+        [
+         "ከ",
+         "kä"
+        ]
+       ]
+      ],
+      [
+       [
+        "___የት ነህ?",
+        "___yät näh?"
+       ],
+       [
+        "ከ",
+        "kä"
+       ],
+       {
+        "de": "Woher kommst du?",
+        "en": "Where are you from?"
+       },
+       [
+        [
+         "ከ",
+         "kä"
+        ],
+        [
+         "ወደ",
+         "wädä"
+        ]
+       ]
+      ],
+      [
+       [
+        "___ ሆቴሉ እንሂድ።",
+        "___ hotelu ənnəhid."
+       ],
+       [
+        "ወደ",
+        "wädä"
+       ],
+       {
+        "de": "Lass uns zum Hotel gehen.",
+        "en": "Let's go to the hotel."
+       },
+       null
+      ]
+     ]
+    }
+   ],
+   "subtitle": {
+    "de": "Das Präsens, Orte mit ከ / ወደ / በ",
+    "en": "the present tense, places with ከ / ወደ / በ"
+   }
+  }
+ ]
+}

@@ -1,0 +1,3819 @@
+{
+ "id": "ko-KR",
+ "language": "ko",
+ "tag": "KO",
+ "name": {
+  "de": "Koreanisch",
+  "en": "Korean"
+ },
+ "short": {
+  "de": "Koreanisch",
+  "en": "Korean"
+ },
+ "variant": {
+  "de": "Koreanisch (Südkorea) in Hangul, mit Umschrift",
+  "en": "Korean (South Korea) in Hangul, with romanization"
+ },
+ "level": "A1",
+ "coverage": {
+  "de": "A1 Teile 1–4 – wird erweitert",
+  "en": "A1 parts 1–4 – more coming"
+ },
+ "natives": [
+  "de",
+  "en"
+ ],
+ "romanization": {
+  "de": "Umschrift",
+  "en": "romanization"
+ },
+ "accents": "",
+ "articles": [],
+ "equivalents": {},
+ "units": [
+  {
+   "id": "u0",
+   "title": {
+    "de": "Die Schrift: Hangul",
+    "en": "The script: Hangul"
+   },
+   "subtitle": {
+    "de": "24 Buchstaben, zu Silbenblöcken zusammengesetzt",
+    "en": "24 letters, put together into syllable blocks"
+   },
+   "lessons": [
+    {
+     "id": "s01",
+     "type": "grammar",
+     "title": {
+      "de": "So funktioniert Hangul",
+      "en": "How Hangul works"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Hangul ist ein Alphabet mit 14 Konsonanten und 10 Vokalen. Die Buchstaben werden aber nicht nebeneinander geschrieben, sondern zu Silbenblöcken gestapelt: Konsonant + Vokal (+ Konsonant)."
+       },
+       {
+        "table": [
+         [
+          "Buchstaben",
+          "Block",
+          "Umschrift"
+         ],
+         [
+          "ㅎ + ㅏ + ㄴ",
+          "한",
+          "han"
+         ],
+         [
+          "ㄱ + ㅜ + ㄱ",
+          "국",
+          "guk"
+         ],
+         [
+          "ㅇ + ㅓ",
+          "어",
+          "eo"
+         ]
+        ]
+       },
+       {
+        "ex": [
+         [
+          [
+           "한국어",
+           "hangugeo"
+          ],
+          "Koreanisch: 한 + 국 + 어"
+         ]
+        ]
+       },
+       {
+        "tip": "ㅇ am Anfang einer Silbe ist stumm – er füllt nur den Platz. Am Ende einer Silbe klingt er wie „ng“: 강 = gang."
+       },
+       {
+        "p": "Hangul wurde im 15. Jahrhundert erfunden, damit jeder lesen lernen kann. Mit etwas Übung kannst du es an einem Nachmittag lesen."
+       }
+      ],
+      "en": [
+       {
+        "p": "Hangul is an alphabet with 14 consonants and 10 vowels. But the letters aren't written in a row – they're stacked into syllable blocks: consonant + vowel (+ consonant)."
+       },
+       {
+        "table": [
+         [
+          "Letters",
+          "Block",
+          "Romanization"
+         ],
+         [
+          "ㅎ + ㅏ + ㄴ",
+          "한",
+          "han"
+         ],
+         [
+          "ㄱ + ㅜ + ㄱ",
+          "국",
+          "guk"
+         ],
+         [
+          "ㅇ + ㅓ",
+          "어",
+          "eo"
+         ]
+        ]
+       },
+       {
+        "ex": [
+         [
+          [
+           "한국어",
+           "hangugeo"
+          ],
+          "Korean: 한 + 국 + 어"
+         ]
+        ]
+       },
+       {
+        "tip": "ㅇ at the start of a syllable is silent – it just fills the space. At the end of a syllable it sounds like “ng”: 강 = gang."
+       },
+       {
+        "p": "Hangul was invented in the 15th century so that everyone could learn to read. With a bit of practice you can read it in an afternoon."
+       }
+      ]
+     },
+     "exercises": [
+      [
+       {
+        "de": "Wie werden Hangul-Buchstaben geschrieben?",
+        "en": "How are Hangul letters written?"
+       },
+       {
+        "de": "zu Silbenblöcken gestapelt",
+        "en": "stacked into syllable blocks"
+       },
+       "",
+       [
+        {
+         "de": "zu Silbenblöcken gestapelt",
+         "en": "stacked into syllable blocks"
+        },
+        {
+         "de": "einzeln nebeneinander",
+         "en": "one by one in a row"
+        },
+        {
+         "de": "von rechts nach links",
+         "en": "right to left"
+        }
+       ]
+      ],
+      [
+       {
+        "de": "Wie klingt ㅇ am Silbenanfang?",
+        "en": "How does ㅇ sound at the start of a syllable?"
+       },
+       {
+        "de": "gar nicht (stumm)",
+        "en": "silent"
+       },
+       "",
+       [
+        {
+         "de": "gar nicht (stumm)",
+         "en": "silent"
+        },
+        {
+         "de": "wie „ng“",
+         "en": "like “ng”"
+        },
+        {
+         "de": "wie „o“",
+         "en": "like “o”"
+        }
+       ]
+      ],
+      [
+       "한",
+       "han",
+       "",
+       [
+        "han",
+        "kan",
+        "nah"
+       ],
+       {
+        "de": "Wie liest man das?",
+        "en": "How do you read this?"
+       }
+      ],
+      [
+       "국",
+       "guk",
+       "",
+       [
+        "guk",
+        "gug",
+        "kug"
+       ],
+       {
+        "de": "Wie liest man das?",
+        "en": "How do you read this?"
+       }
+      ],
+      [
+       "서울",
+       "Seoul",
+       "",
+       [
+        "Seoul",
+        "Busan",
+        "Hanguk"
+       ],
+       {
+        "de": "Wie liest man das?",
+        "en": "How do you read this?"
+       }
+      ],
+      [
+       "한국",
+       [
+        "한국",
+        "hanguk"
+       ],
+       "",
+       null,
+       {
+        "de": "Schreib es in Umschrift (heißt: Korea)",
+        "en": "Write it in romanization (means: Korea)"
+       }
+      ]
+     ]
+    },
+    {
+     "id": "s02",
+     "type": "vocab",
+     "letters": true,
+     "title": {
+      "de": "Vokale",
+      "en": "Vowels"
+     },
+     "notes": [
+      {
+       "de": "Vokale sind Striche: senkrechte (ㅏ ㅓ ㅣ) stehen rechts vom Konsonanten, waagrechte (ㅗ ㅜ ㅡ) darunter. Ein zusätzlicher Strich fügt ein „j“ davor: ㅏ a → ㅑ ya.",
+       "en": "Vowels are strokes: vertical ones (ㅏ ㅓ ㅣ) go to the right of the consonant, horizontal ones (ㅗ ㅜ ㅡ) below it. An extra stroke adds a “y” sound: ㅏ a → ㅑ ya."
+      }
+     ],
+     "words": [
+      [
+       [
+        "ㅏ",
+        "a"
+       ],
+       "a wie in „Vater“",
+       "a as in “father”"
+      ],
+      [
+       [
+        "ㅓ",
+        "eo"
+       ],
+       "offenes o wie in „Sonne“",
+       "o as in “hot” (British)"
+      ],
+      [
+       [
+        "ㅗ",
+        "o"
+       ],
+       "geschlossenes o wie in „so“",
+       "o as in “go”"
+      ],
+      [
+       [
+        "ㅜ",
+        "u"
+       ],
+       "u wie in „gut“",
+       "oo as in “food”"
+      ],
+      [
+       [
+        "ㅡ",
+        "eu"
+       ],
+       "u ohne runde Lippen",
+       "oo with unrounded lips"
+      ],
+      [
+       [
+        "ㅣ",
+        "i"
+       ],
+       "i wie in „Lied“",
+       "ee as in “see”"
+      ],
+      [
+       [
+        "ㅐ",
+        "ae"
+       ],
+       "ä wie in „Bär“",
+       "e as in “bed”"
+      ],
+      [
+       [
+        "ㅔ",
+        "e"
+       ],
+       "e wie in „Weg“",
+       "e as in “hey”"
+      ],
+      [
+       [
+        "ㅑ",
+        "ya"
+       ],
+       "ja",
+       "ya"
+      ],
+      [
+       [
+        "ㅕ",
+        "yeo"
+       ],
+       "jo (offen)",
+       "yaw"
+      ],
+      [
+       [
+        "ㅛ",
+        "yo"
+       ],
+       "jo",
+       "yo"
+      ],
+      [
+       [
+        "ㅠ",
+        "yu"
+       ],
+       "ju",
+       "you"
+      ]
+     ]
+    },
+    {
+     "id": "s03",
+     "type": "vocab",
+     "letters": true,
+     "title": {
+      "de": "Konsonanten",
+      "en": "Consonants"
+     },
+     "notes": [
+      {
+       "de": "ㄱ ㄷ ㅂ klingen am Wortanfang fast wie k, t, p, zwischen Vokalen wie g, d, b. ㅋ ㅌ ㅍ ㅊ sind stark gehaucht.",
+       "en": "ㄱ ㄷ ㅂ sound almost like k, t, p at the start of a word, and like g, d, b between vowels. ㅋ ㅌ ㅍ ㅊ have a strong puff of air."
+      }
+     ],
+     "words": [
+      [
+       [
+        "ㄱ",
+        "g / k"
+       ],
+       "g / k",
+       "g / k"
+      ],
+      [
+       [
+        "ㄴ",
+        "n"
+       ],
+       "n",
+       "n"
+      ],
+      [
+       [
+        "ㄷ",
+        "d / t"
+       ],
+       "d / t",
+       "d / t"
+      ],
+      [
+       [
+        "ㄹ",
+        "r / l"
+       ],
+       "zwischen r und l",
+       "between r and l"
+      ],
+      [
+       [
+        "ㅁ",
+        "m"
+       ],
+       "m",
+       "m"
+      ],
+      [
+       [
+        "ㅂ",
+        "b / p"
+       ],
+       "b / p",
+       "b / p"
+      ],
+      [
+       [
+        "ㅅ",
+        "s"
+       ],
+       "s (vor i: sch)",
+       "s (before i: sh)"
+      ],
+      [
+       [
+        "ㅇ",
+        "– / ng"
+       ],
+       "stumm am Anfang, „ng“ am Ende",
+       "silent at the start, “ng” at the end"
+      ],
+      [
+       [
+        "ㅈ",
+        "j"
+       ],
+       "dsch",
+       "j as in “jam”"
+      ],
+      [
+       [
+        "ㅊ",
+        "ch"
+       ],
+       "tsch, gehaucht",
+       "ch, with a puff of air"
+      ],
+      [
+       [
+        "ㅋ",
+        "k"
+       ],
+       "k, gehaucht",
+       "k, with a puff of air"
+      ],
+      [
+       [
+        "ㅌ",
+        "t"
+       ],
+       "t, gehaucht",
+       "t, with a puff of air"
+      ],
+      [
+       [
+        "ㅍ",
+        "p"
+       ],
+       "p, gehaucht",
+       "p, with a puff of air"
+      ],
+      [
+       [
+        "ㅎ",
+        "h"
+       ],
+       "h",
+       "h"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u1",
+   "title": {
+    "de": "Grundwortschatz",
+    "en": "Core words"
+   },
+   "subtitle": {
+    "de": "Die Wörter, die du überall brauchst",
+    "en": "The words you need everywhere"
+   },
+   "lessons": [
+    {
+     "id": "v01",
+     "type": "vocab",
+     "title": {
+      "de": "Begrüßen & Höflichkeit",
+      "en": "Greetings & politeness"
+     },
+     "notes": [
+      {
+       "de": "안녕하세요 passt zu jeder Tageszeit. Beim Abschied unterscheidet man: 안녕히 가세요 (zu dem, der geht) und 안녕히 계세요 (zu dem, der bleibt).",
+       "en": "안녕하세요 works at any time of day. Goodbye depends on who leaves: 안녕히 가세요 (to the one leaving) and 안녕히 계세요 (to the one staying)."
+      }
+     ],
+     "words": [
+      [
+       [
+        "안녕하세요",
+        "annyeonghaseyo"
+       ],
+       "hallo",
+       "hello"
+      ],
+      [
+       [
+        "감사합니다",
+        "gamsahamnida"
+       ],
+       "danke",
+       "thank you"
+      ],
+      [
+       [
+        "부탁합니다",
+        "butakamnida"
+       ],
+       "bitte (ich bitte Sie darum)",
+       "please (I ask you this favour)"
+      ],
+      [
+       [
+        "죄송합니다",
+        "joesonghamnida"
+       ],
+       "Entschuldigung",
+       "sorry / excuse me"
+      ],
+      [
+       [
+        "천만에요",
+        "cheonmaneyo"
+       ],
+       "gern geschehen",
+       "you're welcome"
+      ],
+      [
+       [
+        "잘 지내요?",
+        "jal jinaeyo?"
+       ],
+       "wie geht's?",
+       "how are you?"
+      ],
+      [
+       [
+        "네, 잘 지내요",
+        "ne, jal jinaeyo"
+       ],
+       "gut, danke",
+       "fine, thanks"
+      ],
+      [
+       [
+        "안녕히 가세요",
+        "annyeonghi gaseyo"
+       ],
+       "auf Wiedersehen (zu dem, der geht)",
+       "goodbye (to the person leaving)"
+      ],
+      [
+       [
+        "나중에 봐요",
+        "najunge bwayo"
+       ],
+       "bis später",
+       "see you later"
+      ],
+      [
+       [
+        "안녕",
+        "annyeong"
+       ],
+       "hallo / tschüss (unter Freunden)",
+       "hi / bye (among friends)"
+      ]
+     ]
+    },
+    {
+     "id": "v02",
+     "type": "vocab",
+     "title": {
+      "de": "Kleine Wörter",
+      "en": "Small words"
+     },
+     "words": [
+      [
+       [
+        "네",
+        "ne"
+       ],
+       "ja",
+       "yes"
+      ],
+      [
+       [
+        "아니요",
+        "aniyo"
+       ],
+       "nein",
+       "no"
+      ],
+      [
+       [
+        "안",
+        "an"
+       ],
+       "nicht (vor dem Verb)",
+       "not (before the verb)"
+      ],
+      [
+       [
+        "그리고",
+        "geurigo"
+       ],
+       "und (zwischen Sätzen)",
+       "and (between sentences)"
+      ],
+      [
+       [
+        "하지만",
+        "hajiman"
+       ],
+       "aber",
+       "but"
+      ],
+      [
+       [
+        "아니면",
+        "animyeon"
+       ],
+       "oder",
+       "or"
+      ],
+      [
+       [
+        "같이",
+        "gachi"
+       ],
+       "zusammen / mit",
+       "together / with"
+      ],
+      [
+       [
+        "아주",
+        "aju"
+       ],
+       "sehr",
+       "very"
+      ],
+      [
+       [
+        "여기",
+        "yeogi"
+       ],
+       "hier",
+       "here"
+      ],
+      [
+       [
+        "저기",
+        "jeogi"
+       ],
+       "dort",
+       "there"
+      ],
+      [
+       [
+        "도",
+        "do"
+       ],
+       "auch (nach dem Wort)",
+       "also / too (after the word)"
+      ],
+      [
+       [
+        "아마",
+        "ama"
+       ],
+       "vielleicht",
+       "maybe"
+      ]
+     ]
+    },
+    {
+     "id": "v03",
+     "type": "vocab",
+     "title": {
+      "de": "Personen",
+      "en": "People"
+     },
+     "notes": [
+      {
+       "de": "„Du“ und „Sie“ vermeidet man meist und spricht Leute mit Namen + 씨 (ssi) oder ihrer Rolle an. 저 ist das höfliche „ich“, 나 das vertraute.",
+       "en": "Korean usually avoids “you” and addresses people by name + 씨 (ssi) or by their role. 저 is the polite “I”, 나 the casual one."
+      }
+     ],
+     "words": [
+      [
+       [
+        "저",
+        "jeo"
+       ],
+       "ich (höflich)",
+       "I (polite)"
+      ],
+      [
+       [
+        "너",
+        "neo"
+       ],
+       "du (nur unter Freunden)",
+       "you (only among friends)"
+      ],
+      [
+       [
+        "그",
+        "geu"
+       ],
+       "er",
+       "he"
+      ],
+      [
+       [
+        "그녀",
+        "geunyeo"
+       ],
+       "sie (eine Person)",
+       "she"
+      ],
+      [
+       [
+        "우리",
+        "uri"
+       ],
+       "wir",
+       "we"
+      ],
+      [
+       [
+        "그들",
+        "geudeul"
+       ],
+       "sie (mehrere)",
+       "they"
+      ],
+      [
+       [
+        "사람",
+        "saram"
+       ],
+       "die Person",
+       "the person"
+      ],
+      [
+       [
+        "남자",
+        "namja"
+       ],
+       "der Mann",
+       "the man"
+      ],
+      [
+       [
+        "여자",
+        "yeoja"
+       ],
+       "die Frau",
+       "the woman"
+      ],
+      [
+       [
+        "친구",
+        "chingu"
+       ],
+       "der Freund / die Freundin",
+       "the friend"
+      ]
+     ]
+    },
+    {
+     "id": "v04",
+     "type": "vocab",
+     "title": {
+      "de": "Fragewörter",
+      "en": "Question words"
+     },
+     "words": [
+      [
+       [
+        "어디",
+        "eodi"
+       ],
+       "wo",
+       "where"
+      ],
+      [
+       [
+        "뭐",
+        "mwo"
+       ],
+       "was",
+       "what"
+      ],
+      [
+       [
+        "누구",
+        "nugu"
+       ],
+       "wer",
+       "who"
+      ],
+      [
+       [
+        "언제",
+        "eonje"
+       ],
+       "wann",
+       "when"
+      ],
+      [
+       [
+        "어떻게",
+        "eotteoke"
+       ],
+       "wie",
+       "how"
+      ],
+      [
+       [
+        "얼마",
+        "eolma"
+       ],
+       "wie viel",
+       "how much"
+      ],
+      [
+       [
+        "어느",
+        "eoneu"
+       ],
+       "welche(r, s)",
+       "which"
+      ],
+      [
+       [
+        "왜",
+        "wae"
+       ],
+       "warum",
+       "why"
+      ],
+      [
+       [
+        "왜냐하면",
+        "waenyahamyeon"
+       ],
+       "weil",
+       "because"
+      ],
+      [
+       [
+        "어디에서",
+        "eodieseo"
+       ],
+       "woher",
+       "where from"
+      ],
+      [
+       [
+        "어디로",
+        "eodiro"
+       ],
+       "wohin",
+       "where to"
+      ],
+      [
+       [
+        "몇 시",
+        "myeot si"
+       ],
+       "um wie viel Uhr",
+       "at what time"
+      ]
+     ]
+    },
+    {
+     "id": "v05",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Verben 1",
+      "en": "Key verbs 1"
+     },
+     "words": [
+      [
+       [
+        "이다",
+        "ida"
+       ],
+       "sein",
+       "to be"
+      ],
+      [
+       [
+        "있다",
+        "itda"
+       ],
+       "haben / es gibt / da sein",
+       "to have / there is / to be there"
+      ],
+      [
+       [
+        "원하다",
+        "wonhada"
+       ],
+       "wollen",
+       "to want"
+      ],
+      [
+       [
+        "할 수 있다",
+        "hal su itda"
+       ],
+       "können",
+       "can / to be able to"
+      ],
+      [
+       [
+        "가다",
+        "gada"
+       ],
+       "gehen",
+       "to go"
+      ],
+      [
+       [
+        "오다",
+        "oda"
+       ],
+       "kommen",
+       "to come"
+      ],
+      [
+       [
+        "말하다",
+        "malhada"
+       ],
+       "sprechen",
+       "to speak"
+      ],
+      [
+       [
+        "먹다",
+        "meokda"
+       ],
+       "essen",
+       "to eat"
+      ],
+      [
+       [
+        "마시다",
+        "masida"
+       ],
+       "trinken",
+       "to drink"
+      ],
+      [
+       [
+        "하다",
+        "hada"
+       ],
+       "machen / tun",
+       "to do / to make"
+      ],
+      [
+       [
+        "살다",
+        "salda"
+       ],
+       "wohnen",
+       "to live (reside)"
+      ],
+      [
+       [
+        "주다",
+        "juda"
+       ],
+       "geben",
+       "to give"
+      ]
+     ]
+    },
+    {
+     "id": "v06",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Verben 2",
+      "en": "Key verbs 2"
+     },
+     "words": [
+      [
+       [
+        "이해하다",
+        "ihaehada"
+       ],
+       "verstehen",
+       "to understand"
+      ],
+      [
+       [
+        "알다",
+        "alda"
+       ],
+       "wissen",
+       "to know"
+      ],
+      [
+       [
+        "필요하다",
+        "piryohada"
+       ],
+       "brauchen",
+       "to need"
+      ],
+      [
+       [
+        "내다",
+        "naeda"
+       ],
+       "bezahlen",
+       "to pay"
+      ],
+      [
+       [
+        "사다",
+        "sada"
+       ],
+       "kaufen",
+       "to buy"
+      ],
+      [
+       [
+        "좋아하다",
+        "joahada"
+       ],
+       "mögen",
+       "to like"
+      ],
+      [
+       [
+        "보다",
+        "boda"
+       ],
+       "sehen",
+       "to see"
+      ],
+      [
+       [
+        "일하다",
+        "ilhada"
+       ],
+       "arbeiten",
+       "to work"
+      ],
+      [
+       [
+        "읽다",
+        "ikda"
+       ],
+       "lesen",
+       "to read"
+      ],
+      [
+       [
+        "쓰다",
+        "sseuda"
+       ],
+       "schreiben",
+       "to write"
+      ],
+      [
+       [
+        "듣다",
+        "deutda"
+       ],
+       "hören",
+       "to hear"
+      ],
+      [
+       [
+        "자다",
+        "jada"
+       ],
+       "schlafen",
+       "to sleep"
+      ]
+     ]
+    },
+    {
+     "id": "v07",
+     "type": "vocab",
+     "title": {
+      "de": "Zahlen 0–10",
+      "en": "Numbers 0–10"
+     },
+     "notes": [
+      {
+       "de": "Korea hat zwei Zahlensysteme: sino-koreanische (일, 이, 삼 …) für Geld, Daten und Minuten, koreanische (하나, 둘, 셋 …) zum Zählen und für Stunden.",
+       "en": "Korean has two number systems: Sino-Korean (일, 이, 삼 …) for money, dates and minutes, native Korean (하나, 둘, 셋 …) for counting things and for hours."
+      }
+     ],
+     "words": [
+      [
+       [
+        "영",
+        "yeong"
+       ],
+       "null",
+       "zero"
+      ],
+      [
+       [
+        "일",
+        "il"
+       ],
+       "eins",
+       "one"
+      ],
+      [
+       [
+        "이",
+        "i"
+       ],
+       "zwei",
+       "two"
+      ],
+      [
+       [
+        "삼",
+        "sam"
+       ],
+       "drei",
+       "three"
+      ],
+      [
+       [
+        "사",
+        "sa"
+       ],
+       "vier",
+       "four"
+      ],
+      [
+       [
+        "오",
+        "o"
+       ],
+       "fünf",
+       "five"
+      ],
+      [
+       [
+        "육",
+        "yuk"
+       ],
+       "sechs",
+       "six"
+      ],
+      [
+       [
+        "칠",
+        "chil"
+       ],
+       "sieben",
+       "seven"
+      ],
+      [
+       [
+        "팔",
+        "pal"
+       ],
+       "acht",
+       "eight"
+      ],
+      [
+       [
+        "구",
+        "gu"
+       ],
+       "neun",
+       "nine"
+      ],
+      [
+       [
+        "십",
+        "sip"
+       ],
+       "zehn",
+       "ten"
+      ],
+      [
+       [
+        "번호",
+        "beonho"
+       ],
+       "die Zahl / die Nummer",
+       "the number"
+      ],
+      [
+       [
+        "하나",
+        "hana"
+       ],
+       "eins (beim Zählen, koreanische Zahl)",
+       "one (counting, native Korean)"
+      ],
+      [
+       [
+        "둘",
+        "dul"
+       ],
+       "zwei (beim Zählen, koreanische Zahl)",
+       "two (counting, native Korean)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u2",
+   "title": {
+    "de": "Erste Grammatik",
+    "en": "First grammar"
+   },
+   "lessons": [
+    {
+     "id": "g01",
+     "type": "grammar",
+     "title": {
+      "de": "Ich bin …: 이에요 / 예요",
+      "en": "I am …: 이에요 / 예요"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "„Sein“ (zwischen zwei Nomen) hängt man ans Nomen: nach Konsonant 이에요 (ieyo), nach Vokal 예요 (yeyo). Das Verb steht immer am Ende."
+       },
+       {
+        "ex": [
+         [
+          [
+           "저는 학생이에요.",
+           "Jeoneun haksaengieyo."
+          ],
+          "Ich bin Student(in)."
+         ],
+         [
+          [
+           "저는 의사예요.",
+           "Jeoneun uisayeyo."
+          ],
+          "Ich bin Arzt / Ärztin."
+         ],
+         [
+          [
+           "이거 뭐예요?",
+           "Igeo mwoyeyo?"
+          ],
+          "Was ist das?"
+         ]
+        ]
+       },
+       {
+        "tip": "Verneinung: …이/가 아니에요 (ist nicht): 저는 학생이 아니에요. (Ich bin kein(e) Student(in).)"
+       }
+      ],
+      "en": [
+       {
+        "p": "“To be” (between two nouns) is attached to the noun: after a consonant 이에요 (ieyo), after a vowel 예요 (yeyo). The verb always comes last."
+       },
+       {
+        "ex": [
+         [
+          [
+           "저는 학생이에요.",
+           "Jeoneun haksaengieyo."
+          ],
+          "I'm a student."
+         ],
+         [
+          [
+           "저는 의사예요.",
+           "Jeoneun uisayeyo."
+          ],
+          "I'm a doctor."
+         ],
+         [
+          [
+           "이거 뭐예요?",
+           "Igeo mwoyeyo?"
+          ],
+          "What is this?"
+         ]
+        ]
+       },
+       {
+        "tip": "Negative: …이/가 아니에요 (is not): 저는 학생이 아니에요. (I'm not a student.)"
+       }
+      ]
+     },
+     "exercises": [
+      [
+       [
+        "저는 학생___.",
+        "Jeoneun haksaeng___."
+       ],
+       [
+        "이에요",
+        "ieyo"
+       ],
+       {
+        "de": "Ich bin Student(in).",
+        "en": "I'm a student."
+       },
+       [
+        [
+         "이에요",
+         "ieyo"
+        ],
+        [
+         "예요",
+         "yeyo"
+        ]
+       ]
+      ],
+      [
+       [
+        "저는 의사___.",
+        "Jeoneun uisa___."
+       ],
+       [
+        "예요",
+        "yeyo"
+       ],
+       {
+        "de": "Ich bin Arzt / Ärztin.",
+        "en": "I'm a doctor."
+       },
+       [
+        [
+         "이에요",
+         "ieyo"
+        ],
+        [
+         "예요",
+         "yeyo"
+        ]
+       ]
+      ],
+      [
+       [
+        "이거 뭐___?",
+        "Igeo mwo___?"
+       ],
+       [
+        "예요",
+        "yeyo"
+       ],
+       {
+        "de": "Was ist das?",
+        "en": "What is this?"
+       },
+       [
+        [
+         "이에요",
+         "ieyo"
+        ],
+        [
+         "예요",
+         "yeyo"
+        ]
+       ]
+      ],
+      [
+       [
+        "저는 독일 사람___.",
+        "Jeoneun dogil saram___."
+       ],
+       [
+        "이에요",
+        "ieyo"
+       ],
+       {
+        "de": "Ich bin Deutsche(r).",
+        "en": "I'm German."
+       },
+       [
+        [
+         "이에요",
+         "ieyo"
+        ],
+        [
+         "예요",
+         "yeyo"
+        ]
+       ]
+      ],
+      [
+       [
+        "저는 학생이 ___.",
+        "Jeoneun haksaengi ___."
+       ],
+       [
+        "아니에요",
+        "anieyo"
+       ],
+       {
+        "de": "Ich bin kein(e) Student(in).",
+        "en": "I'm not a student."
+       },
+       [
+        [
+         "아니에요",
+         "anieyo"
+        ],
+        [
+         "이에요",
+         "ieyo"
+        ]
+       ]
+      ],
+      [
+       [
+        "여기가 어디___?",
+        "Yeogiga eodi___?"
+       ],
+       [
+        "예요",
+        "yeyo"
+       ],
+       {
+        "de": "Wo bin ich hier?",
+        "en": "Where is this?"
+       },
+       null
+      ],
+      [
+       [
+        "이름이 뭐___?",
+        "Ireumi mwo___?"
+       ],
+       [
+        "예요",
+        "yeyo"
+       ],
+       {
+        "de": "Wie heißt du?",
+        "en": "What's your name?"
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g02",
+     "type": "grammar",
+     "title": {
+      "de": "Partikeln: 은/는, 이/가, 을/를",
+      "en": "Particles: 은/는, 이/가, 을/를"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Kleine Endungen zeigen die Rolle des Wortes. Die Form hängt davon ab, ob das Wort auf Konsonant oder Vokal endet."
+       },
+       {
+        "table": [
+         [
+          "Partikel",
+          "nach Konsonant",
+          "nach Vokal",
+          "zeigt"
+         ],
+         [
+          "Thema",
+          "은 (eun)",
+          "는 (neun)",
+          "worüber man spricht"
+         ],
+         [
+          "Subjekt",
+          "이 (i)",
+          "가 (ga)",
+          "wer / was etwas tut oder ist"
+         ],
+         [
+          "Objekt",
+          "을 (eul)",
+          "를 (reul)",
+          "was / wen"
+         ]
+        ]
+       },
+       {
+        "ex": [
+         [
+          [
+           "저는 커피를 마셔요.",
+           "Jeoneun keopireul masyeoyo."
+          ],
+          "Ich trinke Kaffee."
+         ],
+         [
+          [
+           "화장실이 어디예요?",
+           "Hwajangsiri eodiyeyo?"
+          ],
+          "Wo ist die Toilette?"
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "Small endings show each word's role. The form depends on whether the word ends in a consonant or a vowel."
+       },
+       {
+        "table": [
+         [
+          "Particle",
+          "after consonant",
+          "after vowel",
+          "marks"
+         ],
+         [
+          "topic",
+          "은 (eun)",
+          "는 (neun)",
+          "what we're talking about"
+         ],
+         [
+          "subject",
+          "이 (i)",
+          "가 (ga)",
+          "who / what does or is"
+         ],
+         [
+          "object",
+          "을 (eul)",
+          "를 (reul)",
+          "what / whom"
+         ]
+        ]
+       },
+       {
+        "ex": [
+         [
+          [
+           "저는 커피를 마셔요.",
+           "Jeoneun keopireul masyeoyo."
+          ],
+          "I drink coffee."
+         ],
+         [
+          [
+           "화장실이 어디예요?",
+           "Hwajangsiri eodiyeyo?"
+          ],
+          "Where is the toilet?"
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       [
+        "저___ 학생이에요.",
+        "Jeo___ haksaengieyo."
+       ],
+       [
+        "는",
+        "neun"
+       ],
+       {
+        "de": "Ich bin Student(in).",
+        "en": "I'm a student."
+       },
+       [
+        [
+         "은",
+         "eun"
+        ],
+        [
+         "는",
+         "neun"
+        ]
+       ]
+      ],
+      [
+       [
+        "커피___ 마셔요.",
+        "Keopi___ masyeoyo."
+       ],
+       [
+        "를",
+        "reul"
+       ],
+       {
+        "de": "Ich trinke Kaffee.",
+        "en": "I drink coffee."
+       },
+       [
+        [
+         "을",
+         "eul"
+        ],
+        [
+         "를",
+         "reul"
+        ]
+       ]
+      ],
+      [
+       [
+        "화장실___ 어디예요?",
+        "Hwajangsil___ eodiyeyo?"
+       ],
+       [
+        "이",
+        "i"
+       ],
+       {
+        "de": "Wo ist die Toilette?",
+        "en": "Where is the toilet?"
+       },
+       [
+        [
+         "이",
+         "i"
+        ],
+        [
+         "가",
+         "ga"
+        ]
+       ]
+      ],
+      [
+       [
+        "물___ 주세요.",
+        "Mul___ juseyo."
+       ],
+       [
+        "을",
+        "eul"
+       ],
+       {
+        "de": "Wasser, bitte.",
+        "en": "Water, please."
+       },
+       [
+        [
+         "을",
+         "eul"
+        ],
+        [
+         "를",
+         "reul"
+        ]
+       ]
+      ],
+      [
+       [
+        "역___ 어디예요?",
+        "Yeok___ eodiyeyo?"
+       ],
+       [
+        "이",
+        "i"
+       ],
+       {
+        "de": "Wo ist der Bahnhof?",
+        "en": "Where is the station?"
+       },
+       [
+        [
+         "이",
+         "i"
+        ],
+        [
+         "가",
+         "ga"
+        ]
+       ]
+      ],
+      [
+       [
+        "밥___ 먹어요.",
+        "Bap___ meogeoyo."
+       ],
+       [
+        "을",
+        "eul"
+       ],
+       {
+        "de": "Ich esse (Reis).",
+        "en": "I eat (rice)."
+       },
+       null
+      ],
+      [
+       [
+        "지도___ 있어요?",
+        "Jido___ isseoyo?"
+       ],
+       [
+        "가",
+        "ga"
+       ],
+       {
+        "de": "Gibt es einen Stadtplan?",
+        "en": "Is there a map?"
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g03",
+     "type": "grammar",
+     "title": {
+      "de": "있어요 & 없어요 – haben, es gibt",
+      "en": "있어요 & 없어요 – have, there is"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "있어요 (isseoyo) heißt „es gibt / ich habe / ist da“, das Gegenteil ist 없어요 (eopseoyo)."
+       },
+       {
+        "ex": [
+         [
+          [
+           "방 있어요?",
+           "Bang isseoyo?"
+          ],
+          "Haben Sie ein Zimmer?"
+         ],
+         [
+          [
+           "시간이 없어요.",
+           "Sigani eopseoyo."
+          ],
+          "Ich habe keine Zeit."
+         ],
+         [
+          [
+           "여기 화장실 있어요?",
+           "Yeogi hwajangsil isseoyo?"
+          ],
+          "Gibt es hier eine Toilette?"
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "있어요 (isseoyo) means “there is / I have / is here”, the opposite is 없어요 (eopseoyo)."
+       },
+       {
+        "ex": [
+         [
+          [
+           "방 있어요?",
+           "Bang isseoyo?"
+          ],
+          "Do you have a room?"
+         ],
+         [
+          [
+           "시간이 없어요.",
+           "Sigani eopseoyo."
+          ],
+          "I don't have time."
+         ],
+         [
+          [
+           "여기 화장실 있어요?",
+           "Yeogi hwajangsil isseoyo?"
+          ],
+          "Is there a toilet here?"
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       [
+        "방 ___?",
+        "Bang ___?"
+       ],
+       [
+        "있어요",
+        "isseoyo"
+       ],
+       {
+        "de": "Haben Sie ein Zimmer?",
+        "en": "Do you have a room?"
+       },
+       [
+        [
+         "있어요",
+         "isseoyo"
+        ],
+        [
+         "없어요",
+         "eopseoyo"
+        ]
+       ]
+      ],
+      [
+       [
+        "시간이 ___.",
+        "Sigani ___."
+       ],
+       [
+        "없어요",
+        "eopseoyo"
+       ],
+       {
+        "de": "Ich habe keine Zeit.",
+        "en": "I don't have time."
+       },
+       [
+        [
+         "있어요",
+         "isseoyo"
+        ],
+        [
+         "없어요",
+         "eopseoyo"
+        ]
+       ]
+      ],
+      [
+       [
+        "돈이 ___.",
+        "Doni ___."
+       ],
+       [
+        "없어요",
+        "eopseoyo"
+       ],
+       {
+        "de": "Ich habe kein Geld.",
+        "en": "I have no money."
+       },
+       [
+        [
+         "있어요",
+         "isseoyo"
+        ],
+        [
+         "없어요",
+         "eopseoyo"
+        ]
+       ]
+      ],
+      [
+       [
+        "여기 화장실 ___?",
+        "Yeogi hwajangsil ___?"
+       ],
+       [
+        "있어요",
+        "isseoyo"
+       ],
+       {
+        "de": "Gibt es hier eine Toilette?",
+        "en": "Is there a toilet here?"
+       },
+       [
+        [
+         "있어요",
+         "isseoyo"
+        ],
+        [
+         "예요",
+         "yeyo"
+        ]
+       ]
+      ],
+      [
+       [
+        "문제___.",
+        "Munje___."
+       ],
+       [
+        "없어요",
+        "eopseoyo"
+       ],
+       {
+        "de": "Kein Problem.",
+        "en": "No problem."
+       },
+       [
+        [
+         "없어요",
+         "eopseoyo"
+        ],
+        [
+         "이에요",
+         "ieyo"
+        ]
+       ]
+      ],
+      [
+       [
+        "메뉴 ___?",
+        "Menyu ___?"
+       ],
+       [
+        "있어요",
+        "isseoyo"
+       ],
+       {
+        "de": "Gibt es eine Speisekarte?",
+        "en": "Is there a menu?"
+       },
+       null
+      ],
+      [
+       [
+        "표가 ___.",
+        "Pyoga ___."
+       ],
+       [
+        "없어요",
+        "eopseoyo"
+       ],
+       {
+        "de": "Es gibt keine Karten mehr.",
+        "en": "There are no tickets."
+       },
+       null
+      ]
+     ]
+    }
+   ],
+   "subtitle": {
+    "de": "Verb am Ende, Partikeln, 이에요 / 예요, 있어요 / 없어요",
+    "en": "verb last, particles, 이에요 / 예요, 있어요 / 없어요"
+   }
+  },
+  {
+   "id": "u3",
+   "title": {
+    "de": "Einfache Bitten & Fragen",
+    "en": "Simple requests & questions"
+   },
+   "subtitle": {
+    "de": "Wo bin ich? Wo ist …? Können Sie bitte …? Uhrzeit, Datum, bestellen, bezahlen, Fahrkarten",
+    "en": "Where am I? Where is …? Can you please …? Time, date, ordering, paying, tickets"
+   },
+   "lessons": [
+    {
+     "id": "v08",
+     "type": "vocab",
+     "title": {
+      "de": "Wo bin ich? Wo ist …?",
+      "en": "Where am I? Where is …?"
+     },
+     "words": [
+      [
+       [
+        "여기가 어디예요?",
+        "yeogiga eodiyeyo?"
+       ],
+       "wo bin ich?",
+       "where am I?"
+      ],
+      [
+       [
+        "길을 잃었어요",
+        "gireul ireosseoyo"
+       ],
+       "ich habe mich verlaufen",
+       "I'm lost"
+      ],
+      [
+       [
+        "화장실이 어디예요?",
+        "hwajangsiri eodiyeyo?"
+       ],
+       "wo ist die Toilette?",
+       "where is the toilet?"
+      ],
+      [
+       [
+        "화장실",
+        "hwajangsil"
+       ],
+       "die Toilette",
+       "the toilet"
+      ],
+      [
+       [
+        "…이 어디예요?",
+        "… i eodiyeyo?"
+       ],
+       "wo ist …?",
+       "where is …?"
+      ],
+      [
+       [
+        "멀어요?",
+        "meoreoyo?"
+       ],
+       "ist es weit?",
+       "is it far?"
+      ],
+      [
+       [
+        "왼쪽",
+        "oenjjok"
+       ],
+       "links",
+       "(on the) left"
+      ],
+      [
+       [
+        "오른쪽",
+        "oreunjjok"
+       ],
+       "rechts",
+       "(on the) right"
+      ],
+      [
+       [
+        "똑바로",
+        "ttokbaro"
+       ],
+       "geradeaus",
+       "straight ahead"
+      ],
+      [
+       [
+        "가깝다",
+        "gakkapda"
+       ],
+       "nah / in der Nähe",
+       "near / close by"
+      ],
+      [
+       [
+        "멀다",
+        "meolda"
+       ],
+       "weit weg",
+       "far away"
+      ],
+      [
+       [
+        "지도",
+        "jido"
+       ],
+       "die Landkarte / der Stadtplan",
+       "the map"
+      ]
+     ]
+    },
+    {
+     "id": "v09",
+     "type": "vocab",
+     "title": {
+      "de": "Können Sie bitte …? Einfache Bitten",
+      "en": "Can you please …? Simple requests"
+     },
+     "words": [
+      [
+       [
+        "도와주세요",
+        "dowajuseyo"
+       ],
+       "bitte helfen Sie mir",
+       "please help me"
+      ],
+      [
+       [
+        "살려 주세요!",
+        "sallyeo juseyo!"
+       ],
+       "Hilfe!",
+       "help!"
+      ],
+      [
+       [
+        "말해 주세요",
+        "malhae juseyo"
+       ],
+       "bitte sagen Sie es mir",
+       "please tell me"
+      ],
+      [
+       [
+        "보여 주세요",
+        "boyeo juseyo"
+       ],
+       "bitte zeigen Sie es mir",
+       "please show me"
+      ],
+      [
+       [
+        "써 주세요",
+        "sseo juseyo"
+       ],
+       "bitte schreiben Sie es auf",
+       "please write it down"
+      ],
+      [
+       [
+        "…해도 돼요?",
+        "… haedo dwaeyo?"
+       ],
+       "darf ich …?",
+       "may I …?"
+      ],
+      [
+       [
+        "…있어요?",
+        "… isseoyo?"
+       ],
+       "haben Sie …?",
+       "do you have …?"
+      ],
+      [
+       [
+        "… 주세요",
+        "… juseyo"
+       ],
+       "… bitte (geben Sie mir …)",
+       "… please (give me …)"
+      ],
+      [
+       [
+        "…이 필요해요",
+        "… i piryohaeyo"
+       ],
+       "ich brauche …",
+       "I need …"
+      ],
+      [
+       [
+        "잠깐만요",
+        "jamkkanmanyo"
+       ],
+       "einen Moment, bitte",
+       "one moment, please"
+      ],
+      [
+       [
+        "실례합니다",
+        "sillyehamnida"
+       ],
+       "Entschuldigung, darf ich mal?",
+       "excuse me (may I get past?)"
+      ]
+     ]
+    },
+    {
+     "id": "v10",
+     "type": "vocab",
+     "title": {
+      "de": "Wenn du nicht verstehst",
+      "en": "When you don't understand"
+     },
+     "words": [
+      [
+       [
+        "이해가 안 돼요",
+        "ihaega an dwaeyo"
+       ],
+       "ich verstehe nicht",
+       "I don't understand"
+      ],
+      [
+       [
+        "다시 말해 주세요",
+        "dasi malhae juseyo"
+       ],
+       "bitte sagen Sie es noch einmal",
+       "please say it again"
+      ],
+      [
+       [
+        "천천히 말해 주세요",
+        "cheoncheonhi malhae juseyo"
+       ],
+       "bitte sprechen Sie langsamer",
+       "please speak slowly"
+      ],
+      [
+       [
+        "영어 할 줄 알아요?",
+        "yeongeo hal jul arayo?"
+       ],
+       "sprechen Sie Englisch?",
+       "do you speak English?"
+      ],
+      [
+       [
+        "몰라요",
+        "mollayo"
+       ],
+       "ich weiß nicht",
+       "I don't know"
+      ],
+      [
+       [
+        "…은 한국어로 뭐예요?",
+        "… eun hangugeoro mwoyeyo?"
+       ],
+       "wie sagt man … auf Koreanisch?",
+       "how do you say … in Korean?"
+      ],
+      [
+       [
+        "…이 무슨 뜻이에요?",
+        "… i museun tteusieyo?"
+       ],
+       "was bedeutet …?",
+       "what does … mean?"
+      ],
+      [
+       [
+        "단어",
+        "daneo"
+       ],
+       "das Wort",
+       "the word"
+      ],
+      [
+       [
+        "괜찮아요",
+        "gwaenchanayo"
+       ],
+       "in Ordnung / schon gut",
+       "it's OK / I'm fine"
+      ],
+      [
+       [
+        "물론이죠",
+        "mullonijyo"
+       ],
+       "klar / natürlich",
+       "sure / of course"
+      ],
+      [
+       [
+        "문제없어요",
+        "munjeeopseoyo"
+       ],
+       "kein Problem",
+       "no problem"
+      ]
+     ]
+    },
+    {
+     "id": "v11",
+     "type": "vocab",
+     "title": {
+      "de": "Zahlen 11–30",
+      "en": "Numbers 11–30"
+     },
+     "words": [
+      [
+       [
+        "십일",
+        "sibil"
+       ],
+       "elf",
+       "eleven"
+      ],
+      [
+       [
+        "십이",
+        "sibi"
+       ],
+       "zwölf",
+       "twelve"
+      ],
+      [
+       [
+        "십삼",
+        "sipsam"
+       ],
+       "dreizehn",
+       "thirteen"
+      ],
+      [
+       [
+        "십사",
+        "sipsa"
+       ],
+       "vierzehn",
+       "fourteen"
+      ],
+      [
+       [
+        "십오",
+        "sibo"
+       ],
+       "fünfzehn",
+       "fifteen"
+      ],
+      [
+       [
+        "십육",
+        "simnyuk"
+       ],
+       "sechzehn",
+       "sixteen"
+      ],
+      [
+       [
+        "십칠",
+        "sipchil"
+       ],
+       "siebzehn",
+       "seventeen"
+      ],
+      [
+       [
+        "십팔",
+        "sippal"
+       ],
+       "achtzehn",
+       "eighteen"
+      ],
+      [
+       [
+        "십구",
+        "sipgu"
+       ],
+       "neunzehn",
+       "nineteen"
+      ],
+      [
+       [
+        "이십",
+        "isip"
+       ],
+       "zwanzig",
+       "twenty"
+      ],
+      [
+       [
+        "이십일",
+        "isibil"
+       ],
+       "einundzwanzig",
+       "twenty-one"
+      ],
+      [
+       [
+        "삼십",
+        "samsip"
+       ],
+       "dreißig",
+       "thirty"
+      ]
+     ]
+    },
+    {
+     "id": "v12",
+     "type": "vocab",
+     "title": {
+      "de": "Wie spät ist es?",
+      "en": "What time is it?"
+     },
+     "words": [
+      [
+       [
+        "지금 몇 시예요?",
+        "jigeum myeot siyeyo?"
+       ],
+       "wie spät ist es?",
+       "what time is it?"
+      ],
+      [
+       [
+        "시",
+        "si"
+       ],
+       "Uhr (bei Uhrzeiten)",
+       "o'clock"
+      ],
+      [
+       [
+        "분",
+        "bun"
+       ],
+       "die Minute",
+       "the minute"
+      ],
+      [
+       [
+        "반",
+        "ban"
+       ],
+       "halb",
+       "half"
+      ],
+      [
+       [
+        "지금",
+        "jigeum"
+       ],
+       "jetzt",
+       "now"
+      ],
+      [
+       [
+        "나중에",
+        "najunge"
+       ],
+       "später",
+       "later"
+      ],
+      [
+       [
+        "전에",
+        "jeone"
+       ],
+       "vorher",
+       "before"
+      ],
+      [
+       [
+        "일찍",
+        "iljjik"
+       ],
+       "früh",
+       "early"
+      ],
+      [
+       [
+        "늦게",
+        "neutge"
+       ],
+       "spät",
+       "late"
+      ],
+      [
+       [
+        "아침",
+        "achim"
+       ],
+       "der Morgen",
+       "the morning"
+      ],
+      [
+       [
+        "오후",
+        "ohu"
+       ],
+       "der Nachmittag",
+       "the afternoon"
+      ],
+      [
+       [
+        "저녁",
+        "jeonyeok"
+       ],
+       "der Abend",
+       "the evening"
+      ],
+      [
+       [
+        "밤",
+        "bam"
+       ],
+       "die Nacht",
+       "the night"
+      ]
+     ]
+    },
+    {
+     "id": "v13",
+     "type": "vocab",
+     "title": {
+      "de": "Welcher Tag ist heute?",
+      "en": "What day is it today?"
+     },
+     "words": [
+      [
+       [
+        "오늘 무슨 요일이에요?",
+        "oneul museun yoirieyo?"
+       ],
+       "welcher Tag ist heute?",
+       "what day is it today?"
+      ],
+      [
+       [
+        "오늘",
+        "oneul"
+       ],
+       "heute",
+       "today"
+      ],
+      [
+       [
+        "내일",
+        "naeil"
+       ],
+       "morgen",
+       "tomorrow"
+      ],
+      [
+       [
+        "어제",
+        "eoje"
+       ],
+       "gestern",
+       "yesterday"
+      ],
+      [
+       [
+        "월요일",
+        "woryoil"
+       ],
+       "Montag",
+       "Monday"
+      ],
+      [
+       [
+        "화요일",
+        "hwayoil"
+       ],
+       "Dienstag",
+       "Tuesday"
+      ],
+      [
+       [
+        "수요일",
+        "suyoil"
+       ],
+       "Mittwoch",
+       "Wednesday"
+      ],
+      [
+       [
+        "목요일",
+        "mogyoil"
+       ],
+       "Donnerstag",
+       "Thursday"
+      ],
+      [
+       [
+        "금요일",
+        "geumyoil"
+       ],
+       "Freitag",
+       "Friday"
+      ],
+      [
+       [
+        "토요일",
+        "toyoil"
+       ],
+       "Samstag",
+       "Saturday"
+      ],
+      [
+       [
+        "일요일",
+        "iryoil"
+       ],
+       "Sonntag",
+       "Sunday"
+      ],
+      [
+       [
+        "날",
+        "nal"
+       ],
+       "der Tag",
+       "the day"
+      ],
+      [
+       [
+        "주",
+        "ju"
+       ],
+       "die Woche",
+       "the week"
+      ]
+     ]
+    },
+    {
+     "id": "v14",
+     "type": "vocab",
+     "title": {
+      "de": "Sich vorstellen",
+      "en": "Introducing yourself"
+     },
+     "words": [
+      [
+       [
+        "저는 …이에요",
+        "jeoneun … ieyo"
+       ],
+       "ich heiße …",
+       "my name is …"
+      ],
+      [
+       [
+        "이름이 뭐예요?",
+        "ireumi mwoyeyo?"
+       ],
+       "wie heißen Sie?",
+       "what's your name?"
+      ],
+      [
+       [
+        "만나서 반갑습니다",
+        "mannaseo bangapseumnida"
+       ],
+       "freut mich",
+       "nice to meet you"
+      ],
+      [
+       [
+        "이름",
+        "ireum"
+       ],
+       "der Name",
+       "the name"
+      ],
+      [
+       [
+        "…에서 왔어요",
+        "… eseo wasseoyo"
+       ],
+       "ich komme aus …",
+       "I'm from …"
+      ],
+      [
+       [
+        "어디에서 왔어요?",
+        "eodieseo wasseoyo?"
+       ],
+       "woher kommen Sie?",
+       "where are you from?"
+      ],
+      [
+       [
+        "…에 살아요",
+        "… e sarayo"
+       ],
+       "ich wohne in …",
+       "I live in …"
+      ],
+      [
+       [
+        "한국어를 조금 해요",
+        "hangugeoreul jogeum haeyo"
+       ],
+       "ich spreche ein bisschen Koreanisch",
+       "I speak a little Korean"
+      ],
+      [
+       [
+        "독일",
+        "dogil"
+       ],
+       "Deutschland",
+       "Germany"
+      ],
+      [
+       [
+        "독일어",
+        "dogireo"
+       ],
+       "Deutsch (die Sprache)",
+       "German (the language)"
+      ],
+      [
+       [
+        "영어",
+        "yeongeo"
+       ],
+       "Englisch (die Sprache)",
+       "English (the language)"
+      ],
+      [
+       [
+        "한국어",
+        "hangugeo"
+       ],
+       "Koreanisch (die Sprache)",
+       "Korean (the language)"
+      ]
+     ]
+    },
+    {
+     "id": "v15",
+     "type": "vocab",
+     "title": {
+      "de": "Im Café: bestellen",
+      "en": "At the café: ordering"
+     },
+     "words": [
+      [
+       [
+        "커피",
+        "keopi"
+       ],
+       "der Kaffee",
+       "the coffee"
+      ],
+      [
+       [
+        "차",
+        "cha"
+       ],
+       "der Tee",
+       "the tea"
+      ],
+      [
+       [
+        "물",
+        "mul"
+       ],
+       "das Wasser",
+       "the water"
+      ],
+      [
+       [
+        "맥주",
+        "maekju"
+       ],
+       "das Bier",
+       "the beer"
+      ],
+      [
+       [
+        "와인",
+        "wain"
+       ],
+       "der Wein",
+       "the wine"
+      ],
+      [
+       [
+        "주스",
+        "juseu"
+       ],
+       "der Saft",
+       "the juice"
+      ],
+      [
+       [
+        "우유",
+        "uyu"
+       ],
+       "die Milch",
+       "the milk"
+      ],
+      [
+       [
+        "설탕",
+        "seoltang"
+       ],
+       "der Zucker",
+       "the sugar"
+      ],
+      [
+       [
+        "빵",
+        "ppang"
+       ],
+       "das Brot",
+       "the bread"
+      ],
+      [
+       [
+        "하나 더 주세요",
+        "hana deo juseyo"
+       ],
+       "noch eins, bitte",
+       "one more, please"
+      ],
+      [
+       [
+        "계산해 주세요",
+        "gyesanhae juseyo"
+       ],
+       "die Rechnung, bitte",
+       "the bill, please"
+      ]
+     ]
+    },
+    {
+     "id": "v16",
+     "type": "vocab",
+     "title": {
+      "de": "Bezahlen: Was kostet das?",
+      "en": "Paying: how much is it?"
+     },
+     "words": [
+      [
+       [
+        "얼마예요?",
+        "eolmayeyo?"
+       ],
+       "wie viel kostet das?",
+       "how much is it?"
+      ],
+      [
+       [
+        "돈",
+        "don"
+       ],
+       "das Geld",
+       "the money"
+      ],
+      [
+       [
+        "원",
+        "won"
+       ],
+       "der Won",
+       "the won"
+      ],
+      [
+       [
+        "카드",
+        "kadeu"
+       ],
+       "die Karte (Bankkarte)",
+       "the (bank) card"
+      ],
+      [
+       [
+        "카드 돼요?",
+        "kadeu dwaeyo?"
+       ],
+       "kann ich mit Karte zahlen?",
+       "can I pay by card?"
+      ],
+      [
+       [
+        "현금",
+        "hyeongeum"
+       ],
+       "bar / das Bargeld",
+       "cash"
+      ],
+      [
+       [
+        "가격",
+        "gagyeok"
+       ],
+       "der Preis",
+       "the price"
+      ],
+      [
+       [
+        "비싸요",
+        "bissayo"
+       ],
+       "es ist teuer",
+       "it's expensive"
+      ],
+      [
+       [
+        "싸요",
+        "ssayo"
+       ],
+       "es ist billig",
+       "it's cheap"
+      ],
+      [
+       [
+        "너무 비싸요",
+        "neomu bissayo"
+       ],
+       "das ist zu teuer",
+       "that's too expensive"
+      ],
+      [
+       [
+        "봉투",
+        "bongtu"
+       ],
+       "die Tüte",
+       "the bag"
+      ],
+      [
+       [
+        "영수증",
+        "yeongsujeung"
+       ],
+       "die Quittung",
+       "the receipt"
+      ]
+     ]
+    },
+    {
+     "id": "v17",
+     "type": "vocab",
+     "title": {
+      "de": "Unterwegs: Fahrkarten & Verkehrsmittel",
+      "en": "Getting around: tickets & transport"
+     },
+     "words": [
+      [
+       [
+        "표",
+        "pyo"
+       ],
+       "die Fahrkarte / das Ticket",
+       "the ticket"
+      ],
+      [
+       [
+        "…행 표",
+        "… haeng pyo"
+       ],
+       "eine Fahrkarte nach …",
+       "a ticket to …"
+      ],
+      [
+       [
+        "…은 몇 시에 출발해요?",
+        "… eun myeot sie chulbalhaeyo?"
+       ],
+       "wann fährt … ab?",
+       "what time does … leave?"
+      ],
+      [
+       [
+        "버스",
+        "beoseu"
+       ],
+       "der Bus",
+       "the bus"
+      ],
+      [
+       [
+        "기차",
+        "gicha"
+       ],
+       "der Zug",
+       "the train"
+      ],
+      [
+       [
+        "지하철",
+        "jihacheol"
+       ],
+       "die U-Bahn",
+       "the underground / metro"
+      ],
+      [
+       [
+        "정류장",
+        "jeongnyujang"
+       ],
+       "die Haltestelle",
+       "the stop"
+      ],
+      [
+       [
+        "역",
+        "yeok"
+       ],
+       "der Bahnhof",
+       "the station"
+      ],
+      [
+       [
+        "택시",
+        "taeksi"
+       ],
+       "das Taxi",
+       "the taxi"
+      ],
+      [
+       [
+        "공항",
+        "gonghang"
+       ],
+       "der Flughafen",
+       "the airport"
+      ],
+      [
+       [
+        "자동차",
+        "jadongcha"
+       ],
+       "das Auto",
+       "the car"
+      ],
+      [
+       [
+        "비행기",
+        "bihaenggi"
+       ],
+       "das Flugzeug",
+       "the plane"
+      ]
+     ]
+    },
+    {
+     "id": "v18",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Orte in der Stadt",
+      "en": "Important places in town"
+     },
+     "words": [
+      [
+       [
+        "약국",
+        "yakguk"
+       ],
+       "die Apotheke",
+       "the pharmacy"
+      ],
+      [
+       [
+        "마트",
+        "mateu"
+       ],
+       "der Supermarkt",
+       "the supermarket"
+      ],
+      [
+       [
+        "현금 인출기",
+        "hyeongeum inchulgi"
+       ],
+       "der Geldautomat",
+       "the cash machine / ATM"
+      ],
+      [
+       [
+        "식당",
+        "sikdang"
+       ],
+       "das Restaurant",
+       "the restaurant"
+      ],
+      [
+       [
+        "은행",
+        "eunhaeng"
+       ],
+       "die Bank",
+       "the bank"
+      ],
+      [
+       [
+        "가게",
+        "gage"
+       ],
+       "der Laden",
+       "the shop"
+      ],
+      [
+       [
+        "시장",
+        "sijang"
+       ],
+       "der Markt",
+       "the market"
+      ],
+      [
+       [
+        "병원",
+        "byeongwon"
+       ],
+       "das Krankenhaus",
+       "the hospital"
+      ],
+      [
+       [
+        "호텔",
+        "hotel"
+       ],
+       "das Hotel",
+       "the hotel"
+      ],
+      [
+       [
+        "열려 있어요",
+        "yeollyeo isseoyo"
+       ],
+       "geöffnet / offen",
+       "open"
+      ],
+      [
+       [
+        "닫혀 있어요",
+        "dachyeo isseoyo"
+       ],
+       "geschlossen",
+       "closed"
+      ],
+      [
+       [
+        "길",
+        "gil"
+       ],
+       "die Straße",
+       "the street"
+      ],
+      [
+       [
+        "도시",
+        "dosi"
+       ],
+       "die Stadt",
+       "the city / town"
+      ]
+     ]
+    },
+    {
+     "id": "v19",
+     "type": "vocab",
+     "title": {
+      "de": "Im Restaurant",
+      "en": "At the restaurant"
+     },
+     "words": [
+      [
+       [
+        "두 명이요",
+        "du myeongiyo"
+       ],
+       "zwei Personen (beim Hereinkommen)",
+       "two people (when you come in)"
+      ],
+      [
+       [
+        "메뉴",
+        "menyu"
+       ],
+       "die Speisekarte",
+       "the menu"
+      ],
+      [
+       [
+        "직원",
+        "jigwon"
+       ],
+       "die Bedienung / das Personal",
+       "the staff / the waiter"
+      ],
+      [
+       [
+        "음식",
+        "eumsik"
+       ],
+       "das Essen",
+       "the food"
+      ],
+      [
+       [
+        "고기",
+        "gogi"
+       ],
+       "das Fleisch",
+       "the meat"
+      ],
+      [
+       [
+        "생선",
+        "saengseon"
+       ],
+       "der Fisch",
+       "the fish"
+      ],
+      [
+       [
+        "저는 채식주의자예요",
+        "jeoneun chaesikjuuijayeyo"
+       ],
+       "vegetarisch",
+       "vegetarian"
+      ],
+      [
+       [
+        "맛있어요",
+        "masisseoyo"
+       ],
+       "es schmeckt gut",
+       "it's delicious"
+      ],
+      [
+       [
+        "계산서",
+        "gyesanseo"
+       ],
+       "die Rechnung",
+       "the bill"
+      ],
+      [
+       [
+        "맛있게 드세요",
+        "masitge deuseyo"
+       ],
+       "guten Appetit",
+       "enjoy your meal"
+      ],
+      [
+       [
+        "건배!",
+        "geonbae!"
+       ],
+       "Prost!",
+       "cheers!"
+      ],
+      [
+       [
+        "저녁 식사",
+        "jeonyeok siksa"
+       ],
+       "das Abendessen",
+       "the dinner"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u4",
+   "title": {
+    "de": "Einfache Grammatik",
+    "en": "Simple grammar"
+   },
+   "lessons": [
+    {
+     "id": "g04",
+     "type": "grammar",
+     "title": {
+      "de": "Höfliche Verben auf -아요 / -어요",
+      "en": "Polite verbs in -아요 / -어요"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Im Alltag benutzt man die höfliche -요-Form. Man nimmt den Stamm (Grundform ohne 다) und hängt -아요 an (wenn der letzte Vokal ㅏ oder ㅗ ist), sonst -어요. 하다 wird zu 해요."
+       },
+       {
+        "table": [
+         [
+          "Grundform",
+          "höflich",
+          "Bedeutung"
+         ],
+         [
+          [
+           "가다",
+           "gada"
+          ],
+          [
+           "가요",
+           "gayo"
+          ],
+          "gehen"
+         ],
+         [
+          [
+           "먹다",
+           "meokda"
+          ],
+          [
+           "먹어요",
+           "meogeoyo"
+          ],
+          "essen"
+         ],
+         [
+          [
+           "마시다",
+           "masida"
+          ],
+          [
+           "마셔요",
+           "masyeoyo"
+          ],
+          "trinken"
+         ],
+         [
+          [
+           "하다",
+           "hada"
+          ],
+          [
+           "해요",
+           "haeyo"
+          ],
+          "machen"
+         ],
+         [
+          [
+           "살다",
+           "salda"
+          ],
+          [
+           "살아요",
+           "sarayo"
+          ],
+          "wohnen"
+         ]
+        ]
+       },
+       {
+        "tip": "Die gleiche Form ist Aussage und Frage – nur die Stimme geht hoch: 가요. (Ich gehe.) / 가요? (Gehst du?)"
+       }
+      ],
+      "en": [
+       {
+        "p": "In everyday life you use the polite -요 form. Take the stem (dictionary form without 다) and add -아요 (if the last vowel is ㅏ or ㅗ), otherwise -어요. 하다 becomes 해요."
+       },
+       {
+        "table": [
+         [
+          "Dictionary form",
+          "polite",
+          "Meaning"
+         ],
+         [
+          [
+           "가다",
+           "gada"
+          ],
+          [
+           "가요",
+           "gayo"
+          ],
+          "to go"
+         ],
+         [
+          [
+           "먹다",
+           "meokda"
+          ],
+          [
+           "먹어요",
+           "meogeoyo"
+          ],
+          "to eat"
+         ],
+         [
+          [
+           "마시다",
+           "masida"
+          ],
+          [
+           "마셔요",
+           "masyeoyo"
+          ],
+          "to drink"
+         ],
+         [
+          [
+           "하다",
+           "hada"
+          ],
+          [
+           "해요",
+           "haeyo"
+          ],
+          "to do"
+         ],
+         [
+          [
+           "살다",
+           "salda"
+          ],
+          [
+           "살아요",
+           "sarayo"
+          ],
+          "to live"
+         ]
+        ]
+       },
+       {
+        "tip": "The same form works as statement and question – only your voice rises: 가요. (I'm going.) / 가요? (Are you going?)"
+       }
+      ]
+     },
+     "exercises": [
+      [
+       [
+        "어디 가___?",
+        "Eodi ga___?"
+       ],
+       [
+        "요",
+        "yo"
+       ],
+       {
+        "de": "Wohin gehst du?",
+        "en": "Where are you going?"
+       },
+       [
+        [
+         "요",
+         "yo"
+        ],
+        [
+         "어요",
+         "eoyo"
+        ]
+       ]
+      ],
+      [
+       [
+        "밥을 먹___.",
+        "Babeul meog___."
+       ],
+       [
+        "어요",
+        "eoyo"
+       ],
+       {
+        "de": "Ich esse.",
+        "en": "I'm eating."
+       },
+       [
+        [
+         "아요",
+         "ayo"
+        ],
+        [
+         "어요",
+         "eoyo"
+        ]
+       ]
+      ],
+      [
+       [
+        "한국어를 공부___.",
+        "Hangugeoreul gongbu___."
+       ],
+       [
+        "해요",
+        "haeyo"
+       ],
+       {
+        "de": "Ich lerne Koreanisch.",
+        "en": "I study Korean."
+       },
+       [
+        [
+         "해요",
+         "haeyo"
+        ],
+        [
+         "하요",
+         "hayo"
+        ]
+       ]
+      ],
+      [
+       [
+        "서울에 살___.",
+        "Seoure sar___."
+       ],
+       [
+        "아요",
+        "ayo"
+       ],
+       {
+        "de": "Ich wohne in Seoul.",
+        "en": "I live in Seoul."
+       },
+       [
+        [
+         "아요",
+         "ayo"
+        ],
+        [
+         "어요",
+         "eoyo"
+        ]
+       ]
+      ],
+      [
+       [
+        "커피를 마___.",
+        "Keopireul ma___."
+       ],
+       [
+        "셔요",
+        "syeoyo"
+       ],
+       {
+        "de": "Ich trinke Kaffee.",
+        "en": "I drink coffee."
+       },
+       [
+        [
+         "셔요",
+         "syeoyo"
+        ],
+        [
+         "시요",
+         "siyo"
+        ]
+       ]
+      ],
+      [
+       [
+        "내일 일___.",
+        "Naeil il___."
+       ],
+       [
+        "해요",
+        "haeyo"
+       ],
+       {
+        "de": "Morgen arbeite ich.",
+        "en": "I work tomorrow."
+       },
+       null
+      ],
+      [
+       [
+        "영어 할 줄 알___?",
+        "Yeongeo hal jul ar___?"
+       ],
+       [
+        "아요",
+        "ayo"
+       ],
+       {
+        "de": "Kannst du Englisch?",
+        "en": "Can you speak English?"
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g05",
+     "type": "grammar",
+     "title": {
+      "de": "Verneinung mit 안",
+      "en": "Negation with 안"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "안 (an) vor dem Verb verneint es. Bei Verben mit 하다 steht 안 direkt vor 해요."
+       },
+       {
+        "ex": [
+         [
+          [
+           "고기를 안 먹어요.",
+           "Gogireul an meogeoyo."
+          ],
+          "Ich esse kein Fleisch."
+         ],
+         [
+          [
+           "술을 안 마셔요.",
+           "Sureul an masyeoyo."
+          ],
+          "Ich trinke keinen Alkohol."
+         ],
+         [
+          [
+           "일 안 해요.",
+           "Il an haeyo."
+          ],
+          "Ich arbeite nicht."
+         ]
+        ]
+       },
+       {
+        "tip": "Für „ich kann nicht“ nimmt man 못 (mot): 못 가요. (Ich kann nicht gehen.)"
+       }
+      ],
+      "en": [
+       {
+        "p": "안 (an) before the verb negates it. With 하다 verbs, 안 goes right before 해요."
+       },
+       {
+        "ex": [
+         [
+          [
+           "고기를 안 먹어요.",
+           "Gogireul an meogeoyo."
+          ],
+          "I don't eat meat."
+         ],
+         [
+          [
+           "술을 안 마셔요.",
+           "Sureul an masyeoyo."
+          ],
+          "I don't drink alcohol."
+         ],
+         [
+          [
+           "일 안 해요.",
+           "Il an haeyo."
+          ],
+          "I don't work."
+         ]
+        ]
+       },
+       {
+        "tip": "For “I can't” you use 못 (mot): 못 가요. (I can't go.)"
+       }
+      ]
+     },
+     "exercises": [
+      [
+       [
+        "고기를 ___ 먹어요.",
+        "Gogireul ___ meogeoyo."
+       ],
+       [
+        "안",
+        "an"
+       ],
+       {
+        "de": "Ich esse kein Fleisch.",
+        "en": "I don't eat meat."
+       },
+       [
+        [
+         "안",
+         "an"
+        ],
+        [
+         "네",
+         "ne"
+        ],
+        [
+         "도",
+         "do"
+        ]
+       ]
+      ],
+      [
+       [
+        "오늘 ___ 가요.",
+        "Oneul ___ gayo."
+       ],
+       [
+        "안",
+        "an"
+       ],
+       {
+        "de": "Heute gehe ich nicht.",
+        "en": "I'm not going today."
+       },
+       [
+        [
+         "안",
+         "an"
+        ],
+        [
+         "아니요",
+         "aniyo"
+        ]
+       ]
+      ],
+      [
+       [
+        "일 ___ 해요.",
+        "Il ___ haeyo."
+       ],
+       [
+        "안",
+        "an"
+       ],
+       {
+        "de": "Ich arbeite nicht.",
+        "en": "I don't work."
+       },
+       [
+        [
+         "안",
+         "an"
+        ],
+        [
+         "못",
+         "mot"
+        ]
+       ]
+      ],
+      [
+       [
+        "매운 거 ___ 먹어요.",
+        "Maeun geo ___ meogeoyo."
+       ],
+       [
+        "못",
+        "mot"
+       ],
+       {
+        "de": "Scharfes kann ich nicht essen.",
+        "en": "I can't eat spicy food."
+       },
+       [
+        [
+         "안",
+         "an"
+        ],
+        [
+         "못",
+         "mot"
+        ]
+       ]
+      ],
+      [
+       [
+        "___, 괜찮아요.",
+        "___, gwaenchanayo."
+       ],
+       [
+        "아니요",
+        "aniyo"
+       ],
+       {
+        "de": "Nein, schon gut.",
+        "en": "No, it's fine."
+       },
+       [
+        [
+         "아니요",
+         "aniyo"
+        ],
+        [
+         "안",
+         "an"
+        ]
+       ]
+      ],
+      [
+       [
+        "술을 ___ 마셔요.",
+        "Sureul ___ masyeoyo."
+       ],
+       [
+        "안",
+        "an"
+       ],
+       {
+        "de": "Ich trinke keinen Alkohol.",
+        "en": "I don't drink alcohol."
+       },
+       null
+      ],
+      [
+       [
+        "내일 ___ 와요.",
+        "Naeil ___ wayo."
+       ],
+       [
+        "안",
+        "an"
+       ],
+       {
+        "de": "Er/Sie kommt morgen nicht.",
+        "en": "He/She isn't coming tomorrow."
+       },
+       null
+      ]
+     ]
+    }
+   ],
+   "subtitle": {
+    "de": "Höfliche Verben auf -요, Verneinung mit 안",
+    "en": "polite -요 verbs, negation with 안"
+   }
+  }
+ ]
+}

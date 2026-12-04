@@ -1,0 +1,2084 @@
+{
+ "id": "jv-ID",
+ "language": "jv",
+ "tag": "JV",
+ "name": {
+  "de": "Javanisch",
+  "en": "Javanese"
+ },
+ "short": {
+  "de": "Javanisch",
+  "en": "Javanese"
+ },
+ "variant": {
+  "de": "Javanisch (Zentraljava), Alltagssprache mit höflichen Formen",
+  "en": "Javanese (Central Java), everyday language with polite forms"
+ },
+ "level": "A1",
+ "coverage": {
+  "de": "A1 Teile 1–4 – wird erweitert",
+  "en": "A1 parts 1–4 – more coming"
+ },
+ "natives": [
+  "de",
+  "en"
+ ],
+ "accents": "éè",
+ "articles": [],
+ "equivalents": {},
+ "units": [
+  {
+   "id": "u1",
+   "title": {
+    "de": "Grundwortschatz",
+    "en": "Core words"
+   },
+   "subtitle": {
+    "de": "Die Wörter, die du überall brauchst",
+    "en": "The words you need everywhere"
+   },
+   "lessons": [
+    {
+     "id": "v01",
+     "type": "vocab",
+     "title": {
+      "de": "Begrüßen & Höflichkeit",
+      "en": "Greetings & politeness"
+     },
+     "notes": [
+      {
+       "de": "Javanisch hat Sprachebenen: ngoko (vertraut, unter Freunden) und krama (höflich, zu Älteren und Fremden). Höfliche Wörter sind hier markiert – mit Fremden solltest du sie benutzen.",
+       "en": "Javanese has speech levels: ngoko (familiar, among friends) and krama (polite, to elders and strangers). Polite words are marked here – use them with strangers."
+      }
+     ],
+     "words": [
+      [
+       "matur nuwun",
+       "danke",
+       "thank you"
+      ],
+      [
+       "monggo",
+       "bitte (beim Anbieten / Hereinbitten)",
+       "please (offering / inviting in)"
+      ],
+      [
+       "nyuwun pangapunten",
+       "Entschuldigung",
+       "sorry / excuse me"
+      ],
+      [
+       "sami-sami",
+       "gern geschehen",
+       "you're welcome"
+      ],
+      [
+       "sugeng enjing",
+       "guten Morgen",
+       "good morning"
+      ],
+      [
+       "sugeng siang",
+       "guten Tag",
+       "good afternoon / good day"
+      ],
+      [
+       "sugeng dalu",
+       "guten Abend / gute Nacht",
+       "good evening / good night"
+      ],
+      [
+       "pripun kabaripun?",
+       "wie geht es Ihnen? (höflich)",
+       "how are you? (polite)"
+      ],
+      [
+       "sae, matur nuwun",
+       "gut, danke",
+       "fine, thanks"
+      ],
+      [
+       "sugeng tindak",
+       "gute Reise (zu dem, der geht)",
+       "safe travels (to the one leaving)"
+      ],
+      [
+       "mengko ketemu maneh",
+       "bis später",
+       "see you later"
+      ],
+      [
+       "kulanuwun",
+       "darf ich eintreten? (beim Ankommen an einem Haus)",
+       "may I come in? (arriving at a house)"
+      ]
+     ]
+    },
+    {
+     "id": "v02",
+     "type": "vocab",
+     "title": {
+      "de": "Kleine Wörter",
+      "en": "Small words"
+     },
+     "words": [
+      [
+       "inggih",
+       "ja (höflich)",
+       "yes (polite)"
+      ],
+      [
+       "mboten",
+       "nein / nicht (höflich)",
+       "no / not (polite)"
+      ],
+      [
+       "ora",
+       "nicht / nein (vertraut)",
+       "not / no (casual)"
+      ],
+      [
+       "lan",
+       "und",
+       "and"
+      ],
+      [
+       "nanging",
+       "aber",
+       "but"
+      ],
+      [
+       "utawa",
+       "oder",
+       "or"
+      ],
+      [
+       "karo",
+       "mit",
+       "with"
+      ],
+      [
+       "banget",
+       "sehr",
+       "very"
+      ],
+      [
+       "kene",
+       "hier",
+       "here"
+      ],
+      [
+       "kana",
+       "dort",
+       "there"
+      ],
+      [
+       "uga",
+       "auch",
+       "also / too"
+      ],
+      [
+       "mbok menawa",
+       "vielleicht",
+       "maybe"
+      ]
+     ]
+    },
+    {
+     "id": "v03",
+     "type": "vocab",
+     "title": {
+      "de": "Personen",
+      "en": "People"
+     },
+     "notes": [
+      {
+       "de": "aku / kowe ist vertraut (ich / du), kula / panjenengan höflich. Fast alle Javanen sprechen auch Indonesisch.",
+       "en": "aku / kowe is familiar (I / you), kula / panjenengan polite. Almost all Javanese people also speak Indonesian."
+      }
+     ],
+     "words": [
+      [
+       "aku",
+       "ich (vertraut)",
+       "I (casual)"
+      ],
+      [
+       "kowe",
+       "du",
+       "you (informal)"
+      ],
+      [
+       "panjenengan",
+       "Sie (höflich)",
+       "you (polite)"
+      ],
+      [
+       "dheweke",
+       "er / sie",
+       "he / she"
+      ],
+      [
+       "awake dhewe",
+       "wir",
+       "we"
+      ],
+      [
+       "wong",
+       "die Person",
+       "the person"
+      ],
+      [
+       "wong lanang",
+       "der Mann",
+       "the man"
+      ],
+      [
+       "wong wadon",
+       "die Frau",
+       "the woman"
+      ],
+      [
+       "kanca",
+       "der Freund / die Freundin",
+       "the friend"
+      ],
+      [
+       "kula",
+       "ich (höflich)",
+       "I (polite)"
+      ]
+     ]
+    },
+    {
+     "id": "v04",
+     "type": "vocab",
+     "title": {
+      "de": "Fragewörter",
+      "en": "Question words"
+     },
+     "words": [
+      [
+       "ngendi",
+       "wo",
+       "where"
+      ],
+      [
+       "apa",
+       "was",
+       "what"
+      ],
+      [
+       "sapa",
+       "wer",
+       "who"
+      ],
+      [
+       "kapan",
+       "wann",
+       "when"
+      ],
+      [
+       "piye",
+       "wie",
+       "how"
+      ],
+      [
+       "pira",
+       "wie viel",
+       "how much"
+      ],
+      [
+       "sing endi",
+       "welche(r, s)",
+       "which"
+      ],
+      [
+       "kenapa",
+       "warum",
+       "why"
+      ],
+      [
+       "amarga",
+       "weil",
+       "because"
+      ],
+      [
+       "saka ngendi",
+       "woher",
+       "where from"
+      ],
+      [
+       "menyang ngendi",
+       "wohin",
+       "where to"
+      ],
+      [
+       "jam pira",
+       "um wie viel Uhr",
+       "at what time"
+      ]
+     ]
+    },
+    {
+     "id": "v05",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Verben 1",
+      "en": "Key verbs 1"
+     },
+     "words": [
+      [
+       "duwe",
+       "haben",
+       "to have"
+      ],
+      [
+       "pengin",
+       "möchten / wollen",
+       "to want / would like"
+      ],
+      [
+       "isa",
+       "können",
+       "can / to be able to"
+      ],
+      [
+       "lunga",
+       "gehen",
+       "to go"
+      ],
+      [
+       "teka",
+       "kommen",
+       "to come"
+      ],
+      [
+       "ngomong",
+       "sprechen",
+       "to speak"
+      ],
+      [
+       "mangan",
+       "essen",
+       "to eat"
+      ],
+      [
+       "ngombe",
+       "trinken",
+       "to drink"
+      ],
+      [
+       "nggawe",
+       "machen",
+       "to make / do"
+      ],
+      [
+       "manggon",
+       "wohnen",
+       "to live (reside)"
+      ],
+      [
+       "menehi",
+       "geben",
+       "to give"
+      ]
+     ]
+    },
+    {
+     "id": "v06",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Verben 2",
+      "en": "Key verbs 2"
+     },
+     "words": [
+      [
+       "ngerti",
+       "verstehen",
+       "to understand"
+      ],
+      [
+       "weruh",
+       "wissen / gesehen haben",
+       "to know / have seen"
+      ],
+      [
+       "butuh",
+       "brauchen",
+       "to need"
+      ],
+      [
+       "mbayar",
+       "bezahlen",
+       "to pay"
+      ],
+      [
+       "tuku",
+       "kaufen",
+       "to buy"
+      ],
+      [
+       "seneng",
+       "mögen",
+       "to like"
+      ],
+      [
+       "ndeleng",
+       "sehen",
+       "to see"
+      ],
+      [
+       "nyambut gawe",
+       "arbeiten",
+       "to work"
+      ],
+      [
+       "maca",
+       "lesen",
+       "to read"
+      ],
+      [
+       "nulis",
+       "schreiben",
+       "to write"
+      ],
+      [
+       "krungu",
+       "hören",
+       "to hear"
+      ],
+      [
+       "turu",
+       "schlafen",
+       "to sleep"
+      ]
+     ]
+    },
+    {
+     "id": "v07",
+     "type": "vocab",
+     "title": {
+      "de": "Zahlen 0–10",
+      "en": "Numbers 0–10"
+     },
+     "notes": [
+      {
+       "de": "dh und th sind zurückgebogene d- und t-Laute, a am Wortende klingt oft wie o: lima = „limo“, sanga = „songo“.",
+       "en": "dh and th are retroflex d and t sounds, and a at the end of a word often sounds like o: lima = “limo”, sanga = “songo”."
+      }
+     ],
+     "words": [
+      [
+       "nol",
+       "null",
+       "zero"
+      ],
+      [
+       "siji",
+       "eins",
+       "one"
+      ],
+      [
+       "loro",
+       "zwei",
+       "two"
+      ],
+      [
+       "telu",
+       "drei",
+       "three"
+      ],
+      [
+       "papat",
+       "vier",
+       "four"
+      ],
+      [
+       "lima",
+       "fünf",
+       "five"
+      ],
+      [
+       "enem",
+       "sechs",
+       "six"
+      ],
+      [
+       "pitu",
+       "sieben",
+       "seven"
+      ],
+      [
+       "wolu",
+       "acht",
+       "eight"
+      ],
+      [
+       "sanga",
+       "neun",
+       "nine"
+      ],
+      [
+       "sepuluh",
+       "zehn",
+       "ten"
+      ],
+      [
+       "nomer",
+       "die Zahl / die Nummer",
+       "the number"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u2",
+   "title": {
+    "de": "Erste Grammatik",
+    "en": "First grammar"
+   },
+   "lessons": [
+    {
+     "id": "g01",
+     "type": "grammar",
+     "title": {
+      "de": "Zwei Ebenen: ngoko & krama",
+      "en": "Two levels: ngoko & krama"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Viele Alltagswörter gibt es zweimal: vertraut (ngoko) und höflich (krama). Mit Älteren, Fremden und in Läden nimmt man krama."
+       },
+       {
+        "table": [
+         [
+          "Bedeutung",
+          "ngoko",
+          "krama"
+         ],
+         [
+          "ja",
+          "iya",
+          "inggih"
+         ],
+         [
+          "nein / nicht",
+          "ora",
+          "mboten"
+         ],
+         [
+          "ich",
+          "aku",
+          "kula"
+         ],
+         [
+          "du / Sie",
+          "kowe",
+          "panjenengan"
+         ],
+         [
+          "essen",
+          "mangan",
+          "nedha (dhahar)"
+         ]
+        ]
+       },
+       {
+        "tip": "Wenn du unsicher bist, nimm die höfliche Form – niemand nimmt dir zu viel Höflichkeit übel."
+       }
+      ],
+      "en": [
+       {
+        "p": "Many everyday words come in two forms: familiar (ngoko) and polite (krama). With elders, strangers and in shops you use krama."
+       },
+       {
+        "table": [
+         [
+          "Meaning",
+          "ngoko",
+          "krama"
+         ],
+         [
+          "yes",
+          "iya",
+          "inggih"
+         ],
+         [
+          "no / not",
+          "ora",
+          "mboten"
+         ],
+         [
+          "I",
+          "aku",
+          "kula"
+         ],
+         [
+          "you",
+          "kowe",
+          "panjenengan"
+         ],
+         [
+          "to eat",
+          "mangan",
+          "nedha (dhahar)"
+         ]
+        ]
+       },
+       {
+        "tip": "When in doubt, use the polite form – nobody minds too much politeness."
+       }
+      ]
+     },
+     "exercises": [
+      [
+       {
+        "de": "ja (höflich)",
+        "en": "yes (polite)"
+       },
+       "inggih",
+       "",
+       [
+        "inggih",
+        "iya"
+       ]
+      ],
+      [
+       {
+        "de": "nein (höflich)",
+        "en": "no (polite)"
+       },
+       "mboten",
+       "",
+       [
+        "mboten",
+        "ora"
+       ]
+      ],
+      [
+       {
+        "de": "ich (höflich)",
+        "en": "I (polite)"
+       },
+       "kula",
+       "",
+       [
+        "kula",
+        "aku"
+       ]
+      ],
+      [
+       {
+        "de": "Sie (höflich)",
+        "en": "you (polite)"
+       },
+       "panjenengan",
+       "",
+       [
+        "panjenengan",
+        "kowe"
+       ]
+      ],
+      [
+       {
+        "de": "ich (vertraut)",
+        "en": "I (casual)"
+       },
+       "aku",
+       "",
+       [
+        "kula",
+        "aku"
+       ]
+      ],
+      [
+       {
+        "de": "ja (vertraut)",
+        "en": "yes (casual)"
+       },
+       "iya",
+       "",
+       [
+        "inggih",
+        "iya"
+       ]
+      ]
+     ]
+    },
+    {
+     "id": "g02",
+     "type": "grammar",
+     "title": {
+      "de": "Keine Endungen, Verneinung mit ora",
+      "en": "No endings, negation with ora"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Verben ändern sich nicht nach Person oder Zeit. ora (höflich: mboten) steht vor dem Verb."
+       },
+       {
+        "ex": [
+         [
+          "Aku mangan sega.",
+          "Ich esse Reis."
+         ],
+         [
+          "Aku ora ngerti.",
+          "Ich verstehe nicht."
+         ],
+         [
+          "Kula mboten mangan daging.",
+          "Ich esse kein Fleisch. (höflich)"
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "Verbs don't change for person or tense. ora (polite: mboten) goes before the verb."
+       },
+       {
+        "ex": [
+         [
+          "Aku mangan sega.",
+          "I eat rice."
+         ],
+         [
+          "Aku ora ngerti.",
+          "I don't understand."
+         ],
+         [
+          "Kula mboten mangan daging.",
+          "I don't eat meat. (polite)"
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "Aku ___ ngerti.",
+       "ora",
+       {
+        "de": "Ich verstehe nicht.",
+        "en": "I don't understand."
+       },
+       [
+        "ora",
+        "ana",
+        "apa"
+       ]
+      ],
+      [
+       "Kula ___ mangan daging.",
+       "mboten",
+       {
+        "de": "Ich esse kein Fleisch. (höflich)",
+        "en": "I don't eat meat. (polite)"
+       },
+       [
+        "mboten",
+        "ora"
+       ]
+      ],
+      [
+       "Aku ___ kopi.",
+       "ngombe",
+       {
+        "de": "Ich trinke Kaffee.",
+        "en": "I drink coffee."
+       },
+       [
+        "ngombe",
+        "mangan"
+       ]
+      ],
+      [
+       "Aku ___ weruh.",
+       "ora",
+       {
+        "de": "Ich weiß nicht.",
+        "en": "I don't know."
+       },
+       [
+        "ora",
+        "uga"
+       ]
+      ],
+      [
+       "Dheweke ___ ing Solo.",
+       "manggon",
+       {
+        "de": "Er/Sie wohnt in Solo.",
+        "en": "He/She lives in Solo."
+       },
+       [
+        "manggon",
+        "lunga"
+       ]
+      ],
+      [
+       "Ora ___-apa.",
+       "apa",
+       {
+        "de": "Kein Problem.",
+        "en": "No problem."
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g03",
+     "type": "grammar",
+     "title": {
+      "de": "Fragen",
+      "en": "Questions"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Ja/Nein-Fragen macht die Stimme oder ein angehängtes … ora? (… oder nicht?). Fragewörter stehen oft am Ende."
+       },
+       {
+        "ex": [
+         [
+          "Adoh ora?",
+          "Ist es weit (oder nicht)?"
+         ],
+         [
+          "WC ana ngendi?",
+          "Wo ist die Toilette?"
+         ],
+         [
+          "Regane pira?",
+          "Was kostet das?"
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "Yes/no questions use intonation or an added … ora? (… or not?). Question words often go at the end."
+       },
+       {
+        "ex": [
+         [
+          "Adoh ora?",
+          "Is it far (or not)?"
+         ],
+         [
+          "WC ana ngendi?",
+          "Where is the toilet?"
+         ],
+         [
+          "Regane pira?",
+          "How much is it?"
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "Adoh ___?",
+       "ora",
+       {
+        "de": "Ist es weit?",
+        "en": "Is it far?"
+       },
+       [
+        "ora",
+        "apa",
+        "sapa"
+       ]
+      ],
+      [
+       "WC ana ___?",
+       "ngendi",
+       {
+        "de": "Wo ist die Toilette?",
+        "en": "Where is the toilet?"
+       },
+       [
+        "ngendi",
+        "pira",
+        "sapa"
+       ]
+      ],
+      [
+       "Regane ___?",
+       "pira",
+       {
+        "de": "Was kostet das?",
+        "en": "How much is it?"
+       },
+       [
+        "pira",
+        "apa",
+        "kapan"
+       ]
+      ],
+      [
+       "Jenengmu ___?",
+       "sapa",
+       {
+        "de": "Wie heißt du?",
+        "en": "What's your name?"
+       },
+       [
+        "sapa",
+        "apa"
+       ]
+      ],
+      [
+       "Kowe saka ___?",
+       "ngendi",
+       {
+        "de": "Woher kommst du?",
+        "en": "Where are you from?"
+       },
+       [
+        "ngendi",
+        "kapan"
+       ]
+      ],
+      [
+       "Sepur mangkat jam ___?",
+       "pira",
+       {
+        "de": "Um wie viel Uhr fährt der Zug?",
+        "en": "What time does the train leave?"
+       },
+       null
+      ]
+     ]
+    }
+   ],
+   "subtitle": {
+    "de": "ngoko & krama, keine Konjugation, ora & Fragen",
+    "en": "ngoko & krama, no conjugation, ora & questions"
+   }
+  },
+  {
+   "id": "u3",
+   "title": {
+    "de": "Einfache Bitten & Fragen",
+    "en": "Simple requests & questions"
+   },
+   "subtitle": {
+    "de": "Wo bin ich? Wo ist …? Können Sie bitte …? Uhrzeit, Datum, bestellen, bezahlen, Fahrkarten",
+    "en": "Where am I? Where is …? Can you please …? Time, date, ordering, paying, tickets"
+   },
+   "lessons": [
+    {
+     "id": "v08",
+     "type": "vocab",
+     "title": {
+      "de": "Wo bin ich? Wo ist …?",
+      "en": "Where am I? Where is …?"
+     },
+     "words": [
+      [
+       "aku ana ngendi?",
+       "wo bin ich?",
+       "where am I?"
+      ],
+      [
+       "aku kesasar",
+       "ich habe mich verlaufen",
+       "I'm lost"
+      ],
+      [
+       "WC ana ngendi?",
+       "wo ist die Toilette?",
+       "where is the toilet?"
+      ],
+      [
+       "WC",
+       "die Toilette",
+       "the toilet"
+      ],
+      [
+       "… ana ngendi?",
+       "wo ist …?",
+       "where is …?"
+      ],
+      [
+       "adoh ora?",
+       "ist es weit?",
+       "is it far?"
+      ],
+      [
+       "kiwa",
+       "links",
+       "(on the) left"
+      ],
+      [
+       "tengen",
+       "rechts",
+       "(on the) right"
+      ],
+      [
+       "lurus",
+       "geradeaus",
+       "straight ahead"
+      ],
+      [
+       "cedhak",
+       "nah / in der Nähe",
+       "near / close by"
+      ],
+      [
+       "adoh",
+       "weit weg",
+       "far away"
+      ],
+      [
+       "peta",
+       "die Landkarte / der Stadtplan",
+       "the map"
+      ]
+     ]
+    },
+    {
+     "id": "v09",
+     "type": "vocab",
+     "title": {
+      "de": "Können Sie bitte …? Einfache Bitten",
+      "en": "Can you please …? Simple requests"
+     },
+     "words": [
+      [
+       "tulung aku",
+       "können Sie mir helfen?",
+       "can you help me?"
+      ],
+      [
+       "tulung!",
+       "Hilfe!",
+       "help!"
+      ],
+      [
+       "kandhani aku …",
+       "sag mir …",
+       "tell me …"
+      ],
+      [
+       "tuduhna",
+       "zeig es (mir)",
+       "show (me)"
+      ],
+      [
+       "tulisen",
+       "schreib es auf",
+       "write it down"
+      ],
+      [
+       "oleh aku …?",
+       "darf ich …?",
+       "may I …?"
+      ],
+      [
+       "ana …?",
+       "gibt es …? / haben Sie …?",
+       "is there …? / do you have …?"
+      ],
+      [
+       "aku pengin …",
+       "ich hätte gern …",
+       "I'd like …"
+      ],
+      [
+       "aku butuh …",
+       "ich brauche …",
+       "I need …"
+      ],
+      [
+       "sedhela",
+       "einen Moment, bitte",
+       "one moment, please"
+      ],
+      [
+       "nuwun sewu",
+       "Entschuldigung, darf ich (vorbei)?",
+       "excuse me (may I?)"
+      ]
+     ]
+    },
+    {
+     "id": "v10",
+     "type": "vocab",
+     "title": {
+      "de": "Wenn du nicht verstehst",
+      "en": "When you don't understand"
+     },
+     "words": [
+      [
+       "aku ora ngerti",
+       "ich verstehe nicht",
+       "I don't understand"
+      ],
+      [
+       "baleni maneh",
+       "noch einmal, bitte",
+       "once more, please"
+      ],
+      [
+       "alon-alon",
+       "langsam",
+       "slowly"
+      ],
+      [
+       "isa basa Inggris?",
+       "sprechen Sie Englisch?",
+       "do you speak English?"
+      ],
+      [
+       "aku ora weruh",
+       "ich weiß nicht",
+       "I don't know"
+      ],
+      [
+       "basa Jawane … apa?",
+       "wie sagt man … auf Javanisch?",
+       "how do you say … in Javanese?"
+      ],
+      [
+       "… tegese apa?",
+       "was bedeutet …?",
+       "what does … mean?"
+      ],
+      [
+       "tembung",
+       "das Wort",
+       "the word"
+      ],
+      [
+       "ya wis",
+       "in Ordnung / okay",
+       "OK / all right"
+      ],
+      [
+       "mesthi",
+       "klar / natürlich",
+       "sure / of course"
+      ],
+      [
+       "ora apa-apa",
+       "kein Problem",
+       "no problem"
+      ]
+     ]
+    },
+    {
+     "id": "v11",
+     "type": "vocab",
+     "title": {
+      "de": "Zahlen 11–30",
+      "en": "Numbers 11–30"
+     },
+     "words": [
+      [
+       "sewelas",
+       "elf",
+       "eleven"
+      ],
+      [
+       "rolas",
+       "zwölf",
+       "twelve"
+      ],
+      [
+       "telulas",
+       "dreizehn",
+       "thirteen"
+      ],
+      [
+       "patbelas",
+       "vierzehn",
+       "fourteen"
+      ],
+      [
+       "limalas",
+       "fünfzehn",
+       "fifteen"
+      ],
+      [
+       "nembelas",
+       "sechzehn",
+       "sixteen"
+      ],
+      [
+       "pitulas",
+       "siebzehn",
+       "seventeen"
+      ],
+      [
+       "wolulas",
+       "achtzehn",
+       "eighteen"
+      ],
+      [
+       "sangalas",
+       "neunzehn",
+       "nineteen"
+      ],
+      [
+       "rong puluh",
+       "zwanzig",
+       "twenty"
+      ],
+      [
+       "selikur",
+       "einundzwanzig",
+       "twenty-one"
+      ],
+      [
+       "telung puluh",
+       "dreißig",
+       "thirty"
+      ]
+     ]
+    },
+    {
+     "id": "v12",
+     "type": "vocab",
+     "title": {
+      "de": "Wie spät ist es?",
+      "en": "What time is it?"
+     },
+     "words": [
+      [
+       "saiki jam pira?",
+       "wie spät ist es?",
+       "what time is it?"
+      ],
+      [
+       "jam",
+       "die Uhr / die Stunde",
+       "o'clock / the hour"
+      ],
+      [
+       "menit",
+       "die Minute",
+       "the minute"
+      ],
+      [
+       "setengah",
+       "halb",
+       "half"
+      ],
+      [
+       "saiki",
+       "jetzt",
+       "now"
+      ],
+      [
+       "mengko",
+       "später",
+       "later"
+      ],
+      [
+       "sadurunge",
+       "vorher",
+       "before"
+      ],
+      [
+       "gasik",
+       "früh",
+       "early"
+      ],
+      [
+       "telat",
+       "spät",
+       "late"
+      ],
+      [
+       "esuk",
+       "der Morgen",
+       "the morning"
+      ],
+      [
+       "sore",
+       "der Nachmittag",
+       "the afternoon"
+      ],
+      [
+       "wengi",
+       "der Abend / die Nacht",
+       "the evening / the night"
+      ]
+     ]
+    },
+    {
+     "id": "v13",
+     "type": "vocab",
+     "title": {
+      "de": "Welcher Tag ist heute?",
+      "en": "What day is it today?"
+     },
+     "words": [
+      [
+       "dina iki dina apa?",
+       "welcher Tag ist heute?",
+       "what day is it today?"
+      ],
+      [
+       "dina iki",
+       "heute",
+       "today"
+      ],
+      [
+       "sesuk",
+       "morgen",
+       "tomorrow"
+      ],
+      [
+       "wingi",
+       "gestern",
+       "yesterday"
+      ],
+      [
+       "Senen",
+       "Montag",
+       "Monday"
+      ],
+      [
+       "Selasa",
+       "Dienstag",
+       "Tuesday"
+      ],
+      [
+       "Rebo",
+       "Mittwoch",
+       "Wednesday"
+      ],
+      [
+       "Kemis",
+       "Donnerstag",
+       "Thursday"
+      ],
+      [
+       "Jemuwah",
+       "Freitag",
+       "Friday"
+      ],
+      [
+       "Setu",
+       "Samstag",
+       "Saturday"
+      ],
+      [
+       "Minggu",
+       "Sonntag",
+       "Sunday"
+      ],
+      [
+       "dina",
+       "der Tag",
+       "the day"
+      ],
+      [
+       "minggu",
+       "die Woche",
+       "the week"
+      ]
+     ]
+    },
+    {
+     "id": "v14",
+     "type": "vocab",
+     "title": {
+      "de": "Sich vorstellen",
+      "en": "Introducing yourself"
+     },
+     "words": [
+      [
+       "jenengku …",
+       "ich heiße …",
+       "my name is …"
+      ],
+      [
+       "jenengmu sapa?",
+       "wie heißen Sie?",
+       "what's your name?"
+      ],
+      [
+       "seneng ketemu kowe",
+       "freut mich",
+       "nice to meet you"
+      ],
+      [
+       "jeneng",
+       "der Name",
+       "the name"
+      ],
+      [
+       "aku saka …",
+       "ich komme aus …",
+       "I'm from …"
+      ],
+      [
+       "kowe saka ngendi?",
+       "woher kommen Sie?",
+       "where are you from?"
+      ],
+      [
+       "aku manggon ing …",
+       "ich wohne in …",
+       "I live in …"
+      ],
+      [
+       "aku isa basa Jawa sithik",
+       "ich spreche ein bisschen Javanisch",
+       "I speak a little Javanese"
+      ],
+      [
+       "Jerman",
+       "Deutschland",
+       "Germany"
+      ],
+      [
+       "basa Jerman",
+       "Deutsch (die Sprache)",
+       "German (the language)"
+      ],
+      [
+       "basa Inggris",
+       "Englisch (die Sprache)",
+       "English (the language)"
+      ],
+      [
+       "basa Jawa",
+       "Javanisch (die Sprache)",
+       "Javanese (the language)"
+      ]
+     ]
+    },
+    {
+     "id": "v15",
+     "type": "vocab",
+     "title": {
+      "de": "Im Café: bestellen",
+      "en": "At the café: ordering"
+     },
+     "words": [
+      [
+       "kopi",
+       "der Kaffee",
+       "the coffee"
+      ],
+      [
+       "teh",
+       "der Tee",
+       "the tea"
+      ],
+      [
+       "banyu",
+       "das Wasser",
+       "the water"
+      ],
+      [
+       "bir",
+       "das Bier",
+       "the beer"
+      ],
+      [
+       "anggur",
+       "der Wein",
+       "the wine"
+      ],
+      [
+       "jus",
+       "der Saft",
+       "the juice"
+      ],
+      [
+       "susu",
+       "die Milch",
+       "the milk"
+      ],
+      [
+       "gula",
+       "der Zucker",
+       "the sugar"
+      ],
+      [
+       "roti",
+       "das Brot",
+       "the bread"
+      ],
+      [
+       "siji maneh",
+       "noch eins, bitte",
+       "one more, please"
+      ],
+      [
+       "njaluk notane",
+       "die Rechnung, bitte",
+       "the bill, please"
+      ]
+     ]
+    },
+    {
+     "id": "v16",
+     "type": "vocab",
+     "title": {
+      "de": "Bezahlen: Was kostet das?",
+      "en": "Paying: how much is it?"
+     },
+     "words": [
+      [
+       "regane pira?",
+       "wie viel kostet das?",
+       "how much is it?"
+      ],
+      [
+       "dhuwit",
+       "das Geld",
+       "the money"
+      ],
+      [
+       "rupiah",
+       "die Rupiah",
+       "the rupiah"
+      ],
+      [
+       "kertu",
+       "die Karte (Bankkarte)",
+       "the (bank) card"
+      ],
+      [
+       "isa mbayar nganggo kertu?",
+       "kann ich mit Karte zahlen?",
+       "can I pay by card?"
+      ],
+      [
+       "tunai",
+       "bar / das Bargeld",
+       "cash"
+      ],
+      [
+       "rega",
+       "der Preis",
+       "the price"
+      ],
+      [
+       "larang",
+       "teuer",
+       "expensive"
+      ],
+      [
+       "murah",
+       "billig",
+       "cheap"
+      ],
+      [
+       "kelarangen",
+       "das ist zu teuer",
+       "that's too expensive"
+      ],
+      [
+       "tas",
+       "die Tüte",
+       "the bag"
+      ],
+      [
+       "nota",
+       "die Quittung",
+       "the receipt"
+      ]
+     ]
+    },
+    {
+     "id": "v17",
+     "type": "vocab",
+     "title": {
+      "de": "Unterwegs: Fahrkarten & Verkehrsmittel",
+      "en": "Getting around: tickets & transport"
+     },
+     "words": [
+      [
+       "karcis",
+       "die Fahrkarte / das Ticket",
+       "the ticket"
+      ],
+      [
+       "karcis menyang …",
+       "eine Fahrkarte nach …",
+       "a ticket to …"
+      ],
+      [
+       "… mangkat jam pira?",
+       "wann fährt … ab?",
+       "what time does … leave?"
+      ],
+      [
+       "bis",
+       "der Bus",
+       "the bus"
+      ],
+      [
+       "sepur",
+       "der Zug",
+       "the train"
+      ],
+      [
+       "halte",
+       "die Haltestelle",
+       "the stop"
+      ],
+      [
+       "stasiun",
+       "der Bahnhof",
+       "the station"
+      ],
+      [
+       "taksi",
+       "das Taxi",
+       "the taxi"
+      ],
+      [
+       "bandara",
+       "der Flughafen",
+       "the airport"
+      ],
+      [
+       "mobil",
+       "das Auto",
+       "the car"
+      ],
+      [
+       "montor mabur",
+       "das Flugzeug",
+       "the plane"
+      ]
+     ]
+    },
+    {
+     "id": "v18",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Orte in der Stadt",
+      "en": "Important places in town"
+     },
+     "words": [
+      [
+       "apotek",
+       "die Apotheke",
+       "the pharmacy"
+      ],
+      [
+       "supermarket",
+       "der Supermarkt",
+       "the supermarket"
+      ],
+      [
+       "ATM",
+       "der Geldautomat",
+       "the cash machine / ATM"
+      ],
+      [
+       "warung",
+       "das einfache Restaurant / der Imbiss",
+       "the local eatery"
+      ],
+      [
+       "bank",
+       "die Bank",
+       "the bank"
+      ],
+      [
+       "toko",
+       "der Laden",
+       "the shop"
+      ],
+      [
+       "pasar",
+       "der Markt",
+       "the market"
+      ],
+      [
+       "rumah sakit",
+       "das Krankenhaus",
+       "the hospital"
+      ],
+      [
+       "hotel",
+       "das Hotel",
+       "the hotel"
+      ],
+      [
+       "bukak",
+       "geöffnet / offen",
+       "open"
+      ],
+      [
+       "tutup",
+       "geschlossen",
+       "closed"
+      ],
+      [
+       "dalan",
+       "die Straße",
+       "the street"
+      ],
+      [
+       "kutha",
+       "die Stadt",
+       "the city / town"
+      ]
+     ]
+    },
+    {
+     "id": "v19",
+     "type": "vocab",
+     "title": {
+      "de": "Im Restaurant",
+      "en": "At the restaurant"
+     },
+     "words": [
+      [
+       "meja kanggo wong loro",
+       "einen Tisch für zwei, bitte",
+       "a table for two, please"
+      ],
+      [
+       "menu",
+       "die Speisekarte",
+       "the menu"
+      ],
+      [
+       "pelayan",
+       "der Kellner",
+       "the waiter"
+      ],
+      [
+       "panganan",
+       "das Essen",
+       "the food"
+      ],
+      [
+       "daging",
+       "das Fleisch",
+       "the meat"
+      ],
+      [
+       "iwak",
+       "der Fisch",
+       "the fish"
+      ],
+      [
+       "aku ora mangan daging",
+       "ich esse kein Fleisch",
+       "I don't eat meat"
+      ],
+      [
+       "enak",
+       "lecker",
+       "delicious"
+      ],
+      [
+       "monggo dhahar",
+       "bitte, greifen Sie zu (höflich)",
+       "please, help yourself (polite)"
+      ],
+      [
+       "mangan bengi",
+       "das Abendessen",
+       "the dinner"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u4",
+   "title": {
+    "de": "Einfache Grammatik",
+    "en": "Simple grammar"
+   },
+   "lessons": [
+    {
+     "id": "g04",
+     "type": "grammar",
+     "title": {
+      "de": "Zeit: wis, lagi, arep",
+      "en": "Time: wis, lagi, arep"
+     },
+     "explanation": {
+      "de": [
+       {
+        "table": [
+         [
+          "Wort",
+          "Bedeutung",
+          "Beispiel"
+         ],
+         [
+          "wis",
+          "schon (vorbei)",
+          "Aku wis mangan."
+         ],
+         [
+          "lagi",
+          "gerade",
+          "Aku lagi mangan."
+         ],
+         [
+          "arep",
+          "werden / vorhaben",
+          "Aku arep mangan."
+         ],
+         [
+          "durung",
+          "noch nicht",
+          "Aku durung mangan."
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "table": [
+         [
+          "Word",
+          "Meaning",
+          "Example"
+         ],
+         [
+          "wis",
+          "already",
+          "Aku wis mangan."
+         ],
+         [
+          "lagi",
+          "right now",
+          "Aku lagi mangan."
+         ],
+         [
+          "arep",
+          "going to",
+          "Aku arep mangan."
+         ],
+         [
+          "durung",
+          "not yet",
+          "Aku durung mangan."
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "Aku ___ mangan.",
+       "wis",
+       {
+        "de": "Ich habe schon gegessen.",
+        "en": "I've already eaten."
+       },
+       [
+        "wis",
+        "lagi",
+        "arep"
+       ]
+      ],
+      [
+       "Aku ___ turu.",
+       "lagi",
+       {
+        "de": "Ich schlafe gerade.",
+        "en": "I'm sleeping right now."
+       },
+       [
+        "wis",
+        "lagi",
+        "arep"
+       ]
+      ],
+      [
+       "Sesuk aku ___ lunga.",
+       "arep",
+       {
+        "de": "Morgen werde ich fahren.",
+        "en": "I'm going to leave tomorrow."
+       },
+       [
+        "wis",
+        "lagi",
+        "arep"
+       ]
+      ],
+      [
+       "Aku ___ mangan.",
+       "durung",
+       {
+        "de": "Ich habe noch nicht gegessen.",
+        "en": "I haven't eaten yet."
+       },
+       [
+        "durung",
+        "ora"
+       ]
+      ],
+      [
+       "Sepur ___ teka.",
+       "wis",
+       {
+        "de": "Der Zug ist schon da.",
+        "en": "The train has arrived."
+       },
+       [
+        "wis",
+        "arep"
+       ]
+      ],
+      [
+       "Aku ___ menyang pasar.",
+       "arep",
+       {
+        "de": "Ich will zum Markt gehen.",
+        "en": "I'm going to go to the market."
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g05",
+     "type": "grammar",
+     "title": {
+      "de": "Orte: ing, menyang, saka",
+      "en": "Places: ing, menyang, saka"
+     },
+     "explanation": {
+      "de": [
+       {
+        "table": [
+         [
+          "Wort",
+          "Bedeutung",
+          "Beispiel"
+         ],
+         [
+          "ing",
+          "in, an (wo?)",
+          "ing Yogya"
+         ],
+         [
+          "menyang",
+          "nach, zu (wohin?)",
+          "menyang pasar"
+         ],
+         [
+          "saka",
+          "aus, von (woher?)",
+          "saka Jerman"
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "table": [
+         [
+          "Word",
+          "Meaning",
+          "Example"
+         ],
+         [
+          "ing",
+          "in, at (where?)",
+          "ing Yogya"
+         ],
+         [
+          "menyang",
+          "to (where to?)",
+          "menyang pasar"
+         ],
+         [
+          "saka",
+          "from (where from?)",
+          "saka Jerman"
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "Aku manggon ___ Yogya.",
+       "ing",
+       {
+        "de": "Ich wohne in Yogyakarta.",
+        "en": "I live in Yogyakarta."
+       },
+       [
+        "ing",
+        "menyang",
+        "saka"
+       ]
+      ],
+      [
+       "Aku lunga ___ pasar.",
+       "menyang",
+       {
+        "de": "Ich gehe zum Markt.",
+        "en": "I'm going to the market."
+       },
+       [
+        "ing",
+        "menyang",
+        "saka"
+       ]
+      ],
+      [
+       "Aku ___ Jerman.",
+       "saka",
+       {
+        "de": "Ich komme aus Deutschland.",
+        "en": "I'm from Germany."
+       },
+       [
+        "ing",
+        "menyang",
+        "saka"
+       ]
+      ],
+      [
+       "Arep ___ ngendi?",
+       "menyang",
+       {
+        "de": "Wohin willst du?",
+        "en": "Where are you going?"
+       },
+       [
+        "menyang",
+        "ing"
+       ]
+      ],
+      [
+       "Dheweke ana ___ hotel.",
+       "ing",
+       {
+        "de": "Er/Sie ist im Hotel.",
+        "en": "He/She is at the hotel."
+       },
+       null
+      ]
+     ]
+    }
+   ],
+   "subtitle": {
+    "de": "Zeit mit wis / lagi / arep, Orte mit ing / menyang / saka",
+    "en": "time with wis / lagi / arep, places with ing / menyang / saka"
+   }
+  }
+ ]
+}

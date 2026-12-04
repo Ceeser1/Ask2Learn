@@ -1,0 +1,2820 @@
+{
+ "id": "fr-FR",
+ "language": "fr",
+ "tag": "FR",
+ "name": {
+  "de": "Französisch (Frankreich)",
+  "en": "French (France)"
+ },
+ "short": {
+  "de": "Französisch",
+  "en": "French"
+ },
+ "variant": {
+  "de": "Französisch, wie man es in Frankreich spricht",
+  "en": "French as spoken in France"
+ },
+ "level": "A1",
+ "coverage": {
+  "de": "A1 Teile 1–4 – wird erweitert",
+  "en": "A1 parts 1–4 – more coming"
+ },
+ "natives": [
+  "de",
+  "en"
+ ],
+ "accents": "éèêëàâçîïôûùœ",
+ "articles": [
+  "le",
+  "la",
+  "les",
+  "l",
+  "un",
+  "une",
+  "des"
+ ],
+ "equivalents": {
+  "œ": "oe"
+ },
+ "units": [
+  {
+   "id": "u1",
+   "title": {
+    "de": "Grundwortschatz",
+    "en": "Core words"
+   },
+   "subtitle": {
+    "de": "Die Wörter, die du überall brauchst",
+    "en": "The words you need everywhere"
+   },
+   "lessons": [
+    {
+     "id": "v01",
+     "type": "vocab",
+     "title": {
+      "de": "Begrüßen & Höflichkeit",
+      "en": "Greetings & politeness"
+     },
+     "notes": [
+      {
+       "de": "bonjour sagt man den ganzen Tag bis zum frühen Abend, danach bonsoir. Beim Betreten eines Ladens grüßt man immer mit bonjour – alles andere gilt als unhöflich.",
+       "en": "bonjour is used all day until early evening, then bonsoir. When entering a shop, always say bonjour – anything else is considered rude."
+      }
+     ],
+     "words": [
+      [
+       "bonjour",
+       "hallo / guten Tag / guten Morgen",
+       "hello / good morning / good day"
+      ],
+      [
+       "merci",
+       "danke",
+       "thank you"
+      ],
+      [
+       "s'il vous plaît",
+       "bitte",
+       "please"
+      ],
+      [
+       "pardon",
+       "Entschuldigung",
+       "sorry / excuse me"
+      ],
+      [
+       "de rien",
+       "gern geschehen",
+       "you're welcome"
+      ],
+      [
+       "bonsoir",
+       "guten Abend",
+       "good evening"
+      ],
+      [
+       "comment ça va ?",
+       "wie geht's?",
+       "how are you?"
+      ],
+      [
+       "ça va bien, merci",
+       "gut, danke",
+       "fine, thanks"
+      ],
+      [
+       "au revoir",
+       "tschüss / auf Wiedersehen",
+       "bye / goodbye"
+      ],
+      [
+       "à plus tard",
+       "bis später",
+       "see you later"
+      ],
+      [
+       "salut",
+       "hallo / tschüss (unter Freunden)",
+       "hi / bye (among friends)"
+      ],
+      [
+       "bonne nuit",
+       "gute Nacht",
+       "good night"
+      ]
+     ]
+    },
+    {
+     "id": "v02",
+     "type": "vocab",
+     "title": {
+      "de": "Kleine Wörter",
+      "en": "Small words"
+     },
+     "words": [
+      [
+       "oui",
+       "ja",
+       "yes"
+      ],
+      [
+       "non",
+       "nein",
+       "no"
+      ],
+      [
+       "ne … pas",
+       "nicht",
+       "not"
+      ],
+      [
+       "et",
+       "und",
+       "and"
+      ],
+      [
+       "mais",
+       "aber",
+       "but"
+      ],
+      [
+       "ou",
+       "oder",
+       "or"
+      ],
+      [
+       "avec",
+       "mit",
+       "with"
+      ],
+      [
+       "très",
+       "sehr",
+       "very"
+      ],
+      [
+       "ici",
+       "hier",
+       "here"
+      ],
+      [
+       "là-bas",
+       "dort",
+       "there"
+      ],
+      [
+       "aussi",
+       "auch",
+       "also / too"
+      ],
+      [
+       "peut-être",
+       "vielleicht",
+       "maybe"
+      ]
+     ]
+    },
+    {
+     "id": "v03",
+     "type": "vocab",
+     "title": {
+      "de": "Personen",
+      "en": "People"
+     },
+     "notes": [
+      {
+       "de": "vous ist die höfliche Form (Sie) und zugleich die Mehrzahl (ihr). Mit Fremden, im Laden und im Restaurant immer vous.",
+       "en": "vous is the polite form and also the plural. Always use vous with strangers, in shops and restaurants."
+      }
+     ],
+     "words": [
+      [
+       "je",
+       "ich",
+       "I"
+      ],
+      [
+       "tu",
+       "du",
+       "you (informal)"
+      ],
+      [
+       "vous",
+       "Sie (höflich) / ihr",
+       "you (polite or plural)"
+      ],
+      [
+       "il",
+       "er",
+       "he"
+      ],
+      [
+       "elle",
+       "sie (eine Person)",
+       "she"
+      ],
+      [
+       "nous",
+       "wir",
+       "we"
+      ],
+      [
+       "ils / elles",
+       "sie (Mehrzahl: männlich / weiblich)",
+       "they (masculine / feminine)"
+      ],
+      [
+       "la personne",
+       "die Person",
+       "the person"
+      ],
+      [
+       "l'homme",
+       "der Mann",
+       "the man"
+      ],
+      [
+       "la femme",
+       "die Frau",
+       "the woman"
+      ],
+      [
+       "l'ami / l'amie",
+       "der Freund / die Freundin",
+       "the friend"
+      ]
+     ]
+    },
+    {
+     "id": "v04",
+     "type": "vocab",
+     "title": {
+      "de": "Fragewörter",
+      "en": "Question words"
+     },
+     "words": [
+      [
+       "où",
+       "wo",
+       "where"
+      ],
+      [
+       "qu'est-ce que",
+       "was",
+       "what"
+      ],
+      [
+       "qui",
+       "wer",
+       "who"
+      ],
+      [
+       "quand",
+       "wann",
+       "when"
+      ],
+      [
+       "comment",
+       "wie",
+       "how"
+      ],
+      [
+       "combien",
+       "wie viel",
+       "how much"
+      ],
+      [
+       "quel / quelle",
+       "welche(r, s)",
+       "which"
+      ],
+      [
+       "pourquoi",
+       "warum",
+       "why"
+      ],
+      [
+       "parce que",
+       "weil",
+       "because"
+      ],
+      [
+       "d'où",
+       "woher",
+       "where from"
+      ],
+      [
+       "à quelle heure",
+       "um wie viel Uhr",
+       "at what time"
+      ]
+     ]
+    },
+    {
+     "id": "v05",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Verben 1",
+      "en": "Key verbs 1"
+     },
+     "words": [
+      [
+       "être",
+       "sein",
+       "to be"
+      ],
+      [
+       "avoir",
+       "haben",
+       "to have"
+      ],
+      [
+       "vouloir",
+       "wollen",
+       "to want"
+      ],
+      [
+       "pouvoir",
+       "können",
+       "can / to be able to"
+      ],
+      [
+       "aller",
+       "gehen",
+       "to go"
+      ],
+      [
+       "venir",
+       "kommen",
+       "to come"
+      ],
+      [
+       "parler",
+       "sprechen",
+       "to speak"
+      ],
+      [
+       "manger",
+       "essen",
+       "to eat"
+      ],
+      [
+       "boire",
+       "trinken",
+       "to drink"
+      ],
+      [
+       "faire",
+       "machen / tun",
+       "to do / to make"
+      ],
+      [
+       "habiter",
+       "wohnen",
+       "to live (reside)"
+      ],
+      [
+       "donner",
+       "geben",
+       "to give"
+      ]
+     ]
+    },
+    {
+     "id": "v06",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Verben 2",
+      "en": "Key verbs 2"
+     },
+     "words": [
+      [
+       "comprendre",
+       "verstehen",
+       "to understand"
+      ],
+      [
+       "savoir",
+       "wissen",
+       "to know"
+      ],
+      [
+       "avoir besoin de",
+       "brauchen",
+       "to need"
+      ],
+      [
+       "payer",
+       "bezahlen",
+       "to pay"
+      ],
+      [
+       "acheter",
+       "kaufen",
+       "to buy"
+      ],
+      [
+       "aimer",
+       "mögen / lieben",
+       "to like / to love"
+      ],
+      [
+       "voir",
+       "sehen",
+       "to see"
+      ],
+      [
+       "travailler",
+       "arbeiten",
+       "to work"
+      ],
+      [
+       "lire",
+       "lesen",
+       "to read"
+      ],
+      [
+       "écrire",
+       "schreiben",
+       "to write"
+      ],
+      [
+       "entendre",
+       "hören",
+       "to hear"
+      ],
+      [
+       "dormir",
+       "schlafen",
+       "to sleep"
+      ]
+     ]
+    },
+    {
+     "id": "v07",
+     "type": "vocab",
+     "title": {
+      "de": "Zahlen 0–10",
+      "en": "Numbers 0–10"
+     },
+     "words": [
+      [
+       "zéro",
+       "null",
+       "zero"
+      ],
+      [
+       "un",
+       "eins",
+       "one"
+      ],
+      [
+       "deux",
+       "zwei",
+       "two"
+      ],
+      [
+       "trois",
+       "drei",
+       "three"
+      ],
+      [
+       "quatre",
+       "vier",
+       "four"
+      ],
+      [
+       "cinq",
+       "fünf",
+       "five"
+      ],
+      [
+       "six",
+       "sechs",
+       "six"
+      ],
+      [
+       "sept",
+       "sieben",
+       "seven"
+      ],
+      [
+       "huit",
+       "acht",
+       "eight"
+      ],
+      [
+       "neuf",
+       "neun",
+       "nine"
+      ],
+      [
+       "dix",
+       "zehn",
+       "ten"
+      ],
+      [
+       "le numéro",
+       "die Zahl / die Nummer",
+       "the number"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u2",
+   "title": {
+    "de": "Erste Grammatik",
+    "en": "First grammar"
+   },
+   "lessons": [
+    {
+     "id": "g01",
+     "type": "grammar",
+     "title": {
+      "de": "Artikel: le, la, les, un, une",
+      "en": "Articles: le, la, les, un, une"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Jedes Nomen ist männlich oder weiblich. Ein sächliches Geschlecht gibt es nicht."
+       },
+       {
+        "table": [
+         [
+          "",
+          "männlich",
+          "weiblich",
+          "Mehrzahl"
+         ],
+         [
+          "der / die / das",
+          "le",
+          "la",
+          "les"
+         ],
+         [
+          "ein / eine",
+          "un",
+          "une",
+          "des"
+         ]
+        ]
+       },
+       {
+        "p": "Vor einem Vokal oder stummen h werden le und la zu l': l'eau, l'hôtel."
+       },
+       {
+        "ex": [
+         [
+          "le train",
+          "der Zug"
+         ],
+         [
+          "la gare",
+          "der Bahnhof"
+         ],
+         [
+          "les billets",
+          "die Fahrkarten"
+         ],
+         [
+          "une table",
+          "ein Tisch"
+         ]
+        ]
+       },
+       {
+        "tip": "Das Geschlecht ist oft anders als im Deutschen: la voiture (das Auto), le lait (die Milch). Lerne Nomen immer mit Artikel."
+       }
+      ],
+      "en": [
+       {
+        "p": "Every noun is masculine or feminine. There's no neuter."
+       },
+       {
+        "table": [
+         [
+          "",
+          "masculine",
+          "feminine",
+          "plural"
+         ],
+         [
+          "the",
+          "le",
+          "la",
+          "les"
+         ],
+         [
+          "a / an",
+          "un",
+          "une",
+          "des"
+         ]
+        ]
+       },
+       {
+        "p": "Before a vowel or silent h, le and la become l': l'eau, l'hôtel."
+       },
+       {
+        "ex": [
+         [
+          "le train",
+          "the train"
+         ],
+         [
+          "la gare",
+          "the station"
+         ],
+         [
+          "les billets",
+          "the tickets"
+         ],
+         [
+          "une table",
+          "a table"
+         ]
+        ]
+       },
+       {
+        "tip": "Learn every noun together with its article – the gender often can't be guessed."
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "___ train",
+       "le",
+       {
+        "de": "der Zug",
+        "en": "the train"
+       },
+       [
+        "le",
+        "la",
+        "les"
+       ]
+      ],
+      [
+       "___ gare",
+       "la",
+       {
+        "de": "der Bahnhof",
+        "en": "the station"
+       },
+       [
+        "le",
+        "la",
+        "les"
+       ]
+      ],
+      [
+       "___ billets",
+       "les",
+       {
+        "de": "die Fahrkarten",
+        "en": "the tickets"
+       },
+       [
+        "le",
+        "la",
+        "les"
+       ]
+      ],
+      [
+       "___ eau",
+       "l'",
+       {
+        "de": "das Wasser",
+        "en": "the water"
+       },
+       [
+        "le",
+        "la",
+        "l'"
+       ]
+      ],
+      [
+       "___ table pour deux",
+       "une",
+       {
+        "de": "ein Tisch für zwei",
+        "en": "a table for two"
+       },
+       [
+        "un",
+        "une",
+        "des"
+       ]
+      ],
+      [
+       "___ café, s'il vous plaît",
+       "un",
+       {
+        "de": "einen Kaffee, bitte",
+        "en": "a coffee, please"
+       },
+       null
+      ],
+      [
+       "___ voiture",
+       "la",
+       {
+        "de": "das Auto",
+        "en": "the car"
+       },
+       null
+      ],
+      [
+       "___ croissants",
+       "des",
+       {
+        "de": "(einige) Croissants",
+        "en": "(some) croissants"
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g02",
+     "type": "grammar",
+     "title": {
+      "de": "être (sein)",
+      "en": "être (to be)"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "être ist unregelmäßig – lerne die Formen auswendig:"
+       },
+       {
+        "table": [
+         [
+          "Person",
+          "être"
+         ],
+         [
+          "je",
+          "suis"
+         ],
+         [
+          "tu",
+          "es"
+         ],
+         [
+          "il / elle",
+          "est"
+         ],
+         [
+          "nous",
+          "sommes"
+         ],
+         [
+          "vous",
+          "êtes"
+         ],
+         [
+          "ils / elles",
+          "sont"
+         ]
+        ]
+       },
+       {
+        "ex": [
+         [
+          "Je suis allemand.",
+          "Ich bin Deutscher."
+         ],
+         [
+          "Elle est médecin.",
+          "Sie ist Ärztin."
+         ],
+         [
+          "Vous êtes d'où ?",
+          "Woher kommen Sie?"
+         ]
+        ]
+       },
+       {
+        "tip": "c'est = das ist: C'est loin ? (Ist es weit?), C'est combien ? (Was kostet das?)"
+       }
+      ],
+      "en": [
+       {
+        "p": "être is irregular – learn the forms by heart:"
+       },
+       {
+        "table": [
+         [
+          "Person",
+          "être"
+         ],
+         [
+          "je",
+          "suis"
+         ],
+         [
+          "tu",
+          "es"
+         ],
+         [
+          "il / elle",
+          "est"
+         ],
+         [
+          "nous",
+          "sommes"
+         ],
+         [
+          "vous",
+          "êtes"
+         ],
+         [
+          "ils / elles",
+          "sont"
+         ]
+        ]
+       },
+       {
+        "ex": [
+         [
+          "Je suis allemand.",
+          "I'm German."
+         ],
+         [
+          "Elle est médecin.",
+          "She's a doctor."
+         ],
+         [
+          "Vous êtes d'où ?",
+          "Where are you from?"
+         ]
+        ]
+       },
+       {
+        "tip": "c'est = it is / that is: C'est loin ? (Is it far?), C'est combien ? (How much is it?)"
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "Je ___ allemand.",
+       "suis",
+       {
+        "de": "Ich bin Deutscher.",
+        "en": "I'm German."
+       },
+       [
+        "suis",
+        "es",
+        "est"
+       ]
+      ],
+      [
+       "Tu ___ fatigué ?",
+       "es",
+       {
+        "de": "Bist du müde?",
+        "en": "Are you tired?"
+       },
+       [
+        "suis",
+        "es",
+        "sommes"
+       ]
+      ],
+      [
+       "Elle ___ à Paris.",
+       "est",
+       {
+        "de": "Sie ist in Paris.",
+        "en": "She's in Paris."
+       },
+       [
+        "est",
+        "es",
+        "sont"
+       ]
+      ],
+      [
+       "Nous ___ amis.",
+       "sommes",
+       {
+        "de": "Wir sind Freunde.",
+        "en": "We're friends."
+       },
+       [
+        "sommes",
+        "êtes",
+        "sont"
+       ]
+      ],
+      [
+       "Vous ___ d'où ?",
+       "êtes",
+       {
+        "de": "Woher kommen Sie?",
+        "en": "Where are you from?"
+       },
+       [
+        "êtes",
+        "est",
+        "sommes"
+       ]
+      ],
+      [
+       "Ils ___ en retard.",
+       "sont",
+       {
+        "de": "Sie sind spät dran.",
+        "en": "They're late."
+       },
+       null
+      ],
+      [
+       "Je ___ perdu.",
+       "suis",
+       {
+        "de": "Ich habe mich verlaufen.",
+        "en": "I'm lost."
+       },
+       null
+      ],
+      [
+       "C'___ trop cher.",
+       "est",
+       {
+        "de": "Das ist zu teuer.",
+        "en": "That's too expensive."
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g03",
+     "type": "grammar",
+     "title": {
+      "de": "avoir (haben)",
+      "en": "avoir (to have)"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "avoir heißt „haben“. Wie im Deutschen „Hunger haben“ sagt man auch j'ai faim – und sogar das Alter: j'ai vingt ans (ich bin zwanzig)."
+       },
+       {
+        "table": [
+         [
+          "Person",
+          "avoir"
+         ],
+         [
+          "j'",
+          "ai"
+         ],
+         [
+          "tu",
+          "as"
+         ],
+         [
+          "il / elle",
+          "a"
+         ],
+         [
+          "nous",
+          "avons"
+         ],
+         [
+          "vous",
+          "avez"
+         ],
+         [
+          "ils / elles",
+          "ont"
+         ]
+        ]
+       },
+       {
+        "ex": [
+         [
+          "J'ai une réservation.",
+          "Ich habe eine Reservierung."
+         ],
+         [
+          "Vous avez une chambre ?",
+          "Haben Sie ein Zimmer?"
+         ],
+         [
+          "Il y a un bus ?",
+          "Gibt es einen Bus?"
+         ]
+        ]
+       },
+       {
+        "tip": "il y a = es gibt: Il y a une pharmacie ici ? (Gibt es hier eine Apotheke?)"
+       }
+      ],
+      "en": [
+       {
+        "p": "avoir means “to have”. French also uses it for hunger – j'ai faim (I'm hungry) – and even for age: j'ai vingt ans (I'm twenty)."
+       },
+       {
+        "table": [
+         [
+          "Person",
+          "avoir"
+         ],
+         [
+          "j'",
+          "ai"
+         ],
+         [
+          "tu",
+          "as"
+         ],
+         [
+          "il / elle",
+          "a"
+         ],
+         [
+          "nous",
+          "avons"
+         ],
+         [
+          "vous",
+          "avez"
+         ],
+         [
+          "ils / elles",
+          "ont"
+         ]
+        ]
+       },
+       {
+        "ex": [
+         [
+          "J'ai une réservation.",
+          "I have a reservation."
+         ],
+         [
+          "Vous avez une chambre ?",
+          "Do you have a room?"
+         ],
+         [
+          "Il y a un bus ?",
+          "Is there a bus?"
+         ]
+        ]
+       },
+       {
+        "tip": "il y a = there is / there are: Il y a une pharmacie ici ? (Is there a pharmacy here?)"
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "J'___ faim.",
+       "ai",
+       {
+        "de": "Ich habe Hunger.",
+        "en": "I'm hungry."
+       },
+       [
+        "ai",
+        "as",
+        "a"
+       ]
+      ],
+      [
+       "Vous ___ une chambre ?",
+       "avez",
+       {
+        "de": "Haben Sie ein Zimmer?",
+        "en": "Do you have a room?"
+       },
+       [
+        "avons",
+        "avez",
+        "ont"
+       ]
+      ],
+      [
+       "Elle ___ vingt ans.",
+       "a",
+       {
+        "de": "Sie ist zwanzig.",
+        "en": "She's twenty."
+       },
+       [
+        "a",
+        "as",
+        "est"
+       ]
+      ],
+      [
+       "Nous ___ deux enfants.",
+       "avons",
+       {
+        "de": "Wir haben zwei Kinder.",
+        "en": "We have two children."
+       },
+       [
+        "avons",
+        "avez",
+        "ont"
+       ]
+      ],
+      [
+       "Il y ___ un bus ?",
+       "a",
+       {
+        "de": "Gibt es einen Bus?",
+        "en": "Is there a bus?"
+       },
+       [
+        "a",
+        "est",
+        "ai"
+       ]
+      ],
+      [
+       "Tu ___ soif ?",
+       "as",
+       {
+        "de": "Hast du Durst?",
+        "en": "Are you thirsty?"
+       },
+       null
+      ],
+      [
+       "Ils ___ une voiture.",
+       "ont",
+       {
+        "de": "Sie haben ein Auto.",
+        "en": "They have a car."
+       },
+       null
+      ],
+      [
+       "J'___ une question.",
+       "ai",
+       {
+        "de": "Ich habe eine Frage.",
+        "en": "I have a question."
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g04",
+     "type": "grammar",
+     "title": {
+      "de": "Verneinung: ne … pas",
+      "en": "Negation: ne … pas"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Französisch verneint mit zwei Wörtern, die das Verb einrahmen: ne vor dem Verb, pas danach. Vor einem Vokal wird ne zu n'."
+       },
+       {
+        "ex": [
+         [
+          "Je ne comprends pas.",
+          "Ich verstehe nicht."
+         ],
+         [
+          "Ce n'est pas loin.",
+          "Es ist nicht weit."
+         ],
+         [
+          "Je n'ai pas de voiture.",
+          "Ich habe kein Auto."
+         ]
+        ]
+       },
+       {
+        "tip": "Nach einer Verneinung wird un / une / des zu de: J'ai un ticket → Je n'ai pas de ticket. Im gesprochenen Alltag fällt ne oft weg: Je sais pas."
+       }
+      ],
+      "en": [
+       {
+        "p": "French negates with two words around the verb: ne before it, pas after it. Before a vowel ne becomes n'."
+       },
+       {
+        "ex": [
+         [
+          "Je ne comprends pas.",
+          "I don't understand."
+         ],
+         [
+          "Ce n'est pas loin.",
+          "It isn't far."
+         ],
+         [
+          "Je n'ai pas de voiture.",
+          "I don't have a car."
+         ]
+        ]
+       },
+       {
+        "tip": "After a negation un / une / des become de: J'ai un ticket → Je n'ai pas de ticket. In casual speech ne is often dropped: Je sais pas."
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "Je ne comprends ___.",
+       "pas",
+       {
+        "de": "Ich verstehe nicht.",
+        "en": "I don't understand."
+       },
+       [
+        "pas",
+        "ne",
+        "non"
+       ]
+      ],
+      [
+       "Ce ___ pas loin.",
+       "n'est",
+       {
+        "de": "Es ist nicht weit.",
+        "en": "It isn't far."
+       },
+       [
+        "n'est",
+        "ne est",
+        "est"
+       ]
+      ],
+      [
+       "Je n'ai pas ___ voiture.",
+       "de",
+       {
+        "de": "Ich habe kein Auto.",
+        "en": "I don't have a car."
+       },
+       [
+        "de",
+        "une",
+        "la"
+       ]
+      ],
+      [
+       "Il ___ parle pas anglais.",
+       "ne",
+       {
+        "de": "Er spricht kein Englisch.",
+        "en": "He doesn't speak English."
+       },
+       [
+        "ne",
+        "pas",
+        "n'"
+       ]
+      ],
+      [
+       "Nous ne sommes ___ français.",
+       "pas",
+       {
+        "de": "Wir sind keine Franzosen.",
+        "en": "We aren't French."
+       },
+       [
+        "pas",
+        "non",
+        "ne"
+       ]
+      ],
+      [
+       "Je ne sais ___.",
+       "pas",
+       {
+        "de": "Ich weiß nicht.",
+        "en": "I don't know."
+       },
+       null
+      ],
+      [
+       "Ce n'est ___ cher.",
+       "pas",
+       {
+        "de": "Das ist nicht teuer.",
+        "en": "It isn't expensive."
+       },
+       null
+      ]
+     ]
+    }
+   ],
+   "subtitle": {
+    "de": "Artikel, être, avoir, Verneinung",
+    "en": "articles, être, avoir, negation"
+   }
+  },
+  {
+   "id": "u3",
+   "title": {
+    "de": "Einfache Bitten & Fragen",
+    "en": "Simple requests & questions"
+   },
+   "subtitle": {
+    "de": "Wo bin ich? Wo ist …? Können Sie bitte …? Uhrzeit, Datum, bestellen, bezahlen, Fahrkarten",
+    "en": "Where am I? Where is …? Can you please …? Time, date, ordering, paying, tickets"
+   },
+   "lessons": [
+    {
+     "id": "v08",
+     "type": "vocab",
+     "title": {
+      "de": "Wo bin ich? Wo ist …?",
+      "en": "Where am I? Where is …?"
+     },
+     "words": [
+      [
+       "où suis-je ?",
+       "wo bin ich?",
+       "where am I?"
+      ],
+      [
+       "je suis perdu / perdue",
+       "ich habe mich verlaufen (Mann / Frau)",
+       "I'm lost (man / woman)"
+      ],
+      [
+       "où sont les toilettes ?",
+       "wo ist die Toilette?",
+       "where is the toilet?"
+      ],
+      [
+       "les toilettes",
+       "die Toilette",
+       "the toilet"
+      ],
+      [
+       "où est … ?",
+       "wo ist …?",
+       "where is …?"
+      ],
+      [
+       "c'est loin ?",
+       "ist es weit?",
+       "is it far?"
+      ],
+      [
+       "à gauche",
+       "links",
+       "(on the) left"
+      ],
+      [
+       "à droite",
+       "rechts",
+       "(on the) right"
+      ],
+      [
+       "tout droit",
+       "geradeaus",
+       "straight ahead"
+      ],
+      [
+       "près",
+       "nah / in der Nähe",
+       "near / close by"
+      ],
+      [
+       "loin",
+       "weit weg",
+       "far away"
+      ],
+      [
+       "le plan",
+       "der Stadtplan",
+       "the (city) map"
+      ]
+     ]
+    },
+    {
+     "id": "v09",
+     "type": "vocab",
+     "title": {
+      "de": "Können Sie bitte …? Einfache Bitten",
+      "en": "Can you please …? Simple requests"
+     },
+     "words": [
+      [
+       "pouvez-vous m'aider ?",
+       "können Sie mir helfen?",
+       "can you help me?"
+      ],
+      [
+       "au secours !",
+       "Hilfe!",
+       "help!"
+      ],
+      [
+       "pouvez-vous me dire … ?",
+       "können Sie mir sagen …?",
+       "can you tell me …?"
+      ],
+      [
+       "pouvez-vous me montrer ?",
+       "können Sie es mir zeigen?",
+       "can you show me?"
+      ],
+      [
+       "pouvez-vous l'écrire ?",
+       "können Sie das aufschreiben?",
+       "can you write it down?"
+      ],
+      [
+       "est-ce que je peux … ?",
+       "darf ich …?",
+       "may I …?"
+      ],
+      [
+       "avez-vous … ?",
+       "haben Sie …?",
+       "do you have …?"
+      ],
+      [
+       "je voudrais …",
+       "ich hätte gern …",
+       "I'd like …"
+      ],
+      [
+       "j'ai besoin de …",
+       "ich brauche …",
+       "I need …"
+      ],
+      [
+       "un moment, s'il vous plaît",
+       "einen Moment, bitte",
+       "one moment, please"
+      ],
+      [
+       "pardon, je peux passer ?",
+       "Entschuldigung, darf ich mal?",
+       "excuse me (may I get past?)"
+      ]
+     ]
+    },
+    {
+     "id": "v10",
+     "type": "vocab",
+     "title": {
+      "de": "Wenn du nicht verstehst",
+      "en": "When you don't understand"
+     },
+     "words": [
+      [
+       "je ne comprends pas",
+       "ich verstehe nicht",
+       "I don't understand"
+      ],
+      [
+       "pouvez-vous répéter ?",
+       "können Sie das wiederholen?",
+       "can you repeat that?"
+      ],
+      [
+       "plus lentement, s'il vous plaît",
+       "langsamer, bitte",
+       "slower, please"
+      ],
+      [
+       "vous parlez anglais ?",
+       "sprechen Sie Englisch?",
+       "do you speak English?"
+      ],
+      [
+       "je ne sais pas",
+       "ich weiß nicht",
+       "I don't know"
+      ],
+      [
+       "comment dit-on … en français ?",
+       "wie sagt man … auf Französisch?",
+       "how do you say … in French?"
+      ],
+      [
+       "que veut dire … ?",
+       "was bedeutet …?",
+       "what does … mean?"
+      ],
+      [
+       "le mot",
+       "das Wort",
+       "the word"
+      ],
+      [
+       "d'accord",
+       "in Ordnung / okay",
+       "OK / all right"
+      ],
+      [
+       "bien sûr",
+       "klar / natürlich",
+       "sure / of course"
+      ],
+      [
+       "pas de problème",
+       "kein Problem",
+       "no problem"
+      ]
+     ]
+    },
+    {
+     "id": "v11",
+     "type": "vocab",
+     "title": {
+      "de": "Zahlen 11–30",
+      "en": "Numbers 11–30"
+     },
+     "notes": [
+      {
+       "de": "Ab 70 wird es kurios: 70 = soixante-dix (60 + 10), 80 = quatre-vingts (4 × 20), 90 = quatre-vingt-dix (4 × 20 + 10). In Belgien und der Schweiz sagt man einfacher septante und nonante.",
+       "en": "From 70 it gets odd: 70 = soixante-dix (60 + 10), 80 = quatre-vingts (4 × 20), 90 = quatre-vingt-dix (4 × 20 + 10). Belgium and Switzerland say septante and nonante."
+      }
+     ],
+     "words": [
+      [
+       "onze",
+       "elf",
+       "eleven"
+      ],
+      [
+       "douze",
+       "zwölf",
+       "twelve"
+      ],
+      [
+       "treize",
+       "dreizehn",
+       "thirteen"
+      ],
+      [
+       "quatorze",
+       "vierzehn",
+       "fourteen"
+      ],
+      [
+       "quinze",
+       "fünfzehn",
+       "fifteen"
+      ],
+      [
+       "seize",
+       "sechzehn",
+       "sixteen"
+      ],
+      [
+       "dix-sept",
+       "siebzehn",
+       "seventeen"
+      ],
+      [
+       "dix-huit",
+       "achtzehn",
+       "eighteen"
+      ],
+      [
+       "dix-neuf",
+       "neunzehn",
+       "nineteen"
+      ],
+      [
+       "vingt",
+       "zwanzig",
+       "twenty"
+      ],
+      [
+       "vingt et un",
+       "einundzwanzig",
+       "twenty-one"
+      ],
+      [
+       "trente",
+       "dreißig",
+       "thirty"
+      ]
+     ]
+    },
+    {
+     "id": "v12",
+     "type": "vocab",
+     "title": {
+      "de": "Wie spät ist es?",
+      "en": "What time is it?"
+     },
+     "words": [
+      [
+       "quelle heure est-il ?",
+       "wie spät ist es?",
+       "what time is it?"
+      ],
+      [
+       "l'heure",
+       "die Stunde / die Uhr",
+       "the hour / o'clock"
+      ],
+      [
+       "la minute",
+       "die Minute",
+       "the minute"
+      ],
+      [
+       "et demie",
+       "halb (… Uhr dreißig)",
+       "half past"
+      ],
+      [
+       "maintenant",
+       "jetzt",
+       "now"
+      ],
+      [
+       "plus tard",
+       "später",
+       "later"
+      ],
+      [
+       "avant",
+       "vorher",
+       "before"
+      ],
+      [
+       "tôt",
+       "früh",
+       "early"
+      ],
+      [
+       "tard",
+       "spät",
+       "late"
+      ],
+      [
+       "le matin",
+       "der Morgen",
+       "the morning"
+      ],
+      [
+       "l'après-midi",
+       "der Nachmittag",
+       "the afternoon"
+      ],
+      [
+       "le soir",
+       "der Abend",
+       "the evening"
+      ],
+      [
+       "la nuit",
+       "die Nacht",
+       "the night"
+      ],
+      [
+       "midi",
+       "der Mittag (12 Uhr)",
+       "noon"
+      ]
+     ]
+    },
+    {
+     "id": "v13",
+     "type": "vocab",
+     "title": {
+      "de": "Welcher Tag ist heute?",
+      "en": "What day is it today?"
+     },
+     "words": [
+      [
+       "quel jour sommes-nous ?",
+       "welcher Tag ist heute?",
+       "what day is it today?"
+      ],
+      [
+       "aujourd'hui",
+       "heute",
+       "today"
+      ],
+      [
+       "demain",
+       "morgen",
+       "tomorrow"
+      ],
+      [
+       "hier",
+       "gestern",
+       "yesterday"
+      ],
+      [
+       "lundi",
+       "Montag",
+       "Monday"
+      ],
+      [
+       "mardi",
+       "Dienstag",
+       "Tuesday"
+      ],
+      [
+       "mercredi",
+       "Mittwoch",
+       "Wednesday"
+      ],
+      [
+       "jeudi",
+       "Donnerstag",
+       "Thursday"
+      ],
+      [
+       "vendredi",
+       "Freitag",
+       "Friday"
+      ],
+      [
+       "samedi",
+       "Samstag",
+       "Saturday"
+      ],
+      [
+       "dimanche",
+       "Sonntag",
+       "Sunday"
+      ],
+      [
+       "le jour",
+       "der Tag",
+       "the day"
+      ],
+      [
+       "la semaine",
+       "die Woche",
+       "the week"
+      ]
+     ]
+    },
+    {
+     "id": "v14",
+     "type": "vocab",
+     "title": {
+      "de": "Sich vorstellen",
+      "en": "Introducing yourself"
+     },
+     "words": [
+      [
+       "je m'appelle …",
+       "ich heiße …",
+       "my name is …"
+      ],
+      [
+       "comment vous appelez-vous ?",
+       "wie heißen Sie?",
+       "what's your name?"
+      ],
+      [
+       "enchanté / enchantée",
+       "freut mich",
+       "nice to meet you"
+      ],
+      [
+       "le nom",
+       "der Name",
+       "the name"
+      ],
+      [
+       "je viens de …",
+       "ich komme aus …",
+       "I'm from …"
+      ],
+      [
+       "d'où venez-vous ?",
+       "woher kommen Sie?",
+       "where are you from?"
+      ],
+      [
+       "j'habite à …",
+       "ich wohne in …",
+       "I live in …"
+      ],
+      [
+       "je parle un peu français",
+       "ich spreche ein bisschen Französisch",
+       "I speak a little French"
+      ],
+      [
+       "l'Allemagne",
+       "Deutschland",
+       "Germany"
+      ],
+      [
+       "l'allemand",
+       "Deutsch (die Sprache)",
+       "German (the language)"
+      ],
+      [
+       "l'anglais",
+       "Englisch (die Sprache)",
+       "English (the language)"
+      ],
+      [
+       "le français",
+       "Französisch (die Sprache)",
+       "French (the language)"
+      ]
+     ]
+    },
+    {
+     "id": "v15",
+     "type": "vocab",
+     "title": {
+      "de": "Im Café: bestellen",
+      "en": "At the café: ordering"
+     },
+     "notes": [
+      {
+       "de": "un café ist in Frankreich ein Espresso. Für Kaffee mit Milch bestellst du un café crème.",
+       "en": "In France un café is an espresso. For coffee with milk, order un café crème."
+      }
+     ],
+     "words": [
+      [
+       "le café",
+       "der Kaffee",
+       "the coffee"
+      ],
+      [
+       "le thé",
+       "der Tee",
+       "the tea"
+      ],
+      [
+       "l'eau",
+       "das Wasser",
+       "the water"
+      ],
+      [
+       "la bière",
+       "das Bier",
+       "the beer"
+      ],
+      [
+       "le vin",
+       "der Wein",
+       "the wine"
+      ],
+      [
+       "le jus",
+       "der Saft",
+       "the juice"
+      ],
+      [
+       "le lait",
+       "die Milch",
+       "the milk"
+      ],
+      [
+       "le sucre",
+       "der Zucker",
+       "the sugar"
+      ],
+      [
+       "le pain",
+       "das Brot",
+       "the bread"
+      ],
+      [
+       "encore un, s'il vous plaît",
+       "noch eins, bitte",
+       "one more, please"
+      ],
+      [
+       "l'addition, s'il vous plaît",
+       "die Rechnung, bitte",
+       "the bill, please"
+      ]
+     ]
+    },
+    {
+     "id": "v16",
+     "type": "vocab",
+     "title": {
+      "de": "Bezahlen: Was kostet das?",
+      "en": "Paying: how much is it?"
+     },
+     "words": [
+      [
+       "c'est combien ?",
+       "wie viel kostet das?",
+       "how much is it?"
+      ],
+      [
+       "l'argent",
+       "das Geld",
+       "the money"
+      ],
+      [
+       "l'euro",
+       "der Euro",
+       "the euro"
+      ],
+      [
+       "la carte bancaire",
+       "die Karte (Bankkarte)",
+       "the (bank) card"
+      ],
+      [
+       "je peux payer par carte ?",
+       "kann ich mit Karte zahlen?",
+       "can I pay by card?"
+      ],
+      [
+       "en espèces",
+       "bar",
+       "in cash"
+      ],
+      [
+       "le prix",
+       "der Preis",
+       "the price"
+      ],
+      [
+       "cher",
+       "teuer",
+       "expensive"
+      ],
+      [
+       "pas cher",
+       "billig (wörtlich: nicht teuer)",
+       "cheap (literally: not expensive)"
+      ],
+      [
+       "c'est trop cher",
+       "das ist zu teuer",
+       "that's too expensive"
+      ],
+      [
+       "le sac",
+       "die Tüte",
+       "the bag"
+      ],
+      [
+       "le ticket de caisse",
+       "die Quittung",
+       "the receipt"
+      ]
+     ]
+    },
+    {
+     "id": "v17",
+     "type": "vocab",
+     "title": {
+      "de": "Unterwegs: Fahrkarten & Verkehrsmittel",
+      "en": "Getting around: tickets & transport"
+     },
+     "words": [
+      [
+       "le billet",
+       "die Fahrkarte / das Ticket",
+       "the ticket"
+      ],
+      [
+       "un billet pour …",
+       "eine Fahrkarte nach …",
+       "a ticket to …"
+      ],
+      [
+       "à quelle heure part … ?",
+       "wann fährt … ab?",
+       "what time does … leave?"
+      ],
+      [
+       "le bus",
+       "der Bus",
+       "the bus"
+      ],
+      [
+       "le train",
+       "der Zug",
+       "the train"
+      ],
+      [
+       "le métro",
+       "die U-Bahn",
+       "the underground / metro"
+      ],
+      [
+       "l'arrêt",
+       "die Haltestelle",
+       "the stop"
+      ],
+      [
+       "la gare",
+       "der Bahnhof",
+       "the station"
+      ],
+      [
+       "le taxi",
+       "das Taxi",
+       "the taxi"
+      ],
+      [
+       "l'aéroport",
+       "der Flughafen",
+       "the airport"
+      ],
+      [
+       "la voiture",
+       "das Auto",
+       "the car"
+      ],
+      [
+       "l'avion",
+       "das Flugzeug",
+       "the plane"
+      ]
+     ]
+    },
+    {
+     "id": "v18",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Orte in der Stadt",
+      "en": "Important places in town"
+     },
+     "words": [
+      [
+       "la pharmacie",
+       "die Apotheke",
+       "the pharmacy"
+      ],
+      [
+       "le supermarché",
+       "der Supermarkt",
+       "the supermarket"
+      ],
+      [
+       "le distributeur",
+       "der Geldautomat",
+       "the cash machine / ATM"
+      ],
+      [
+       "le restaurant",
+       "das Restaurant",
+       "the restaurant"
+      ],
+      [
+       "la banque",
+       "die Bank",
+       "the bank"
+      ],
+      [
+       "le magasin",
+       "der Laden",
+       "the shop"
+      ],
+      [
+       "le marché",
+       "der Markt",
+       "the market"
+      ],
+      [
+       "l'hôpital",
+       "das Krankenhaus",
+       "the hospital"
+      ],
+      [
+       "l'hôtel",
+       "das Hotel",
+       "the hotel"
+      ],
+      [
+       "ouvert",
+       "geöffnet / offen",
+       "open"
+      ],
+      [
+       "fermé",
+       "geschlossen",
+       "closed"
+      ],
+      [
+       "la rue",
+       "die Straße",
+       "the street"
+      ],
+      [
+       "la ville",
+       "die Stadt",
+       "the city / town"
+      ]
+     ]
+    },
+    {
+     "id": "v19",
+     "type": "vocab",
+     "title": {
+      "de": "Im Restaurant",
+      "en": "At the restaurant"
+     },
+     "words": [
+      [
+       "une table pour deux, s'il vous plaît",
+       "einen Tisch für zwei, bitte",
+       "a table for two, please"
+      ],
+      [
+       "la carte",
+       "die Speisekarte",
+       "the menu"
+      ],
+      [
+       "le serveur",
+       "der Kellner",
+       "the waiter"
+      ],
+      [
+       "la nourriture",
+       "das Essen",
+       "the food"
+      ],
+      [
+       "la viande",
+       "das Fleisch",
+       "the meat"
+      ],
+      [
+       "le poisson",
+       "der Fisch",
+       "the fish"
+      ],
+      [
+       "je suis végétarien / végétarienne",
+       "ich bin Vegetarier / Vegetarierin",
+       "I'm vegetarian (man / woman)"
+      ],
+      [
+       "délicieux",
+       "lecker",
+       "delicious"
+      ],
+      [
+       "l'addition",
+       "die Rechnung",
+       "the bill"
+      ],
+      [
+       "bon appétit",
+       "guten Appetit",
+       "enjoy your meal"
+      ],
+      [
+       "santé !",
+       "Prost!",
+       "cheers!"
+      ],
+      [
+       "le dîner",
+       "das Abendessen",
+       "the dinner"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u4",
+   "title": {
+    "de": "Einfache Grammatik",
+    "en": "Simple grammar"
+   },
+   "lessons": [
+    {
+     "id": "g05",
+     "type": "grammar",
+     "title": {
+      "de": "Verben auf -er",
+      "en": "Verbs ending in -er"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Die meisten Verben enden auf -er und gehen alle gleich: -er weg, Endung dran. Viele Endungen klingen gleich – man hört nur parl'."
+       },
+       {
+        "table": [
+         [
+          "Person",
+          "parler",
+          "habiter"
+         ],
+         [
+          "je / j'",
+          "parle",
+          "habite"
+         ],
+         [
+          "tu",
+          "parles",
+          "habites"
+         ],
+         [
+          "il / elle",
+          "parle",
+          "habite"
+         ],
+         [
+          "nous",
+          "parlons",
+          "habitons"
+         ],
+         [
+          "vous",
+          "parlez",
+          "habitez"
+         ],
+         [
+          "ils / elles",
+          "parlent",
+          "habitent"
+         ]
+        ]
+       },
+       {
+        "ex": [
+         [
+          "Je parle un peu français.",
+          "Ich spreche ein bisschen Französisch."
+         ],
+         [
+          "Vous habitez où ?",
+          "Wo wohnen Sie?"
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "Most verbs end in -er and all work the same: drop -er, add the ending. Many endings sound the same – you only hear parl'."
+       },
+       {
+        "table": [
+         [
+          "Person",
+          "parler",
+          "habiter"
+         ],
+         [
+          "je / j'",
+          "parle",
+          "habite"
+         ],
+         [
+          "tu",
+          "parles",
+          "habites"
+         ],
+         [
+          "il / elle",
+          "parle",
+          "habite"
+         ],
+         [
+          "nous",
+          "parlons",
+          "habitons"
+         ],
+         [
+          "vous",
+          "parlez",
+          "habitez"
+         ],
+         [
+          "ils / elles",
+          "parlent",
+          "habitent"
+         ]
+        ]
+       },
+       {
+        "ex": [
+         [
+          "Je parle un peu français.",
+          "I speak a little French."
+         ],
+         [
+          "Vous habitez où ?",
+          "Where do you live?"
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "Je ___ un peu français.",
+       "parle",
+       {
+        "de": "Ich spreche ein bisschen Französisch.",
+        "en": "I speak a little French."
+       },
+       [
+        "parle",
+        "parles",
+        "parlez"
+       ]
+      ],
+      [
+       "Vous ___ où ?",
+       "habitez",
+       {
+        "de": "Wo wohnen Sie?",
+        "en": "Where do you live?"
+       },
+       [
+        "habite",
+        "habitez",
+        "habitons"
+       ]
+      ],
+      [
+       "Nous ___ à Berlin.",
+       "habitons",
+       {
+        "de": "Wir wohnen in Berlin.",
+        "en": "We live in Berlin."
+       },
+       [
+        "habitons",
+        "habitent",
+        "habitez"
+       ]
+      ],
+      [
+       "Tu ___ anglais ?",
+       "parles",
+       {
+        "de": "Sprichst du Englisch?",
+        "en": "Do you speak English?"
+       },
+       [
+        "parle",
+        "parles",
+        "parlent"
+       ]
+      ],
+      [
+       "Ils ___ beaucoup.",
+       "travaillent",
+       {
+        "de": "Sie arbeiten viel.",
+        "en": "They work a lot."
+       },
+       [
+        "travaille",
+        "travaillez",
+        "travaillent"
+       ]
+      ],
+      [
+       "J'___ à Lyon.",
+       "habite",
+       {
+        "de": "Ich wohne in Lyon.",
+        "en": "I live in Lyon."
+       },
+       null
+      ],
+      [
+       "Elle ___ dans un hôtel.",
+       "travaille",
+       {
+        "de": "Sie arbeitet in einem Hotel.",
+        "en": "She works in a hotel."
+       },
+       null
+      ],
+      [
+       "Vous ___ allemand ?",
+       "parlez",
+       {
+        "de": "Sprechen Sie Deutsch?",
+        "en": "Do you speak German?"
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g06",
+     "type": "grammar",
+     "title": {
+      "de": "Fragen stellen",
+      "en": "Asking questions"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Im Alltag reicht die Stimme: Vous parlez anglais ? Etwas sorgfältiger ist est-ce que vorne dran:"
+       },
+       {
+        "ex": [
+         [
+          "Est-ce que vous parlez anglais ?",
+          "Sprechen Sie Englisch?"
+         ],
+         [
+          "Est-ce qu'il y a un bus ?",
+          "Gibt es einen Bus?"
+         ]
+        ]
+       },
+       {
+        "h": "Mit Fragewort"
+       },
+       {
+        "p": "Das Fragewort kann vorne oder hinten stehen: Où est la gare ? / C'est où, la gare ?"
+       },
+       {
+        "ex": [
+         [
+          "Où est la gare ?",
+          "Wo ist der Bahnhof?"
+         ],
+         [
+          "Ça coûte combien ?",
+          "Was kostet das?"
+         ],
+         [
+          "Le train part à quelle heure ?",
+          "Um wie viel Uhr fährt der Zug?"
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "In everyday speech intonation is enough: Vous parlez anglais ? A little more careful is est-ce que at the front:"
+       },
+       {
+        "ex": [
+         [
+          "Est-ce que vous parlez anglais ?",
+          "Do you speak English?"
+         ],
+         [
+          "Est-ce qu'il y a un bus ?",
+          "Is there a bus?"
+         ]
+        ]
+       },
+       {
+        "h": "With a question word"
+       },
+       {
+        "p": "The question word can go first or last: Où est la gare ? / C'est où, la gare ?"
+       },
+       {
+        "ex": [
+         [
+          "Où est la gare ?",
+          "Where is the station?"
+         ],
+         [
+          "Ça coûte combien ?",
+          "How much is it?"
+         ],
+         [
+          "Le train part à quelle heure ?",
+          "What time does the train leave?"
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "___ est la gare ?",
+       "Où",
+       {
+        "de": "Wo ist der Bahnhof?",
+        "en": "Where is the station?"
+       },
+       [
+        "Où",
+        "Quand",
+        "Qui"
+       ]
+      ],
+      [
+       "___ vous parlez anglais ?",
+       "Est-ce que",
+       {
+        "de": "Sprechen Sie Englisch?",
+        "en": "Do you speak English?"
+       },
+       [
+        "Est-ce que",
+        "Qu'est-ce que",
+        "Où"
+       ]
+      ],
+      [
+       "Ça coûte ___ ?",
+       "combien",
+       {
+        "de": "Was kostet das?",
+        "en": "How much is it?"
+       },
+       [
+        "combien",
+        "comment",
+        "quand"
+       ]
+      ],
+      [
+       "Vous vous appelez ___ ?",
+       "comment",
+       {
+        "de": "Wie heißen Sie?",
+        "en": "What's your name?"
+       },
+       [
+        "comment",
+        "combien",
+        "qui"
+       ]
+      ],
+      [
+       "Le train part à ___ heure ?",
+       "quelle",
+       {
+        "de": "Um wie viel Uhr fährt der Zug?",
+        "en": "What time does the train leave?"
+       },
+       [
+        "quelle",
+        "quel",
+        "qui"
+       ]
+      ],
+      [
+       "___ est-ce ?",
+       "Qui",
+       {
+        "de": "Wer ist das?",
+        "en": "Who is it?"
+       },
+       null
+      ],
+      [
+       "Vous arrivez ___ ?",
+       "quand",
+       {
+        "de": "Wann kommen Sie an?",
+        "en": "When are you arriving?"
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g07",
+     "type": "grammar",
+     "title": {
+      "de": "aller (gehen) & faire (machen)",
+      "en": "aller (to go) & faire (to do)"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Zwei unregelmäßige Verben, die du ständig brauchst:"
+       },
+       {
+        "table": [
+         [
+          "Person",
+          "aller",
+          "faire"
+         ],
+         [
+          "je",
+          "vais",
+          "fais"
+         ],
+         [
+          "tu",
+          "vas",
+          "fais"
+         ],
+         [
+          "il / elle",
+          "va",
+          "fait"
+         ],
+         [
+          "nous",
+          "allons",
+          "faisons"
+         ],
+         [
+          "vous",
+          "allez",
+          "faites"
+         ],
+         [
+          "ils / elles",
+          "vont",
+          "font"
+         ]
+        ]
+       },
+       {
+        "p": "aller + Grundform = Zukunft: Je vais manger. (Ich werde essen. / Ich esse gleich.)"
+       },
+       {
+        "tip": "à + le wird zu au: Je vais au restaurant. à + la bleibt: Je vais à la gare."
+       }
+      ],
+      "en": [
+       {
+        "p": "Two irregular verbs you'll need all the time:"
+       },
+       {
+        "table": [
+         [
+          "Person",
+          "aller",
+          "faire"
+         ],
+         [
+          "je",
+          "vais",
+          "fais"
+         ],
+         [
+          "tu",
+          "vas",
+          "fais"
+         ],
+         [
+          "il / elle",
+          "va",
+          "fait"
+         ],
+         [
+          "nous",
+          "allons",
+          "faisons"
+         ],
+         [
+          "vous",
+          "allez",
+          "faites"
+         ],
+         [
+          "ils / elles",
+          "vont",
+          "font"
+         ]
+        ]
+       },
+       {
+        "p": "aller + infinitive = future: Je vais manger. (I'm going to eat.)"
+       },
+       {
+        "tip": "à + le becomes au: Je vais au restaurant. à + la stays: Je vais à la gare."
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "Je ___ à la gare.",
+       "vais",
+       {
+        "de": "Ich gehe zum Bahnhof.",
+        "en": "I'm going to the station."
+       },
+       [
+        "vais",
+        "va",
+        "vont"
+       ]
+      ],
+      [
+       "Comment ça ___ ?",
+       "va",
+       {
+        "de": "Wie geht's?",
+        "en": "How are you?"
+       },
+       [
+        "va",
+        "vas",
+        "vais"
+       ]
+      ],
+      [
+       "Qu'est-ce que vous ___ ?",
+       "faites",
+       {
+        "de": "Was machen Sie?",
+        "en": "What are you doing?"
+       },
+       [
+        "faites",
+        "faisons",
+        "font"
+       ]
+      ],
+      [
+       "Nous ___ au restaurant.",
+       "allons",
+       {
+        "de": "Wir gehen ins Restaurant.",
+        "en": "We're going to the restaurant."
+       },
+       [
+        "allons",
+        "allez",
+        "vont"
+       ]
+      ],
+      [
+       "Je vais ___ restaurant.",
+       "au",
+       {
+        "de": "Ich gehe ins Restaurant.",
+        "en": "I'm going to the restaurant."
+       },
+       [
+        "au",
+        "à le",
+        "à la"
+       ]
+      ],
+      [
+       "Ils ___ à Paris demain.",
+       "vont",
+       {
+        "de": "Sie fahren morgen nach Paris.",
+        "en": "They're going to Paris tomorrow."
+       },
+       null
+      ],
+      [
+       "Il ___ beau aujourd'hui.",
+       "fait",
+       {
+        "de": "Heute ist schönes Wetter.",
+        "en": "The weather is nice today."
+       },
+       null
+      ],
+      [
+       "Tu ___ où ?",
+       "vas",
+       {
+        "de": "Wohin gehst du?",
+        "en": "Where are you going?"
+       },
+       null
+      ]
+     ]
+    }
+   ],
+   "subtitle": {
+    "de": "Verben auf -er, Fragen stellen, aller & faire",
+    "en": "-er verbs, asking questions, aller & faire"
+   }
+  }
+ ]
+}

@@ -1,0 +1,3464 @@
+{
+ "id": "kn-IN",
+ "language": "kn",
+ "tag": "KN",
+ "name": {
+  "de": "Kannada",
+  "en": "Kannada"
+ },
+ "short": {
+  "de": "Kannada",
+  "en": "Kannada"
+ },
+ "variant": {
+  "de": "Kannada (Karnataka) in Kannada-Schrift, mit Umschrift",
+  "en": "Kannada (Karnataka) in Kannada script, with transliteration"
+ },
+ "level": "A1",
+ "coverage": {
+  "de": "A1 Teile 1–4 – wird erweitert",
+  "en": "A1 parts 1–4 – more coming"
+ },
+ "natives": [
+  "de",
+  "en"
+ ],
+ "romanization": {
+  "de": "Umschrift",
+  "en": "transliteration"
+ },
+ "accents": "āīūēōṭḍṇḷśṣṅñṁ",
+ "articles": [],
+ "equivalents": {},
+ "units": [
+  {
+   "id": "u0",
+   "title": {
+    "de": "Die Schrift: Kannada",
+    "en": "The script: Kannada"
+   },
+   "subtitle": {
+    "de": "Runde Buchstaben, eng verwandt mit Telugu",
+    "en": "Round letters, closely related to Telugu"
+   },
+   "lessons": [
+    {
+     "id": "s01",
+     "type": "grammar",
+     "title": {
+      "de": "So funktioniert die Kannada-Schrift",
+      "en": "How Kannada script works"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Kannada schreibt man von links nach rechts in runden Buchstaben, sehr ähnlich wie Telugu. Jeder Konsonant enthält ein kurzes „a“: ಕ = ka."
+       },
+       {
+        "p": "Andere Vokale ändern die Form: ಕಾ (kā), ಕಿ (ki), ಕು (ku), ಕೆ (ke), ಕೊ (ko). Fast jedes Wort endet auf einen Vokal."
+       },
+       {
+        "ex": [
+         [
+          [
+           "ಕನ್ನಡ",
+           "kannaḍa"
+          ],
+          "Kannada"
+         ],
+         [
+          [
+           "ನಮಸ್ಕಾರ",
+           "namaskāra"
+          ],
+          "hallo"
+         ],
+         [
+          [
+           "ಹಾಲು",
+           "hālu"
+          ],
+          "Milch"
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "Kannada is written from left to right in round letters, very similar to Telugu. Every consonant contains a short “a”: ಕ = ka."
+       },
+       {
+        "p": "Other vowels change the shape: ಕಾ (kā), ಕಿ (ki), ಕು (ku), ಕೆ (ke), ಕೊ (ko). Almost every word ends in a vowel."
+       },
+       {
+        "ex": [
+         [
+          [
+           "ಕನ್ನಡ",
+           "kannaḍa"
+          ],
+          "Kannada"
+         ],
+         [
+          [
+           "ನಮಸ್ಕಾರ",
+           "namaskāra"
+          ],
+          "hello"
+         ],
+         [
+          [
+           "ಹಾಲು",
+           "hālu"
+          ],
+          "milk"
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       {
+        "de": "Wie spricht man ಕ allein?",
+        "en": "How do you say ಕ on its own?"
+       },
+       "ka",
+       "",
+       [
+        "k",
+        "ka",
+        "kā"
+       ]
+      ],
+      [
+       "ಕಾ",
+       "kā",
+       "",
+       [
+        "ka",
+        "kā",
+        "ki"
+       ],
+       {
+        "de": "Wie spricht man das aus?",
+        "en": "How is this pronounced?"
+       }
+      ],
+      [
+       "ಕು",
+       "ku",
+       "",
+       [
+        "ku",
+        "ka",
+        "ke"
+       ],
+       {
+        "de": "Wie spricht man das aus?",
+        "en": "How is this pronounced?"
+       }
+      ],
+      [
+       {
+        "de": "Mit welcher Schrift ist Kannada eng verwandt?",
+        "en": "Which script is Kannada closely related to?"
+       },
+       "Telugu",
+       "",
+       [
+        "Telugu",
+        "Tamil",
+        "Devanagari"
+       ]
+      ],
+      [
+       "ಹಾಲು",
+       [
+        "ಹಾಲು",
+        "hālu"
+       ],
+       "",
+       null,
+       {
+        "de": "Schreib es in Umschrift (heißt: Milch)",
+        "en": "Write it in transliteration (means: milk)"
+       }
+      ]
+     ]
+    },
+    {
+     "id": "s02",
+     "type": "vocab",
+     "letters": true,
+     "title": {
+      "de": "Vokale",
+      "en": "Vowels"
+     },
+     "words": [
+      [
+       [
+        "ಅ",
+        "a"
+       ],
+       "kurzes a",
+       "short a"
+      ],
+      [
+       [
+        "ಆ",
+        "ā"
+       ],
+       "langes a",
+       "long a"
+      ],
+      [
+       [
+        "ಇ",
+        "i"
+       ],
+       "kurzes i",
+       "short i"
+      ],
+      [
+       [
+        "ಈ",
+        "ī"
+       ],
+       "langes i",
+       "long ee"
+      ],
+      [
+       [
+        "ಉ",
+        "u"
+       ],
+       "kurzes u",
+       "short u"
+      ],
+      [
+       [
+        "ಊ",
+        "ū"
+       ],
+       "langes u",
+       "long oo"
+      ],
+      [
+       [
+        "ಎ",
+        "e"
+       ],
+       "kurzes e",
+       "short e"
+      ],
+      [
+       [
+        "ಏ",
+        "ē"
+       ],
+       "langes e",
+       "long e"
+      ],
+      [
+       [
+        "ಐ",
+        "ai"
+       ],
+       "ai",
+       "ai"
+      ],
+      [
+       [
+        "ಒ",
+        "o"
+       ],
+       "kurzes o",
+       "short o"
+      ],
+      [
+       [
+        "ಓ",
+        "ō"
+       ],
+       "langes o",
+       "long o"
+      ],
+      [
+       [
+        "ಔ",
+        "au"
+       ],
+       "au",
+       "au"
+      ]
+     ]
+    },
+    {
+     "id": "s03",
+     "type": "vocab",
+     "letters": true,
+     "title": {
+      "de": "Wichtige Konsonanten",
+      "en": "Important consonants"
+     },
+     "words": [
+      [
+       [
+        "ಕ",
+        "ka"
+       ],
+       "k",
+       "k"
+      ],
+      [
+       [
+        "ಗ",
+        "ga"
+       ],
+       "g",
+       "g"
+      ],
+      [
+       [
+        "ಚ",
+        "ca"
+       ],
+       "tsch",
+       "ch"
+      ],
+      [
+       [
+        "ಜ",
+        "ja"
+       ],
+       "dsch",
+       "j"
+      ],
+      [
+       [
+        "ಟ",
+        "ṭa"
+       ],
+       "t (Zunge zurückgebogen)",
+       "t (tongue curled back)"
+      ],
+      [
+       [
+        "ಡ",
+        "ḍa"
+       ],
+       "d (Zunge zurückgebogen)",
+       "d (tongue curled back)"
+      ],
+      [
+       [
+        "ತ",
+        "ta"
+       ],
+       "t (an den Zähnen)",
+       "t (on the teeth)"
+      ],
+      [
+       [
+        "ದ",
+        "da"
+       ],
+       "d (an den Zähnen)",
+       "d (on the teeth)"
+      ],
+      [
+       [
+        "ನ",
+        "na"
+       ],
+       "n",
+       "n"
+      ],
+      [
+       [
+        "ಪ",
+        "pa"
+       ],
+       "p",
+       "p"
+      ],
+      [
+       [
+        "ಬ",
+        "ba"
+       ],
+       "b",
+       "b"
+      ],
+      [
+       [
+        "ಮ",
+        "ma"
+       ],
+       "m",
+       "m"
+      ],
+      [
+       [
+        "ಯ",
+        "ya"
+       ],
+       "j",
+       "y"
+      ],
+      [
+       [
+        "ರ",
+        "ra"
+       ],
+       "r",
+       "r"
+      ],
+      [
+       [
+        "ಲ",
+        "la"
+       ],
+       "l",
+       "l"
+      ],
+      [
+       [
+        "ವ",
+        "va"
+       ],
+       "w / v",
+       "v / w"
+      ],
+      [
+       [
+        "ಸ",
+        "sa"
+       ],
+       "s",
+       "s"
+      ],
+      [
+       [
+        "ಹ",
+        "ha"
+       ],
+       "h",
+       "h"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u1",
+   "title": {
+    "de": "Grundwortschatz",
+    "en": "Core words"
+   },
+   "subtitle": {
+    "de": "Die Wörter, die du überall brauchst",
+    "en": "The words you need everywhere"
+   },
+   "lessons": [
+    {
+     "id": "v01",
+     "type": "vocab",
+     "title": {
+      "de": "Begrüßen & Höflichkeit",
+      "en": "Greetings & politeness"
+     },
+     "notes": [
+      {
+       "de": "ನಮಸ್ಕಾರ passt immer, mit zusammengelegten Händen. Kannada spricht man vor allem in Karnataka (Bengaluru, Mysuru).",
+       "en": "ನಮಸ್ಕಾರ always works, with palms pressed together. Kannada is spoken mainly in Karnataka (Bengaluru, Mysuru)."
+      }
+     ],
+     "words": [
+      [
+       [
+        "ನಮಸ್ಕಾರ",
+        "namaskāra"
+       ],
+       "hallo",
+       "hello"
+      ],
+      [
+       [
+        "ಧನ್ಯವಾದಗಳು",
+        "dhanyavādagaḷu"
+       ],
+       "danke",
+       "thank you"
+      ],
+      [
+       [
+        "ದಯವಿಟ್ಟು",
+        "dayaviṭṭu"
+       ],
+       "bitte",
+       "please"
+      ],
+      [
+       [
+        "ಕ್ಷಮಿಸಿ",
+        "kṣamisi"
+       ],
+       "Entschuldigung",
+       "sorry / excuse me"
+      ],
+      [
+       [
+        "ಪರವಾಗಿಲ್ಲ",
+        "paravāgilla"
+       ],
+       "macht nichts / keine Ursache",
+       "never mind / you're welcome"
+      ],
+      [
+       [
+        "ಶುಭೋದಯ",
+        "śubhōdaya"
+       ],
+       "guten Morgen (förmlich)",
+       "good morning (formal)"
+      ],
+      [
+       [
+        "ಹೇಗಿದ್ದೀರಿ?",
+        "hēgiddīri?"
+       ],
+       "wie geht's?",
+       "how are you?"
+      ],
+      [
+       [
+        "ನಾನು ಚೆನ್ನಾಗಿದ್ದೇನೆ, ಧನ್ಯವಾದಗಳು",
+        "nānu cennāgiddēne, dhanyavādagaḷu"
+       ],
+       "gut, danke",
+       "fine, thanks"
+      ],
+      [
+       [
+        "ಹೋಗಿ ಬರುತ್ತೇನೆ",
+        "hōgi baruttēne"
+       ],
+       "tschüss (wörtlich: ich gehe und komme wieder)",
+       "bye (literally: I'll go and come back)"
+      ],
+      [
+       [
+        "ಆಮೇಲೆ ಸಿಗೋಣ",
+        "āmēle sigōṇa"
+       ],
+       "bis später",
+       "see you later"
+      ]
+     ]
+    },
+    {
+     "id": "v02",
+     "type": "vocab",
+     "title": {
+      "de": "Kleine Wörter",
+      "en": "Small words"
+     },
+     "words": [
+      [
+       [
+        "ಹೌದು",
+        "haudu"
+       ],
+       "ja",
+       "yes"
+      ],
+      [
+       [
+        "ಇಲ್ಲ",
+        "illa"
+       ],
+       "nein / nicht / gibt es nicht",
+       "no / not / there isn't"
+      ],
+      [
+       [
+        "ಅಲ್ಲ",
+        "alla"
+       ],
+       "ist nicht (so)",
+       "isn't (so)"
+      ],
+      [
+       [
+        "ಮತ್ತು",
+        "mattu"
+       ],
+       "und",
+       "and"
+      ],
+      [
+       [
+        "ಆದರೆ",
+        "ādare"
+       ],
+       "aber",
+       "but"
+      ],
+      [
+       [
+        "ಅಥವಾ",
+        "athavā"
+       ],
+       "oder",
+       "or"
+      ],
+      [
+       [
+        "ಜೊತೆ",
+        "jote"
+       ],
+       "mit",
+       "with"
+      ],
+      [
+       [
+        "ತುಂಬಾ",
+        "tumbā"
+       ],
+       "sehr",
+       "very"
+      ],
+      [
+       [
+        "ಇಲ್ಲಿ",
+        "illi"
+       ],
+       "hier",
+       "here"
+      ],
+      [
+       [
+        "ಅಲ್ಲಿ",
+        "alli"
+       ],
+       "dort",
+       "there"
+      ],
+      [
+       [
+        "ಕೂಡ",
+        "kūḍa"
+       ],
+       "auch",
+       "also / too"
+      ],
+      [
+       [
+        "ಬಹುಶಃ",
+        "bahuśaḥ"
+       ],
+       "vielleicht",
+       "maybe"
+      ]
+     ]
+    },
+    {
+     "id": "v03",
+     "type": "vocab",
+     "title": {
+      "de": "Personen",
+      "en": "People"
+     },
+     "notes": [
+      {
+       "de": "ನೀವು ist die höfliche Form (Sie), ನೀನು die vertraute. Kannada unterscheidet „er“ (ಅವನು) und „sie“ (ಅವಳು); höflich sagt man für beide ಅವರು.",
+       "en": "ನೀವು is the polite “you”, ನೀನು the familiar one. Kannada distinguishes “he” (ಅವನು) and “she” (ಅವಳು); politely you say ಅವರು for both."
+      }
+     ],
+     "words": [
+      [
+       [
+        "ನಾನು",
+        "nānu"
+       ],
+       "ich",
+       "I"
+      ],
+      [
+       [
+        "ನೀನು",
+        "nīnu"
+       ],
+       "du",
+       "you (informal)"
+      ],
+      [
+       [
+        "ನೀವು",
+        "nīvu"
+       ],
+       "Sie (höflich)",
+       "you (polite)"
+      ],
+      [
+       [
+        "ಅವನು",
+        "avanu"
+       ],
+       "er",
+       "he"
+      ],
+      [
+       [
+        "ಅವಳು",
+        "avaḷu"
+       ],
+       "sie (eine Person)",
+       "she"
+      ],
+      [
+       [
+        "ನಾವು",
+        "nāvu"
+       ],
+       "wir",
+       "we"
+      ],
+      [
+       [
+        "ಅವರು",
+        "avaru"
+       ],
+       "sie (mehrere)",
+       "they"
+      ],
+      [
+       [
+        "ವ್ಯಕ್ತಿ",
+        "vyakti"
+       ],
+       "die Person",
+       "the person"
+      ],
+      [
+       [
+        "ಗಂಡಸು",
+        "gaṇḍasu"
+       ],
+       "der Mann",
+       "the man"
+      ],
+      [
+       [
+        "ಹೆಂಗಸು",
+        "heṅgasu"
+       ],
+       "die Frau",
+       "the woman"
+      ],
+      [
+       [
+        "ಸ್ನೇಹಿತ",
+        "snēhita"
+       ],
+       "der Freund",
+       "the friend"
+      ]
+     ]
+    },
+    {
+     "id": "v04",
+     "type": "vocab",
+     "title": {
+      "de": "Fragewörter",
+      "en": "Question words"
+     },
+     "words": [
+      [
+       [
+        "ಎಲ್ಲಿ",
+        "elli"
+       ],
+       "wo",
+       "where"
+      ],
+      [
+       [
+        "ಏನು",
+        "ēnu"
+       ],
+       "was",
+       "what"
+      ],
+      [
+       [
+        "ಯಾರು",
+        "yāru"
+       ],
+       "wer",
+       "who"
+      ],
+      [
+       [
+        "ಯಾವಾಗ",
+        "yāvāga"
+       ],
+       "wann",
+       "when"
+      ],
+      [
+       [
+        "ಹೇಗೆ",
+        "hēge"
+       ],
+       "wie",
+       "how"
+      ],
+      [
+       [
+        "ಎಷ್ಟು",
+        "eṣṭu"
+       ],
+       "wie viel",
+       "how much"
+      ],
+      [
+       [
+        "ಯಾವುದು",
+        "yāvudu"
+       ],
+       "welche(r, s)",
+       "which"
+      ],
+      [
+       [
+        "ಯಾಕೆ",
+        "yāke"
+       ],
+       "warum",
+       "why"
+      ],
+      [
+       [
+        "ಏಕೆಂದರೆ",
+        "ēkendare"
+       ],
+       "weil",
+       "because"
+      ],
+      [
+       [
+        "ಎಲ್ಲಿಂದ",
+        "ellinda"
+       ],
+       "woher",
+       "where from"
+      ],
+      [
+       [
+        "ಎಷ್ಟು ಗಂಟೆಗೆ",
+        "eṣṭu gaṇṭege"
+       ],
+       "um wie viel Uhr",
+       "at what time"
+      ]
+     ]
+    },
+    {
+     "id": "v05",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Verben 1",
+      "en": "Key verbs 1"
+     },
+     "notes": [
+      {
+       "de": "Die Verben stehen in der Grundform (Befehlsform), wie im Wörterbuch: ಹೋಗು (geh), ಬಾ (komm).",
+       "en": "The verbs are given in their basic (imperative) form, as in a dictionary: ಹೋಗು (go), ಬಾ (come)."
+      }
+     ],
+     "words": [
+      [
+       [
+        "ಇರು",
+        "iru"
+       ],
+       "sein",
+       "to be"
+      ],
+      [
+       [
+        "ಬೇಕು",
+        "bēku"
+       ],
+       "gewünscht / nötig (ನನಗೆ … ಬೇಕು = ich möchte …)",
+       "wanted / needed (ನನಗೆ … ಬೇಕು = I'd like …)"
+      ],
+      [
+       [
+        "ಹೋಗು",
+        "hōgu"
+       ],
+       "gehen",
+       "to go"
+      ],
+      [
+       [
+        "ಬಾ",
+        "bā"
+       ],
+       "kommen",
+       "to come"
+      ],
+      [
+       [
+        "ಮಾತಾಡು",
+        "mātāḍu"
+       ],
+       "sprechen",
+       "to speak"
+      ],
+      [
+       [
+        "ತಿನ್ನು",
+        "tinnu"
+       ],
+       "essen",
+       "to eat"
+      ],
+      [
+       [
+        "ಕುಡಿ",
+        "kuḍi"
+       ],
+       "trinken",
+       "to drink"
+      ],
+      [
+       [
+        "ಮಾಡು",
+        "māḍu"
+       ],
+       "machen / tun",
+       "to do / to make"
+      ],
+      [
+       [
+        "ವಾಸಿಸು",
+        "vāsisu"
+       ],
+       "wohnen",
+       "to live (reside)"
+      ],
+      [
+       [
+        "ಕೊಡು",
+        "koḍu"
+       ],
+       "geben",
+       "to give"
+      ]
+     ]
+    },
+    {
+     "id": "v06",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Verben 2",
+      "en": "Key verbs 2"
+     },
+     "words": [
+      [
+       [
+        "ಅರ್ಥವಾಗು",
+        "arthavāgu"
+       ],
+       "verstanden werden (ನನಗೆ ಅರ್ಥವಾಯಿತು = ich habe verstanden)",
+       "to be understood (ನನಗೆ ಅರ್ಥವಾಯಿತು = I've understood)"
+      ],
+      [
+       [
+        "ಗೊತ್ತು",
+        "gottu"
+       ],
+       "bekannt (ನನಗೆ ಗೊತ್ತು = ich weiß)",
+       "known (ನನಗೆ ಗೊತ್ತು = I know)"
+      ],
+      [
+       [
+        "ಅಗತ್ಯ",
+        "agatya"
+       ],
+       "der Bedarf / nötig",
+       "need / necessary"
+      ],
+      [
+       [
+        "ಹಣ ಕೊಡು",
+        "haṇa koḍu"
+       ],
+       "bezahlen",
+       "to pay"
+      ],
+      [
+       [
+        "ಕೊಳ್ಳು",
+        "koḷḷu"
+       ],
+       "kaufen",
+       "to buy"
+      ],
+      [
+       [
+        "ಇಷ್ಟ",
+        "iṣṭa"
+       ],
+       "die Vorliebe (ನನಗೆ ಇಷ್ಟ = ich mag es)",
+       "liking (ನನಗೆ ಇಷ್ಟ = I like it)"
+      ],
+      [
+       [
+        "ನೋಡು",
+        "nōḍu"
+       ],
+       "sehen",
+       "to see"
+      ],
+      [
+       [
+        "ಕೆಲಸ ಮಾಡು",
+        "kelasa māḍu"
+       ],
+       "arbeiten",
+       "to work"
+      ],
+      [
+       [
+        "ಓದು",
+        "ōdu"
+       ],
+       "lesen",
+       "to read"
+      ],
+      [
+       [
+        "ಬರೆ",
+        "bare"
+       ],
+       "schreiben",
+       "to write"
+      ],
+      [
+       [
+        "ಕೇಳು",
+        "kēḷu"
+       ],
+       "hören",
+       "to hear"
+      ],
+      [
+       [
+        "ಮಲಗು",
+        "malagu"
+       ],
+       "schlafen",
+       "to sleep"
+      ]
+     ]
+    },
+    {
+     "id": "v07",
+     "type": "vocab",
+     "title": {
+      "de": "Zahlen 0–10",
+      "en": "Numbers 0–10"
+     },
+     "words": [
+      [
+       [
+        "ಸೊನ್ನೆ",
+        "sonne"
+       ],
+       "null",
+       "zero"
+      ],
+      [
+       [
+        "ಒಂದು",
+        "ondu"
+       ],
+       "eins",
+       "one"
+      ],
+      [
+       [
+        "ಎರಡು",
+        "eraḍu"
+       ],
+       "zwei",
+       "two"
+      ],
+      [
+       [
+        "ಮೂರು",
+        "mūru"
+       ],
+       "drei",
+       "three"
+      ],
+      [
+       [
+        "ನಾಲ್ಕು",
+        "nālku"
+       ],
+       "vier",
+       "four"
+      ],
+      [
+       [
+        "ಐದು",
+        "aidu"
+       ],
+       "fünf",
+       "five"
+      ],
+      [
+       [
+        "ಆರು",
+        "āru"
+       ],
+       "sechs",
+       "six"
+      ],
+      [
+       [
+        "ಏಳು",
+        "ēḷu"
+       ],
+       "sieben",
+       "seven"
+      ],
+      [
+       [
+        "ಎಂಟು",
+        "eṇṭu"
+       ],
+       "acht",
+       "eight"
+      ],
+      [
+       [
+        "ಒಂಬತ್ತು",
+        "ombattu"
+       ],
+       "neun",
+       "nine"
+      ],
+      [
+       [
+        "ಹತ್ತು",
+        "hattu"
+       ],
+       "zehn",
+       "ten"
+      ],
+      [
+       [
+        "ಸಂಖ್ಯೆ",
+        "saṅkhye"
+       ],
+       "die Zahl / die Nummer",
+       "the number"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u2",
+   "title": {
+    "de": "Erste Grammatik",
+    "en": "First grammar"
+   },
+   "lessons": [
+    {
+     "id": "g01",
+     "type": "grammar",
+     "title": {
+      "de": "Ich bin …: ohne „sein“",
+      "en": "I am …: without “to be”"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Zwischen zwei Nomen steht kein „sein“. Das Verb steht immer am Satzende."
+       },
+       {
+        "ex": [
+         [
+          [
+           "ನಾನು ಜರ್ಮನ್.",
+           "nānu jarman."
+          ],
+          "Ich (bin) Deutsche(r)."
+         ],
+         [
+          [
+           "ಇದು ನನ್ನ ಸ್ನೇಹಿತ.",
+           "idu nanna snēhita."
+          ],
+          "Das (ist) mein Freund."
+         ],
+         [
+          [
+           "ಅವಳು ಡಾಕ್ಟರ್.",
+           "avaḷu ḍākṭar."
+          ],
+          "Sie (ist) Ärztin."
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "There's no “to be” between two nouns. The verb always comes last."
+       },
+       {
+        "ex": [
+         [
+          [
+           "ನಾನು ಜರ್ಮನ್.",
+           "nānu jarman."
+          ],
+          "I (am) German."
+         ],
+         [
+          [
+           "ಇದು ನನ್ನ ಸ್ನೇಹಿತ.",
+           "idu nanna snēhita."
+          ],
+          "This (is) my friend."
+         ],
+         [
+          [
+           "ಅವಳು ಡಾಕ್ಟರ್.",
+           "avaḷu ḍākṭar."
+          ],
+          "She (is a) doctor."
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       {
+        "de": "Ich bin Deutsche(r).",
+        "en": "I'm German."
+       },
+       [
+        "ನಾನು ಜರ್ಮನ್.",
+        "nānu jarman."
+       ],
+       "",
+       [
+        [
+         "ನಾನು ಜರ್ಮನ್.",
+         "nānu jarman."
+        ],
+        [
+         "ನಾನು ಇರು ಜರ್ಮನ್.",
+         "nānu iru jarman."
+        ]
+       ],
+       {
+        "de": "Wähle den richtigen Satz",
+        "en": "Choose the correct sentence"
+       }
+      ],
+      [
+       [
+        "___ ನನ್ನ ಸ್ನೇಹಿತ.",
+        "___ nanna snēhita."
+       ],
+       [
+        "ಇದು",
+        "idu"
+       ],
+       {
+        "de": "Das ist mein Freund.",
+        "en": "This is my friend."
+       },
+       [
+        [
+         "ಇದು",
+         "idu"
+        ],
+        [
+         "ಯಾವುದು",
+         "yāvudu"
+        ]
+       ]
+      ],
+      [
+       [
+        "ಇದು ___?",
+        "idu ___?"
+       ],
+       [
+        "ಏನು",
+        "ēnu"
+       ],
+       {
+        "de": "Was ist das?",
+        "en": "What is this?"
+       },
+       [
+        [
+         "ಏನು",
+         "ēnu"
+        ],
+        [
+         "ಎಲ್ಲಿ",
+         "elli"
+        ]
+       ]
+      ],
+      [
+       [
+        "ನನ್ನ ___ ರವಿ.",
+        "nanna ___ ravi."
+       ],
+       [
+        "ಹೆಸರು",
+        "hesaru"
+       ],
+       {
+        "de": "Ich heiße Ravi.",
+        "en": "My name is Ravi."
+       },
+       [
+        [
+         "ಹೆಸರು",
+         "hesaru"
+        ],
+        [
+         "ನಾನು",
+         "nānu"
+        ]
+       ]
+      ],
+      [
+       [
+        "___ ಡಾಕ್ಟರ್.",
+        "___ ḍākṭar."
+       ],
+       [
+        "ಅವಳು",
+        "avaḷu"
+       ],
+       {
+        "de": "Sie ist Ärztin.",
+        "en": "She's a doctor."
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g02",
+     "type": "grammar",
+     "title": {
+      "de": "Endungen für Orte: -ಅಲ್ಲಿ, -ಇಂದ, -ಗೆ",
+      "en": "Place endings: -ಅಲ್ಲಿ, -ಇಂದ, -ಗೆ"
+     },
+     "explanation": {
+      "de": [
+       {
+        "table": [
+         [
+          "Endung",
+          "Bedeutung",
+          "Beispiel"
+         ],
+         [
+          [
+           "-ನಲ್ಲಿ / -ಅಲ್ಲಿ",
+           "-nalli / -alli"
+          ],
+          "in",
+          [
+           "ಬೆಂಗಳೂರಿನಲ್ಲಿ",
+           "beṅgaḷūrinalli"
+          ]
+         ],
+         [
+          [
+           "-ಇಂದ",
+           "-inda"
+          ],
+          "aus, von",
+          [
+           "ಜರ್ಮನಿಯಿಂದ",
+           "jarmaniyinda"
+          ]
+         ],
+         [
+          [
+           "-ಗೆ",
+           "-ge"
+          ],
+          "nach, zu",
+          [
+           "ಮೈಸೂರಿಗೆ",
+           "maisūrige"
+          ]
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "table": [
+         [
+          "Ending",
+          "Meaning",
+          "Example"
+         ],
+         [
+          [
+           "-ನಲ್ಲಿ / -ಅಲ್ಲಿ",
+           "-nalli / -alli"
+          ],
+          "in",
+          [
+           "ಬೆಂಗಳೂರಿನಲ್ಲಿ",
+           "beṅgaḷūrinalli"
+          ]
+         ],
+         [
+          [
+           "-ಇಂದ",
+           "-inda"
+          ],
+          "from",
+          [
+           "ಜರ್ಮನಿಯಿಂದ",
+           "jarmaniyinda"
+          ]
+         ],
+         [
+          [
+           "-ಗೆ",
+           "-ge"
+          ],
+          "to",
+          [
+           "ಮೈಸೂರಿಗೆ",
+           "maisūrige"
+          ]
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       [
+        "ನಾನು ಬೆಂಗಳೂರಿನ___ ವಾಸಿಸುತ್ತೇನೆ.",
+        "nānu beṅgaḷūrina___ vāsisuttēne."
+       ],
+       [
+        "ಲ್ಲಿ",
+        "lli"
+       ],
+       {
+        "de": "Ich wohne in Bengaluru.",
+        "en": "I live in Bengaluru."
+       },
+       [
+        [
+         "ಲ್ಲಿ",
+         "lli"
+        ],
+        [
+         "ಗೆ",
+         "ge"
+        ]
+       ]
+      ],
+      [
+       [
+        "ನಾನು ಜರ್ಮನಿಯ___ ಬಂದಿದ್ದೇನೆ.",
+        "nānu jarmaniya___ bandiddēne."
+       ],
+       [
+        "ಇಂದ",
+        "inda"
+       ],
+       {
+        "de": "Ich komme aus Deutschland.",
+        "en": "I've come from Germany."
+       },
+       [
+        [
+         "ಇಂದ",
+         "inda"
+        ],
+        [
+         "ಗೆ",
+         "ge"
+        ]
+       ]
+      ],
+      [
+       [
+        "ನಾನು ಮೈಸೂರಿ___ ಹೋಗುತ್ತೇನೆ.",
+        "nānu maisūri___ hōguttēne."
+       ],
+       [
+        "ಗೆ",
+        "ge"
+       ],
+       {
+        "de": "Ich fahre nach Mysuru.",
+        "en": "I'm going to Mysuru."
+       },
+       [
+        [
+         "ಲ್ಲಿ",
+         "lli"
+        ],
+        [
+         "ಗೆ",
+         "ge"
+        ]
+       ]
+      ],
+      [
+       {
+        "de": "Ich trinke Kaffee.",
+        "en": "I drink coffee."
+       },
+       [
+        "ನಾನು ಕಾಫಿ ಕುಡಿಯುತ್ತೇನೆ.",
+        "nānu kāphi kuḍiyuttēne."
+       ],
+       "",
+       [
+        [
+         "ನಾನು ಕಾಫಿ ಕುಡಿಯುತ್ತೇನೆ.",
+         "nānu kāphi kuḍiyuttēne."
+        ],
+        [
+         "ನಾನು ಕುಡಿಯುತ್ತೇನೆ ಕಾಫಿ.",
+         "nānu kuḍiyuttēne kāphi."
+        ]
+       ],
+       {
+        "de": "Wähle den richtigen Satz",
+        "en": "Choose the correct sentence"
+       }
+      ],
+      [
+       [
+        "ನೀವು ಎಲ್ಲಿ___ ಬಂದಿದ್ದೀರಿ?",
+        "nīvu elli___ bandiddīri?"
+       ],
+       [
+        "ಂದ",
+        "nda"
+       ],
+       {
+        "de": "Woher kommen Sie?",
+        "en": "Where are you from?"
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g03",
+     "type": "grammar",
+     "title": {
+      "de": "Verneinung & Fragen",
+      "en": "Negation & questions"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "ಅಲ್ಲ verneint „etwas sein“ (ist kein …), ಇಲ್ಲ verneint „da sein / es gibt“. Ein -ಆ / -ಏ am Ende macht eine Ja/Nein-Frage."
+       },
+       {
+        "ex": [
+         [
+          [
+           "ಅದು ನನ್ನ ಚೀಲ ಅಲ್ಲ.",
+           "adu nanna cīla alla."
+          ],
+          "Das ist nicht meine Tasche."
+         ],
+         [
+          [
+           "ತೊಂದರೆ ಇಲ್ಲ.",
+           "tondare illa."
+          ],
+          "Kein Problem."
+         ],
+         [
+          [
+           "ದೂರವೇ?",
+           "dūravē?"
+          ],
+          "Ist es weit?"
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "ಅಲ್ಲ negates “being something” (isn't a …), ಇಲ್ಲ negates “being there / there is”. An -ಆ / -ಏ at the end makes a yes/no question."
+       },
+       {
+        "ex": [
+         [
+          [
+           "ಅದು ನನ್ನ ಚೀಲ ಅಲ್ಲ.",
+           "adu nanna cīla alla."
+          ],
+          "That's not my bag."
+         ],
+         [
+          [
+           "ತೊಂದರೆ ಇಲ್ಲ.",
+           "tondare illa."
+          ],
+          "No problem."
+         ],
+         [
+          [
+           "ದೂರವೇ?",
+           "dūravē?"
+          ],
+          "Is it far?"
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       [
+        "ತೊಂದರೆ ___.",
+        "tondare ___."
+       ],
+       [
+        "ಇಲ್ಲ",
+        "illa"
+       ],
+       {
+        "de": "Kein Problem.",
+        "en": "No problem."
+       },
+       [
+        [
+         "ಇಲ್ಲ",
+         "illa"
+        ],
+        [
+         "ಅಲ್ಲ",
+         "alla"
+        ]
+       ]
+      ],
+      [
+       [
+        "ಅದು ನನ್ನ ಚೀಲ ___.",
+        "adu nanna cīla ___."
+       ],
+       [
+        "ಅಲ್ಲ",
+        "alla"
+       ],
+       {
+        "de": "Das ist nicht meine Tasche.",
+        "en": "That's not my bag."
+       },
+       [
+        [
+         "ಇಲ್ಲ",
+         "illa"
+        ],
+        [
+         "ಅಲ್ಲ",
+         "alla"
+        ]
+       ]
+      ],
+      [
+       [
+        "ನನಗೆ ಗೊತ್ತಿ___.",
+        "nanage gotti___."
+       ],
+       [
+        "ಲ್ಲ",
+        "lla"
+       ],
+       {
+        "de": "Ich weiß nicht.",
+        "en": "I don't know."
+       },
+       [
+        [
+         "ಲ್ಲ",
+         "lla"
+        ],
+        [
+         "ದೆ",
+         "de"
+        ]
+       ]
+      ],
+      [
+       [
+        "ಶೌಚಾಲಯ ___?",
+        "śaucālaya ___?"
+       ],
+       [
+        "ಎಲ್ಲಿದೆ",
+        "ellide"
+       ],
+       {
+        "de": "Wo ist die Toilette?",
+        "en": "Where is the toilet?"
+       },
+       [
+        [
+         "ಎಲ್ಲಿದೆ",
+         "ellide"
+        ],
+        [
+         "ಏನು",
+         "ēnu"
+        ]
+       ]
+      ],
+      [
+       [
+        "ನಿಮ್ಮ ಹೆಸರೇ___?",
+        "nimma hesarē___?"
+       ],
+       [
+        "ನು",
+        "nu"
+       ],
+       {
+        "de": "Wie heißen Sie?",
+        "en": "What's your name?"
+       },
+       null
+      ]
+     ]
+    }
+   ],
+   "subtitle": {
+    "de": "Ohne „sein“, Endungen für Orte, ಇಲ್ಲ / ಅಲ್ಲ & -ಆ",
+    "en": "without “to be”, endings for places, ಇಲ್ಲ / ಅಲ್ಲ & -ಆ"
+   }
+  },
+  {
+   "id": "u3",
+   "title": {
+    "de": "Einfache Bitten & Fragen",
+    "en": "Simple requests & questions"
+   },
+   "subtitle": {
+    "de": "Wo bin ich? Wo ist …? Können Sie bitte …? Uhrzeit, Datum, bestellen, bezahlen, Fahrkarten",
+    "en": "Where am I? Where is …? Can you please …? Time, date, ordering, paying, tickets"
+   },
+   "lessons": [
+    {
+     "id": "v08",
+     "type": "vocab",
+     "title": {
+      "de": "Wo bin ich? Wo ist …?",
+      "en": "Where am I? Where is …?"
+     },
+     "words": [
+      [
+       [
+        "ನಾನು ಎಲ್ಲಿದ್ದೇನೆ?",
+        "nānu elliddēne?"
+       ],
+       "wo bin ich?",
+       "where am I?"
+      ],
+      [
+       [
+        "ನಾನು ದಾರಿ ತಪ್ಪಿದ್ದೇನೆ",
+        "nānu dāri tappiddēne"
+       ],
+       "ich habe mich verlaufen",
+       "I'm lost"
+      ],
+      [
+       [
+        "ಶೌಚಾಲಯ ಎಲ್ಲಿದೆ?",
+        "śaucālaya ellide?"
+       ],
+       "wo ist die Toilette?",
+       "where is the toilet?"
+      ],
+      [
+       [
+        "ಶೌಚಾಲಯ",
+        "śaucālaya"
+       ],
+       "die Toilette",
+       "the toilet"
+      ],
+      [
+       [
+        "… ಎಲ್ಲಿದೆ?",
+        "… ellide?"
+       ],
+       "wo ist …?",
+       "where is …?"
+      ],
+      [
+       [
+        "ದೂರವೇ?",
+        "dūravē?"
+       ],
+       "ist es weit?",
+       "is it far?"
+      ],
+      [
+       [
+        "ಎಡ",
+        "eḍa"
+       ],
+       "links",
+       "(on the) left"
+      ],
+      [
+       [
+        "ಬಲ",
+        "bala"
+       ],
+       "rechts",
+       "(on the) right"
+      ],
+      [
+       [
+        "ನೇರವಾಗಿ",
+        "nēravāgi"
+       ],
+       "geradeaus",
+       "straight ahead"
+      ],
+      [
+       [
+        "ಹತ್ತಿರ",
+        "hattira"
+       ],
+       "nah / in der Nähe",
+       "near / close by"
+      ],
+      [
+       [
+        "ದೂರ",
+        "dūra"
+       ],
+       "weit weg",
+       "far away"
+      ],
+      [
+       [
+        "ನಕ್ಷೆ",
+        "nakṣe"
+       ],
+       "die Landkarte / der Stadtplan",
+       "the map"
+      ]
+     ]
+    },
+    {
+     "id": "v09",
+     "type": "vocab",
+     "title": {
+      "de": "Können Sie bitte …? Einfache Bitten",
+      "en": "Can you please …? Simple requests"
+     },
+     "words": [
+      [
+       [
+        "ನನಗೆ ಸಹಾಯ ಮಾಡುತ್ತೀರಾ?",
+        "nanage sahāya māḍuttīrā?"
+       ],
+       "können Sie mir helfen?",
+       "can you help me?"
+      ],
+      [
+       [
+        "ಸಹಾಯ!",
+        "sahāya!"
+       ],
+       "Hilfe!",
+       "help!"
+      ],
+      [
+       [
+        "ಹೇಳಿ …",
+        "hēḷi …"
+       ],
+       "sagen Sie (mir) …",
+       "please tell (me) …"
+      ],
+      [
+       [
+        "ತೋರಿಸಿ",
+        "tōrisi"
+       ],
+       "zeigen Sie es (mir)",
+       "please show (me)"
+      ],
+      [
+       [
+        "ಬರೆದು ಕೊಡಿ",
+        "baredu koḍi"
+       ],
+       "schreiben Sie es mir auf",
+       "please write it down for me"
+      ],
+      [
+       [
+        "ನಾನು … ಮಾಡಬಹುದೇ?",
+        "nānu … māḍabahudē?"
+       ],
+       "darf ich …?",
+       "may I …?"
+      ],
+      [
+       [
+        "ನಿಮ್ಮ ಬಳಿ … ಇದೆಯೇ?",
+        "nimma baḷi … ideyē?"
+       ],
+       "haben Sie …?",
+       "do you have …?"
+      ],
+      [
+       [
+        "ನನಗೆ … ಬೇಕು",
+        "nanage … bēku"
+       ],
+       "ich hätte gern …",
+       "I'd like …"
+      ],
+      [
+       [
+        "ನನಗೆ … ಅಗತ್ಯವಿದೆ",
+        "nanage … agatyavide"
+       ],
+       "ich brauche …",
+       "I need …"
+      ],
+      [
+       [
+        "ಒಂದು ನಿಮಿಷ",
+        "ondu nimiṣa"
+       ],
+       "einen Moment, bitte",
+       "one moment, please"
+      ],
+      [
+       [
+        "ಸ್ವಲ್ಪ ದಾರಿ ಬಿಡಿ",
+        "svalpa dāri biḍi"
+       ],
+       "Entschuldigung, darf ich mal?",
+       "excuse me (may I get past?)"
+      ]
+     ]
+    },
+    {
+     "id": "v10",
+     "type": "vocab",
+     "title": {
+      "de": "Wenn du nicht verstehst",
+      "en": "When you don't understand"
+     },
+     "words": [
+      [
+       [
+        "ನನಗೆ ಅರ್ಥವಾಗಲಿಲ್ಲ",
+        "nanage arthavāgalilla"
+       ],
+       "ich verstehe nicht",
+       "I don't understand"
+      ],
+      [
+       [
+        "ಮತ್ತೊಮ್ಮೆ ಹೇಳಿ",
+        "mattomme hēḷi"
+       ],
+       "bitte noch einmal sagen",
+       "please say it again"
+      ],
+      [
+       [
+        "ನಿಧಾನವಾಗಿ ಮಾತಾಡಿ",
+        "nidhānavāgi mātāḍi"
+       ],
+       "bitte langsam sprechen",
+       "please speak slowly"
+      ],
+      [
+       [
+        "ನೀವು ಇಂಗ್ಲಿಷ್ ಮಾತಾಡುತ್ತೀರಾ?",
+        "nīvu iṅgliṣ mātāḍuttīrā?"
+       ],
+       "sprechen Sie Englisch?",
+       "do you speak English?"
+      ],
+      [
+       [
+        "ನನಗೆ ಗೊತ್ತಿಲ್ಲ",
+        "nanage gottilla"
+       ],
+       "ich weiß nicht",
+       "I don't know"
+      ],
+      [
+       [
+        "… ಅನ್ನು ಕನ್ನಡದಲ್ಲಿ ಏನು ಹೇಳುತ್ತಾರೆ?",
+        "… annu kannaḍadalli ēnu hēḷuttāre?"
+       ],
+       "wie sagt man … auf Kannada?",
+       "how do you say … in Kannada?"
+      ],
+      [
+       [
+        "… ಅಂದರೆ ಏನು?",
+        "… andare ēnu?"
+       ],
+       "was bedeutet …?",
+       "what does … mean?"
+      ],
+      [
+       [
+        "ಪದ",
+        "pada"
+       ],
+       "das Wort",
+       "the word"
+      ],
+      [
+       [
+        "ಸರಿ",
+        "sari"
+       ],
+       "in Ordnung / okay",
+       "OK / all right"
+      ],
+      [
+       [
+        "ಖಂಡಿತ",
+        "khaṇḍita"
+       ],
+       "klar / natürlich",
+       "sure / of course"
+      ],
+      [
+       [
+        "ತೊಂದರೆ ಇಲ್ಲ",
+        "tondare illa"
+       ],
+       "kein Problem",
+       "no problem"
+      ]
+     ]
+    },
+    {
+     "id": "v11",
+     "type": "vocab",
+     "title": {
+      "de": "Zahlen 11–30",
+      "en": "Numbers 11–30"
+     },
+     "words": [
+      [
+       [
+        "ಹನ್ನೊಂದು",
+        "hannondu"
+       ],
+       "elf",
+       "eleven"
+      ],
+      [
+       [
+        "ಹನ್ನೆರಡು",
+        "hanneraḍu"
+       ],
+       "zwölf",
+       "twelve"
+      ],
+      [
+       [
+        "ಹದಿಮೂರು",
+        "hadimūru"
+       ],
+       "dreizehn",
+       "thirteen"
+      ],
+      [
+       [
+        "ಹದಿನಾಲ್ಕು",
+        "hadinālku"
+       ],
+       "vierzehn",
+       "fourteen"
+      ],
+      [
+       [
+        "ಹದಿನೈದು",
+        "hadinaidu"
+       ],
+       "fünfzehn",
+       "fifteen"
+      ],
+      [
+       [
+        "ಹದಿನಾರು",
+        "hadināru"
+       ],
+       "sechzehn",
+       "sixteen"
+      ],
+      [
+       [
+        "ಹದಿನೇಳು",
+        "hadinēḷu"
+       ],
+       "siebzehn",
+       "seventeen"
+      ],
+      [
+       [
+        "ಹದಿನೆಂಟು",
+        "hadineṇṭu"
+       ],
+       "achtzehn",
+       "eighteen"
+      ],
+      [
+       [
+        "ಹತ್ತೊಂಬತ್ತು",
+        "hattombattu"
+       ],
+       "neunzehn",
+       "nineteen"
+      ],
+      [
+       [
+        "ಇಪ್ಪತ್ತು",
+        "ippattu"
+       ],
+       "zwanzig",
+       "twenty"
+      ],
+      [
+       [
+        "ಇಪ್ಪತ್ತೊಂದು",
+        "ippattondu"
+       ],
+       "einundzwanzig",
+       "twenty-one"
+      ],
+      [
+       [
+        "ಮೂವತ್ತು",
+        "mūvattu"
+       ],
+       "dreißig",
+       "thirty"
+      ]
+     ]
+    },
+    {
+     "id": "v12",
+     "type": "vocab",
+     "title": {
+      "de": "Wie spät ist es?",
+      "en": "What time is it?"
+     },
+     "words": [
+      [
+       [
+        "ಗಂಟೆ ಎಷ್ಟು?",
+        "gaṇṭe eṣṭu?"
+       ],
+       "wie spät ist es?",
+       "what time is it?"
+      ],
+      [
+       [
+        "ಗಂಟೆ",
+        "gaṇṭe"
+       ],
+       "die Stunde / die Uhr",
+       "the hour / o'clock"
+      ],
+      [
+       [
+        "ನಿಮಿಷ",
+        "nimiṣa"
+       ],
+       "die Minute",
+       "the minute"
+      ],
+      [
+       [
+        "ಅರ್ಧ",
+        "ardha"
+       ],
+       "halb",
+       "half"
+      ],
+      [
+       [
+        "ಈಗ",
+        "īga"
+       ],
+       "jetzt",
+       "now"
+      ],
+      [
+       [
+        "ಆಮೇಲೆ",
+        "āmēle"
+       ],
+       "später",
+       "later"
+      ],
+      [
+       [
+        "ಮೊದಲು",
+        "modalu"
+       ],
+       "vorher",
+       "before"
+      ],
+      [
+       [
+        "ಬೇಗ",
+        "bēga"
+       ],
+       "früh",
+       "early"
+      ],
+      [
+       [
+        "ತಡ",
+        "taḍa"
+       ],
+       "spät",
+       "late"
+      ],
+      [
+       [
+        "ಬೆಳಿಗ್ಗೆ",
+        "beḷigge"
+       ],
+       "der Morgen",
+       "the morning"
+      ],
+      [
+       [
+        "ಮಧ್ಯಾಹ್ನ",
+        "madhyāhna"
+       ],
+       "der Nachmittag",
+       "the afternoon"
+      ],
+      [
+       [
+        "ಸಂಜೆ",
+        "sañje"
+       ],
+       "der Abend",
+       "the evening"
+      ],
+      [
+       [
+        "ರಾತ್ರಿ",
+        "rātri"
+       ],
+       "die Nacht",
+       "the night"
+      ]
+     ]
+    },
+    {
+     "id": "v13",
+     "type": "vocab",
+     "title": {
+      "de": "Welcher Tag ist heute?",
+      "en": "What day is it today?"
+     },
+     "words": [
+      [
+       [
+        "ಇವತ್ತು ಯಾವ ವಾರ?",
+        "ivattu yāva vāra?"
+       ],
+       "welcher Tag ist heute?",
+       "what day is it today?"
+      ],
+      [
+       [
+        "ಇವತ್ತು",
+        "ivattu"
+       ],
+       "heute",
+       "today"
+      ],
+      [
+       [
+        "ನಾಳೆ",
+        "nāḷe"
+       ],
+       "morgen",
+       "tomorrow"
+      ],
+      [
+       [
+        "ನಿನ್ನೆ",
+        "ninne"
+       ],
+       "gestern",
+       "yesterday"
+      ],
+      [
+       [
+        "ಸೋಮವಾರ",
+        "sōmavāra"
+       ],
+       "Montag",
+       "Monday"
+      ],
+      [
+       [
+        "ಮಂಗಳವಾರ",
+        "maṅgaḷavāra"
+       ],
+       "Dienstag",
+       "Tuesday"
+      ],
+      [
+       [
+        "ಬುಧವಾರ",
+        "budhavāra"
+       ],
+       "Mittwoch",
+       "Wednesday"
+      ],
+      [
+       [
+        "ಗುರುವಾರ",
+        "guruvāra"
+       ],
+       "Donnerstag",
+       "Thursday"
+      ],
+      [
+       [
+        "ಶುಕ್ರವಾರ",
+        "śukravāra"
+       ],
+       "Freitag",
+       "Friday"
+      ],
+      [
+       [
+        "ಶನಿವಾರ",
+        "śanivāra"
+       ],
+       "Samstag",
+       "Saturday"
+      ],
+      [
+       [
+        "ಭಾನುವಾರ",
+        "bhānuvāra"
+       ],
+       "Sonntag",
+       "Sunday"
+      ],
+      [
+       [
+        "ದಿನ",
+        "dina"
+       ],
+       "der Tag",
+       "the day"
+      ],
+      [
+       [
+        "ವಾರ",
+        "vāra"
+       ],
+       "die Woche",
+       "the week"
+      ]
+     ]
+    },
+    {
+     "id": "v14",
+     "type": "vocab",
+     "title": {
+      "de": "Sich vorstellen",
+      "en": "Introducing yourself"
+     },
+     "words": [
+      [
+       [
+        "ನನ್ನ ಹೆಸರು …",
+        "nanna hesaru …"
+       ],
+       "ich heiße …",
+       "my name is …"
+      ],
+      [
+       [
+        "ನಿಮ್ಮ ಹೆಸರೇನು?",
+        "nimma hesarēnu?"
+       ],
+       "wie heißen Sie?",
+       "what's your name?"
+      ],
+      [
+       [
+        "ನಿಮ್ಮನ್ನು ಭೇಟಿಯಾಗಿ ಸಂತೋಷವಾಯಿತು",
+        "nimmannu bhēṭiyāgi santōṣavāyitu"
+       ],
+       "freut mich",
+       "nice to meet you"
+      ],
+      [
+       [
+        "ಹೆಸರು",
+        "hesaru"
+       ],
+       "der Name",
+       "the name"
+      ],
+      [
+       [
+        "ನಾನು … ಇಂದ ಬಂದಿದ್ದೇನೆ",
+        "nānu … inda bandiddēne"
+       ],
+       "ich komme aus …",
+       "I'm from …"
+      ],
+      [
+       [
+        "ನೀವು ಎಲ್ಲಿಂದ ಬಂದಿದ್ದೀರಿ?",
+        "nīvu ellinda bandiddīri?"
+       ],
+       "woher kommen Sie?",
+       "where are you from?"
+      ],
+      [
+       [
+        "ನಾನು … ನಲ್ಲಿ ವಾಸಿಸುತ್ತೇನೆ",
+        "nānu … nalli vāsisuttēne"
+       ],
+       "ich wohne in …",
+       "I live in …"
+      ],
+      [
+       [
+        "ನನಗೆ ಸ್ವಲ್ಪ ಕನ್ನಡ ಬರುತ್ತದೆ",
+        "nanage svalpa kannaḍa baruttade"
+       ],
+       "ich spreche ein bisschen Kannada",
+       "I speak a little Kannada"
+      ],
+      [
+       [
+        "ಜರ್ಮನಿ",
+        "jarmani"
+       ],
+       "Deutschland",
+       "Germany"
+      ],
+      [
+       [
+        "ಜರ್ಮನ್",
+        "jarman"
+       ],
+       "Deutsch (die Sprache)",
+       "German (the language)"
+      ],
+      [
+       [
+        "ಇಂಗ್ಲಿಷ್",
+        "iṅgliṣ"
+       ],
+       "Englisch (die Sprache)",
+       "English (the language)"
+      ],
+      [
+       [
+        "ಕನ್ನಡ",
+        "kannaḍa"
+       ],
+       "Kannada (die Sprache)",
+       "Kannada (the language)"
+      ]
+     ]
+    },
+    {
+     "id": "v15",
+     "type": "vocab",
+     "title": {
+      "de": "Im Café: bestellen",
+      "en": "At the café: ordering"
+     },
+     "words": [
+      [
+       [
+        "ಕಾಫಿ",
+        "kāphi"
+       ],
+       "der Kaffee",
+       "the coffee"
+      ],
+      [
+       [
+        "ಟೀ",
+        "ṭī"
+       ],
+       "der Tee",
+       "the tea"
+      ],
+      [
+       [
+        "ನೀರು",
+        "nīru"
+       ],
+       "das Wasser",
+       "the water"
+      ],
+      [
+       [
+        "ಬಿಯರ್",
+        "biyar"
+       ],
+       "das Bier",
+       "the beer"
+      ],
+      [
+       [
+        "ವೈನ್",
+        "vain"
+       ],
+       "der Wein",
+       "the wine"
+      ],
+      [
+       [
+        "ಜ್ಯೂಸ್",
+        "jyūs"
+       ],
+       "der Saft",
+       "the juice"
+      ],
+      [
+       [
+        "ಹಾಲು",
+        "hālu"
+       ],
+       "die Milch",
+       "the milk"
+      ],
+      [
+       [
+        "ಸಕ್ಕರೆ",
+        "sakkare"
+       ],
+       "der Zucker",
+       "the sugar"
+      ],
+      [
+       [
+        "ರೊಟ್ಟಿ",
+        "roṭṭi"
+       ],
+       "das Brot",
+       "the bread"
+      ],
+      [
+       [
+        "ಇನ್ನೊಂದು",
+        "innondu"
+       ],
+       "noch eins, bitte",
+       "one more, please"
+      ],
+      [
+       [
+        "ಬಿಲ್ ಕೊಡಿ",
+        "bil koḍi"
+       ],
+       "die Rechnung, bitte",
+       "the bill, please"
+      ]
+     ]
+    },
+    {
+     "id": "v16",
+     "type": "vocab",
+     "title": {
+      "de": "Bezahlen: Was kostet das?",
+      "en": "Paying: how much is it?"
+     },
+     "words": [
+      [
+       [
+        "ಇದು ಎಷ್ಟು?",
+        "idu eṣṭu?"
+       ],
+       "wie viel kostet das?",
+       "how much is it?"
+      ],
+      [
+       [
+        "ಹಣ",
+        "haṇa"
+       ],
+       "das Geld",
+       "the money"
+      ],
+      [
+       [
+        "ರೂಪಾಯಿ",
+        "rūpāyi"
+       ],
+       "die Rupie",
+       "the rupee"
+      ],
+      [
+       [
+        "ಕಾರ್ಡ್",
+        "kārḍ"
+       ],
+       "die Karte (Bankkarte)",
+       "the (bank) card"
+      ],
+      [
+       [
+        "ಕಾರ್ಡ್‌ನಲ್ಲಿ ಕೊಡಬಹುದೇ?",
+        "kārḍnalli koḍabahudē?"
+       ],
+       "kann ich mit Karte zahlen?",
+       "can I pay by card?"
+      ],
+      [
+       [
+        "ನಗದು",
+        "nagadu"
+       ],
+       "bar / das Bargeld",
+       "cash"
+      ],
+      [
+       [
+        "ಬೆಲೆ",
+        "bele"
+       ],
+       "der Preis",
+       "the price"
+      ],
+      [
+       [
+        "ದುಬಾರಿ",
+        "dubāri"
+       ],
+       "teuer",
+       "expensive"
+      ],
+      [
+       [
+        "ಅಗ್ಗ",
+        "agga"
+       ],
+       "billig",
+       "cheap"
+      ],
+      [
+       [
+        "ತುಂಬಾ ದುಬಾರಿ",
+        "tumbā dubāri"
+       ],
+       "das ist zu teuer",
+       "that's too expensive"
+      ],
+      [
+       [
+        "ಚೀಲ",
+        "cīla"
+       ],
+       "die Tüte",
+       "the bag"
+      ],
+      [
+       [
+        "ರಸೀದಿ",
+        "rasīdi"
+       ],
+       "die Quittung",
+       "the receipt"
+      ]
+     ]
+    },
+    {
+     "id": "v17",
+     "type": "vocab",
+     "title": {
+      "de": "Unterwegs: Fahrkarten & Verkehrsmittel",
+      "en": "Getting around: tickets & transport"
+     },
+     "words": [
+      [
+       [
+        "ಟಿಕೆಟ್",
+        "ṭikeṭ"
+       ],
+       "die Fahrkarte / das Ticket",
+       "the ticket"
+      ],
+      [
+       [
+        "… ಗೆ ಒಂದು ಟಿಕೆಟ್",
+        "… ge ondu ṭikeṭ"
+       ],
+       "eine Fahrkarte nach …",
+       "a ticket to …"
+      ],
+      [
+       [
+        "… ಯಾವಾಗ ಹೊರಡುತ್ತದೆ?",
+        "… yāvāga horaḍuttade?"
+       ],
+       "wann fährt … ab?",
+       "what time does … leave?"
+      ],
+      [
+       [
+        "ಬಸ್",
+        "bas"
+       ],
+       "der Bus",
+       "the bus"
+      ],
+      [
+       [
+        "ರೈಲು",
+        "railu"
+       ],
+       "der Zug",
+       "the train"
+      ],
+      [
+       [
+        "ಮೆಟ್ರೋ",
+        "meṭrō"
+       ],
+       "die U-Bahn",
+       "the underground / metro"
+      ],
+      [
+       [
+        "ಬಸ್ ನಿಲ್ದಾಣ",
+        "bas nildāṇa"
+       ],
+       "die Haltestelle",
+       "the stop"
+      ],
+      [
+       [
+        "ನಿಲ್ದಾಣ",
+        "nildāṇa"
+       ],
+       "der Bahnhof",
+       "the station"
+      ],
+      [
+       [
+        "ಟ್ಯಾಕ್ಸಿ",
+        "ṭyāksi"
+       ],
+       "das Taxi",
+       "the taxi"
+      ],
+      [
+       [
+        "ವಿಮಾನ ನಿಲ್ದಾಣ",
+        "vimāna nildāṇa"
+       ],
+       "der Flughafen",
+       "the airport"
+      ],
+      [
+       [
+        "ಕಾರು",
+        "kāru"
+       ],
+       "das Auto",
+       "the car"
+      ],
+      [
+       [
+        "ವಿಮಾನ",
+        "vimāna"
+       ],
+       "das Flugzeug",
+       "the plane"
+      ]
+     ]
+    },
+    {
+     "id": "v18",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Orte in der Stadt",
+      "en": "Important places in town"
+     },
+     "words": [
+      [
+       [
+        "ಔಷಧ ಅಂಗಡಿ",
+        "auṣadha aṅgaḍi"
+       ],
+       "die Apotheke",
+       "the pharmacy"
+      ],
+      [
+       [
+        "ಸೂಪರ್ ಮಾರ್ಕೆಟ್",
+        "sūpar mārkeṭ"
+       ],
+       "der Supermarkt",
+       "the supermarket"
+      ],
+      [
+       [
+        "ಎಟಿಎಂ",
+        "eṭiem"
+       ],
+       "der Geldautomat",
+       "the cash machine / ATM"
+      ],
+      [
+       [
+        "ಹೋಟೆಲ್",
+        "hōṭel"
+       ],
+       "das Restaurant (in Indien oft „Hotel“ genannt)",
+       "the restaurant (often called “hotel” in India)"
+      ],
+      [
+       [
+        "ಬ್ಯಾಂಕ್",
+        "byāṅk"
+       ],
+       "die Bank",
+       "the bank"
+      ],
+      [
+       [
+        "ಅಂಗಡಿ",
+        "aṅgaḍi"
+       ],
+       "der Laden",
+       "the shop"
+      ],
+      [
+       [
+        "ಮಾರುಕಟ್ಟೆ",
+        "mārukaṭṭe"
+       ],
+       "der Markt",
+       "the market"
+      ],
+      [
+       [
+        "ಆಸ್ಪತ್ರೆ",
+        "āspatre"
+       ],
+       "das Krankenhaus",
+       "the hospital"
+      ],
+      [
+       [
+        "ತೆರೆದಿದೆ",
+        "teredide"
+       ],
+       "geöffnet / offen",
+       "open"
+      ],
+      [
+       [
+        "ಮುಚ್ಚಿದೆ",
+        "muccide"
+       ],
+       "geschlossen",
+       "closed"
+      ],
+      [
+       [
+        "ರಸ್ತೆ",
+        "raste"
+       ],
+       "die Straße",
+       "the street"
+      ],
+      [
+       [
+        "ನಗರ",
+        "nagara"
+       ],
+       "die Stadt",
+       "the city / town"
+      ]
+     ]
+    },
+    {
+     "id": "v19",
+     "type": "vocab",
+     "title": {
+      "de": "Im Restaurant",
+      "en": "At the restaurant"
+     },
+     "words": [
+      [
+       [
+        "ಇಬ್ಬರಿಗೆ ಟೇಬಲ್",
+        "ibbarige ṭēbal"
+       ],
+       "einen Tisch für zwei, bitte",
+       "a table for two, please"
+      ],
+      [
+       [
+        "ಮೆನು",
+        "menu"
+       ],
+       "die Speisekarte",
+       "the menu"
+      ],
+      [
+       [
+        "ಸರ್ವರ್",
+        "sarvar"
+       ],
+       "der Kellner",
+       "the waiter"
+      ],
+      [
+       [
+        "ಊಟ",
+        "ūṭa"
+       ],
+       "das Essen",
+       "the food"
+      ],
+      [
+       [
+        "ಮಾಂಸ",
+        "māṁsa"
+       ],
+       "das Fleisch",
+       "the meat"
+      ],
+      [
+       [
+        "ಮೀನು",
+        "mīnu"
+       ],
+       "der Fisch",
+       "the fish"
+      ],
+      [
+       [
+        "ನಾನು ಸಸ್ಯಾಹಾರಿ",
+        "nānu sasyāhāri"
+       ],
+       "ich bin Vegetarier(in)",
+       "I'm vegetarian"
+      ],
+      [
+       [
+        "ರುಚಿಯಾಗಿದೆ",
+        "ruciyāgide"
+       ],
+       "lecker",
+       "delicious"
+      ],
+      [
+       [
+        "ಬಿಲ್",
+        "bil"
+       ],
+       "die Rechnung",
+       "the bill"
+      ],
+      [
+       [
+        "ರಾತ್ರಿ ಊಟ",
+        "rātri ūṭa"
+       ],
+       "das Abendessen",
+       "the dinner"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u4",
+   "title": {
+    "de": "Einfache Grammatik",
+    "en": "Simple grammar"
+   },
+   "lessons": [
+    {
+     "id": "g04",
+     "type": "grammar",
+     "title": {
+      "de": "Präsens & Zukunft: -ತ್ತೇನೆ",
+      "en": "Present & future: -ತ್ತೇನೆ"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Dieselbe Form steht für „gewöhnlich“ und „werde“: Stamm + -ತ್ತ- + Personenendung."
+       },
+       {
+        "table": [
+         [
+          "Person",
+          "sprechen"
+         ],
+         [
+          [
+           "ನಾನು",
+           "nānu"
+          ],
+          [
+           "ಮಾತಾಡುತ್ತೇನೆ",
+           "mātāḍuttēne"
+          ]
+         ],
+         [
+          [
+           "ನೀನು",
+           "nīnu"
+          ],
+          [
+           "ಮಾತಾಡುತ್ತೀಯ",
+           "mātāḍuttīya"
+          ]
+         ],
+         [
+          [
+           "ನೀವು",
+           "nīvu"
+          ],
+          [
+           "ಮಾತಾಡುತ್ತೀರಿ",
+           "mātāḍuttīri"
+          ]
+         ],
+         [
+          [
+           "ಅವನು / ಅವಳು",
+           "avanu / avaḷu"
+          ],
+          [
+           "ಮಾತಾಡುತ್ತಾನೆ / ಮಾತಾಡುತ್ತಾಳೆ",
+           "mātāḍuttāne / mātāḍuttāḷe"
+          ]
+         ],
+         [
+          [
+           "ನಾವು",
+           "nāvu"
+          ],
+          [
+           "ಮಾತಾಡುತ್ತೇವೆ",
+           "mātāḍuttēve"
+          ]
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "The same form covers “usually” and “will”: stem + -ತ್ತ- + person ending."
+       },
+       {
+        "table": [
+         [
+          "Person",
+          "to speak"
+         ],
+         [
+          [
+           "ನಾನು",
+           "nānu"
+          ],
+          [
+           "ಮಾತಾಡುತ್ತೇನೆ",
+           "mātāḍuttēne"
+          ]
+         ],
+         [
+          [
+           "ನೀನು",
+           "nīnu"
+          ],
+          [
+           "ಮಾತಾಡುತ್ತೀಯ",
+           "mātāḍuttīya"
+          ]
+         ],
+         [
+          [
+           "ನೀವು",
+           "nīvu"
+          ],
+          [
+           "ಮಾತಾಡುತ್ತೀರಿ",
+           "mātāḍuttīri"
+          ]
+         ],
+         [
+          [
+           "ಅವನು / ಅವಳು",
+           "avanu / avaḷu"
+          ],
+          [
+           "ಮಾತಾಡುತ್ತಾನೆ / ಮಾತಾಡುತ್ತಾಳೆ",
+           "mātāḍuttāne / mātāḍuttāḷe"
+          ]
+         ],
+         [
+          [
+           "ನಾವು",
+           "nāvu"
+          ],
+          [
+           "ಮಾತಾಡುತ್ತೇವೆ",
+           "mātāḍuttēve"
+          ]
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       [
+        "ನಾನು ಕನ್ನಡ ___.",
+        "nānu kannaḍa ___."
+       ],
+       [
+        "ಮಾತಾಡುತ್ತೇನೆ",
+        "mātāḍuttēne"
+       ],
+       {
+        "de": "Ich spreche Kannada.",
+        "en": "I speak Kannada."
+       },
+       [
+        [
+         "ಮಾತಾಡುತ್ತೇನೆ",
+         "mātāḍuttēne"
+        ],
+        [
+         "ಮಾತಾಡುತ್ತೀರಿ",
+         "mātāḍuttīri"
+        ]
+       ]
+      ],
+      [
+       [
+        "ನೀವು ಇಂಗ್ಲಿಷ್ ___?",
+        "nīvu iṅgliṣ ___?"
+       ],
+       [
+        "ಮಾತಾಡುತ್ತೀರಾ",
+        "mātāḍuttīrā"
+       ],
+       {
+        "de": "Sprechen Sie Englisch?",
+        "en": "Do you speak English?"
+       },
+       [
+        [
+         "ಮಾತಾಡುತ್ತೀರಾ",
+         "mātāḍuttīrā"
+        ],
+        [
+         "ಮಾತಾಡುತ್ತೇನೆ",
+         "mātāḍuttēne"
+        ]
+       ]
+      ],
+      [
+       [
+        "ಅವಳು ಕಾಫಿ ___.",
+        "avaḷu kāphi ___."
+       ],
+       [
+        "ಕುಡಿಯುತ್ತಾಳೆ",
+        "kuḍiyuttāḷe"
+       ],
+       {
+        "de": "Sie trinkt Kaffee.",
+        "en": "She drinks coffee."
+       },
+       [
+        [
+         "ಕುಡಿಯುತ್ತಾನೆ",
+         "kuḍiyuttāne"
+        ],
+        [
+         "ಕುಡಿಯುತ್ತಾಳೆ",
+         "kuḍiyuttāḷe"
+        ]
+       ]
+      ],
+      [
+       [
+        "ನಾವು ನಾಳೆ ___.",
+        "nāvu nāḷe ___."
+       ],
+       [
+        "ಹೋಗುತ್ತೇವೆ",
+        "hōguttēve"
+       ],
+       {
+        "de": "Wir fahren morgen.",
+        "en": "We're leaving tomorrow."
+       },
+       [
+        [
+         "ಹೋಗುತ್ತೇವೆ",
+         "hōguttēve"
+        ],
+        [
+         "ಹೋಗುತ್ತಾನೆ",
+         "hōguttāne"
+        ]
+       ]
+      ],
+      [
+       [
+        "ನಾನು ಕೆಲಸ ___.",
+        "nānu kelasa ___."
+       ],
+       [
+        "ಮಾಡುತ್ತೇನೆ",
+        "māḍuttēne"
+       ],
+       {
+        "de": "Ich arbeite.",
+        "en": "I work."
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g05",
+     "type": "grammar",
+     "title": {
+      "de": "ನನಗೆ … ಬೇಕು – ich hätte gern",
+      "en": "ನನಗೆ … ಬೇಕು – I'd like"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "„Ich möchte / brauche“: ನನಗೆ (mir) + Ding + ಬೇಕು. Genauso: ನನಗೆ ಗೊತ್ತು (ich weiß), ನನಗೆ ಇಷ್ಟ (ich mag)."
+       },
+       {
+        "ex": [
+         [
+          [
+           "ನನಗೆ ನೀರು ಬೇಕು.",
+           "nanage nīru bēku."
+          ],
+          "Ich hätte gern Wasser."
+         ],
+         [
+          [
+           "ನಿಮಗೆ ಏನು ಬೇಕು?",
+           "nimage ēnu bēku?"
+          ],
+          "Was möchten Sie?"
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "“I'd like / need”: ನನಗೆ (to me) + thing + ಬೇಕು. The same way: ನನಗೆ ಗೊತ್ತು (I know), ನನಗೆ ಇಷ್ಟ (I like)."
+       },
+       {
+        "ex": [
+         [
+          [
+           "ನನಗೆ ನೀರು ಬೇಕು.",
+           "nanage nīru bēku."
+          ],
+          "I'd like water."
+         ],
+         [
+          [
+           "ನಿಮಗೆ ಏನು ಬೇಕು?",
+           "nimage ēnu bēku?"
+          ],
+          "What would you like?"
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       [
+        "___ ನೀರು ಬೇಕು.",
+        "___ nīru bēku."
+       ],
+       [
+        "ನನಗೆ",
+        "nanage"
+       ],
+       {
+        "de": "Ich hätte gern Wasser.",
+        "en": "I'd like water."
+       },
+       [
+        [
+         "ನನಗೆ",
+         "nanage"
+        ],
+        [
+         "ನಾನು",
+         "nānu"
+        ]
+       ]
+      ],
+      [
+       [
+        "ನನಗೆ ಎರಡು ಟಿಕೆಟ್ ___.",
+        "nanage eraḍu ṭikeṭ ___."
+       ],
+       [
+        "ಬೇಕು",
+        "bēku"
+       ],
+       {
+        "de": "Ich möchte zwei Fahrkarten.",
+        "en": "I'd like two tickets."
+       },
+       [
+        [
+         "ಬೇಕು",
+         "bēku"
+        ],
+        [
+         "ಇಲ್ಲ",
+         "illa"
+        ]
+       ]
+      ],
+      [
+       [
+        "___ ಏನು ಬೇಕು?",
+        "___ ēnu bēku?"
+       ],
+       [
+        "ನಿಮಗೆ",
+        "nimage"
+       ],
+       {
+        "de": "Was möchten Sie?",
+        "en": "What would you like?"
+       },
+       [
+        [
+         "ನಿಮಗೆ",
+         "nimage"
+        ],
+        [
+         "ನೀವು",
+         "nīvu"
+        ]
+       ]
+      ],
+      [
+       [
+        "ನನಗೆ ಕನ್ನಡ ___.",
+        "nanage kannaḍa ___."
+       ],
+       [
+        "ಇಷ್ಟ",
+        "iṣṭa"
+       ],
+       {
+        "de": "Ich mag Kannada.",
+        "en": "I like Kannada."
+       },
+       [
+        [
+         "ಇಷ್ಟ",
+         "iṣṭa"
+        ],
+        [
+         "ಬೇಕು",
+         "bēku"
+        ]
+       ]
+      ],
+      [
+       [
+        "ನನಗೆ ಒಂದು ಕಾಫಿ ___.",
+        "nanage ondu kāphi ___."
+       ],
+       [
+        "ಬೇಕು",
+        "bēku"
+       ],
+       {
+        "de": "Ich hätte gern einen Kaffee.",
+        "en": "I'd like a coffee."
+       },
+       null
+      ]
+     ]
+    }
+   ],
+   "subtitle": {
+    "de": "Präsens / Zukunft, ನನಗೆ … ಬೇಕು",
+    "en": "present / future, ನನಗೆ … ಬೇಕು"
+   }
+  }
+ ]
+}

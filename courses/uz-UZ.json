@@ -1,0 +1,2203 @@
+{
+ "id": "uz-UZ",
+ "language": "uz",
+ "tag": "UZ",
+ "name": {
+  "de": "Usbekisch",
+  "en": "Uzbek"
+ },
+ "short": {
+  "de": "Usbekisch",
+  "en": "Uzbek"
+ },
+ "variant": {
+  "de": "Usbekisch in lateinischer Schrift",
+  "en": "Uzbek in Latin script"
+ },
+ "level": "A1",
+ "coverage": {
+  "de": "A1 Teile 1–4 – wird erweitert",
+  "en": "A1 parts 1–4 – more coming"
+ },
+ "natives": [
+  "de",
+  "en"
+ ],
+ "accents": "ʻ",
+ "articles": [],
+ "equivalents": {
+  "ʻ": "'",
+  "ʼ": "'"
+ },
+ "units": [
+  {
+   "id": "u1",
+   "title": {
+    "de": "Grundwortschatz",
+    "en": "Core words"
+   },
+   "subtitle": {
+    "de": "Die Wörter, die du überall brauchst",
+    "en": "The words you need everywhere"
+   },
+   "lessons": [
+    {
+     "id": "v01",
+     "type": "vocab",
+     "title": {
+      "de": "Begrüßen & Höflichkeit",
+      "en": "Greetings & politeness"
+     },
+     "notes": [
+      {
+       "de": "Assalomu alaykum ist der respektvolle Gruß, besonders gegenüber Älteren. Man legt dabei oft die rechte Hand aufs Herz.",
+       "en": "Assalomu alaykum is the respectful greeting, especially to elders. People often place their right hand on their heart."
+      }
+     ],
+     "words": [
+      [
+       "salom",
+       "hallo",
+       "hello"
+      ],
+      [
+       "rahmat",
+       "danke",
+       "thank you"
+      ],
+      [
+       "iltimos",
+       "bitte",
+       "please"
+      ],
+      [
+       "kechirasiz",
+       "Entschuldigung",
+       "sorry / excuse me"
+      ],
+      [
+       "arzimaydi",
+       "gern geschehen",
+       "you're welcome"
+      ],
+      [
+       "xayrli tong",
+       "guten Morgen",
+       "good morning"
+      ],
+      [
+       "xayrli kun",
+       "guten Tag",
+       "good afternoon / good day"
+      ],
+      [
+       "xayrli kech",
+       "guten Abend",
+       "good evening"
+      ],
+      [
+       "qalaysiz?",
+       "wie geht's?",
+       "how are you?"
+      ],
+      [
+       "yaxshi, rahmat",
+       "gut, danke",
+       "fine, thanks"
+      ],
+      [
+       "xayr",
+       "tschüss / auf Wiedersehen",
+       "bye / goodbye"
+      ],
+      [
+       "koʻrishguncha",
+       "bis später",
+       "see you later"
+      ],
+      [
+       "assalomu alaykum",
+       "Friede sei mit euch (förmlicher Gruß)",
+       "peace be upon you (formal greeting)"
+      ]
+     ]
+    },
+    {
+     "id": "v02",
+     "type": "vocab",
+     "title": {
+      "de": "Kleine Wörter",
+      "en": "Small words"
+     },
+     "words": [
+      [
+       "ha",
+       "ja",
+       "yes"
+      ],
+      [
+       "yoʻq",
+       "nein / es gibt nicht",
+       "no / there isn't"
+      ],
+      [
+       "emas",
+       "nicht (bei Nomen und Adjektiven)",
+       "not (with nouns and adjectives)"
+      ],
+      [
+       "va",
+       "und",
+       "and"
+      ],
+      [
+       "lekin",
+       "aber",
+       "but"
+      ],
+      [
+       "yoki",
+       "oder",
+       "or"
+      ],
+      [
+       "bilan",
+       "mit",
+       "with"
+      ],
+      [
+       "juda",
+       "sehr",
+       "very"
+      ],
+      [
+       "bu yerda",
+       "hier",
+       "here"
+      ],
+      [
+       "u yerda",
+       "dort",
+       "there"
+      ],
+      [
+       "ham",
+       "auch",
+       "also / too"
+      ],
+      [
+       "balki",
+       "vielleicht",
+       "maybe"
+      ]
+     ]
+    },
+    {
+     "id": "v03",
+     "type": "vocab",
+     "title": {
+      "de": "Personen",
+      "en": "People"
+     },
+     "notes": [
+      {
+       "de": "siz ist die höfliche Form (Sie) und zugleich „ihr“. u heißt er, sie und es.",
+       "en": "siz is the polite “you” and also the plural. u means he, she and it."
+      }
+     ],
+     "words": [
+      [
+       "men",
+       "ich",
+       "I"
+      ],
+      [
+       "sen",
+       "du",
+       "you (informal)"
+      ],
+      [
+       "siz",
+       "Sie (höflich) / ihr",
+       "you (polite or plural)"
+      ],
+      [
+       "u",
+       "er / sie / es",
+       "he / she / it"
+      ],
+      [
+       "biz",
+       "wir",
+       "we"
+      ],
+      [
+       "ular",
+       "sie (mehrere)",
+       "they"
+      ],
+      [
+       "odam",
+       "die Person",
+       "the person"
+      ],
+      [
+       "erkak",
+       "der Mann",
+       "the man"
+      ],
+      [
+       "ayol",
+       "die Frau",
+       "the woman"
+      ],
+      [
+       "doʻst",
+       "der Freund / die Freundin",
+       "the friend"
+      ]
+     ]
+    },
+    {
+     "id": "v04",
+     "type": "vocab",
+     "title": {
+      "de": "Fragewörter",
+      "en": "Question words"
+     },
+     "words": [
+      [
+       "qayerda",
+       "wo",
+       "where"
+      ],
+      [
+       "nima",
+       "was",
+       "what"
+      ],
+      [
+       "kim",
+       "wer",
+       "who"
+      ],
+      [
+       "qachon",
+       "wann",
+       "when"
+      ],
+      [
+       "qanday",
+       "wie",
+       "how"
+      ],
+      [
+       "qancha",
+       "wie viel",
+       "how much"
+      ],
+      [
+       "qaysi",
+       "welche(r, s)",
+       "which"
+      ],
+      [
+       "nega",
+       "warum",
+       "why"
+      ],
+      [
+       "chunki",
+       "weil",
+       "because"
+      ],
+      [
+       "qayerdan",
+       "woher",
+       "where from"
+      ],
+      [
+       "qayerga",
+       "wohin",
+       "where to"
+      ],
+      [
+       "soat nechada",
+       "um wie viel Uhr",
+       "at what time"
+      ]
+     ]
+    },
+    {
+     "id": "v05",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Verben 1",
+      "en": "Key verbs 1"
+     },
+     "words": [
+      [
+       "boʻlmoq",
+       "sein",
+       "to be"
+      ],
+      [
+       "bor",
+       "es gibt / vorhanden (… bor = ich habe …)",
+       "there is / exists (… bor = I have …)"
+      ],
+      [
+       "xohlamoq",
+       "wollen",
+       "to want"
+      ],
+      [
+       "bormoq",
+       "gehen",
+       "to go"
+      ],
+      [
+       "kelmoq",
+       "kommen",
+       "to come"
+      ],
+      [
+       "gapirmoq",
+       "sprechen",
+       "to speak"
+      ],
+      [
+       "yemoq",
+       "essen",
+       "to eat"
+      ],
+      [
+       "ichmoq",
+       "trinken",
+       "to drink"
+      ],
+      [
+       "qilmoq",
+       "machen / tun",
+       "to do / to make"
+      ],
+      [
+       "yashamoq",
+       "wohnen",
+       "to live (reside)"
+      ],
+      [
+       "bermoq",
+       "geben",
+       "to give"
+      ]
+     ]
+    },
+    {
+     "id": "v06",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Verben 2",
+      "en": "Key verbs 2"
+     },
+     "words": [
+      [
+       "tushunmoq",
+       "verstehen",
+       "to understand"
+      ],
+      [
+       "bilmoq",
+       "wissen",
+       "to know"
+      ],
+      [
+       "kerak",
+       "nötig (menga … kerak = ich brauche …)",
+       "needed (menga … kerak = I need …)"
+      ],
+      [
+       "toʻlamoq",
+       "bezahlen",
+       "to pay"
+      ],
+      [
+       "sotib olmoq",
+       "kaufen",
+       "to buy"
+      ],
+      [
+       "yoqtirmoq",
+       "mögen",
+       "to like"
+      ],
+      [
+       "koʻrmoq",
+       "sehen",
+       "to see"
+      ],
+      [
+       "ishlamoq",
+       "arbeiten",
+       "to work"
+      ],
+      [
+       "oʻqimoq",
+       "lesen",
+       "to read"
+      ],
+      [
+       "yozmoq",
+       "schreiben",
+       "to write"
+      ],
+      [
+       "eshitmoq",
+       "hören",
+       "to hear"
+      ],
+      [
+       "uxlamoq",
+       "schlafen",
+       "to sleep"
+      ]
+     ]
+    },
+    {
+     "id": "v07",
+     "type": "vocab",
+     "title": {
+      "de": "Zahlen 0–10",
+      "en": "Numbers 0–10"
+     },
+     "notes": [
+      {
+       "de": "Aussprache: oʻ = dumpfes o, gʻ = Zäpfchen-r, q = k tief im Rachen, x = ch wie in „Bach“, sh = sch, ch = tsch.",
+       "en": "Pronunciation: oʻ = a rounded o, gʻ = a gargled r, q = a k far back in the throat, x = ch as in “loch”, sh and ch as in English."
+      }
+     ],
+     "words": [
+      [
+       "nol",
+       "null",
+       "zero"
+      ],
+      [
+       "bir",
+       "eins",
+       "one"
+      ],
+      [
+       "ikki",
+       "zwei",
+       "two"
+      ],
+      [
+       "uch",
+       "drei",
+       "three"
+      ],
+      [
+       "toʻrt",
+       "vier",
+       "four"
+      ],
+      [
+       "besh",
+       "fünf",
+       "five"
+      ],
+      [
+       "olti",
+       "sechs",
+       "six"
+      ],
+      [
+       "yetti",
+       "sieben",
+       "seven"
+      ],
+      [
+       "sakkiz",
+       "acht",
+       "eight"
+      ],
+      [
+       "toʻqqiz",
+       "neun",
+       "nine"
+      ],
+      [
+       "oʻn",
+       "zehn",
+       "ten"
+      ],
+      [
+       "raqam",
+       "die Zahl / die Nummer",
+       "the number"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u2",
+   "title": {
+    "de": "Erste Grammatik",
+    "en": "First grammar"
+   },
+   "lessons": [
+    {
+     "id": "g01",
+     "type": "grammar",
+     "title": {
+      "de": "Mehrzahl mit -lar, keine Artikel",
+      "en": "Plural with -lar, no articles"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Usbekisch hat keine Artikel und kein grammatisches Geschlecht. Die Mehrzahl ist immer -lar."
+       },
+       {
+        "ex": [
+         [
+          "chipta → chiptalar",
+          "Fahrkarte → Fahrkarten"
+         ],
+         [
+          "doʻst → doʻstlar",
+          "Freund → Freunde"
+         ],
+         [
+          "ikki chipta",
+          "zwei Fahrkarten (nach Zahlen Einzahl)"
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "Uzbek has no articles and no grammatical gender. The plural is always -lar."
+       },
+       {
+        "ex": [
+         [
+          "chipta → chiptalar",
+          "ticket → tickets"
+         ],
+         [
+          "doʻst → doʻstlar",
+          "friend → friends"
+         ],
+         [
+          "ikki chipta",
+          "two tickets (singular after numbers)"
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "chipta___",
+       "lar",
+       {
+        "de": "Fahrkarten",
+        "en": "tickets"
+       },
+       [
+        "lar",
+        "ler",
+        "s"
+       ]
+      ],
+      [
+       "doʻst___",
+       "lar",
+       {
+        "de": "Freunde",
+        "en": "friends"
+       },
+       [
+        "lar",
+        "lər"
+       ]
+      ],
+      [
+       "ikki ___",
+       "chipta",
+       {
+        "de": "zwei Fahrkarten",
+        "en": "two tickets"
+       },
+       [
+        "chipta",
+        "chiptalar"
+       ]
+      ],
+      [
+       "uch ___",
+       "kun",
+       {
+        "de": "drei Tage",
+        "en": "three days"
+       },
+       [
+        "kun",
+        "kunlar"
+       ]
+      ],
+      [
+       "mehmonxona___",
+       "lar",
+       {
+        "de": "Hotels",
+        "en": "hotels"
+       },
+       null
+      ],
+      [
+       "shahar___",
+       "lar",
+       {
+        "de": "Städte",
+        "en": "cities"
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g02",
+     "type": "grammar",
+     "title": {
+      "de": "Ich bin …: -man, -san, -miz",
+      "en": "I am …: -man, -san, -miz"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "„Sein“ ist eine Endung am Wort:"
+       },
+       {
+        "table": [
+         [
+          "Person",
+          "Endung",
+          "Beispiel"
+         ],
+         [
+          "men",
+          "-man",
+          "oʻqituvchiman"
+         ],
+         [
+          "sen",
+          "-san",
+          "oʻqituvchisan"
+         ],
+         [
+          "u",
+          "–",
+          "oʻqituvchi"
+         ],
+         [
+          "biz",
+          "-miz",
+          "oʻqituvchimiz"
+         ],
+         [
+          "siz",
+          "-siz",
+          "oʻqituvchisiz"
+         ],
+         [
+          "ular",
+          "-lar",
+          "oʻqituvchilar"
+         ]
+        ]
+       },
+       {
+        "ex": [
+         [
+          "Men nemisman.",
+          "Ich bin Deutsche(r)."
+         ],
+         [
+          "Charchadim.",
+          "Ich bin müde."
+         ],
+         [
+          "Siz qayerdansiz?",
+          "Woher kommen Sie?"
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "“To be” is an ending on the word:"
+       },
+       {
+        "table": [
+         [
+          "Person",
+          "Ending",
+          "Example"
+         ],
+         [
+          "men",
+          "-man",
+          "oʻqituvchiman"
+         ],
+         [
+          "sen",
+          "-san",
+          "oʻqituvchisan"
+         ],
+         [
+          "u",
+          "–",
+          "oʻqituvchi"
+         ],
+         [
+          "biz",
+          "-miz",
+          "oʻqituvchimiz"
+         ],
+         [
+          "siz",
+          "-siz",
+          "oʻqituvchisiz"
+         ],
+         [
+          "ular",
+          "-lar",
+          "oʻqituvchilar"
+         ]
+        ]
+       },
+       {
+        "ex": [
+         [
+          "Men nemisman.",
+          "I'm German."
+         ],
+         [
+          "Charchadim.",
+          "I'm tired."
+         ],
+         [
+          "Siz qayerdansiz?",
+          "Where are you from?"
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "Men nemis___.",
+       "man",
+       {
+        "de": "Ich bin Deutsche(r).",
+        "en": "I'm German."
+       },
+       [
+        "man",
+        "san",
+        "miz"
+       ]
+      ],
+      [
+       "Biz turist___.",
+       "miz",
+       {
+        "de": "Wir sind Touristen.",
+        "en": "We're tourists."
+       },
+       [
+        "man",
+        "miz",
+        "siz"
+       ]
+      ],
+      [
+       "Siz qayerdan___?",
+       "siz",
+       {
+        "de": "Woher kommen Sie?",
+        "en": "Where are you from?"
+       },
+       [
+        "siz",
+        "man",
+        "san"
+       ]
+      ],
+      [
+       "Sen talaba___.",
+       "san",
+       {
+        "de": "Du bist Student(in).",
+        "en": "You're a student."
+       },
+       [
+        "san",
+        "man",
+        "siz"
+       ]
+      ],
+      [
+       "Men oʻqituvchi___.",
+       "man",
+       {
+        "de": "Ich bin Lehrer(in).",
+        "en": "I'm a teacher."
+       },
+       null
+      ],
+      [
+       "Men qayerda___?",
+       "man",
+       {
+        "de": "Wo bin ich?",
+        "en": "Where am I?"
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g03",
+     "type": "grammar",
+     "title": {
+      "de": "Verneinung & Fragen: emas, yoʻq & -mi",
+      "en": "Negation & questions: emas, yoʻq & -mi"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "emas heißt „nicht“ bei Nomen und Adjektiven, yoʻq heißt „gibt es nicht“. Ja/Nein-Fragen bekommen die Endung -mi."
+       },
+       {
+        "ex": [
+         [
+          "Qimmat emas.",
+          "Es ist nicht teuer."
+         ],
+         [
+          "Vaqtim yoʻq.",
+          "Ich habe keine Zeit."
+         ],
+         [
+          "Uzoqmi?",
+          "Ist es weit?"
+         ],
+         [
+          "Choy bormi?",
+          "Gibt es Tee?"
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "emas means “not” with nouns and adjectives, yoʻq means “there isn't”. Yes/no questions take the ending -mi."
+       },
+       {
+        "ex": [
+         [
+          "Qimmat emas.",
+          "It isn't expensive."
+         ],
+         [
+          "Vaqtim yoʻq.",
+          "I don't have time."
+         ],
+         [
+          "Uzoqmi?",
+          "Is it far?"
+         ],
+         [
+          "Choy bormi?",
+          "Is there tea?"
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "Qimmat ___.",
+       "emas",
+       {
+        "de": "Es ist nicht teuer.",
+        "en": "It isn't expensive."
+       },
+       [
+        "emas",
+        "yoʻq",
+        "mi"
+       ]
+      ],
+      [
+       "Vaqtim ___.",
+       "yoʻq",
+       {
+        "de": "Ich habe keine Zeit.",
+        "en": "I don't have time."
+       },
+       [
+        "emas",
+        "yoʻq"
+       ]
+      ],
+      [
+       "Uzoq___?",
+       "mi",
+       {
+        "de": "Ist es weit?",
+        "en": "Is it far?"
+       },
+       [
+        "mi",
+        "man",
+        "lar"
+       ]
+      ],
+      [
+       "Choy bor___?",
+       "mi",
+       {
+        "de": "Gibt es Tee?",
+        "en": "Is there tea?"
+       },
+       [
+        "mi",
+        "emas"
+       ]
+      ],
+      [
+       "Muammo ___.",
+       "yoʻq",
+       {
+        "de": "Kein Problem.",
+        "en": "No problem."
+       },
+       [
+        "yoʻq",
+        "emas"
+       ]
+      ],
+      [
+       "Bu mening sumkam ___.",
+       "emas",
+       {
+        "de": "Das ist nicht meine Tasche.",
+        "en": "That's not my bag."
+       },
+       null
+      ]
+     ]
+    }
+   ],
+   "subtitle": {
+    "de": "Mehrzahl, Endungen statt „sein“, emas & -mi",
+    "en": "plural, endings instead of “to be”, emas & -mi"
+   }
+  },
+  {
+   "id": "u3",
+   "title": {
+    "de": "Einfache Bitten & Fragen",
+    "en": "Simple requests & questions"
+   },
+   "subtitle": {
+    "de": "Wo bin ich? Wo ist …? Können Sie bitte …? Uhrzeit, Datum, bestellen, bezahlen, Fahrkarten",
+    "en": "Where am I? Where is …? Can you please …? Time, date, ordering, paying, tickets"
+   },
+   "lessons": [
+    {
+     "id": "v08",
+     "type": "vocab",
+     "title": {
+      "de": "Wo bin ich? Wo ist …?",
+      "en": "Where am I? Where is …?"
+     },
+     "words": [
+      [
+       "men qayerdaman?",
+       "wo bin ich?",
+       "where am I?"
+      ],
+      [
+       "adashib qoldim",
+       "ich habe mich verlaufen",
+       "I'm lost"
+      ],
+      [
+       "hojatxona qayerda?",
+       "wo ist die Toilette?",
+       "where is the toilet?"
+      ],
+      [
+       "hojatxona",
+       "die Toilette",
+       "the toilet"
+      ],
+      [
+       "… qayerda?",
+       "wo ist …?",
+       "where is …?"
+      ],
+      [
+       "uzoqmi?",
+       "ist es weit?",
+       "is it far?"
+      ],
+      [
+       "chap",
+       "links",
+       "(on the) left"
+      ],
+      [
+       "oʻng",
+       "rechts",
+       "(on the) right"
+      ],
+      [
+       "toʻgʻri",
+       "geradeaus",
+       "straight ahead"
+      ],
+      [
+       "yaqin",
+       "nah / in der Nähe",
+       "near / close by"
+      ],
+      [
+       "uzoq",
+       "weit weg",
+       "far away"
+      ],
+      [
+       "xarita",
+       "die Landkarte / der Stadtplan",
+       "the map"
+      ]
+     ]
+    },
+    {
+     "id": "v09",
+     "type": "vocab",
+     "title": {
+      "de": "Können Sie bitte …? Einfache Bitten",
+      "en": "Can you please …? Simple requests"
+     },
+     "words": [
+      [
+       "menga yordam bera olasizmi?",
+       "können Sie mir helfen?",
+       "can you help me?"
+      ],
+      [
+       "yordam!",
+       "Hilfe!",
+       "help!"
+      ],
+      [
+       "ayta olasizmi …?",
+       "können Sie mir sagen …?",
+       "can you tell me …?"
+      ],
+      [
+       "koʻrsata olasizmi?",
+       "können Sie es mir zeigen?",
+       "can you show me?"
+      ],
+      [
+       "yozib bera olasizmi?",
+       "können Sie das aufschreiben?",
+       "can you write it down?"
+      ],
+      [
+       "… mumkinmi?",
+       "darf ich …?",
+       "may I …?"
+      ],
+      [
+       "… bormi?",
+       "haben Sie …?",
+       "do you have …?"
+      ],
+      [
+       "… xohlayman",
+       "ich hätte gern …",
+       "I'd like …"
+      ],
+      [
+       "menga … kerak",
+       "ich brauche …",
+       "I need …"
+      ],
+      [
+       "bir daqiqa",
+       "einen Moment, bitte",
+       "one moment, please"
+      ],
+      [
+       "ruxsat bering",
+       "Entschuldigung, darf ich mal?",
+       "excuse me (may I get past?)"
+      ]
+     ]
+    },
+    {
+     "id": "v10",
+     "type": "vocab",
+     "title": {
+      "de": "Wenn du nicht verstehst",
+      "en": "When you don't understand"
+     },
+     "words": [
+      [
+       "tushunmayapman",
+       "ich verstehe nicht",
+       "I don't understand"
+      ],
+      [
+       "qaytaring, iltimos",
+       "können Sie das wiederholen?",
+       "can you repeat that?"
+      ],
+      [
+       "sekinroq gapiring, iltimos",
+       "langsamer, bitte",
+       "slower, please"
+      ],
+      [
+       "inglizcha bilasizmi?",
+       "sprechen Sie Englisch?",
+       "do you speak English?"
+      ],
+      [
+       "bilmayman",
+       "ich weiß nicht",
+       "I don't know"
+      ],
+      [
+       "… oʻzbekcha qanday boʻladi?",
+       "wie sagt man … auf Usbekisch?",
+       "how do you say … in Uzbek?"
+      ],
+      [
+       "… nima degani?",
+       "was bedeutet …?",
+       "what does … mean?"
+      ],
+      [
+       "soʻz",
+       "das Wort",
+       "the word"
+      ],
+      [
+       "mayli",
+       "in Ordnung / okay",
+       "OK / all right"
+      ],
+      [
+       "albatta",
+       "klar / natürlich",
+       "sure / of course"
+      ],
+      [
+       "muammo yoʻq",
+       "kein Problem",
+       "no problem"
+      ]
+     ]
+    },
+    {
+     "id": "v11",
+     "type": "vocab",
+     "title": {
+      "de": "Zahlen 11–30",
+      "en": "Numbers 11–30"
+     },
+     "words": [
+      [
+       "oʻn bir",
+       "elf",
+       "eleven"
+      ],
+      [
+       "oʻn ikki",
+       "zwölf",
+       "twelve"
+      ],
+      [
+       "oʻn uch",
+       "dreizehn",
+       "thirteen"
+      ],
+      [
+       "oʻn toʻrt",
+       "vierzehn",
+       "fourteen"
+      ],
+      [
+       "oʻn besh",
+       "fünfzehn",
+       "fifteen"
+      ],
+      [
+       "oʻn olti",
+       "sechzehn",
+       "sixteen"
+      ],
+      [
+       "oʻn yetti",
+       "siebzehn",
+       "seventeen"
+      ],
+      [
+       "oʻn sakkiz",
+       "achtzehn",
+       "eighteen"
+      ],
+      [
+       "oʻn toʻqqiz",
+       "neunzehn",
+       "nineteen"
+      ],
+      [
+       "yigirma",
+       "zwanzig",
+       "twenty"
+      ],
+      [
+       "yigirma bir",
+       "einundzwanzig",
+       "twenty-one"
+      ],
+      [
+       "oʻttiz",
+       "dreißig",
+       "thirty"
+      ]
+     ]
+    },
+    {
+     "id": "v12",
+     "type": "vocab",
+     "title": {
+      "de": "Wie spät ist es?",
+      "en": "What time is it?"
+     },
+     "words": [
+      [
+       "soat necha?",
+       "wie spät ist es?",
+       "what time is it?"
+      ],
+      [
+       "soat",
+       "die Uhr / die Stunde",
+       "the clock / the hour"
+      ],
+      [
+       "daqiqa",
+       "die Minute",
+       "the minute"
+      ],
+      [
+       "yarim",
+       "halb",
+       "half"
+      ],
+      [
+       "hozir",
+       "jetzt",
+       "now"
+      ],
+      [
+       "keyinroq",
+       "später",
+       "later"
+      ],
+      [
+       "oldin",
+       "vorher",
+       "before"
+      ],
+      [
+       "erta",
+       "früh",
+       "early"
+      ],
+      [
+       "kech",
+       "spät",
+       "late"
+      ],
+      [
+       "ertalab",
+       "der Morgen",
+       "the morning"
+      ],
+      [
+       "tushdan keyin",
+       "der Nachmittag",
+       "the afternoon"
+      ],
+      [
+       "kechqurun",
+       "der Abend",
+       "the evening"
+      ],
+      [
+       "tun",
+       "die Nacht",
+       "the night"
+      ]
+     ]
+    },
+    {
+     "id": "v13",
+     "type": "vocab",
+     "title": {
+      "de": "Welcher Tag ist heute?",
+      "en": "What day is it today?"
+     },
+     "words": [
+      [
+       "bugun qaysi kun?",
+       "welcher Tag ist heute?",
+       "what day is it today?"
+      ],
+      [
+       "bugun",
+       "heute",
+       "today"
+      ],
+      [
+       "ertaga",
+       "morgen",
+       "tomorrow"
+      ],
+      [
+       "kecha",
+       "gestern",
+       "yesterday"
+      ],
+      [
+       "dushanba",
+       "Montag",
+       "Monday"
+      ],
+      [
+       "seshanba",
+       "Dienstag",
+       "Tuesday"
+      ],
+      [
+       "chorshanba",
+       "Mittwoch",
+       "Wednesday"
+      ],
+      [
+       "payshanba",
+       "Donnerstag",
+       "Thursday"
+      ],
+      [
+       "juma",
+       "Freitag",
+       "Friday"
+      ],
+      [
+       "shanba",
+       "Samstag",
+       "Saturday"
+      ],
+      [
+       "yakshanba",
+       "Sonntag",
+       "Sunday"
+      ],
+      [
+       "kun",
+       "der Tag",
+       "the day"
+      ],
+      [
+       "hafta",
+       "die Woche",
+       "the week"
+      ]
+     ]
+    },
+    {
+     "id": "v14",
+     "type": "vocab",
+     "title": {
+      "de": "Sich vorstellen",
+      "en": "Introducing yourself"
+     },
+     "words": [
+      [
+       "mening ismim …",
+       "ich heiße …",
+       "my name is …"
+      ],
+      [
+       "ismingiz nima?",
+       "wie heißen Sie?",
+       "what's your name?"
+      ],
+      [
+       "tanishganimdan xursandman",
+       "freut mich",
+       "nice to meet you"
+      ],
+      [
+       "ism",
+       "der Name",
+       "the name"
+      ],
+      [
+       "men …danman",
+       "ich komme aus …",
+       "I'm from …"
+      ],
+      [
+       "qayerdansiz?",
+       "woher kommen Sie?",
+       "where are you from?"
+      ],
+      [
+       "men …da yashayman",
+       "ich wohne in …",
+       "I live in …"
+      ],
+      [
+       "oʻzbekcha ozgina gapiraman",
+       "ich spreche ein bisschen Usbekisch",
+       "I speak a little Uzbek"
+      ],
+      [
+       "Germaniya",
+       "Deutschland",
+       "Germany"
+      ],
+      [
+       "nemis tili",
+       "Deutsch (die Sprache)",
+       "German (the language)"
+      ],
+      [
+       "ingliz tili",
+       "Englisch (die Sprache)",
+       "English (the language)"
+      ],
+      [
+       "oʻzbek tili",
+       "Usbekisch (die Sprache)",
+       "Uzbek (the language)"
+      ]
+     ]
+    },
+    {
+     "id": "v15",
+     "type": "vocab",
+     "title": {
+      "de": "Im Café: bestellen",
+      "en": "At the café: ordering"
+     },
+     "words": [
+      [
+       "qahva",
+       "der Kaffee",
+       "the coffee"
+      ],
+      [
+       "choy",
+       "der Tee",
+       "the tea"
+      ],
+      [
+       "suv",
+       "das Wasser",
+       "the water"
+      ],
+      [
+       "pivo",
+       "das Bier",
+       "the beer"
+      ],
+      [
+       "vino",
+       "der Wein",
+       "the wine"
+      ],
+      [
+       "sharbat",
+       "der Saft",
+       "the juice"
+      ],
+      [
+       "sut",
+       "die Milch",
+       "the milk"
+      ],
+      [
+       "shakar",
+       "der Zucker",
+       "the sugar"
+      ],
+      [
+       "non",
+       "das Brot",
+       "the bread"
+      ],
+      [
+       "yana bitta",
+       "noch eins, bitte",
+       "one more, please"
+      ],
+      [
+       "hisobni bering",
+       "die Rechnung, bitte",
+       "the bill, please"
+      ],
+      [
+       "palov",
+       "Plov (Reisgericht, Nationalgericht)",
+       "plov (rice dish, the national dish)"
+      ]
+     ]
+    },
+    {
+     "id": "v16",
+     "type": "vocab",
+     "title": {
+      "de": "Bezahlen: Was kostet das?",
+      "en": "Paying: how much is it?"
+     },
+     "words": [
+      [
+       "bu qancha turadi?",
+       "wie viel kostet das?",
+       "how much is it?"
+      ],
+      [
+       "pul",
+       "das Geld",
+       "the money"
+      ],
+      [
+       "soʻm",
+       "der Som",
+       "the som"
+      ],
+      [
+       "karta",
+       "die Karte (Bankkarte)",
+       "the (bank) card"
+      ],
+      [
+       "karta bilan toʻlasam boʻladimi?",
+       "kann ich mit Karte zahlen?",
+       "can I pay by card?"
+      ],
+      [
+       "naqd pul",
+       "bar / das Bargeld",
+       "cash"
+      ],
+      [
+       "narx",
+       "der Preis",
+       "the price"
+      ],
+      [
+       "qimmat",
+       "teuer",
+       "expensive"
+      ],
+      [
+       "arzon",
+       "billig",
+       "cheap"
+      ],
+      [
+       "juda qimmat",
+       "das ist zu teuer",
+       "that's too expensive"
+      ],
+      [
+       "paket",
+       "die Tüte",
+       "the bag"
+      ],
+      [
+       "chek",
+       "die Quittung",
+       "the receipt"
+      ]
+     ]
+    },
+    {
+     "id": "v17",
+     "type": "vocab",
+     "title": {
+      "de": "Unterwegs: Fahrkarten & Verkehrsmittel",
+      "en": "Getting around: tickets & transport"
+     },
+     "words": [
+      [
+       "chipta",
+       "die Fahrkarte / das Ticket",
+       "the ticket"
+      ],
+      [
+       "…ga chipta",
+       "eine Fahrkarte nach …",
+       "a ticket to …"
+      ],
+      [
+       "… soat nechada joʻnaydi?",
+       "wann fährt … ab?",
+       "what time does … leave?"
+      ],
+      [
+       "avtobus",
+       "der Bus",
+       "the bus"
+      ],
+      [
+       "poyezd",
+       "der Zug",
+       "the train"
+      ],
+      [
+       "metro",
+       "die U-Bahn",
+       "the underground / metro"
+      ],
+      [
+       "bekat",
+       "die Haltestelle",
+       "the stop"
+      ],
+      [
+       "vokzal",
+       "der Bahnhof",
+       "the station"
+      ],
+      [
+       "taksi",
+       "das Taxi",
+       "the taxi"
+      ],
+      [
+       "aeroport",
+       "der Flughafen",
+       "the airport"
+      ],
+      [
+       "mashina",
+       "das Auto",
+       "the car"
+      ],
+      [
+       "samolyot",
+       "das Flugzeug",
+       "the plane"
+      ]
+     ]
+    },
+    {
+     "id": "v18",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Orte in der Stadt",
+      "en": "Important places in town"
+     },
+     "words": [
+      [
+       "dorixona",
+       "die Apotheke",
+       "the pharmacy"
+      ],
+      [
+       "supermarket",
+       "der Supermarkt",
+       "the supermarket"
+      ],
+      [
+       "bankomat",
+       "der Geldautomat",
+       "the cash machine / ATM"
+      ],
+      [
+       "restoran",
+       "das Restaurant",
+       "the restaurant"
+      ],
+      [
+       "bank",
+       "die Bank",
+       "the bank"
+      ],
+      [
+       "doʻkon",
+       "der Laden",
+       "the shop"
+      ],
+      [
+       "bozor",
+       "der Markt",
+       "the market"
+      ],
+      [
+       "kasalxona",
+       "das Krankenhaus",
+       "the hospital"
+      ],
+      [
+       "mehmonxona",
+       "das Hotel",
+       "the hotel"
+      ],
+      [
+       "ochiq",
+       "geöffnet / offen",
+       "open"
+      ],
+      [
+       "yopiq",
+       "geschlossen",
+       "closed"
+      ],
+      [
+       "koʻcha",
+       "die Straße",
+       "the street"
+      ],
+      [
+       "shahar",
+       "die Stadt",
+       "the city / town"
+      ]
+     ]
+    },
+    {
+     "id": "v19",
+     "type": "vocab",
+     "title": {
+      "de": "Im Restaurant",
+      "en": "At the restaurant"
+     },
+     "words": [
+      [
+       "ikki kishilik stol",
+       "einen Tisch für zwei, bitte",
+       "a table for two, please"
+      ],
+      [
+       "menyu",
+       "die Speisekarte",
+       "the menu"
+      ],
+      [
+       "ofitsiant",
+       "der Kellner",
+       "the waiter"
+      ],
+      [
+       "ovqat",
+       "das Essen",
+       "the food"
+      ],
+      [
+       "goʻsht",
+       "das Fleisch",
+       "the meat"
+      ],
+      [
+       "baliq",
+       "der Fisch",
+       "the fish"
+      ],
+      [
+       "men vegetarianman",
+       "vegetarisch",
+       "vegetarian"
+      ],
+      [
+       "mazali",
+       "lecker",
+       "delicious"
+      ],
+      [
+       "hisob",
+       "die Rechnung",
+       "the bill"
+      ],
+      [
+       "yoqimli ishtaha",
+       "guten Appetit",
+       "enjoy your meal"
+      ],
+      [
+       "salomatlik uchun!",
+       "Prost!",
+       "cheers!"
+      ],
+      [
+       "kechki ovqat",
+       "das Abendessen",
+       "the dinner"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u4",
+   "title": {
+    "de": "Einfache Grammatik",
+    "en": "Simple grammar"
+   },
+   "lessons": [
+    {
+     "id": "g04",
+     "type": "grammar",
+     "title": {
+      "de": "Das Präsens: -yapman",
+      "en": "The present tense: -yapman"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Für „gerade jetzt“ nimmt man den Stamm (Grundform ohne -moq) + -yap- + Personenendung. Für Gewohnheiten und Zukunft: -a- / -y- + Endung."
+       },
+       {
+        "table": [
+         [
+          "Person",
+          "gerade jetzt",
+          "gewöhnlich / gleich"
+         ],
+         [
+          "men",
+          "kelyapman",
+          "kelaman"
+         ],
+         [
+          "sen",
+          "kelyapsan",
+          "kelasan"
+         ],
+         [
+          "u",
+          "kelyapti",
+          "keladi"
+         ],
+         [
+          "biz",
+          "kelyapmiz",
+          "kelamiz"
+         ],
+         [
+          "siz",
+          "kelyapsiz",
+          "kelasiz"
+         ]
+        ]
+       },
+       {
+        "tip": "Verneint kommt -ma- dazu: tushunmayapman (ich verstehe nicht), bilmayman (ich weiß nicht)."
+       }
+      ],
+      "en": [
+       {
+        "p": "For “right now” use the stem (infinitive without -moq) + -yap- + person ending. For habits and the future: -a- / -y- + ending."
+       },
+       {
+        "table": [
+         [
+          "Person",
+          "right now",
+          "usually / soon"
+         ],
+         [
+          "men",
+          "kelyapman",
+          "kelaman"
+         ],
+         [
+          "sen",
+          "kelyapsan",
+          "kelasan"
+         ],
+         [
+          "u",
+          "kelyapti",
+          "keladi"
+         ],
+         [
+          "biz",
+          "kelyapmiz",
+          "kelamiz"
+         ],
+         [
+          "siz",
+          "kelyapsiz",
+          "kelasiz"
+         ]
+        ]
+       },
+       {
+        "tip": "Negative: add -ma-: tushunmayapman (I don't understand), bilmayman (I don't know)."
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "Oʻzbekcha ozgina gapir___.",
+       "aman",
+       {
+        "de": "Ich spreche ein bisschen Usbekisch.",
+        "en": "I speak a little Uzbek."
+       },
+       [
+        "aman",
+        "asan",
+        "adi"
+       ]
+      ],
+      [
+       "Avtobus kel___.",
+       "yapti",
+       {
+        "de": "Der Bus kommt (gerade).",
+        "en": "The bus is coming."
+       },
+       [
+        "yapti",
+        "yapman",
+        "yapmiz"
+       ]
+      ],
+      [
+       "Tushun___.",
+       "mayapman",
+       {
+        "de": "Ich verstehe nicht.",
+        "en": "I don't understand."
+       },
+       [
+        "mayapman",
+        "yapman"
+       ]
+      ],
+      [
+       "Biz Samarqandga bor___.",
+       "yapmiz",
+       {
+        "de": "Wir fahren (gerade) nach Samarkand.",
+        "en": "We're going to Samarkand."
+       },
+       [
+        "yapman",
+        "yapmiz",
+        "yapti"
+       ]
+      ],
+      [
+       "Bil___.",
+       "mayman",
+       {
+        "de": "Ich weiß nicht.",
+        "en": "I don't know."
+       },
+       [
+        "mayman",
+        "aman"
+       ]
+      ],
+      [
+       "Siz qayerda yasha___?",
+       "ysiz",
+       {
+        "de": "Wo wohnen Sie?",
+        "en": "Where do you live?"
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g05",
+     "type": "grammar",
+     "title": {
+      "de": "Wo, wohin, woher: -da, -ga, -dan",
+      "en": "Where, to, from: -da, -ga, -dan"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Ortsendungen statt Präpositionen:"
+       },
+       {
+        "table": [
+         [
+          "Endung",
+          "Frage",
+          "Beispiel"
+         ],
+         [
+          "-da",
+          "wo? (qayerda)",
+          "Toshkentda – in Taschkent"
+         ],
+         [
+          "-ga",
+          "wohin? (qayerga)",
+          "Buxoroga – nach Buchara"
+         ],
+         [
+          "-dan",
+          "woher? (qayerdan)",
+          "Germaniyadan – aus Deutschland"
+         ]
+        ]
+       },
+       {
+        "tip": "Nach k und q wird -ga zu -ka / -qa: bank → bankka."
+       }
+      ],
+      "en": [
+       {
+        "p": "Place endings instead of prepositions:"
+       },
+       {
+        "table": [
+         [
+          "Ending",
+          "Question",
+          "Example"
+         ],
+         [
+          "-da",
+          "where? (qayerda)",
+          "Toshkentda – in Tashkent"
+         ],
+         [
+          "-ga",
+          "where to? (qayerga)",
+          "Buxoroga – to Bukhara"
+         ],
+         [
+          "-dan",
+          "where from? (qayerdan)",
+          "Germaniyadan – from Germany"
+         ]
+        ]
+       },
+       {
+        "tip": "After k and q, -ga becomes -ka / -qa: bank → bankka."
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "Men mehmonxona___man.",
+       "da",
+       {
+        "de": "Ich bin im Hotel.",
+        "en": "I'm at the hotel."
+       },
+       [
+        "da",
+        "ga",
+        "dan"
+       ]
+      ],
+      [
+       "Buxoro___ boraman.",
+       "ga",
+       {
+        "de": "Ich fahre nach Buchara.",
+        "en": "I'm going to Bukhara."
+       },
+       [
+        "da",
+        "ga",
+        "dan"
+       ]
+      ],
+      [
+       "Germaniya___ keldim.",
+       "dan",
+       {
+        "de": "Ich komme aus Deutschland.",
+        "en": "I came from Germany."
+       },
+       [
+        "da",
+        "ga",
+        "dan"
+       ]
+      ],
+      [
+       "Toshkent___ yashayman.",
+       "da",
+       {
+        "de": "Ich wohne in Taschkent.",
+        "en": "I live in Tashkent."
+       },
+       [
+        "da",
+        "ga",
+        "dan"
+       ]
+      ],
+      [
+       "Aeroport___ bormoqchiman.",
+       "ga",
+       {
+        "de": "Ich möchte zum Flughafen.",
+        "en": "I'd like to go to the airport."
+       },
+       [
+        "da",
+        "ga",
+        "dan"
+       ]
+      ],
+      [
+       "Qayer___ keldingiz?",
+       "dan",
+       {
+        "de": "Woher sind Sie gekommen?",
+        "en": "Where did you come from?"
+       },
+       null
+      ]
+     ]
+    }
+   ],
+   "subtitle": {
+    "de": "Das Präsens, wo / wohin / woher",
+    "en": "the present tense, where / to / from"
+   }
+  }
+ ]
+}

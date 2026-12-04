@@ -1,0 +1,2227 @@
+{
+ "id": "nl-NL",
+ "language": "nl",
+ "tag": "NL",
+ "name": {
+  "de": "Niederländisch",
+  "en": "Dutch"
+ },
+ "short": {
+  "de": "Niederländisch",
+  "en": "Dutch"
+ },
+ "variant": {
+  "de": "Niederländisch, wie man es in den Niederlanden spricht",
+  "en": "Dutch as spoken in the Netherlands"
+ },
+ "level": "A1",
+ "coverage": {
+  "de": "A1 Teile 1–4 – wird erweitert",
+  "en": "A1 parts 1–4 – more coming"
+ },
+ "natives": [
+  "de",
+  "en"
+ ],
+ "accents": "éëï",
+ "articles": [
+  "de",
+  "het",
+  "een"
+ ],
+ "equivalents": {},
+ "units": [
+  {
+   "id": "u1",
+   "title": {
+    "de": "Grundwortschatz",
+    "en": "Core words"
+   },
+   "subtitle": {
+    "de": "Die Wörter, die du überall brauchst",
+    "en": "The words you need everywhere"
+   },
+   "lessons": [
+    {
+     "id": "v01",
+     "type": "vocab",
+     "title": {
+      "de": "Begrüßen & Höflichkeit",
+      "en": "Greetings & politeness"
+     },
+     "notes": [
+      {
+       "de": "dank je wel sagt man zu Freunden, dank u wel zu Fremden. alstublieft heißt auch „bitte schön“ beim Überreichen.",
+       "en": "dank je wel is for friends, dank u wel for strangers. alstublieft also means “here you are” when handing something over."
+      }
+     ],
+     "words": [
+      [
+       "hallo",
+       "hallo",
+       "hello"
+      ],
+      [
+       "dank je wel",
+       "danke",
+       "thank you"
+      ],
+      [
+       "alstublieft",
+       "bitte",
+       "please"
+      ],
+      [
+       "sorry",
+       "Entschuldigung",
+       "sorry / excuse me"
+      ],
+      [
+       "graag gedaan",
+       "gern geschehen",
+       "you're welcome"
+      ],
+      [
+       "goedemorgen",
+       "guten Morgen",
+       "good morning"
+      ],
+      [
+       "goedemiddag",
+       "guten Tag",
+       "good afternoon / good day"
+      ],
+      [
+       "goedenavond",
+       "guten Abend",
+       "good evening"
+      ],
+      [
+       "hoe gaat het?",
+       "wie geht's?",
+       "how are you?"
+      ],
+      [
+       "goed, dank je",
+       "gut, danke",
+       "fine, thanks"
+      ],
+      [
+       "tot ziens",
+       "tschüss / auf Wiedersehen",
+       "bye / goodbye"
+      ],
+      [
+       "tot straks",
+       "bis später",
+       "see you later"
+      ],
+      [
+       "doei",
+       "tschüss (locker)",
+       "bye (casual)"
+      ]
+     ]
+    },
+    {
+     "id": "v02",
+     "type": "vocab",
+     "title": {
+      "de": "Kleine Wörter",
+      "en": "Small words"
+     },
+     "words": [
+      [
+       "ja",
+       "ja",
+       "yes"
+      ],
+      [
+       "nee",
+       "nein",
+       "no"
+      ],
+      [
+       "niet",
+       "nicht",
+       "not"
+      ],
+      [
+       "en",
+       "und",
+       "and"
+      ],
+      [
+       "maar",
+       "aber",
+       "but"
+      ],
+      [
+       "of",
+       "oder",
+       "or"
+      ],
+      [
+       "met",
+       "mit",
+       "with"
+      ],
+      [
+       "heel",
+       "sehr",
+       "very"
+      ],
+      [
+       "hier",
+       "hier",
+       "here"
+      ],
+      [
+       "daar",
+       "dort",
+       "there"
+      ],
+      [
+       "ook",
+       "auch",
+       "also / too"
+      ],
+      [
+       "misschien",
+       "vielleicht",
+       "maybe"
+      ]
+     ]
+    },
+    {
+     "id": "v03",
+     "type": "vocab",
+     "title": {
+      "de": "Personen",
+      "en": "People"
+     },
+     "notes": [
+      {
+       "de": "u ist die höfliche Form (Sie), jij die vertraute (du). In den Niederlanden duzt man sich schnell.",
+       "en": "u is the polite form, jij the familiar one. People in the Netherlands switch to jij quickly."
+      }
+     ],
+     "words": [
+      [
+       "ik",
+       "ich",
+       "I"
+      ],
+      [
+       "jij",
+       "du",
+       "you (informal)"
+      ],
+      [
+       "u",
+       "Sie (höflich)",
+       "you (polite)"
+      ],
+      [
+       "hij",
+       "er",
+       "he"
+      ],
+      [
+       "zij",
+       "sie (eine Person)",
+       "she"
+      ],
+      [
+       "wij",
+       "wir",
+       "we"
+      ],
+      [
+       "jullie",
+       "ihr",
+       "you (plural)"
+      ],
+      [
+       "ze",
+       "sie (Mehrzahl)",
+       "they"
+      ],
+      [
+       "de persoon",
+       "die Person",
+       "the person"
+      ],
+      [
+       "de man",
+       "der Mann",
+       "the man"
+      ],
+      [
+       "de vrouw",
+       "die Frau",
+       "the woman"
+      ],
+      [
+       "de vriend / de vriendin",
+       "der Freund / die Freundin",
+       "the friend"
+      ]
+     ]
+    },
+    {
+     "id": "v04",
+     "type": "vocab",
+     "title": {
+      "de": "Fragewörter",
+      "en": "Question words"
+     },
+     "words": [
+      [
+       "waar",
+       "wo",
+       "where"
+      ],
+      [
+       "wat",
+       "was",
+       "what"
+      ],
+      [
+       "wie",
+       "wer",
+       "who"
+      ],
+      [
+       "wanneer",
+       "wann",
+       "when"
+      ],
+      [
+       "hoe",
+       "wie",
+       "how"
+      ],
+      [
+       "hoeveel",
+       "wie viel",
+       "how much"
+      ],
+      [
+       "welke",
+       "welche(r, s)",
+       "which"
+      ],
+      [
+       "waarom",
+       "warum",
+       "why"
+      ],
+      [
+       "omdat",
+       "weil",
+       "because"
+      ],
+      [
+       "waarvandaan",
+       "woher",
+       "where from"
+      ],
+      [
+       "waarheen",
+       "wohin",
+       "where to"
+      ],
+      [
+       "hoe laat",
+       "um wie viel Uhr",
+       "at what time"
+      ]
+     ]
+    },
+    {
+     "id": "v05",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Verben 1",
+      "en": "Key verbs 1"
+     },
+     "words": [
+      [
+       "zijn",
+       "sein",
+       "to be"
+      ],
+      [
+       "hebben",
+       "haben",
+       "to have"
+      ],
+      [
+       "willen",
+       "wollen",
+       "to want"
+      ],
+      [
+       "kunnen",
+       "können",
+       "can / to be able to"
+      ],
+      [
+       "gaan",
+       "gehen",
+       "to go"
+      ],
+      [
+       "komen",
+       "kommen",
+       "to come"
+      ],
+      [
+       "spreken",
+       "sprechen",
+       "to speak"
+      ],
+      [
+       "eten",
+       "essen",
+       "to eat"
+      ],
+      [
+       "drinken",
+       "trinken",
+       "to drink"
+      ],
+      [
+       "doen",
+       "machen / tun",
+       "to do / to make"
+      ],
+      [
+       "wonen",
+       "wohnen",
+       "to live (reside)"
+      ],
+      [
+       "geven",
+       "geben",
+       "to give"
+      ]
+     ]
+    },
+    {
+     "id": "v06",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Verben 2",
+      "en": "Key verbs 2"
+     },
+     "words": [
+      [
+       "begrijpen",
+       "verstehen",
+       "to understand"
+      ],
+      [
+       "weten",
+       "wissen",
+       "to know"
+      ],
+      [
+       "nodig hebben",
+       "brauchen",
+       "to need"
+      ],
+      [
+       "betalen",
+       "bezahlen",
+       "to pay"
+      ],
+      [
+       "kopen",
+       "kaufen",
+       "to buy"
+      ],
+      [
+       "leuk vinden",
+       "mögen (wörtlich: nett finden)",
+       "to like (literally: to find nice)"
+      ],
+      [
+       "zien",
+       "sehen",
+       "to see"
+      ],
+      [
+       "werken",
+       "arbeiten",
+       "to work"
+      ],
+      [
+       "lezen",
+       "lesen",
+       "to read"
+      ],
+      [
+       "schrijven",
+       "schreiben",
+       "to write"
+      ],
+      [
+       "horen",
+       "hören",
+       "to hear"
+      ],
+      [
+       "slapen",
+       "schlafen",
+       "to sleep"
+      ]
+     ]
+    },
+    {
+     "id": "v07",
+     "type": "vocab",
+     "title": {
+      "de": "Zahlen 0–10",
+      "en": "Numbers 0–10"
+     },
+     "notes": [
+      {
+       "de": "Aussprache: g und ch klingen rau wie „ch“ in „Bach“. ui klingt etwa wie „öj“, ij / ei wie „äj“.",
+       "en": "Pronunciation: g and ch sound rough, like Scottish “loch”. ui is roughly “ow” with rounded lips, ij / ei like “ay”."
+      }
+     ],
+     "words": [
+      [
+       "nul",
+       "null",
+       "zero"
+      ],
+      [
+       "een",
+       "eins",
+       "one"
+      ],
+      [
+       "twee",
+       "zwei",
+       "two"
+      ],
+      [
+       "drie",
+       "drei",
+       "three"
+      ],
+      [
+       "vier",
+       "vier",
+       "four"
+      ],
+      [
+       "vijf",
+       "fünf",
+       "five"
+      ],
+      [
+       "zes",
+       "sechs",
+       "six"
+      ],
+      [
+       "zeven",
+       "sieben",
+       "seven"
+      ],
+      [
+       "acht",
+       "acht",
+       "eight"
+      ],
+      [
+       "negen",
+       "neun",
+       "nine"
+      ],
+      [
+       "tien",
+       "zehn",
+       "ten"
+      ],
+      [
+       "het nummer",
+       "die Zahl / die Nummer",
+       "the number"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u2",
+   "title": {
+    "de": "Erste Grammatik",
+    "en": "First grammar"
+   },
+   "lessons": [
+    {
+     "id": "g01",
+     "type": "grammar",
+     "title": {
+      "de": "Artikel: de, het, een",
+      "en": "Articles: de, het, een"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Niederländisch hat nur zwei Artikel für „der/die/das“: de (für männlich und weiblich) und het (sächlich). „Ein/eine“ ist immer een."
+       },
+       {
+        "ex": [
+         [
+          "de trein, de straat",
+          "der Zug, die Straße"
+         ],
+         [
+          "het hotel, het station",
+          "das Hotel, der Bahnhof"
+         ],
+         [
+          "de kaartjes",
+          "die Fahrkarten (Mehrzahl immer de)"
+         ]
+        ]
+       },
+       {
+        "tip": "Etwa zwei Drittel aller Wörter sind de-Wörter. Verkleinerungen auf -je sind immer het: het kaartje."
+       }
+      ],
+      "en": [
+       {
+        "p": "Dutch has only two words for “the”: de (common gender) and het (neuter). “A / an” is always een."
+       },
+       {
+        "ex": [
+         [
+          "de trein, de straat",
+          "the train, the street"
+         ],
+         [
+          "het hotel, het station",
+          "the hotel, the station"
+         ],
+         [
+          "de kaartjes",
+          "the tickets (plural is always de)"
+         ]
+        ]
+       },
+       {
+        "tip": "About two thirds of all nouns are de-words. Diminutives in -je are always het: het kaartje."
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "___ trein",
+       "de",
+       {
+        "de": "der Zug",
+        "en": "the train"
+       },
+       [
+        "de",
+        "het"
+       ]
+      ],
+      [
+       "___ hotel",
+       "het",
+       {
+        "de": "das Hotel",
+        "en": "the hotel"
+       },
+       [
+        "de",
+        "het"
+       ]
+      ],
+      [
+       "___ kaartje",
+       "het",
+       {
+        "de": "die Fahrkarte (-je = het)",
+        "en": "the ticket (-je = het)"
+       },
+       [
+        "de",
+        "het"
+       ]
+      ],
+      [
+       "___ kaartjes",
+       "de",
+       {
+        "de": "die Fahrkarten (Mehrzahl)",
+        "en": "the tickets (plural)"
+       },
+       [
+        "de",
+        "het"
+       ]
+      ],
+      [
+       "___ koffie, alstublieft",
+       "een",
+       {
+        "de": "einen Kaffee, bitte",
+        "en": "a coffee, please"
+       },
+       [
+        "een",
+        "de",
+        "het"
+       ]
+      ],
+      [
+       "___ straat",
+       "de",
+       {
+        "de": "die Straße",
+        "en": "the street"
+       },
+       null
+      ],
+      [
+       "___ station",
+       "het",
+       {
+        "de": "der Bahnhof",
+        "en": "the station"
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g02",
+     "type": "grammar",
+     "title": {
+      "de": "zijn & hebben (sein & haben)",
+      "en": "zijn & hebben (to be & to have)"
+     },
+     "explanation": {
+      "de": [
+       {
+        "table": [
+         [
+          "Person",
+          "zijn",
+          "hebben"
+         ],
+         [
+          "ik",
+          "ben",
+          "heb"
+         ],
+         [
+          "jij / u",
+          "bent",
+          "hebt"
+         ],
+         [
+          "hij / zij",
+          "is",
+          "heeft"
+         ],
+         [
+          "wij / jullie / zij",
+          "zijn",
+          "hebben"
+         ]
+        ]
+       },
+       {
+        "ex": [
+         [
+          "Ik ben Duits.",
+          "Ich bin Deutsche(r)."
+         ],
+         [
+          "Heeft u een kamer?",
+          "Haben Sie ein Zimmer?"
+         ],
+         [
+          "Wij zijn moe.",
+          "Wir sind müde."
+         ]
+        ]
+       },
+       {
+        "tip": "In Fragen verliert jij das -t: Jij bent → Ben jij …?"
+       }
+      ],
+      "en": [
+       {
+        "table": [
+         [
+          "Person",
+          "zijn",
+          "hebben"
+         ],
+         [
+          "ik",
+          "ben",
+          "heb"
+         ],
+         [
+          "jij / u",
+          "bent",
+          "hebt"
+         ],
+         [
+          "hij / zij",
+          "is",
+          "heeft"
+         ],
+         [
+          "wij / jullie / zij",
+          "zijn",
+          "hebben"
+         ]
+        ]
+       },
+       {
+        "ex": [
+         [
+          "Ik ben Duits.",
+          "I'm German."
+         ],
+         [
+          "Heeft u een kamer?",
+          "Do you have a room?"
+         ],
+         [
+          "Wij zijn moe.",
+          "We're tired."
+         ]
+        ]
+       },
+       {
+        "tip": "In questions jij drops the -t: Jij bent → Ben jij …?"
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "Ik ___ Duits.",
+       "ben",
+       {
+        "de": "Ich bin Deutsche(r).",
+        "en": "I'm German."
+       },
+       [
+        "ben",
+        "bent",
+        "is"
+       ]
+      ],
+      [
+       "___ u een kamer?",
+       "Heeft",
+       {
+        "de": "Haben Sie ein Zimmer?",
+        "en": "Do you have a room?"
+       },
+       [
+        "Heeft",
+        "Heb",
+        "Hebben"
+       ]
+      ],
+      [
+       "Hij ___ in Amsterdam.",
+       "is",
+       {
+        "de": "Er ist in Amsterdam.",
+        "en": "He's in Amsterdam."
+       },
+       [
+        "is",
+        "ben",
+        "zijn"
+       ]
+      ],
+      [
+       "Wij ___ honger.",
+       "hebben",
+       {
+        "de": "Wir haben Hunger.",
+        "en": "We're hungry."
+       },
+       [
+        "hebben",
+        "heeft",
+        "zijn"
+       ]
+      ],
+      [
+       "___ jij moe?",
+       "Ben",
+       {
+        "de": "Bist du müde?",
+        "en": "Are you tired?"
+       },
+       [
+        "Ben",
+        "Bent",
+        "Is"
+       ]
+      ],
+      [
+       "Ik ___ een vraag.",
+       "heb",
+       {
+        "de": "Ich habe eine Frage.",
+        "en": "I have a question."
+       },
+       null
+      ],
+      [
+       "Dat ___ te duur.",
+       "is",
+       {
+        "de": "Das ist zu teuer.",
+        "en": "That's too expensive."
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g03",
+     "type": "grammar",
+     "title": {
+      "de": "niet & geen",
+      "en": "niet & geen"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Wie im Deutschen „nicht“ und „kein“: geen steht vor Nomen ohne bestimmten Artikel, niet bei allem anderen."
+       },
+       {
+        "ex": [
+         [
+          "Ik heb geen auto.",
+          "Ich habe kein Auto."
+         ],
+         [
+          "Ik begrijp het niet.",
+          "Ich verstehe es nicht."
+         ],
+         [
+          "Het is niet ver.",
+          "Es ist nicht weit."
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "geen (“no / not a”) goes before nouns without “the”; niet negates everything else."
+       },
+       {
+        "ex": [
+         [
+          "Ik heb geen auto.",
+          "I don't have a car."
+         ],
+         [
+          "Ik begrijp het niet.",
+          "I don't understand."
+         ],
+         [
+          "Het is niet ver.",
+          "It isn't far."
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "Ik heb ___ auto.",
+       "geen",
+       {
+        "de": "Ich habe kein Auto.",
+        "en": "I don't have a car."
+       },
+       [
+        "geen",
+        "niet"
+       ]
+      ],
+      [
+       "Ik begrijp het ___.",
+       "niet",
+       {
+        "de": "Ich verstehe es nicht.",
+        "en": "I don't understand."
+       },
+       [
+        "geen",
+        "niet"
+       ]
+      ],
+      [
+       "Het is ___ ver.",
+       "niet",
+       {
+        "de": "Es ist nicht weit.",
+        "en": "It isn't far."
+       },
+       [
+        "geen",
+        "niet"
+       ]
+      ],
+      [
+       "Wij hebben ___ tijd.",
+       "geen",
+       {
+        "de": "Wir haben keine Zeit.",
+        "en": "We don't have time."
+       },
+       [
+        "geen",
+        "niet"
+       ]
+      ],
+      [
+       "Ik eet ___ vlees.",
+       "geen",
+       {
+        "de": "Ich esse kein Fleisch.",
+        "en": "I don't eat meat."
+       },
+       [
+        "geen",
+        "niet"
+       ]
+      ],
+      [
+       "Ik weet het ___.",
+       "niet",
+       {
+        "de": "Ich weiß es nicht.",
+        "en": "I don't know."
+       },
+       null
+      ],
+      [
+       "Er is ___ bus.",
+       "geen",
+       {
+        "de": "Es gibt keinen Bus.",
+        "en": "There's no bus."
+       },
+       null
+      ]
+     ]
+    }
+   ],
+   "subtitle": {
+    "de": "de & het, zijn & hebben, niet & geen",
+    "en": "de & het, zijn & hebben, niet & geen"
+   }
+  },
+  {
+   "id": "u3",
+   "title": {
+    "de": "Einfache Bitten & Fragen",
+    "en": "Simple requests & questions"
+   },
+   "subtitle": {
+    "de": "Wo bin ich? Wo ist …? Können Sie bitte …? Uhrzeit, Datum, bestellen, bezahlen, Fahrkarten",
+    "en": "Where am I? Where is …? Can you please …? Time, date, ordering, paying, tickets"
+   },
+   "lessons": [
+    {
+     "id": "v08",
+     "type": "vocab",
+     "title": {
+      "de": "Wo bin ich? Wo ist …?",
+      "en": "Where am I? Where is …?"
+     },
+     "words": [
+      [
+       "waar ben ik?",
+       "wo bin ich?",
+       "where am I?"
+      ],
+      [
+       "ik ben verdwaald",
+       "ich habe mich verlaufen",
+       "I'm lost"
+      ],
+      [
+       "waar is het toilet?",
+       "wo ist die Toilette?",
+       "where is the toilet?"
+      ],
+      [
+       "het toilet",
+       "die Toilette",
+       "the toilet"
+      ],
+      [
+       "waar is …?",
+       "wo ist …?",
+       "where is …?"
+      ],
+      [
+       "is het ver?",
+       "ist es weit?",
+       "is it far?"
+      ],
+      [
+       "links",
+       "links",
+       "(on the) left"
+      ],
+      [
+       "rechts",
+       "rechts",
+       "(on the) right"
+      ],
+      [
+       "rechtdoor",
+       "geradeaus",
+       "straight ahead"
+      ],
+      [
+       "dichtbij",
+       "nah / in der Nähe",
+       "near / close by"
+      ],
+      [
+       "ver weg",
+       "weit weg",
+       "far away"
+      ],
+      [
+       "de plattegrond",
+       "die Landkarte / der Stadtplan",
+       "the map"
+      ]
+     ]
+    },
+    {
+     "id": "v09",
+     "type": "vocab",
+     "title": {
+      "de": "Können Sie bitte …? Einfache Bitten",
+      "en": "Can you please …? Simple requests"
+     },
+     "words": [
+      [
+       "kunt u mij helpen?",
+       "können Sie mir helfen?",
+       "can you help me?"
+      ],
+      [
+       "help!",
+       "Hilfe!",
+       "help!"
+      ],
+      [
+       "kunt u mij zeggen …?",
+       "können Sie mir sagen …?",
+       "can you tell me …?"
+      ],
+      [
+       "kunt u het mij laten zien?",
+       "können Sie es mir zeigen?",
+       "can you show me?"
+      ],
+      [
+       "kunt u het opschrijven?",
+       "können Sie das aufschreiben?",
+       "can you write it down?"
+      ],
+      [
+       "mag ik …?",
+       "darf ich …?",
+       "may I …?"
+      ],
+      [
+       "heeft u …?",
+       "haben Sie …?",
+       "do you have …?"
+      ],
+      [
+       "ik wil graag …",
+       "ich hätte gern …",
+       "I'd like …"
+      ],
+      [
+       "ik heb … nodig",
+       "ich brauche …",
+       "I need …"
+      ],
+      [
+       "een momentje, alstublieft",
+       "einen Moment, bitte",
+       "one moment, please"
+      ],
+      [
+       "pardon, mag ik er even langs?",
+       "Entschuldigung, darf ich mal?",
+       "excuse me (may I get past?)"
+      ]
+     ]
+    },
+    {
+     "id": "v10",
+     "type": "vocab",
+     "title": {
+      "de": "Wenn du nicht verstehst",
+      "en": "When you don't understand"
+     },
+     "words": [
+      [
+       "ik begrijp het niet",
+       "ich verstehe nicht",
+       "I don't understand"
+      ],
+      [
+       "kunt u dat herhalen?",
+       "können Sie das wiederholen?",
+       "can you repeat that?"
+      ],
+      [
+       "langzamer, alstublieft",
+       "langsamer, bitte",
+       "slower, please"
+      ],
+      [
+       "spreekt u Engels?",
+       "sprechen Sie Englisch?",
+       "do you speak English?"
+      ],
+      [
+       "ik weet het niet",
+       "ich weiß nicht",
+       "I don't know"
+      ],
+      [
+       "hoe zeg je … in het Nederlands?",
+       "wie sagt man … auf Niederländisch?",
+       "how do you say … in Dutch?"
+      ],
+      [
+       "wat betekent …?",
+       "was bedeutet …?",
+       "what does … mean?"
+      ],
+      [
+       "het woord",
+       "das Wort",
+       "the word"
+      ],
+      [
+       "oké",
+       "in Ordnung / okay",
+       "OK / all right"
+      ],
+      [
+       "natuurlijk",
+       "klar / natürlich",
+       "sure / of course"
+      ],
+      [
+       "geen probleem",
+       "kein Problem",
+       "no problem"
+      ]
+     ]
+    },
+    {
+     "id": "v11",
+     "type": "vocab",
+     "title": {
+      "de": "Zahlen 11–30",
+      "en": "Numbers 11–30"
+     },
+     "words": [
+      [
+       "elf",
+       "elf",
+       "eleven"
+      ],
+      [
+       "twaalf",
+       "zwölf",
+       "twelve"
+      ],
+      [
+       "dertien",
+       "dreizehn",
+       "thirteen"
+      ],
+      [
+       "veertien",
+       "vierzehn",
+       "fourteen"
+      ],
+      [
+       "vijftien",
+       "fünfzehn",
+       "fifteen"
+      ],
+      [
+       "zestien",
+       "sechzehn",
+       "sixteen"
+      ],
+      [
+       "zeventien",
+       "siebzehn",
+       "seventeen"
+      ],
+      [
+       "achttien",
+       "achtzehn",
+       "eighteen"
+      ],
+      [
+       "negentien",
+       "neunzehn",
+       "nineteen"
+      ],
+      [
+       "twintig",
+       "zwanzig",
+       "twenty"
+      ],
+      [
+       "eenentwintig",
+       "einundzwanzig",
+       "twenty-one"
+      ],
+      [
+       "dertig",
+       "dreißig",
+       "thirty"
+      ]
+     ]
+    },
+    {
+     "id": "v12",
+     "type": "vocab",
+     "title": {
+      "de": "Wie spät ist es?",
+      "en": "What time is it?"
+     },
+     "words": [
+      [
+       "hoe laat is het?",
+       "wie spät ist es?",
+       "what time is it?"
+      ],
+      [
+       "het uur",
+       "die Stunde / die Uhr",
+       "the hour / o'clock"
+      ],
+      [
+       "de minuut",
+       "die Minute",
+       "the minute"
+      ],
+      [
+       "half",
+       "halb (half drie = 2:30, wie im Deutschen)",
+       "half (half drie = 2:30!)"
+      ],
+      [
+       "nu",
+       "jetzt",
+       "now"
+      ],
+      [
+       "later",
+       "später",
+       "later"
+      ],
+      [
+       "eerder",
+       "vorher",
+       "before"
+      ],
+      [
+       "vroeg",
+       "früh",
+       "early"
+      ],
+      [
+       "laat",
+       "spät",
+       "late"
+      ],
+      [
+       "de ochtend",
+       "der Morgen",
+       "the morning"
+      ],
+      [
+       "de middag",
+       "der Nachmittag",
+       "the afternoon"
+      ],
+      [
+       "de avond",
+       "der Abend",
+       "the evening"
+      ],
+      [
+       "de nacht",
+       "die Nacht",
+       "the night"
+      ]
+     ]
+    },
+    {
+     "id": "v13",
+     "type": "vocab",
+     "title": {
+      "de": "Welcher Tag ist heute?",
+      "en": "What day is it today?"
+     },
+     "words": [
+      [
+       "welke dag is het vandaag?",
+       "welcher Tag ist heute?",
+       "what day is it today?"
+      ],
+      [
+       "vandaag",
+       "heute",
+       "today"
+      ],
+      [
+       "morgen",
+       "morgen",
+       "tomorrow"
+      ],
+      [
+       "gisteren",
+       "gestern",
+       "yesterday"
+      ],
+      [
+       "maandag",
+       "Montag",
+       "Monday"
+      ],
+      [
+       "dinsdag",
+       "Dienstag",
+       "Tuesday"
+      ],
+      [
+       "woensdag",
+       "Mittwoch",
+       "Wednesday"
+      ],
+      [
+       "donderdag",
+       "Donnerstag",
+       "Thursday"
+      ],
+      [
+       "vrijdag",
+       "Freitag",
+       "Friday"
+      ],
+      [
+       "zaterdag",
+       "Samstag",
+       "Saturday"
+      ],
+      [
+       "zondag",
+       "Sonntag",
+       "Sunday"
+      ],
+      [
+       "de dag",
+       "der Tag",
+       "the day"
+      ],
+      [
+       "de week",
+       "die Woche",
+       "the week"
+      ]
+     ]
+    },
+    {
+     "id": "v14",
+     "type": "vocab",
+     "title": {
+      "de": "Sich vorstellen",
+      "en": "Introducing yourself"
+     },
+     "words": [
+      [
+       "ik heet …",
+       "ich heiße …",
+       "my name is …"
+      ],
+      [
+       "hoe heet u?",
+       "wie heißen Sie?",
+       "what's your name?"
+      ],
+      [
+       "aangenaam",
+       "freut mich",
+       "nice to meet you"
+      ],
+      [
+       "de naam",
+       "der Name",
+       "the name"
+      ],
+      [
+       "ik kom uit …",
+       "ich komme aus …",
+       "I'm from …"
+      ],
+      [
+       "waar komt u vandaan?",
+       "woher kommen Sie?",
+       "where are you from?"
+      ],
+      [
+       "ik woon in …",
+       "ich wohne in …",
+       "I live in …"
+      ],
+      [
+       "ik spreek een beetje Nederlands",
+       "ich spreche ein bisschen Niederländisch",
+       "I speak a little Dutch"
+      ],
+      [
+       "Duitsland",
+       "Deutschland",
+       "Germany"
+      ],
+      [
+       "Duits",
+       "Deutsch (die Sprache)",
+       "German (the language)"
+      ],
+      [
+       "Engels",
+       "Englisch (die Sprache)",
+       "English (the language)"
+      ],
+      [
+       "Nederlands",
+       "Niederländisch (die Sprache)",
+       "Dutch (the language)"
+      ]
+     ]
+    },
+    {
+     "id": "v15",
+     "type": "vocab",
+     "title": {
+      "de": "Im Café: bestellen",
+      "en": "At the café: ordering"
+     },
+     "words": [
+      [
+       "de koffie",
+       "der Kaffee",
+       "the coffee"
+      ],
+      [
+       "de thee",
+       "der Tee",
+       "the tea"
+      ],
+      [
+       "het water",
+       "das Wasser",
+       "the water"
+      ],
+      [
+       "het bier",
+       "das Bier",
+       "the beer"
+      ],
+      [
+       "de wijn",
+       "der Wein",
+       "the wine"
+      ],
+      [
+       "het sap",
+       "der Saft",
+       "the juice"
+      ],
+      [
+       "de melk",
+       "die Milch",
+       "the milk"
+      ],
+      [
+       "de suiker",
+       "der Zucker",
+       "the sugar"
+      ],
+      [
+       "het brood",
+       "das Brot",
+       "the bread"
+      ],
+      [
+       "nog een, alstublieft",
+       "noch eins, bitte",
+       "one more, please"
+      ],
+      [
+       "de rekening, alstublieft",
+       "die Rechnung, bitte",
+       "the bill, please"
+      ]
+     ]
+    },
+    {
+     "id": "v16",
+     "type": "vocab",
+     "title": {
+      "de": "Bezahlen: Was kostet das?",
+      "en": "Paying: how much is it?"
+     },
+     "notes": [
+      {
+       "de": "pinnen heißt „mit Karte zahlen“ – in den Niederlanden zahlt man fast überall so, manche Läden nehmen gar kein Bargeld.",
+       "en": "pinnen means “to pay by card” – in the Netherlands almost everyone pays that way, and some shops don't take cash at all."
+      }
+     ],
+     "words": [
+      [
+       "hoeveel kost het?",
+       "wie viel kostet das?",
+       "how much is it?"
+      ],
+      [
+       "het geld",
+       "das Geld",
+       "the money"
+      ],
+      [
+       "de euro",
+       "der Euro",
+       "the euro"
+      ],
+      [
+       "de pinpas",
+       "die Karte (Bankkarte)",
+       "the (bank) card"
+      ],
+      [
+       "kan ik pinnen?",
+       "kann ich mit Karte zahlen?",
+       "can I pay by card?"
+      ],
+      [
+       "contant",
+       "bar / das Bargeld",
+       "cash"
+      ],
+      [
+       "de prijs",
+       "der Preis",
+       "the price"
+      ],
+      [
+       "duur",
+       "teuer",
+       "expensive"
+      ],
+      [
+       "goedkoop",
+       "billig",
+       "cheap"
+      ],
+      [
+       "dat is te duur",
+       "das ist zu teuer",
+       "that's too expensive"
+      ],
+      [
+       "de tas",
+       "die Tüte",
+       "the bag"
+      ],
+      [
+       "de bon",
+       "die Quittung",
+       "the receipt"
+      ]
+     ]
+    },
+    {
+     "id": "v17",
+     "type": "vocab",
+     "title": {
+      "de": "Unterwegs: Fahrkarten & Verkehrsmittel",
+      "en": "Getting around: tickets & transport"
+     },
+     "words": [
+      [
+       "het kaartje",
+       "die Fahrkarte / das Ticket",
+       "the ticket"
+      ],
+      [
+       "een kaartje naar …",
+       "eine Fahrkarte nach …",
+       "a ticket to …"
+      ],
+      [
+       "hoe laat vertrekt …?",
+       "wann fährt … ab?",
+       "what time does … leave?"
+      ],
+      [
+       "de bus",
+       "der Bus",
+       "the bus"
+      ],
+      [
+       "de trein",
+       "der Zug",
+       "the train"
+      ],
+      [
+       "de metro",
+       "die U-Bahn",
+       "the underground / metro"
+      ],
+      [
+       "de halte",
+       "die Haltestelle",
+       "the stop"
+      ],
+      [
+       "het station",
+       "der Bahnhof",
+       "the station"
+      ],
+      [
+       "de taxi",
+       "das Taxi",
+       "the taxi"
+      ],
+      [
+       "het vliegveld",
+       "der Flughafen",
+       "the airport"
+      ],
+      [
+       "de auto",
+       "das Auto",
+       "the car"
+      ],
+      [
+       "het vliegtuig",
+       "das Flugzeug",
+       "the plane"
+      ]
+     ]
+    },
+    {
+     "id": "v18",
+     "type": "vocab",
+     "title": {
+      "de": "Wichtige Orte in der Stadt",
+      "en": "Important places in town"
+     },
+     "words": [
+      [
+       "de apotheek",
+       "die Apotheke",
+       "the pharmacy"
+      ],
+      [
+       "de supermarkt",
+       "der Supermarkt",
+       "the supermarket"
+      ],
+      [
+       "de pinautomaat",
+       "der Geldautomat",
+       "the cash machine / ATM"
+      ],
+      [
+       "het restaurant",
+       "das Restaurant",
+       "the restaurant"
+      ],
+      [
+       "de bank",
+       "die Bank",
+       "the bank"
+      ],
+      [
+       "de winkel",
+       "der Laden",
+       "the shop"
+      ],
+      [
+       "de markt",
+       "der Markt",
+       "the market"
+      ],
+      [
+       "het ziekenhuis",
+       "das Krankenhaus",
+       "the hospital"
+      ],
+      [
+       "het hotel",
+       "das Hotel",
+       "the hotel"
+      ],
+      [
+       "open",
+       "geöffnet / offen",
+       "open"
+      ],
+      [
+       "gesloten",
+       "geschlossen",
+       "closed"
+      ],
+      [
+       "de straat",
+       "die Straße",
+       "the street"
+      ],
+      [
+       "de stad",
+       "die Stadt",
+       "the city / town"
+      ],
+      [
+       "de fiets",
+       "das Fahrrad",
+       "the bicycle"
+      ]
+     ]
+    },
+    {
+     "id": "v19",
+     "type": "vocab",
+     "title": {
+      "de": "Im Restaurant",
+      "en": "At the restaurant"
+     },
+     "words": [
+      [
+       "een tafel voor twee, alstublieft",
+       "einen Tisch für zwei, bitte",
+       "a table for two, please"
+      ],
+      [
+       "de menukaart",
+       "die Speisekarte",
+       "the menu"
+      ],
+      [
+       "de ober",
+       "der Kellner",
+       "the waiter"
+      ],
+      [
+       "het eten",
+       "das Essen",
+       "the food"
+      ],
+      [
+       "het vlees",
+       "das Fleisch",
+       "the meat"
+      ],
+      [
+       "de vis",
+       "der Fisch",
+       "the fish"
+      ],
+      [
+       "ik ben vegetariër",
+       "vegetarisch",
+       "vegetarian"
+      ],
+      [
+       "lekker",
+       "lecker",
+       "delicious"
+      ],
+      [
+       "de rekening",
+       "die Rechnung",
+       "the bill"
+      ],
+      [
+       "eet smakelijk",
+       "guten Appetit",
+       "enjoy your meal"
+      ],
+      [
+       "proost!",
+       "Prost!",
+       "cheers!"
+      ],
+      [
+       "het avondeten",
+       "das Abendessen",
+       "the dinner"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u4",
+   "title": {
+    "de": "Einfache Grammatik",
+    "en": "Simple grammar"
+   },
+   "lessons": [
+    {
+     "id": "g04",
+     "type": "grammar",
+     "title": {
+      "de": "Das Präsens",
+      "en": "The present tense"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Stamm = Grundform ohne -en. ik: nur der Stamm. jij / u / hij: Stamm + t. Mehrzahl: Grundform."
+       },
+       {
+        "table": [
+         [
+          "Person",
+          "werken",
+          "wonen"
+         ],
+         [
+          "ik",
+          "werk",
+          "woon"
+         ],
+         [
+          "jij / u",
+          "werkt",
+          "woont"
+         ],
+         [
+          "hij / zij",
+          "werkt",
+          "woont"
+         ],
+         [
+          "wij / jullie / zij",
+          "werken",
+          "wonen"
+         ]
+        ]
+       },
+       {
+        "tip": "Ein langer Vokal bleibt lang, deshalb wonen → ik woon (mit oo)."
+       }
+      ],
+      "en": [
+       {
+        "p": "Stem = infinitive without -en. ik: just the stem. jij / u / hij: stem + t. Plural: the infinitive."
+       },
+       {
+        "table": [
+         [
+          "Person",
+          "werken",
+          "wonen"
+         ],
+         [
+          "ik",
+          "werk",
+          "woon"
+         ],
+         [
+          "jij / u",
+          "werkt",
+          "woont"
+         ],
+         [
+          "hij / zij",
+          "werkt",
+          "woont"
+         ],
+         [
+          "wij / jullie / zij",
+          "werken",
+          "wonen"
+         ]
+        ]
+       },
+       {
+        "tip": "A long vowel stays long, so wonen → ik woon (with oo)."
+       }
+      ]
+     },
+     "exercises": [
+      [
+       "Ik ___ in Berlijn.",
+       "woon",
+       {
+        "de": "Ich wohne in Berlin.",
+        "en": "I live in Berlin."
+       },
+       [
+        "woon",
+        "woont",
+        "wonen"
+       ]
+      ],
+      [
+       "Waar ___ u?",
+       "woont",
+       {
+        "de": "Wo wohnen Sie?",
+        "en": "Where do you live?"
+       },
+       [
+        "woon",
+        "woont",
+        "wonen"
+       ]
+      ],
+      [
+       "Wij ___ in Utrecht.",
+       "werken",
+       {
+        "de": "Wir arbeiten in Utrecht.",
+        "en": "We work in Utrecht."
+       },
+       [
+        "werk",
+        "werkt",
+        "werken"
+       ]
+      ],
+      [
+       "___ u Engels?",
+       "Spreekt",
+       {
+        "de": "Sprechen Sie Englisch?",
+        "en": "Do you speak English?"
+       },
+       [
+        "Spreek",
+        "Spreekt",
+        "Spreken"
+       ]
+      ],
+      [
+       "Zij ___ koffie.",
+       "drinkt",
+       {
+        "de": "Sie trinkt Kaffee.",
+        "en": "She drinks coffee."
+       },
+       [
+        "drink",
+        "drinkt",
+        "drinken"
+       ]
+      ],
+      [
+       "Ik ___ een beetje Nederlands.",
+       "spreek",
+       {
+        "de": "Ich spreche ein bisschen Niederländisch.",
+        "en": "I speak a little Dutch."
+       },
+       null
+      ],
+      [
+       "Hij ___ in een hotel.",
+       "werkt",
+       {
+        "de": "Er arbeitet in einem Hotel.",
+        "en": "He works in a hotel."
+       },
+       null
+      ]
+     ]
+    },
+    {
+     "id": "g05",
+     "type": "grammar",
+     "title": {
+      "de": "Das Verb an zweiter Stelle",
+      "en": "The verb in second place"
+     },
+     "explanation": {
+      "de": [
+       {
+        "p": "Wie im Deutschen steht das Verb im Aussagesatz an zweiter Stelle. Ja/Nein-Fragen beginnen mit dem Verb."
+       },
+       {
+        "ex": [
+         [
+          "Morgen ga ik naar Amsterdam.",
+          "Morgen fahre ich nach Amsterdam."
+         ],
+         [
+          "Spreekt u Duits?",
+          "Sprechen Sie Deutsch?"
+         ],
+         [
+          "Waar is het station?",
+          "Wo ist der Bahnhof?"
+         ]
+        ]
+       }
+      ],
+      "en": [
+       {
+        "p": "As in German, the verb comes second in a statement. Yes/no questions start with the verb."
+       },
+       {
+        "ex": [
+         [
+          "Morgen ga ik naar Amsterdam.",
+          "Tomorrow I'm going to Amsterdam."
+         ],
+         [
+          "Spreekt u Duits?",
+          "Do you speak German?"
+         ],
+         [
+          "Waar is het station?",
+          "Where is the station?"
+         ]
+        ]
+       }
+      ]
+     },
+     "exercises": [
+      [
+       {
+        "de": "Morgen fahre ich nach Amsterdam.",
+        "en": "Tomorrow I'm going to Amsterdam."
+       },
+       "Morgen ga ik naar Amsterdam.",
+       "",
+       [
+        "Morgen ga ik naar Amsterdam.",
+        "Morgen ik ga naar Amsterdam."
+       ],
+       {
+        "de": "Wähle den richtigen Satz",
+        "en": "Choose the correct sentence"
+       }
+      ],
+      [
+       {
+        "de": "Sprechen Sie Deutsch?",
+        "en": "Do you speak German?"
+       },
+       "Spreekt u Duits?",
+       "",
+       [
+        "Spreekt u Duits?",
+        "U spreekt Duits?",
+        "Doet u spreken Duits?"
+       ],
+       {
+        "de": "Wähle den richtigen Satz",
+        "en": "Choose the correct sentence"
+       }
+      ],
+      [
+       "Waar ___ het station?",
+       "is",
+       {
+        "de": "Wo ist der Bahnhof?",
+        "en": "Where is the station?"
+       },
+       [
+        "is",
+        "het station is"
+       ]
+      ],
+      [
+       "Vandaag ___ ik geen tijd.",
+       "heb",
+       {
+        "de": "Heute habe ich keine Zeit.",
+        "en": "Today I don't have time."
+       },
+       [
+        "heb",
+        "ik heb"
+       ]
+      ],
+      [
+       "Hoe laat ___ de trein?",
+       "vertrekt",
+       {
+        "de": "Wann fährt der Zug ab?",
+        "en": "What time does the train leave?"
+       },
+       [
+        "vertrekt",
+        "de trein vertrekt"
+       ]
+      ],
+      [
+       "Morgen ___ ik naar Rotterdam.",
+       "ga",
+       {
+        "de": "Morgen fahre ich nach Rotterdam.",
+        "en": "Tomorrow I'm going to Rotterdam."
+       },
+       null
+      ],
+      [
+       "Wanneer ___ de bus?",
+       "komt",
+       {
+        "de": "Wann kommt der Bus?",
+        "en": "When is the bus coming?"
+       },
+       null
+      ]
+     ]
+    }
+   ],
+   "subtitle": {
+    "de": "Das Präsens, das Verb an zweiter Stelle",
+    "en": "the present tense, verb in second place"
+   }
+  }
+ ]
+}
